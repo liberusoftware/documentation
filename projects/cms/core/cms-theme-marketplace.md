@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-theme-marketplace.md) · [Filament 5](../filament/cms-theme-marketplace.md) · [Livewire 4](../livewire/cms-theme-marketplace.md) · [React + Inertia](../react/cms-theme-marketplace.md) · [Vue + Inertia](../vue/cms-theme-marketplace.md) · [Nuxt 4](../nuxt/cms-theme-marketplace.md) · [Next.js](../nextjs/cms-theme-marketplace.md) · [React Native](../react-native/cms-theme-marketplace.md) · [Flutter & Dart](../flutter/cms-theme-marketplace.md)
+- [HTTP API contract](../api/cms-theme-marketplace.md) · [Filament 5](../filament/cms-theme-marketplace.md) · [Livewire 4](../livewire/cms-theme-marketplace.md) · [React + Inertia](../react/cms-theme-marketplace.md) · [Vue + Inertia](../vue/cms-theme-marketplace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-theme-marketplace.md) · [Next.js](../nextjs/cms-theme-marketplace.md) · [React Native](../react-native/cms-theme-marketplace.md) · [Flutter & Dart](../flutter/cms-theme-marketplace.md)
 <!-- core-implementation-plan:end -->

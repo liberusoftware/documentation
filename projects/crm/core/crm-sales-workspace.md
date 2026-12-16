@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-sales-workspace.md) · [Filament 5](../filament/crm-sales-workspace.md) · [Livewire 4](../livewire/crm-sales-workspace.md) · [React + Inertia](../react/crm-sales-workspace.md) · [Vue + Inertia](../vue/crm-sales-workspace.md) · [Nuxt 4](../nuxt/crm-sales-workspace.md) · [Next.js](../nextjs/crm-sales-workspace.md) · [React Native](../react-native/crm-sales-workspace.md) · [Flutter & Dart](../flutter/crm-sales-workspace.md)
+- [HTTP API contract](../api/crm-sales-workspace.md) · [Filament 5](../filament/crm-sales-workspace.md) · [Livewire 4](../livewire/crm-sales-workspace.md) · [React + Inertia](../react/crm-sales-workspace.md) · [Vue + Inertia](../vue/crm-sales-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-sales-workspace.md) · [Next.js](../nextjs/crm-sales-workspace.md) · [React Native](../react-native/crm-sales-workspace.md) · [Flutter & Dart](../flutter/crm-sales-workspace.md)
 <!-- core-implementation-plan:end -->

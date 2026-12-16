@@ -70,9 +70,15 @@ def main():
                     if score:
                         scored.append((score, directory, identity))
                 best = max((s for s, _, _ in scored), default=0)
-                choices = [{'directory': directory, 'identity': identity, 'reference': references[identity]['reference']} for score, directory, identity in scored if score == best]
+                seen_identities = set()
+                choices = []
+                for score, directory, identity in sorted(scored, key=lambda item: (-item[0], item[1])):
+                    if score != best or identity in seen_identities:
+                        continue
+                    seen_identities.add(identity)
+                    choices.append({'directory': directory, 'identity': identity, 'reference': references[identity]['reference']})
                 group[layer] = choices
-                mapped.update(c['directory'] for c in choices)
+                mapped.update(directory for score, directory, _ in scored if score == best)
             matches[feature] = {'design_alias': base if base != feature else None, 'layers': group}
         unmapped = [{'directory': directory, 'identity': identity, 'reference': references[identity]['reference']} for directory, identity in available if directory not in mapped]
         result[project.name] = {'repository': record['repository'] if record else None, 'designs': matches, 'unmapped_observed_packages': unmapped}
@@ -136,6 +142,9 @@ def main():
                             note += 'Multiple source candidates require ownership review. '
                     elif project.name == 'ecommerce':
                         note += 'Implementation also lives in the [application tree](../SOURCE-APPLICATION.md); preserve this documented module. '
+                    elif layer in ('features', 'core') and (ROOT / 'modules/source' / f'liberusoftware--{path.stem}.md').is_file():
+                        ref_rel = os.path.relpath(ROOT / 'modules/source' / f'liberusoftware--{path.stem}.md', path.parent)
+                        note += f'Extracted package reference: [`liberusoftware/{path.stem}`]({ref_rel}) (outside the earlier pinned repository snapshot; confirm manifest before adopting). '
                     else:
                         note += 'No dedicated package name match was found for this layer in the scanned module manifests. '
                     if info['design_alias']:

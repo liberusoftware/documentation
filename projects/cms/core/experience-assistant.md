@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/experience-assistant.md) · [Filament 5](../filament/experience-assistant.md) · [Livewire 4](../livewire/experience-assistant.md) · [React + Inertia](../react/experience-assistant.md) · [Vue + Inertia](../vue/experience-assistant.md) · [Nuxt 4](../nuxt/experience-assistant.md) · [Next.js](../nextjs/experience-assistant.md) · [React Native](../react-native/experience-assistant.md) · [Flutter & Dart](../flutter/experience-assistant.md)
+- [HTTP API contract](../api/experience-assistant.md) · [Filament 5](../filament/experience-assistant.md) · [Livewire 4](../livewire/experience-assistant.md) · [React + Inertia](../react/experience-assistant.md) · [Vue + Inertia](../vue/experience-assistant.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/experience-assistant.md) · [Next.js](../nextjs/experience-assistant.md) · [React Native](../react-native/experience-assistant.md) · [Flutter & Dart](../flutter/experience-assistant.md)
 <!-- core-implementation-plan:end -->

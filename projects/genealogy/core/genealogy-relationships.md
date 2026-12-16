@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-relationships.md) · [Filament 5](../filament/genealogy-relationships.md) · [Livewire 4](../livewire/genealogy-relationships.md) · [React + Inertia](../react/genealogy-relationships.md) · [Vue + Inertia](../vue/genealogy-relationships.md) · [Nuxt 4](../nuxt/genealogy-relationships.md) · [Next.js](../nextjs/genealogy-relationships.md) · [React Native](../react-native/genealogy-relationships.md) · [Flutter & Dart](../flutter/genealogy-relationships.md)
+- [HTTP API contract](../api/genealogy-relationships.md) · [Filament 5](../filament/genealogy-relationships.md) · [Livewire 4](../livewire/genealogy-relationships.md) · [React + Inertia](../react/genealogy-relationships.md) · [Vue + Inertia](../vue/genealogy-relationships.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-relationships.md) · [Next.js](../nextjs/genealogy-relationships.md) · [React Native](../react-native/genealogy-relationships.md) · [Flutter & Dart](../flutter/genealogy-relationships.md)
 <!-- core-implementation-plan:end -->

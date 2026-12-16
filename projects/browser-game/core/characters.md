@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/characters.md) · [Filament 5](../filament/characters.md) · [Livewire 4](../livewire/characters.md) · [React + Inertia](../react/characters.md) · [Vue + Inertia](../vue/characters.md) · [Nuxt 4](../nuxt/characters.md) · [Next.js](../nextjs/characters.md) · [React Native](../react-native/characters.md) · [Flutter & Dart](../flutter/characters.md)
+- [HTTP API contract](../api/characters.md) · [Filament 5](../filament/characters.md) · [Livewire 4](../livewire/characters.md) · [React + Inertia](../react/characters.md) · [Vue + Inertia](../vue/characters.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/characters.md) · [Next.js](../nextjs/characters.md) · [React Native](../react-native/characters.md) · [Flutter & Dart](../flutter/characters.md)
 <!-- core-implementation-plan:end -->

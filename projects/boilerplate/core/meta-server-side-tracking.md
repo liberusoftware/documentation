@@ -46,5 +46,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/meta-server-side-tracking.md) · [Filament 5](../filament/meta-server-side-tracking.md) · [Livewire 4](../livewire/meta-server-side-tracking.md) · [React + Inertia](../react/meta-server-side-tracking.md) · [Vue + Inertia](../vue/meta-server-side-tracking.md) · [Nuxt 4](../nuxt/meta-server-side-tracking.md) · [Next.js](../nextjs/meta-server-side-tracking.md) · [React Native](../react-native/meta-server-side-tracking.md) · [Flutter & Dart](../flutter/meta-server-side-tracking.md)
+- [HTTP API contract](../api/meta-server-side-tracking.md) · [Filament 5](../filament/meta-server-side-tracking.md) · [Livewire 4](../livewire/meta-server-side-tracking.md) · [React + Inertia](../react/meta-server-side-tracking.md) · [Vue + Inertia](../vue/meta-server-side-tracking.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/meta-server-side-tracking.md) · [Next.js](../nextjs/meta-server-side-tracking.md) · [React Native](../react-native/meta-server-side-tracking.md) · [Flutter & Dart](../flutter/meta-server-side-tracking.md)
 <!-- core-implementation-plan:end -->

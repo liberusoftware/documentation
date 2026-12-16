@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-engagement.md) · [Filament 5](../filament/social-network-engagement.md) · [Livewire 4](../livewire/social-network-engagement.md) · [React + Inertia](../react/social-network-engagement.md) · [Vue + Inertia](../vue/social-network-engagement.md) · [Nuxt 4](../nuxt/social-network-engagement.md) · [Next.js](../nextjs/social-network-engagement.md) · [React Native](../react-native/social-network-engagement.md) · [Flutter & Dart](../flutter/social-network-engagement.md)
+- [HTTP API contract](../api/social-network-engagement.md) · [Filament 5](../filament/social-network-engagement.md) · [Livewire 4](../livewire/social-network-engagement.md) · [React + Inertia](../react/social-network-engagement.md) · [Vue + Inertia](../vue/social-network-engagement.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-engagement.md) · [Next.js](../nextjs/social-network-engagement.md) · [React Native](../react-native/social-network-engagement.md) · [Flutter & Dart](../flutter/social-network-engagement.md)
 <!-- core-implementation-plan:end -->

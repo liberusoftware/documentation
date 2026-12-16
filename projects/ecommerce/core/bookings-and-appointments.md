@@ -67,5 +67,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/bookings-and-appointments.md) · [Filament 5](../filament/bookings-and-appointments.md) · [Livewire 4](../livewire/bookings-and-appointments.md) · [React + Inertia](../react/bookings-and-appointments.md) · [Vue + Inertia](../vue/bookings-and-appointments.md) · [Nuxt 4](../nuxt/bookings-and-appointments.md) · [Next.js](../nextjs/bookings-and-appointments.md) · [React Native](../react-native/bookings-and-appointments.md) · [Flutter & Dart](../flutter/bookings-and-appointments.md)
+- [HTTP API contract](../api/bookings-and-appointments.md) · [Filament 5](../filament/bookings-and-appointments.md) · [Livewire 4](../livewire/bookings-and-appointments.md) · [React + Inertia](../react/bookings-and-appointments.md) · [Vue + Inertia](../vue/bookings-and-appointments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/bookings-and-appointments.md) · [Next.js](../nextjs/bookings-and-appointments.md) · [React Native](../react-native/bookings-and-appointments.md) · [Flutter & Dart](../flutter/bookings-and-appointments.md)
 <!-- core-implementation-plan:end -->

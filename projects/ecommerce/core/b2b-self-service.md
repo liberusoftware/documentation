@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/b2b-self-service.md) · [Filament 5](../filament/b2b-self-service.md) · [Livewire 4](../livewire/b2b-self-service.md) · [React + Inertia](../react/b2b-self-service.md) · [Vue + Inertia](../vue/b2b-self-service.md) · [Nuxt 4](../nuxt/b2b-self-service.md) · [Next.js](../nextjs/b2b-self-service.md) · [React Native](../react-native/b2b-self-service.md) · [Flutter & Dart](../flutter/b2b-self-service.md)
+- [HTTP API contract](../api/b2b-self-service.md) · [Filament 5](../filament/b2b-self-service.md) · [Livewire 4](../livewire/b2b-self-service.md) · [React + Inertia](../react/b2b-self-service.md) · [Vue + Inertia](../vue/b2b-self-service.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/b2b-self-service.md) · [Next.js](../nextjs/b2b-self-service.md) · [React Native](../react-native/b2b-self-service.md) · [Flutter & Dart](../flutter/b2b-self-service.md)
 <!-- core-implementation-plan:end -->

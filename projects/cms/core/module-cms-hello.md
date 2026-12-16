@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-hello.md) · [Filament 5](../filament/module-cms-hello.md) · [Livewire 4](../livewire/module-cms-hello.md) · [React + Inertia](../react/module-cms-hello.md) · [Vue + Inertia](../vue/module-cms-hello.md) · [Nuxt 4](../nuxt/module-cms-hello.md) · [Next.js](../nextjs/module-cms-hello.md) · [React Native](../react-native/module-cms-hello.md) · [Flutter & Dart](../flutter/module-cms-hello.md)
+- [HTTP API contract](../api/module-cms-hello.md) · [Filament 5](../filament/module-cms-hello.md) · [Livewire 4](../livewire/module-cms-hello.md) · [React + Inertia](../react/module-cms-hello.md) · [Vue + Inertia](../vue/module-cms-hello.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-hello.md) · [Next.js](../nextjs/module-cms-hello.md) · [React Native](../react-native/module-cms-hello.md) · [Flutter & Dart](../flutter/module-cms-hello.md)
 <!-- core-implementation-plan:end -->

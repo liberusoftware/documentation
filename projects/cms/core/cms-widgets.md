@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-widgets.md) · [Filament 5](../filament/cms-widgets.md) · [Livewire 4](../livewire/cms-widgets.md) · [React + Inertia](../react/cms-widgets.md) · [Vue + Inertia](../vue/cms-widgets.md) · [Nuxt 4](../nuxt/cms-widgets.md) · [Next.js](../nextjs/cms-widgets.md) · [React Native](../react-native/cms-widgets.md) · [Flutter & Dart](../flutter/cms-widgets.md)
+- [HTTP API contract](../api/cms-widgets.md) · [Filament 5](../filament/cms-widgets.md) · [Livewire 4](../livewire/cms-widgets.md) · [React + Inertia](../react/cms-widgets.md) · [Vue + Inertia](../vue/cms-widgets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-widgets.md) · [Next.js](../nextjs/cms-widgets.md) · [React Native](../react-native/cms-widgets.md) · [Flutter & Dart](../flutter/cms-widgets.md)
 <!-- core-implementation-plan:end -->

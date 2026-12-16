@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/landing-pages-and-funnels.md) · [Filament 5](../filament/landing-pages-and-funnels.md) · [Livewire 4](../livewire/landing-pages-and-funnels.md) · [React + Inertia](../react/landing-pages-and-funnels.md) · [Vue + Inertia](../vue/landing-pages-and-funnels.md) · [Nuxt 4](../nuxt/landing-pages-and-funnels.md) · [Next.js](../nextjs/landing-pages-and-funnels.md) · [React Native](../react-native/landing-pages-and-funnels.md) · [Flutter & Dart](../flutter/landing-pages-and-funnels.md)
+- [HTTP API contract](../api/landing-pages-and-funnels.md) · [Filament 5](../filament/landing-pages-and-funnels.md) · [Livewire 4](../livewire/landing-pages-and-funnels.md) · [React + Inertia](../react/landing-pages-and-funnels.md) · [Vue + Inertia](../vue/landing-pages-and-funnels.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/landing-pages-and-funnels.md) · [Next.js](../nextjs/landing-pages-and-funnels.md) · [React Native](../react-native/landing-pages-and-funnels.md) · [Flutter & Dart](../flutter/landing-pages-and-funnels.md)
 <!-- core-implementation-plan:end -->

@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/project-costing.md) · [Filament 5](../filament/project-costing.md) · [Livewire 4](../livewire/project-costing.md) · [React + Inertia](../react/project-costing.md) · [Vue + Inertia](../vue/project-costing.md) · [Nuxt 4](../nuxt/project-costing.md) · [Next.js](../nextjs/project-costing.md) · [React Native](../react-native/project-costing.md) · [Flutter & Dart](../flutter/project-costing.md)
+- [HTTP API contract](../api/project-costing.md) · [Filament 5](../filament/project-costing.md) · [Livewire 4](../livewire/project-costing.md) · [React + Inertia](../react/project-costing.md) · [Vue + Inertia](../vue/project-costing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/project-costing.md) · [Next.js](../nextjs/project-costing.md) · [React Native](../react-native/project-costing.md) · [Flutter & Dart](../flutter/project-costing.md)
 <!-- core-implementation-plan:end -->

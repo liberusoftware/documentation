@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/unified-conversations.md) · [Filament 5](../filament/unified-conversations.md) · [Livewire 4](../livewire/unified-conversations.md) · [React + Inertia](../react/unified-conversations.md) · [Vue + Inertia](../vue/unified-conversations.md) · [Nuxt 4](../nuxt/unified-conversations.md) · [Next.js](../nextjs/unified-conversations.md) · [React Native](../react-native/unified-conversations.md) · [Flutter & Dart](../flutter/unified-conversations.md)
+- [HTTP API contract](../api/unified-conversations.md) · [Filament 5](../filament/unified-conversations.md) · [Livewire 4](../livewire/unified-conversations.md) · [React + Inertia](../react/unified-conversations.md) · [Vue + Inertia](../vue/unified-conversations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/unified-conversations.md) · [Next.js](../nextjs/unified-conversations.md) · [React Native](../react-native/unified-conversations.md) · [Flutter & Dart](../flutter/unified-conversations.md)
 <!-- core-implementation-plan:end -->

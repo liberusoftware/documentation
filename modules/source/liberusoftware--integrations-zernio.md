@@ -4,7 +4,13 @@
 
 Zernio publishing, advertising, webhook, and tenant provisioning integration.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/integrations-zernio` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Zernio publishing, advertising, webhook, and tenant provisioning integration.
 | Providers | `[]` |
 | Capabilities | `integrations.zernio` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -26,7 +32,7 @@ Zernio publishing, advertising, webhook, and tenant provisioning integration.
 
 PSR-4 mappings: `{"Liberu\\Integrations\\Zernio\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
@@ -41,11 +47,11 @@ PSR-4 mappings: `{"Liberu\\Integrations\\Zernio\\": "src/"}`.
     )`<br>`public function publish(SocialMediaPost $post, array $platforms): array`<br>`public function canPublishForPost(SocialMediaPost $post): bool`<br>`public function canPublish(array $platforms): bool` |
 | `src/Services/Zernio/ZernioTenantService.php` | `public function __construct(private readonly ZernioClient $client)`<br>`public function ensureProfile(Model $team): string`<br>`public function connectUrl(Model $team, string $platform, ?string $redirectUrl = null): array`<br>`public function accounts(Model $team): array`<br>`public function analytics(Model $team, array $query = []): array`<br>`public function inbox(Model $team, array $query = []): array`<br>`public function comments(Model $team, array $query = []): array`<br>`public function reviews(Model $team, array $query = []): array` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **1**.
 

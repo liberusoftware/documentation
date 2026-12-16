@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-work-orders.md) · [Filament 5](../filament/module-maintenance-work-orders.md) · [Livewire 4](../livewire/module-maintenance-work-orders.md) · [React + Inertia](../react/module-maintenance-work-orders.md) · [Vue + Inertia](../vue/module-maintenance-work-orders.md) · [Nuxt 4](../nuxt/module-maintenance-work-orders.md) · [Next.js](../nextjs/module-maintenance-work-orders.md) · [React Native](../react-native/module-maintenance-work-orders.md) · [Flutter & Dart](../flutter/module-maintenance-work-orders.md)
+- [HTTP API contract](../api/module-maintenance-work-orders.md) · [Filament 5](../filament/module-maintenance-work-orders.md) · [Livewire 4](../livewire/module-maintenance-work-orders.md) · [React + Inertia](../react/module-maintenance-work-orders.md) · [Vue + Inertia](../vue/module-maintenance-work-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-work-orders.md) · [Next.js](../nextjs/module-maintenance-work-orders.md) · [React Native](../react-native/module-maintenance-work-orders.md) · [Flutter & Dart](../flutter/module-maintenance-work-orders.md)
 <!-- core-implementation-plan:end -->

@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/polls-and-surveys.md) · [Filament 5](../filament/polls-and-surveys.md) · [Livewire 4](../livewire/polls-and-surveys.md) · [React + Inertia](../react/polls-and-surveys.md) · [Vue + Inertia](../vue/polls-and-surveys.md) · [Nuxt 4](../nuxt/polls-and-surveys.md) · [Next.js](../nextjs/polls-and-surveys.md) · [React Native](../react-native/polls-and-surveys.md) · [Flutter & Dart](../flutter/polls-and-surveys.md)
+- [HTTP API contract](../api/polls-and-surveys.md) · [Filament 5](../filament/polls-and-surveys.md) · [Livewire 4](../livewire/polls-and-surveys.md) · [React + Inertia](../react/polls-and-surveys.md) · [Vue + Inertia](../vue/polls-and-surveys.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/polls-and-surveys.md) · [Next.js](../nextjs/polls-and-surveys.md) · [React Native](../react-native/polls-and-surveys.md) · [Flutter & Dart](../flutter/polls-and-surveys.md)
 <!-- core-implementation-plan:end -->

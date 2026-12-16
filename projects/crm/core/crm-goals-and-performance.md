@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-goals-and-performance.md) · [Filament 5](../filament/crm-goals-and-performance.md) · [Livewire 4](../livewire/crm-goals-and-performance.md) · [React + Inertia](../react/crm-goals-and-performance.md) · [Vue + Inertia](../vue/crm-goals-and-performance.md) · [Nuxt 4](../nuxt/crm-goals-and-performance.md) · [Next.js](../nextjs/crm-goals-and-performance.md) · [React Native](../react-native/crm-goals-and-performance.md) · [Flutter & Dart](../flutter/crm-goals-and-performance.md)
+- [HTTP API contract](../api/crm-goals-and-performance.md) · [Filament 5](../filament/crm-goals-and-performance.md) · [Livewire 4](../livewire/crm-goals-and-performance.md) · [React + Inertia](../react/crm-goals-and-performance.md) · [Vue + Inertia](../vue/crm-goals-and-performance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-goals-and-performance.md) · [Next.js](../nextjs/crm-goals-and-performance.md) · [React Native](../react-native/crm-goals-and-performance.md) · [Flutter & Dart](../flutter/crm-goals-and-performance.md)
 <!-- core-implementation-plan:end -->

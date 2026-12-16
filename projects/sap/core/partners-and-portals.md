@@ -83,5 +83,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/partners-and-portals.md) · [Filament 5](../filament/partners-and-portals.md) · [Livewire 4](../livewire/partners-and-portals.md) · [React + Inertia](../react/partners-and-portals.md) · [Vue + Inertia](../vue/partners-and-portals.md) · [Nuxt 4](../nuxt/partners-and-portals.md) · [Next.js](../nextjs/partners-and-portals.md) · [React Native](../react-native/partners-and-portals.md) · [Flutter & Dart](../flutter/partners-and-portals.md)
+- [HTTP API contract](../api/partners-and-portals.md) · [Filament 5](../filament/partners-and-portals.md) · [Livewire 4](../livewire/partners-and-portals.md) · [React + Inertia](../react/partners-and-portals.md) · [Vue + Inertia](../vue/partners-and-portals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/partners-and-portals.md) · [Next.js](../nextjs/partners-and-portals.md) · [React Native](../react-native/partners-and-portals.md) · [Flutter & Dart](../flutter/partners-and-portals.md)
 <!-- core-implementation-plan:end -->

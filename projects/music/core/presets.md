@@ -42,5 +42,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/presets.md) · [Filament 5](../filament/presets.md) · [Livewire 4](../livewire/presets.md) · [React + Inertia](../react/presets.md) · [Vue + Inertia](../vue/presets.md) · [Nuxt 4](../nuxt/presets.md) · [Next.js](../nextjs/presets.md) · [React Native](../react-native/presets.md) · [Flutter & Dart](../flutter/presets.md)
+- [HTTP API contract](../api/presets.md) · [Filament 5](../filament/presets.md) · [Livewire 4](../livewire/presets.md) · [React + Inertia](../react/presets.md) · [Vue + Inertia](../vue/presets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/presets.md) · [Next.js](../nextjs/presets.md) · [React Native](../react-native/presets.md) · [Flutter & Dart](../flutter/presets.md)
 <!-- core-implementation-plan:end -->

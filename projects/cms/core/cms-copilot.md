@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-copilot.md) · [Filament 5](../filament/cms-copilot.md) · [Livewire 4](../livewire/cms-copilot.md) · [React + Inertia](../react/cms-copilot.md) · [Vue + Inertia](../vue/cms-copilot.md) · [Nuxt 4](../nuxt/cms-copilot.md) · [Next.js](../nextjs/cms-copilot.md) · [React Native](../react-native/cms-copilot.md) · [Flutter & Dart](../flutter/cms-copilot.md)
+- [HTTP API contract](../api/cms-copilot.md) · [Filament 5](../filament/cms-copilot.md) · [Livewire 4](../livewire/cms-copilot.md) · [React + Inertia](../react/cms-copilot.md) · [Vue + Inertia](../vue/cms-copilot.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-copilot.md) · [Next.js](../nextjs/cms-copilot.md) · [React Native](../react-native/cms-copilot.md) · [Flutter & Dart](../flutter/cms-copilot.md)
 <!-- core-implementation-plan:end -->

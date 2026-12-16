@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/editorial-content.md) · [Filament 5](../filament/editorial-content.md) · [Livewire 4](../livewire/editorial-content.md) · [React + Inertia](../react/editorial-content.md) · [Vue + Inertia](../vue/editorial-content.md) · [Nuxt 4](../nuxt/editorial-content.md) · [Next.js](../nextjs/editorial-content.md) · [React Native](../react-native/editorial-content.md) · [Flutter & Dart](../flutter/editorial-content.md)
+- [HTTP API contract](../api/editorial-content.md) · [Filament 5](../filament/editorial-content.md) · [Livewire 4](../livewire/editorial-content.md) · [React + Inertia](../react/editorial-content.md) · [Vue + Inertia](../vue/editorial-content.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/editorial-content.md) · [Next.js](../nextjs/editorial-content.md) · [React Native](../react-native/editorial-content.md) · [Flutter & Dart](../flutter/editorial-content.md)
 <!-- core-implementation-plan:end -->

@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/commerce-automation-pack.md) · [Filament 5](../filament/commerce-automation-pack.md) · [Livewire 4](../livewire/commerce-automation-pack.md) · [React + Inertia](../react/commerce-automation-pack.md) · [Vue + Inertia](../vue/commerce-automation-pack.md) · [Nuxt 4](../nuxt/commerce-automation-pack.md) · [Next.js](../nextjs/commerce-automation-pack.md) · [React Native](../react-native/commerce-automation-pack.md) · [Flutter & Dart](../flutter/commerce-automation-pack.md)
+- [HTTP API contract](../api/commerce-automation-pack.md) · [Filament 5](../filament/commerce-automation-pack.md) · [Livewire 4](../livewire/commerce-automation-pack.md) · [React + Inertia](../react/commerce-automation-pack.md) · [Vue + Inertia](../vue/commerce-automation-pack.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/commerce-automation-pack.md) · [Next.js](../nextjs/commerce-automation-pack.md) · [React Native](../react-native/commerce-automation-pack.md) · [Flutter & Dart](../flutter/commerce-automation-pack.md)
 <!-- core-implementation-plan:end -->

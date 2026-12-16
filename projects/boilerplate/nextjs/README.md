@@ -29,6 +29,17 @@ Each documented spelling below has a module plan. Multiple spellings or applicat
 | [Import and Export](../core/import-and-export.md) | [Next.js plan](import-and-export.md) | [Shared plan](import-export.md) |
 | [Import Export](../features/import-export.md) | [Next.js plan](import-export.md) | [This module](import-export.md) |
 | [Integrations](../features/integrations.md) | [Next.js plan](integrations.md) | [This module](integrations.md) |
+| [Integrations Google](../features/integrations-google.md) | [Next.js plan](integrations-google.md) | [This module](integrations-google.md) |
+| [Integrations IMAP/POP3](../features/integrations-imap-pop3.md) | [Next.js plan](integrations-imap-pop3.md) | [This module](integrations-imap-pop3.md) |
+| [Integrations LinkedIn](../features/integrations-linkedin.md) | [Next.js plan](integrations-linkedin.md) | [This module](integrations-linkedin.md) |
+| [Integrations MailChimp](../features/integrations-mailchimp.md) | [Next.js plan](integrations-mailchimp.md) | [This module](integrations-mailchimp.md) |
+| [Integrations Meta](../features/integrations-meta.md) | [Next.js plan](integrations-meta.md) | [This module](integrations-meta.md) |
+| [Integrations Microsoft](../features/integrations-microsoft.md) | [Next.js plan](integrations-microsoft.md) | [This module](integrations-microsoft.md) |
+| [Integrations SSO](../features/integrations-sso.md) | [Next.js plan](integrations-sso.md) | [This module](integrations-sso.md) |
+| [Integrations Stripe](../features/integrations-stripe.md) | [Next.js plan](integrations-stripe.md) | [This module](integrations-stripe.md) |
+| [Integrations Twilio](../features/integrations-twilio.md) | [Next.js plan](integrations-twilio.md) | [This module](integrations-twilio.md) |
+| [Integrations Twitter](../features/integrations-twitter.md) | [Next.js plan](integrations-twitter.md) | [This module](integrations-twitter.md) |
+| [Integrations Zernio](../features/integrations-zernio.md) | [Next.js plan](integrations-zernio.md) | [This module](integrations-zernio.md) |
 | [Jetstream Bridge](../features/jetstream-bridge.md) | [Next.js plan](jetstream-bridge.md) | [This module](jetstream-bridge.md) |
 | [Localization](../core/localization.md) | [Next.js plan](localization.md) | [Shared plan](localization-core.md) |
 | [Localization Core](../features/localization-core.md) | [Next.js plan](localization-core.md) | [This module](localization-core.md) |
@@ -58,8 +69,10 @@ Each documented spelling below has a module plan. Multiple spellings or applicat
 | [Sessions and Devices](../core/sessions-and-devices.md) | [Next.js plan](sessions-and-devices.md) | [Shared plan](sessions-devices.md) |
 | [Sessions Devices](../features/sessions-devices.md) | [Next.js plan](sessions-devices.md) | [This module](sessions-devices.md) |
 | [Settings](../features/settings.md) | [Next.js plan](settings.md) | [This module](settings.md) |
+| [Tenancy](../features/tenancy.md) | [Next.js plan](tenancy.md) | [This module](tenancy.md) |
 | [Theme Support](../features/theme-support.md) | [Next.js plan](theme-support.md) | [This module](theme-support.md) |
 | [Two Factor Authentication](../features/two-factor-authentication.md) | [Next.js plan](two-factor-authentication.md) | [This module](two-factor-authentication.md) |
+| [Users and Roles](../features/users-roles.md) | [Next.js plan](users-roles.md) | [This module](users-roles.md) |
 | [Webhooks](../features/webhooks.md) | [Next.js plan](webhooks.md) | [This module](webhooks.md) |
 
 See the [Next.js standard](../../../standards/NEXTJS.md), [source map](../SOURCE-MAPPING.md), [npm guide](../../../guides/NPM.md) and [adapter ownership registry](../../../modules/nextjs/OWNERSHIP.md).

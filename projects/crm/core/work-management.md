@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/work-management.md) · [Filament 5](../filament/work-management.md) · [Livewire 4](../livewire/work-management.md) · [React + Inertia](../react/work-management.md) · [Vue + Inertia](../vue/work-management.md) · [Nuxt 4](../nuxt/work-management.md) · [Next.js](../nextjs/work-management.md) · [React Native](../react-native/work-management.md) · [Flutter & Dart](../flutter/work-management.md)
+- [HTTP API contract](../api/work-management.md) · [Filament 5](../filament/work-management.md) · [Livewire 4](../livewire/work-management.md) · [React + Inertia](../react/work-management.md) · [Vue + Inertia](../vue/work-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/work-management.md) · [Next.js](../nextjs/work-management.md) · [React Native](../react-native/work-management.md) · [Flutter & Dart](../flutter/work-management.md)
 <!-- core-implementation-plan:end -->

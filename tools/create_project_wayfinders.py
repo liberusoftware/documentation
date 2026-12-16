@@ -61,8 +61,19 @@ def module_rows(project, layer, suffix):
         cap_key = observed[0]['identity'] if len(observed) == 1 else (f'liberusoftware/music-{page.stem}' if project == 'music' else f'planned:{project}:{page.stem}')
         skel = SKELETON_LOOKUP.get((cap_key, suffix))
         skel_note = f' · `{skel["repository"]}`' if skel else ''
+        extra_links = ''
+        if suffix in ('laravel-rust', 'laravel-go'):
+            core_doc = ROOT/'projects'/project/'core'/page.name
+            vue_doc = ROOT/'projects'/project/'vue'/page.name
+            parts = []
+            if core_doc.exists():
+                parts.append(f'[Core]({BASE}{core_doc.relative_to(ROOT)})')
+            if vue_doc.exists():
+                parts.append(f'[Vue Inertia]({BASE}{vue_doc.relative_to(ROOT)})')
+            if parts:
+                extra_links = ' (' + ' · '.join(parts) + ')'
         aliases = f'; aliases: {", ".join(p.stem for p in pages[1:])}' if len(pages)>1 else ''
-        rows.append(f'- [ ] [{title}]({BASE}{target.relative_to(ROOT)}){skel_note}'+aliases)
+        rows.append(f'- [ ] [{title}]({BASE}{target.relative_to(ROOT)}){extra_links}{skel_note}'+aliases)
     return '\n'.join(rows)
 
 
@@ -202,7 +213,7 @@ def create_issue(repository, title, content):
 
 
 def catering_body(label, boundary, parent_url, suffix, layer):
-    presentation = suffix if suffix.startswith('dart-') else layer
+    presentation = 'flutter' if suffix.startswith('dart-') else layer
     return f'''## User outcome
 
 Deliver safe event/menu request, quote review/acceptance and confirmation status in {label}. Parent wayfinder: {parent_url}.

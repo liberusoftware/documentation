@@ -88,7 +88,7 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-pipelines.md) · [Filament 5](../filament/sales-pipelines.md) · [Livewire 4](../livewire/sales-pipelines.md) · [React + Inertia](../react/sales-pipelines.md) · [Vue + Inertia](../vue/sales-pipelines.md) · [Nuxt 4](../nuxt/sales-pipelines.md) · [Next.js](../nextjs/sales-pipelines.md) · [React Native](../react-native/sales-pipelines.md) · [Flutter & Dart](../flutter/sales-pipelines.md)
+- [HTTP API contract](../api/sales-pipelines.md) · [Filament 5](../filament/sales-pipelines.md) · [Livewire 4](../livewire/sales-pipelines.md) · [React + Inertia](../react/sales-pipelines.md) · [Vue + Inertia](../vue/sales-pipelines.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-pipelines.md) · [Next.js](../nextjs/sales-pipelines.md) · [React Native](../react-native/sales-pipelines.md) · [Flutter & Dart](../flutter/sales-pipelines.md)
 <!-- core-implementation-plan:end -->
 
 Read the [source-backed sales-pipeline walkthrough](../guides/SALES-PIPELINES.md) for actual actions, routes, permissions, UI behavior and differences from the target design.

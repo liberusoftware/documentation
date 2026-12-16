@@ -45,5 +45,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/media-library.md) · [Filament 5](../filament/media-library.md) · [Livewire 4](../livewire/media-library.md) · [React + Inertia](../react/media-library.md) · [Vue + Inertia](../vue/media-library.md) · [Nuxt 4](../nuxt/media-library.md) · [Next.js](../nextjs/media-library.md) · [React Native](../react-native/media-library.md) · [Flutter & Dart](../flutter/media-library.md)
+- [HTTP API contract](../api/media-library.md) · [Filament 5](../filament/media-library.md) · [Livewire 4](../livewire/media-library.md) · [React + Inertia](../react/media-library.md) · [Vue + Inertia](../vue/media-library.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/media-library.md) · [Next.js](../nextjs/media-library.md) · [React Native](../react-native/media-library.md) · [Flutter & Dart](../flutter/media-library.md)
 <!-- core-implementation-plan:end -->

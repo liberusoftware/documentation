@@ -327,7 +327,11 @@ def main():
             domain_mod = design.get('design_alias') or stem
             core = design['layers']['core']
             cap_key = core[0]['identity'] if len(core) == 1 else (f'liberusoftware/music-{stem}' if project == 'music' else f'planned:{project}:{stem}')
-            base_mod = (core[0]['identity'].split('/')[-1].removeprefix('module-') if len(core) == 1 else f'{project}-{stem}')
+            base_mod = (
+                core[0]['identity'].split('/')[-1].removeprefix('module-')
+                if len(core) == 1
+                else (stem if project == 'boilerplate' else (stem if stem.startswith(project + '-') else f'{project}-{stem}'))
+            )
             canonical_home_rel = nextjs_groups.get(cap_key, {}).get('home')
             canonical_home = (ROOT / canonical_home_rel) if canonical_home_rel else None
 
@@ -337,6 +341,8 @@ def main():
             sk_fil = format_skel(skeleton_lookup.get((cap_key, 'laravel-filament')), f'module-{base_mod}-filament')
             sk_react = format_skel(skeleton_lookup.get((cap_key, 'laravel-inertia-react')), f'module-{base_mod}-react-inertia')
             sk_vue = format_skel(skeleton_lookup.get((cap_key, 'laravel-inertia-vue')), f'module-{base_mod}-vue-inertia')
+            sk_rust = format_skel(skeleton_lookup.get((cap_key, 'laravel-rust')), f'module-{base_mod}-laravel-rust')
+            sk_go = format_skel(skeleton_lookup.get((cap_key, 'laravel-go')), f'module-{base_mod}-laravel-go')
             sk_nuxt = format_skel(skeleton_lookup.get((cap_key, 'nuxt-vue')), f'module-{base_mod}-nuxt')
             sk_next = format_skel(skeleton_lookup.get((cap_key, 'next-react')), f'module-{base_mod}-nextjs')
             sk_rn = format_skel(skeleton_lookup.get((cap_key, 'mobile-react')), f'module-{base_mod}-react-native')
@@ -373,6 +379,8 @@ def main():
                     f'| Livewire 4 (`Server UI`) | [Livewire plan](../livewire/{stem}.md) | [`project-{slug}-laravel-filament`](https://github.com/liberusoftware/project-{slug}-laravel-filament) | Server-driven reactive components and namespaced default Blade views |',
                     f'| React 19.2 + Inertia 3 | [React Inertia plan](../react/{stem}.md) | [`project-{slug}-laravel-inertia-react`](https://github.com/liberusoftware/project-{slug}-laravel-inertia-react) · {sk_react} | Laravel session/CSRF routes with typed Inertia page props and shared React primitives |',
                     f'| Vue 3 + Inertia 3 | [Vue Inertia plan](../vue/{stem}.md) | [`project-{slug}-laravel-inertia-vue`](https://github.com/liberusoftware/project-{slug}-laravel-inertia-vue) · {sk_vue} | Laravel session/CSRF routes with Vue SFC pages and shared composables |',
+                    f'| Laravel Rust (`Full-Stack + Inertia`) | [Laravel Rust wayfinder](../../wayfinders/laravel-rust.md) · [Core](../core/{stem}.md) · [React](../react/{stem}.md) / [Vue](../vue/{stem}.md) | `project-{slug}-laravel-rust` · {sk_rust} | Full-stack Rust (Axum/Tokio/SQLx) backend + optional `/api/v1` parity reusing Inertia 3 React/Vue UI |',
+                    f'| Laravel Go (`Full-Stack + Inertia`) | [Laravel Go wayfinder](../../wayfinders/laravel-go.md) · [Core](../core/{stem}.md) · [React](../react/{stem}.md) / [Vue](../vue/{stem}.md) | `project-{slug}-laravel-go` · {sk_go} | Full-stack Go (`net/http`/Chi/pgx) backend + optional `/api/v1` parity reusing Inertia 3 React/Vue UI |',
                     f'| Nuxt 4 + Vue 3 | [Nuxt plan](../nuxt/{stem}.md) | [`project-{slug}-nuxt-vue`](https://github.com/liberusoftware/project-{slug}-nuxt-vue) · {sk_nuxt} | Standalone Vue SSR client consuming `project-{slug}-laravel-api` with isolated caches |',
                     f'| Next.js + React 19.2 | [Next.js plan](../nextjs/{stem}.md) | [`project-{slug}-next-react`](https://github.com/liberusoftware/project-{slug}-next-react) · {sk_next} | App Router Server/Client components consuming `project-{slug}-laravel-api` |',
                     f'| React Native + Expo | [React Native plan](../react-native/{stem}.md) | [`project-{slug}-mobile-react`](https://github.com/liberusoftware/project-{slug}-mobile-react) · {sk_rn} | Native iOS/Android mobile screens with SecureStore credentials and offline recovery |',
@@ -407,7 +415,7 @@ def main():
                 core_lines += [
                     '### Consuming adapter specifications',
                     '',
-                    f'- [HTTP API contract](../api/{stem}.md) · [Filament 5](../filament/{stem}.md) · [Livewire 4](../livewire/{stem}.md) · [React + Inertia](../react/{stem}.md) · [Vue + Inertia](../vue/{stem}.md) · [Nuxt 4](../nuxt/{stem}.md) · [Next.js](../nextjs/{stem}.md) · [React Native](../react-native/{stem}.md) · [Flutter & Dart](../flutter/{stem}.md)',
+                    f'- [HTTP API contract](../api/{stem}.md) · [Filament 5](../filament/{stem}.md) · [Livewire 4](../livewire/{stem}.md) · [React + Inertia](../react/{stem}.md) · [Vue + Inertia](../vue/{stem}.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/{stem}.md) · [Next.js](../nextjs/{stem}.md) · [React Native](../react-native/{stem}.md) · [Flutter & Dart](../flutter/{stem}.md)',
                 ]
                 orig = core_path.read_text()
                 updated = upsert_block(orig, CORE_START, CORE_END, '\n'.join(core_lines))
@@ -424,7 +432,7 @@ def main():
                     api_extra = [
                         '## Product API backend and feature-to-operation plan',
                         '',
-                        f'This API contract is composed into [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) ([Laravel API backends](../../../guides/LARAVEL-API-BACKENDS.md)) to serve [`project-{slug}-next-react`](https://github.com/liberusoftware/project-{slug}-next-react), [`project-{slug}-nuxt-vue`](https://github.com/liberusoftware/project-{slug}-nuxt-vue), [`project-{slug}-mobile-react`](https://github.com/liberusoftware/project-{slug}-mobile-react), [`project-{slug}-mobile-flutter`](https://github.com/liberusoftware/project-{slug}-mobile-flutter), [`project-{slug}-dart-mobile`](https://github.com/liberusoftware/project-{slug}-dart-mobile), and [`project-{slug}-dart-desktop`](https://github.com/liberusoftware/project-{slug}-dart-desktop).',
+                        f'This API contract is composed into [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-{slug}-laravel-go`) and Rust (`project-{slug}-laravel-rust`) backends ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)) to serve [`project-{slug}-next-react`](https://github.com/liberusoftware/project-{slug}-next-react), [`project-{slug}-nuxt-vue`](https://github.com/liberusoftware/project-{slug}-nuxt-vue), [`project-{slug}-mobile-react`](https://github.com/liberusoftware/project-{slug}-mobile-react), [`project-{slug}-mobile-flutter`](https://github.com/liberusoftware/project-{slug}-mobile-flutter), [`project-{slug}-dart-mobile`](https://github.com/liberusoftware/project-{slug}-dart-mobile), and [`project-{slug}-dart-desktop`](https://github.com/liberusoftware/project-{slug}-dart-desktop).',
                         '',
                         '| Feature / aspect | HTTP query and command contract | DTO projection, concurrency & error semantics |',
                         '| --- | --- | --- |',
@@ -512,18 +520,20 @@ def main():
                     '',
                     '| Delivery boundary | Repository / specification | Role in implementation |',
                     '| --- | --- | --- |',
-                    f'| Product Inertia React host skeleton | [`project-{slug}-laravel-inertia-react`](https://github.com/liberusoftware/project-{slug}-laravel-inertia-react) | Laravel 13 + Inertia 3 + React 19.2 host shell, web/session/CSRF routes, and Vite build ([template](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-react) · [wayfinder](../../wayfinders/laravel-inertia-react.md) · [runbook](../../../guides/presentation/INERTIA.md)) |',
+                    f'| Product Inertia React host skeleton (Laravel PHP) | [`project-{slug}-laravel-inertia-react`](https://github.com/liberusoftware/project-{slug}-laravel-inertia-react) | Laravel 13 + Inertia 3 + React 19.2 host shell, web/session/CSRF routes, and Vite build ([template](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-react) · [wayfinder](../../wayfinders/laravel-inertia-react.md) · [runbook](../../../guides/presentation/INERTIA.md)) |',
+                    f'| Laravel Go full-stack backend (reuses React Inertia) | `project-{slug}-laravel-go` · {sk_go} | Replaces Laravel PHP for backend/API with compiled Go (`net/http`/Chi/pgx) while directly reusing this React Inertia frontend module ([standard](../../../standards/LARAVEL-GO.md) · [wayfinder](../../wayfinders/laravel-go.md) · [runbook](../../../guides/presentation/LARAVEL-GO.md)) |',
+                    f'| Laravel Rust full-stack backend (reuses React Inertia) | `project-{slug}-laravel-rust` · {sk_rust} | Replaces Laravel PHP for backend/API with compiled Rust (Axum/Tokio/SQLx) while directly reusing this React Inertia frontend module ([standard](../../../standards/LARAVEL-RUST.md) · [wayfinder](../../wayfinders/laravel-rust.md) · [runbook](../../../guides/presentation/LARAVEL-RUST.md)) |',
                     f'| Capability React Inertia module skeleton | {sk_react} | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |',
                     f'| Shared React reuse | [Next.js plan](../nextjs/{stem}.md) · [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |',
                     '',
                     '### React 19.2 + Inertia 3 feature and component matrix',
                     '',
-                    '| Feature / aspect | Inertia React page, shared component & hook contract | Laravel controller, `useForm` mutation & recovery contract |',
+                    '| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |',
                     '| --- | --- | --- |',
                 ]
                 for lbl in labels:
                     react_lines.append(
-                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to Laravel session/CSRF routes; map validation (422), conflict (409/412), and pending operations without losing draft state. |'
+                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |'
                     )
                 react_lines += ['']
                 react_lines += render_source_evidence_block(ev, include_routes=True)
@@ -542,18 +552,20 @@ def main():
                     '',
                     '| Delivery boundary | Repository / specification | Role in implementation |',
                     '| --- | --- | --- |',
-                    f'| Product Inertia Vue host skeleton | [`project-{slug}-laravel-inertia-vue`](https://github.com/liberusoftware/project-{slug}-laravel-inertia-vue) | Laravel 13 + Inertia 3 + Vue 3 host shell, web/session/CSRF routes, and `vue-tsc` Vite build ([template](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-vue) · [wayfinder](../../wayfinders/laravel-inertia-vue.md) · [runbook](../../../guides/presentation/INERTIA.md)) |',
+                    f'| Product Inertia Vue host skeleton (Laravel PHP) | [`project-{slug}-laravel-inertia-vue`](https://github.com/liberusoftware/project-{slug}-laravel-inertia-vue) | Laravel 13 + Inertia 3 + Vue 3 host shell, web/session/CSRF routes, and `vue-tsc` Vite build ([template](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-vue) · [wayfinder](../../wayfinders/laravel-inertia-vue.md) · [runbook](../../../guides/presentation/INERTIA.md)) |',
+                    f'| Laravel Go full-stack backend (reuses Vue Inertia) | `project-{slug}-laravel-go` · {sk_go} | Replaces Laravel PHP for backend/API with compiled Go (`net/http`/Chi/pgx) while directly reusing this Vue Inertia frontend module ([standard](../../../standards/LARAVEL-GO.md) · [wayfinder](../../wayfinders/laravel-go.md) · [runbook](../../../guides/presentation/LARAVEL-GO.md)) |',
+                    f'| Laravel Rust full-stack backend (reuses Vue Inertia) | `project-{slug}-laravel-rust` · {sk_rust} | Replaces Laravel PHP for backend/API with compiled Rust (Axum/Tokio/SQLx) while directly reusing this Vue Inertia frontend module ([standard](../../../standards/LARAVEL-RUST.md) · [wayfinder](../../wayfinders/laravel-rust.md) · [runbook](../../../guides/presentation/LARAVEL-RUST.md)) |',
                     f'| Capability Vue Inertia module skeleton | {sk_vue} | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |',
                     f'| Shared Vue reuse | [Nuxt plan](../nuxt/{stem}.md) · [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |',
                     '',
                     '### Vue 3 + Inertia 3 feature and component matrix',
                     '',
-                    '| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Laravel controller, `useForm` mutation & recovery contract |',
+                    '| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |',
                     '| --- | --- | --- |',
                 ]
                 for lbl in labels:
                     vue_lines.append(
-                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to Laravel session/CSRF routes; preserve drafts, focus invalid fields, and surface conflicts clearly. |'
+                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |'
                     )
                 vue_lines += ['']
                 vue_lines += render_source_evidence_block(ev, include_routes=True)
@@ -573,7 +585,7 @@ def main():
                     '| Delivery boundary | Repository / specification | Role in implementation |',
                     '| --- | --- | --- |',
                     f'| Product Nuxt 4 host skeleton | [`project-{slug}-nuxt-vue`](https://github.com/liberusoftware/project-{slug}-nuxt-vue) | Standalone Nuxt 4 + Vue 3 application shell, Nitro server handlers, and SSR runtime config ([template](https://github.com/liberusoftware/project-boilerplate-nuxt-vue) · [wayfinder](../../wayfinders/nuxt-vue.md) · [runbook](../../../guides/presentation/NUXT.md)) |',
-                    f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) | Authoritative Laravel HTTP composition root publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
+                    f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                     f'| Capability Nuxt module skeleton | {sk_nuxt} | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |',
                     '',
                     '### Nuxt 4 feature, SSR, and API integration matrix',
@@ -605,7 +617,7 @@ def main():
                         '| Delivery boundary | Repository / specification | Role in implementation |',
                         '| --- | --- | --- |',
                         f'| Product Next.js host skeleton | [`project-{slug}-next-react`](https://github.com/liberusoftware/project-{slug}-next-react) | Standalone Next.js App Router + React 19.2 shell ([template](https://github.com/liberusoftware/project-boilerplate-next-react) · [wayfinder](../../wayfinders/next-react.md) · [runbook](../../../guides/presentation/NEXTJS.md)) |',
-                        f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) | Authoritative Laravel HTTP composition root ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
+                        f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                         f'| Capability Next.js module skeleton | {sk_next} | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |',
                         '',
                         '### Next.js feature and component matrix',
@@ -634,7 +646,7 @@ def main():
                     '| Delivery boundary | Repository / specification | Role in implementation |',
                     '| --- | --- | --- |',
                     f'| Product React Native Expo host skeleton | [`project-{slug}-mobile-react`](https://github.com/liberusoftware/project-{slug}-mobile-react) | Native iOS/Android Expo Router application shell, SecureStore session provider, and EAS build config ([template](https://github.com/liberusoftware/project-boilerplate-mobile-react) · [wayfinder](../../wayfinders/mobile-react.md) · [runbook](../../../guides/presentation/REACT-NATIVE.md)) |',
-                    f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) | Authoritative Laravel HTTP composition root ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
+                    f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                     f'| Capability React Native module skeleton | {sk_rn} | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |',
                     '',
                     '### React Native + Expo feature and mobile screen matrix',
@@ -669,7 +681,7 @@ def main():
                     f'| Flutter mobile (`iOS` / `Android`) | [`project-{slug}-mobile-flutter`](https://github.com/liberusoftware/project-{slug}-mobile-flutter) | {sk_fl} | [mobile-flutter.md](../../wayfinders/mobile-flutter.md) · [FLUTTER.md](../../../guides/presentation/FLUTTER.md) · [catalog](../../../modules/skeletons/mobile-flutter.md) |',
                     f'| Dart mobile (`iOS` / `Android`) | [`project-{slug}-dart-mobile`](https://github.com/liberusoftware/project-{slug}-dart-mobile) | {sk_dm} | [dart-mobile.md](../../wayfinders/dart-mobile.md) · [DART.md](../../../guides/presentation/DART.md) · [catalog](../../../modules/skeletons/dart-mobile.md) |',
                     f'| Dart desktop (`Linux` / `macOS` / `Windows`) | [`project-{slug}-dart-desktop`](https://github.com/liberusoftware/project-{slug}-dart-desktop) | {sk_dd} | [dart-desktop.md](../../wayfinders/dart-desktop.md) · [DART.md](../../../guides/presentation/DART.md) · [catalog](../../../modules/skeletons/dart-desktop.md) |',
-                    f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) | [API plan](../api/{stem}.md) · [Core plan](../core/{stem}.md) | [LARAVEL-API-BACKENDS.md](../../../guides/LARAVEL-API-BACKENDS.md) |',
+                    f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | [API plan](../api/{stem}.md) · [Core plan](../core/{stem}.md) | [LARAVEL-API-BACKENDS.md](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md) |',
                     '',
                     '### Feature and aspect matrix across mobile and desktop hosts',
                     '',

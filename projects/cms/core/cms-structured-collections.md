@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-structured-collections.md) · [Filament 5](../filament/cms-structured-collections.md) · [Livewire 4](../livewire/cms-structured-collections.md) · [React + Inertia](../react/cms-structured-collections.md) · [Vue + Inertia](../vue/cms-structured-collections.md) · [Nuxt 4](../nuxt/cms-structured-collections.md) · [Next.js](../nextjs/cms-structured-collections.md) · [React Native](../react-native/cms-structured-collections.md) · [Flutter & Dart](../flutter/cms-structured-collections.md)
+- [HTTP API contract](../api/cms-structured-collections.md) · [Filament 5](../filament/cms-structured-collections.md) · [Livewire 4](../livewire/cms-structured-collections.md) · [React + Inertia](../react/cms-structured-collections.md) · [Vue + Inertia](../vue/cms-structured-collections.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-structured-collections.md) · [Next.js](../nextjs/cms-structured-collections.md) · [React Native](../react-native/cms-structured-collections.md) · [Flutter & Dart](../flutter/cms-structured-collections.md)
 <!-- core-implementation-plan:end -->

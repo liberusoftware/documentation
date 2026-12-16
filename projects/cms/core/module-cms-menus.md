@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-menus.md) · [Filament 5](../filament/module-cms-menus.md) · [Livewire 4](../livewire/module-cms-menus.md) · [React + Inertia](../react/module-cms-menus.md) · [Vue + Inertia](../vue/module-cms-menus.md) · [Nuxt 4](../nuxt/module-cms-menus.md) · [Next.js](../nextjs/module-cms-menus.md) · [React Native](../react-native/module-cms-menus.md) · [Flutter & Dart](../flutter/module-cms-menus.md)
+- [HTTP API contract](../api/module-cms-menus.md) · [Filament 5](../filament/module-cms-menus.md) · [Livewire 4](../livewire/module-cms-menus.md) · [React + Inertia](../react/module-cms-menus.md) · [Vue + Inertia](../vue/module-cms-menus.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-menus.md) · [Next.js](../nextjs/module-cms-menus.md) · [React Native](../react-native/module-cms-menus.md) · [Flutter & Dart](../flutter/module-cms-menus.md)
 <!-- core-implementation-plan:end -->

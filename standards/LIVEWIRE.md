@@ -19,28 +19,17 @@ The governing rule is:
 
 ## 2. Mandatory naming rule
 
-All reusable Livewire 4 logic is modular. Its package and repository installer name must:
+All reusable Livewire 4 logic is modular and **strictly one-to-one per independent domain module** (matching [FILAMENT.md](FILAMENT.md#31-one-to-one-module-ownership) and [API.md](../architecture/API.md#4-package-and-repository-design)). Umbrella product Livewire packages (such as `module-cms-livewire` or `module-billing-livewire`) must not absorb several independent domain modules.
 
-1. start with `module-` when it exposes module or domain functionality, or `theme-` when it exposes theme presentation;
-2. end with `-livewire`;
-3. use lowercase kebab-case between the prefix and suffix.
+In accordance with [MODULES.md §9](../architecture/MODULES.md#9-naming-conventions) and [THEMES.md](THEMES.md), GitHub repository slugs use the `module-` or `theme-` prefix, while **new module Composer packages omit `module-`** and **theme Composer packages retain `theme-`** (existing published manifests remain authoritative for backwards compatibility):
 
-The canonical patterns are:
+| Concern | GitHub repository (`liberusoftware/*`) | New Composer / Packagist name | Installed directory | Invalid umbrella / malformed names |
+| --- | --- | --- | --- | --- |
+| CMS content interactive UI | `module-cms-content-livewire` | `liberusoftware/cms-content-livewire` | `modules/cms-content-livewire/` | `module-cms-livewire`, `livewire-cms` |
+| Billing invoice customer UI | `module-billing-invoices-livewire` | `liberusoftware/billing-invoices-livewire` | `modules/billing-invoices-livewire/` | `module-billing-livewire`, `billing-components` |
+| Corporate theme interaction | `theme-corporate-livewire` | `liberusoftware/theme-corporate-livewire` | `themes/corporate-livewire/` | `corporate-livewire`, `theme-corporate` |
 
-```text
-module-{product-or-capability}-livewire
-theme-{theme-name}-livewire
-```
-
-Examples:
-
-| Aim                         | Valid name                 | Invalid names                           |
-| --------------------------- | -------------------------- | --------------------------------------- |
-| CMS interactive UI          | `module-cms-livewire`      | `cms-livewire`, `livewire-cms`          |
-| Billing customer UI         | `module-billing-livewire`  | `billing-components`, `module-billing`  |
-| Corporate theme interaction | `theme-corporate-livewire` | `corporate-livewire`, `theme-corporate` |
-
-This rule applies to the independent GitHub repository name, Composer package basename, Liberu installer name, manifest identity, and installed directory. Composer examples are `liberusoftware/module-cms-livewire` and `liberusoftware/theme-corporate-livewire`.
+Repository slugs and design identifiers use `module-{independent-module-name}-livewire` and `theme-{theme-name}-livewire` (lowercase kebab-case). Existing published packages that already declare `liberusoftware/module-*-livewire` in `composer.json` retain their published identity.
 
 PHP symbols use StudlyCase equivalents:
 
@@ -78,9 +67,9 @@ Aliases are public interfaces. Package namespaces, component aliases, full-page 
 
 ```text
 Application routes, layouts and middleware
-├── module-cms-livewire components ─────> CMS domain contracts/actions
-├── module-billing-livewire components ─> Billing domain contracts/actions
-└── theme-corporate-livewire components ─> supported theme hooks/assets
+├── module-cms-content-livewire components ─────> CMS Content domain contracts/actions
+├── module-billing-invoices-livewire components > Billing Invoices domain contracts/actions
+└── theme-corporate-livewire components ────────> supported theme hooks/assets
 
 Domain packages -X-> Livewire
 Domain packages -X-> theme packages
@@ -111,8 +100,8 @@ Every reusable Livewire integration is developed and released from an independen
 Example installation results:
 
 ```text
-modules/module-cms-livewire/
-themes/theme-corporate-livewire/
+modules/cms-content-livewire/     # (or legacy manifest basename for existing packages)
+themes/corporate-livewire/
 ```
 
 Installation, runtime enablement, route composition, component rendering, authorization, theme activation, and commercial entitlement are separate decisions. Installing a package must not silently expose its full-page components or attach them to every application surface.
@@ -500,7 +489,7 @@ Every `module-*-livewire` package includes, where relevant:
 
 Every `theme-*-livewire` package additionally follows `THEMES.md` and `TESTING.md` for render, accessibility, visual-regression, asset-build, CSP, localization/RTL, graceful-degradation, security and performance evidence. Browser tests are reserved for critical navigation, Alpine/JavaScript, accessibility and interaction behavior that cannot be proved reliably below the browser layer.
 
-Meaningful PHP and Livewire behavior produces line coverage and branch/path coverage where supported reliably. Static CSS, imagery and templates use render, accessibility, visual, build and performance evidence instead of artificial line-coverage tests. Thresholds are risk-based; changed critical code must be thoroughly tested even when the repository threshold passes.
+Meaningful PHP and Livewire behavior produces line coverage and branch/path coverage where supported reliably, enforcing the canonical [coverage policy](TESTING.md#13-coverage-policy) (100% line coverage for greenfield packages; approved 80% upward-ratcheting floor for host extractions). Static CSS, imagery and templates use render, accessibility, visual, build and performance evidence instead of artificial line-coverage tests.
 
 Each repository exposes stable Composer commands such as `composer test`, `composer test:feature`, `composer test:coverage` and `composer test:parallel`, limited to the suites it provides. Tests never contact production services, use live credentials or include production/personal data.
 
@@ -546,7 +535,7 @@ Documentation follows `DOCUMENTATION.md`. Examples use public contracts, contain
 
 A Livewire 4 integration is ready when:
 
-- its name has the correct `module-` or `theme-` prefix and `-livewire` suffix;
+- its GitHub repository (`module-{capability}-livewire` / `theme-{name}-livewire`), Composer identity (`liberusoftware/{capability}-livewire` / `liberusoftware/theme-{name}-livewire`, or preserved legacy manifest), and installer path conform to §2 and [MODULES.md §9](../architecture/MODULES.md#9-naming-conventions), presenting exactly one independent domain module;
 - it is independently packaged, versioned, documented and installed in the correct `/modules` or `/themes` location;
 - class-based components use bounded, collision-checked namespaces and package views;
 - every SFC/MFC exception is justified, namespaced and package-safe;

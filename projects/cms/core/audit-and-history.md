@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/audit-and-history.md) · [Filament 5](../filament/audit-and-history.md) · [Livewire 4](../livewire/audit-and-history.md) · [React + Inertia](../react/audit-and-history.md) · [Vue + Inertia](../vue/audit-and-history.md) · [Nuxt 4](../nuxt/audit-and-history.md) · [Next.js](../nextjs/audit-and-history.md) · [React Native](../react-native/audit-and-history.md) · [Flutter & Dart](../flutter/audit-and-history.md)
+- [HTTP API contract](../api/audit-and-history.md) · [Filament 5](../filament/audit-and-history.md) · [Livewire 4](../livewire/audit-and-history.md) · [React + Inertia](../react/audit-and-history.md) · [Vue + Inertia](../vue/audit-and-history.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/audit-and-history.md) · [Next.js](../nextjs/audit-and-history.md) · [React Native](../react-native/audit-and-history.md) · [Flutter & Dart](../flutter/audit-and-history.md)
 <!-- core-implementation-plan:end -->

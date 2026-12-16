@@ -89,5 +89,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-lead-qualification.md) · [Filament 5](../filament/crm-lead-qualification.md) · [Livewire 4](../livewire/crm-lead-qualification.md) · [React + Inertia](../react/crm-lead-qualification.md) · [Vue + Inertia](../vue/crm-lead-qualification.md) · [Nuxt 4](../nuxt/crm-lead-qualification.md) · [Next.js](../nextjs/crm-lead-qualification.md) · [React Native](../react-native/crm-lead-qualification.md) · [Flutter & Dart](../flutter/crm-lead-qualification.md)
+- [HTTP API contract](../api/crm-lead-qualification.md) · [Filament 5](../filament/crm-lead-qualification.md) · [Livewire 4](../livewire/crm-lead-qualification.md) · [React + Inertia](../react/crm-lead-qualification.md) · [Vue + Inertia](../vue/crm-lead-qualification.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-lead-qualification.md) · [Next.js](../nextjs/crm-lead-qualification.md) · [React Native](../react-native/crm-lead-qualification.md) · [Flutter & Dart](../flutter/crm-lead-qualification.md)
 <!-- core-implementation-plan:end -->

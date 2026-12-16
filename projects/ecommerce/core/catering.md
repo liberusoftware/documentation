@@ -79,5 +79,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/catering.md) · [Filament 5](../filament/catering.md) · [Livewire 4](../livewire/catering.md) · [React + Inertia](../react/catering.md) · [Vue + Inertia](../vue/catering.md) · [Nuxt 4](../nuxt/catering.md) · [Next.js](../nextjs/catering.md) · [React Native](../react-native/catering.md) · [Flutter & Dart](../flutter/catering.md)
+- [HTTP API contract](../api/catering.md) · [Filament 5](../filament/catering.md) · [Livewire 4](../livewire/catering.md) · [React + Inertia](../react/catering.md) · [Vue + Inertia](../vue/catering.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/catering.md) · [Next.js](../nextjs/catering.md) · [React Native](../react-native/catering.md) · [Flutter & Dart](../flutter/catering.md)
 <!-- core-implementation-plan:end -->

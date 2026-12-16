@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-onthemarket.md) · [Filament 5](../filament/real-estate-onthemarket.md) · [Livewire 4](../livewire/real-estate-onthemarket.md) · [React + Inertia](../react/real-estate-onthemarket.md) · [Vue + Inertia](../vue/real-estate-onthemarket.md) · [Nuxt 4](../nuxt/real-estate-onthemarket.md) · [Next.js](../nextjs/real-estate-onthemarket.md) · [React Native](../react-native/real-estate-onthemarket.md) · [Flutter & Dart](../flutter/real-estate-onthemarket.md)
+- [HTTP API contract](../api/real-estate-onthemarket.md) · [Filament 5](../filament/real-estate-onthemarket.md) · [Livewire 4](../livewire/real-estate-onthemarket.md) · [React + Inertia](../react/real-estate-onthemarket.md) · [Vue + Inertia](../vue/real-estate-onthemarket.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-onthemarket.md) · [Next.js](../nextjs/real-estate-onthemarket.md) · [React Native](../react-native/real-estate-onthemarket.md) · [Flutter & Dart](../flutter/real-estate-onthemarket.md)
 <!-- core-implementation-plan:end -->

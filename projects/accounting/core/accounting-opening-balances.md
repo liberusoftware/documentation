@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-opening-balances.md) · [Filament 5](../filament/accounting-opening-balances.md) · [Livewire 4](../livewire/accounting-opening-balances.md) · [React + Inertia](../react/accounting-opening-balances.md) · [Vue + Inertia](../vue/accounting-opening-balances.md) · [Nuxt 4](../nuxt/accounting-opening-balances.md) · [Next.js](../nextjs/accounting-opening-balances.md) · [React Native](../react-native/accounting-opening-balances.md) · [Flutter & Dart](../flutter/accounting-opening-balances.md)
+- [HTTP API contract](../api/accounting-opening-balances.md) · [Filament 5](../filament/accounting-opening-balances.md) · [Livewire 4](../livewire/accounting-opening-balances.md) · [React + Inertia](../react/accounting-opening-balances.md) · [Vue + Inertia](../vue/accounting-opening-balances.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-opening-balances.md) · [Next.js](../nextjs/accounting-opening-balances.md) · [React Native](../react-native/accounting-opening-balances.md) · [Flutter & Dart](../flutter/accounting-opening-balances.md)
 <!-- core-implementation-plan:end -->

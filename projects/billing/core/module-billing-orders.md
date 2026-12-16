@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-orders.md) · [Filament 5](../filament/module-billing-orders.md) · [Livewire 4](../livewire/module-billing-orders.md) · [React + Inertia](../react/module-billing-orders.md) · [Vue + Inertia](../vue/module-billing-orders.md) · [Nuxt 4](../nuxt/module-billing-orders.md) · [Next.js](../nextjs/module-billing-orders.md) · [React Native](../react-native/module-billing-orders.md) · [Flutter & Dart](../flutter/module-billing-orders.md)
+- [HTTP API contract](../api/module-billing-orders.md) · [Filament 5](../filament/module-billing-orders.md) · [Livewire 4](../livewire/module-billing-orders.md) · [React + Inertia](../react/module-billing-orders.md) · [Vue + Inertia](../vue/module-billing-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-orders.md) · [Next.js](../nextjs/module-billing-orders.md) · [React Native](../react-native/module-billing-orders.md) · [Flutter & Dart](../flutter/module-billing-orders.md)
 <!-- core-implementation-plan:end -->

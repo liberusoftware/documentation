@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/commerce-functions.md) · [Filament 5](../filament/commerce-functions.md) · [Livewire 4](../livewire/commerce-functions.md) · [React + Inertia](../react/commerce-functions.md) · [Vue + Inertia](../vue/commerce-functions.md) · [Nuxt 4](../nuxt/commerce-functions.md) · [Next.js](../nextjs/commerce-functions.md) · [React Native](../react-native/commerce-functions.md) · [Flutter & Dart](../flutter/commerce-functions.md)
+- [HTTP API contract](../api/commerce-functions.md) · [Filament 5](../filament/commerce-functions.md) · [Livewire 4](../livewire/commerce-functions.md) · [React + Inertia](../react/commerce-functions.md) · [Vue + Inertia](../vue/commerce-functions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/commerce-functions.md) · [Next.js](../nextjs/commerce-functions.md) · [React Native](../react-native/commerce-functions.md) · [Flutter & Dart](../flutter/commerce-functions.md)
 <!-- core-implementation-plan:end -->

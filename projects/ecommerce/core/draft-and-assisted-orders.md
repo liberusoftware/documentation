@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/draft-and-assisted-orders.md) · [Filament 5](../filament/draft-and-assisted-orders.md) · [Livewire 4](../livewire/draft-and-assisted-orders.md) · [React + Inertia](../react/draft-and-assisted-orders.md) · [Vue + Inertia](../vue/draft-and-assisted-orders.md) · [Nuxt 4](../nuxt/draft-and-assisted-orders.md) · [Next.js](../nextjs/draft-and-assisted-orders.md) · [React Native](../react-native/draft-and-assisted-orders.md) · [Flutter & Dart](../flutter/draft-and-assisted-orders.md)
+- [HTTP API contract](../api/draft-and-assisted-orders.md) · [Filament 5](../filament/draft-and-assisted-orders.md) · [Livewire 4](../livewire/draft-and-assisted-orders.md) · [React + Inertia](../react/draft-and-assisted-orders.md) · [Vue + Inertia](../vue/draft-and-assisted-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/draft-and-assisted-orders.md) · [Next.js](../nextjs/draft-and-assisted-orders.md) · [React Native](../react-native/draft-and-assisted-orders.md) · [Flutter & Dart](../flutter/draft-and-assisted-orders.md)
 <!-- core-implementation-plan:end -->

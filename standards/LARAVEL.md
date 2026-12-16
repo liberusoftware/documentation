@@ -18,3 +18,5 @@ Laravel is the application composition framework. Use the latest stable Laravel 
 ## Delivery checklist
 
 Choose the simplest Laravel composition that meets the workload, but keep module boundaries, policies, validation, migrations, events, jobs, and tests identical across deployment profiles. Record configuration defaults, environment secrets, queue/storage/mail requirements, health checks, update procedure, backup/restore evidence, and the point at which a single process must become supervised or distributed.
+
+For compiled backend/API alternatives that replace Laravel PHP while preserving the same domain boundaries, `/api/v1` parity, and reused Inertia 3 React/Vue frontend modules, see [LARAVEL-GO.md](LARAVEL-GO.md) and [LARAVEL-RUST.md](LARAVEL-RUST.md).

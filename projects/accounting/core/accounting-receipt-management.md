@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-receipt-management.md) · [Filament 5](../filament/accounting-receipt-management.md) · [Livewire 4](../livewire/accounting-receipt-management.md) · [React + Inertia](../react/accounting-receipt-management.md) · [Vue + Inertia](../vue/accounting-receipt-management.md) · [Nuxt 4](../nuxt/accounting-receipt-management.md) · [Next.js](../nextjs/accounting-receipt-management.md) · [React Native](../react-native/accounting-receipt-management.md) · [Flutter & Dart](../flutter/accounting-receipt-management.md)
+- [HTTP API contract](../api/accounting-receipt-management.md) · [Filament 5](../filament/accounting-receipt-management.md) · [Livewire 4](../livewire/accounting-receipt-management.md) · [React + Inertia](../react/accounting-receipt-management.md) · [Vue + Inertia](../vue/accounting-receipt-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-receipt-management.md) · [Next.js](../nextjs/accounting-receipt-management.md) · [React Native](../react-native/accounting-receipt-management.md) · [Flutter & Dart](../flutter/accounting-receipt-management.md)
 <!-- core-implementation-plan:end -->

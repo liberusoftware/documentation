@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-users.md) · [Filament 5](../filament/module-cms-users.md) · [Livewire 4](../livewire/module-cms-users.md) · [React + Inertia](../react/module-cms-users.md) · [Vue + Inertia](../vue/module-cms-users.md) · [Nuxt 4](../nuxt/module-cms-users.md) · [Next.js](../nextjs/module-cms-users.md) · [React Native](../react-native/module-cms-users.md) · [Flutter & Dart](../flutter/module-cms-users.md)
+- [HTTP API contract](../api/module-cms-users.md) · [Filament 5](../filament/module-cms-users.md) · [Livewire 4](../livewire/module-cms-users.md) · [React + Inertia](../react/module-cms-users.md) · [Vue + Inertia](../vue/module-cms-users.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-users.md) · [Next.js](../nextjs/module-cms-users.md) · [React Native](../react-native/module-cms-users.md) · [Flutter & Dart](../flutter/module-cms-users.md)
 <!-- core-implementation-plan:end -->

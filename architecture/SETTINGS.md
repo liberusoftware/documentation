@@ -14,12 +14,12 @@ Presentation packages are adapters:
 
 ```text
 Application
-├── settings core ───────────────> database/cache/secret providers
-├── settings API adapter ────────> settings core
-├── settings Filament adapter ───> settings core + Filament APIs (optional)
-├── settings Livewire adapter ───> settings API/core (optional)
-├── settings React/Inertia adapter > settings API (optional)
-└── settings Nuxt adapter ───────> settings API (optional)
+├── settings core ──────────────────────> database/cache/secret providers
+├── settings API adapter ───────────────> settings core
+├── settings Filament adapter ──────────> settings core + Filament APIs (optional)
+├── settings Livewire adapter ──────────> settings core (optional)
+├── settings React/Vue Inertia adapter ─> Laravel/Rust/Go Inertia routes -> settings core (optional)
+└── settings Next.js / Nuxt adapter ────> settings API (optional)
 ```
 
 No settings class, controller, resource, component, or frontend may read a settings table directly. All reads and writes pass through the settings contract, which resolves scope, authorization, type, encryption, validation, cache, concurrency, and audit behavior consistently.
@@ -129,35 +129,37 @@ The settings service must fail closed when scope or actor context is missing. A 
 
 ## API adapter
 
-The API adapter is optional but follows [API.md](API.md) and OpenAPI 3.1. It exposes definitions and values only through authorized, versioned module routes, for example:
+The API adapter is optional and follows [API.md](API.md) and OpenAPI 3.1. Because the canonical setting identity is `(scope_kind, scope_id, key)` and dot-notated keys (such as `billing.invoice.prefix`) can collide with URL path-extension parsing, routes carry `{scope_kind}` and `{scope_id}` in the path (or `/global` for global scope) and pass the setting key via an explicit query parameter or URL-encoded opaque key segment:
 
-| Method   | Endpoint                                | Purpose                                                                    |
-| -------- | --------------------------------------- | -------------------------------------------------------------------------- |
-| `GET`    | `/api/v1/settings/definitions`          | List definitions visible to the actor, without secret values               |
-| `GET`    | `/api/v1/settings/{scope}/{key}`        | Read one resolved or raw authorized value; secrets are redacted by default |
-| `PUT`    | `/api/v1/settings/{scope}/{key}`        | Replace a value with `If-Match`/version and idempotency support            |
-| `DELETE` | `/api/v1/settings/{scope}/{key}`        | Clear an allowed override and reveal the inherited value                   |
-| `POST`   | `/api/v1/settings/{scope}/{key}/rotate` | Replace a secret through an audited rotation operation                     |
+| Method   | Endpoint                                                               | Purpose                                                                    |
+| -------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| `GET`    | `/api/v1/settings/definitions`                                         | List definitions visible to the actor, without secret values               |
+| `GET`    | `/api/v1/settings/scopes/{scope_kind}/{scope_id}/values?key={key}`     | Read one resolved or raw authorized value; secrets are redacted by default |
+| `PUT`    | `/api/v1/settings/scopes/{scope_kind}/{scope_id}/values?key={key}`     | Replace a value with `If-Match`/version and `Idempotency-Key` support      |
+| `DELETE` | `/api/v1/settings/scopes/{scope_kind}/{scope_id}/values?key={key}`     | Clear an allowed override and reveal the inherited value                   |
+| `POST`   | `/api/v1/settings/scopes/{scope_kind}/{scope_id}/rotate`               | Replace a secret (`key` in JSON body) through an audited rotation command  |
 
-Responses use the standard `data`, `meta`, and RFC 9457 Problem Details shapes. Never serialize the internal ciphertext, encryption key version, policy object, or unauthorized scopes. Generated clients must use the released OpenAPI contract.
+For global settings (`scope_kind = global`, `scope_id = null`), expose `/api/v1/settings/global/values?key={key}` and `/api/v1/settings/global/rotate` under explicit global-admin authorization. Responses use the standard `data`, `meta`, and RFC 9457 Problem Details shapes. Never serialize the internal ciphertext, encryption key version, policy object, or unauthorized scopes. Generated clients must use the released OpenAPI contract.
 
 ## Presentation adapters
 
+Adapter GitHub repositories use `module-` slugs (`module-settings-filament`, `module-settings-livewire`, `module-settings-react-inertia`, `module-settings-vue-inertia`, `module-settings-nuxt`, `module-settings-nextjs`), while new Composer packages omit `module-` (`liberusoftware/settings-filament`, `liberusoftware/settings-livewire`) and existing published manifests remain authoritative (see [MODULES.md §9](MODULES.md#9-naming-conventions)).
+
 ### Filament
 
-The `module-*-settings-filament` adapter is optional and depends on the settings core plus Filament 5. It may provide schemas, tables, pages, actions, masked secret fields, scope selectors, conflict notifications, and audit views. It must call the core service, not models directly. Secret fields are write-only or reveal-protected, and the application attaches the plugin to panels explicitly. Installing the core must never require Filament.
+The Filament settings adapter (`liberusoftware/settings-filament`, repo `module-settings-filament`) is optional and depends on the settings core plus Filament 5. It may provide schemas, tables, pages, actions, masked secret fields, scope selectors, conflict notifications, and audit views. It must call the core service, not models directly. Secret fields are write-only or reveal-protected, and the application attaches the plugin to panels explicitly. Installing the core must never require Filament.
 
 ### Livewire
 
-The `module-*-settings-livewire` adapter uses typed public state, locked scope identity, server-side validation, explicit authorization on every action, and the core service for reads/writes. Do not put decrypted secrets in public properties or browser-visible hydration state. Handle stale versions and failed writes as recoverable conflicts.
+The Livewire settings adapter (`liberusoftware/settings-livewire`, repo `module-settings-livewire`) uses typed public state, locked scope identity, server-side validation, explicit authorization on every action, and the core service for reads/writes. Do not put decrypted secrets in public properties or browser-visible hydration state. Handle stale versions and failed writes as recoverable conflicts.
 
-### React/Inertia
+### React/Vue + Inertia (Laravel PHP, Laravel Rust, and Laravel Go)
 
-The `module-*-settings-react-inertia` adapter consumes the API or an application-owned Inertia action. It uses typed props, `useForm`/`router`, masked secret controls, accessible validation/conflict states, and no long-lived secret storage. Scope selectors are server-authorized and never treated as client authorization.
+The Inertia settings adapters (`@liberusoftware/module-settings-react-inertia`, `@liberusoftware/module-settings-vue-inertia`) are rendered by server-owned Inertia routes that invoke the settings core service directly (no loopback REST call inside the same host). They use typed allowlisted props, `useForm`/`router`, masked secret controls, accessible validation/conflict states, and no long-lived secret storage. Scope selectors are server-authorized and never treated as client authorization.
 
-### Nuxt
+### Next.js and Nuxt
 
-The `module-*-settings-nuxt` adapter consumes the versioned API with typed composables and SSR-safe fetching. Protected settings and decrypted secrets must not enter public runtime config, SSR payloads, prerendered output, browser storage, or logs. Use explicit cache keys containing scope context.
+The independent web adapters (`@liberusoftware/module-settings-nextjs`, `@liberusoftware/module-settings-nuxt`) consume the versioned `/api/v1/settings/...` HTTP API with typed clients and SSR-safe fetching. Protected settings and decrypted secrets must not enter public runtime config, SSR payloads, prerendered output, browser storage, or logs. Use explicit cache keys containing scope context.
 
 ## Events, observability, and operations
 

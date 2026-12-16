@@ -1,9 +1,10 @@
 # Technology wayfinder specifications
 
-Each non-Filament project host has a GitHub wayfinder issue. These pages are the durable, technology-specific implementation method and technical specification those issues follow. Product capability checklists remain in the issues; framework depth lives in standards and presentation runbooks linked from each page.
+Each non-Filament project host has a durable, technology-specific implementation method and technical specification here. Product wayfinder issues embed the method and a condensed specification and link here for the full reference. Product capability checklists remain in the issues; framework depth lives in standards and runbooks linked from each page.
 
-| Technology | Specification | Boilerplate | Module foundation | Skeleton catalog |
+| Technology | Specification | Boilerplate | Module foundation | Skeleton / module catalog |
 | --- | --- | --- | --- | --- |
+| Laravel API Backend | [laravel-api.md](laravel-api.md) | [template](https://github.com/liberusoftware/project-boilerplate-laravel-api) | [module template](https://github.com/liberusoftware/module-boilerplate-filament) | [catalog](../../modules/api/README.md) |
 | Laravel Inertia React | [laravel-inertia-react.md](laravel-inertia-react.md) | [template](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-react) | [module template](https://github.com/liberusoftware/module-boilerplate-react-inertia) | [catalog](../../modules/skeletons/laravel-inertia-react.md) |
 | Laravel Inertia Vue | [laravel-inertia-vue.md](laravel-inertia-vue.md) | [template](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-vue) | [module template](https://github.com/liberusoftware/module-boilerplate-vue-inertia) | [catalog](../../modules/skeletons/laravel-inertia-vue.md) |
 | Nuxt Vue | [nuxt-vue.md](nuxt-vue.md) | [template](https://github.com/liberusoftware/project-boilerplate-nuxt-vue) | [module template](https://github.com/liberusoftware/module-boilerplate-nuxt) | [catalog](../../modules/skeletons/nuxt-vue.md) |
@@ -12,5 +13,7 @@ Each non-Filament project host has a GitHub wayfinder issue. These pages are the
 | Flutter mobile | [mobile-flutter.md](mobile-flutter.md) | [template](https://github.com/liberusoftware/project-boilerplate-mobile-flutter) | [module template](https://github.com/liberusoftware/module-boilerplate-flutter) | [catalog](../../modules/skeletons/mobile-flutter.md) |
 | Dart mobile | [dart-mobile.md](dart-mobile.md) | [template](https://github.com/liberusoftware/project-boilerplate-dart-mobile) | [module template](https://github.com/liberusoftware/module-boilerplate-dart-mobile) | [catalog](../../modules/skeletons/dart-mobile.md) |
 | Dart desktop | [dart-desktop.md](dart-desktop.md) | [template](https://github.com/liberusoftware/project-boilerplate-dart-desktop) | [module template](https://github.com/liberusoftware/module-boilerplate-dart-desktop) | [catalog](../../modules/skeletons/dart-desktop.md) |
+| Laravel Rust | [laravel-rust.md](laravel-rust.md) | [template](https://github.com/liberusoftware/project-boilerplate-laravel-rust) | [module template](https://github.com/liberusoftware/module-boilerplate-laravel-rust) | [catalog](../../modules/skeletons/laravel-rust.md) |
+| Laravel Go | [laravel-go.md](laravel-go.md) | [template](https://github.com/liberusoftware/project-boilerplate-laravel-go) | [module template](https://github.com/liberusoftware/module-boilerplate-laravel-go) | [catalog](../../modules/skeletons/laravel-go.md) |
 
-Filament programmes and `-laravel-api` backend hosts are outside the general wayfinder publisher; see [IMPLEMENTATION-WAYFINDERS.md](../IMPLEMENTATION-WAYFINDERS.md) and [LARAVEL-API-BACKENDS.md](../../guides/LARAVEL-API-BACKENDS.md).
+Existing `-laravel-filament` programmes remain tracked separately; `-laravel-api` backend hosts are documented via [laravel-api.md](laravel-api.md) and [LARAVEL-API-BACKENDS.md](../../guides/LARAVEL-API-BACKENDS.md). See [IMPLEMENTATION-WAYFINDERS.md](../IMPLEMENTATION-WAYFINDERS.md) for the publisher workflow.

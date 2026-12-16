@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-projects-and-jobs.md) · [Filament 5](../filament/accounting-projects-and-jobs.md) · [Livewire 4](../livewire/accounting-projects-and-jobs.md) · [React + Inertia](../react/accounting-projects-and-jobs.md) · [Vue + Inertia](../vue/accounting-projects-and-jobs.md) · [Nuxt 4](../nuxt/accounting-projects-and-jobs.md) · [Next.js](../nextjs/accounting-projects-and-jobs.md) · [React Native](../react-native/accounting-projects-and-jobs.md) · [Flutter & Dart](../flutter/accounting-projects-and-jobs.md)
+- [HTTP API contract](../api/accounting-projects-and-jobs.md) · [Filament 5](../filament/accounting-projects-and-jobs.md) · [Livewire 4](../livewire/accounting-projects-and-jobs.md) · [React + Inertia](../react/accounting-projects-and-jobs.md) · [Vue + Inertia](../vue/accounting-projects-and-jobs.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-projects-and-jobs.md) · [Next.js](../nextjs/accounting-projects-and-jobs.md) · [React Native](../react-native/accounting-projects-and-jobs.md) · [Flutter & Dart](../flutter/accounting-projects-and-jobs.md)
 <!-- core-implementation-plan:end -->

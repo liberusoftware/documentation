@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/pos-devices.md) · [Filament 5](../filament/pos-devices.md) · [Livewire 4](../livewire/pos-devices.md) · [React + Inertia](../react/pos-devices.md) · [Vue + Inertia](../vue/pos-devices.md) · [Nuxt 4](../nuxt/pos-devices.md) · [Next.js](../nextjs/pos-devices.md) · [React Native](../react-native/pos-devices.md) · [Flutter & Dart](../flutter/pos-devices.md)
+- [HTTP API contract](../api/pos-devices.md) · [Filament 5](../filament/pos-devices.md) · [Livewire 4](../livewire/pos-devices.md) · [React + Inertia](../react/pos-devices.md) · [Vue + Inertia](../vue/pos-devices.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/pos-devices.md) · [Next.js](../nextjs/pos-devices.md) · [React Native](../react-native/pos-devices.md) · [Flutter & Dart](../flutter/pos-devices.md)
 <!-- core-implementation-plan:end -->

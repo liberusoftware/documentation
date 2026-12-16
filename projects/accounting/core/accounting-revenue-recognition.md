@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-revenue-recognition.md) · [Filament 5](../filament/accounting-revenue-recognition.md) · [Livewire 4](../livewire/accounting-revenue-recognition.md) · [React + Inertia](../react/accounting-revenue-recognition.md) · [Vue + Inertia](../vue/accounting-revenue-recognition.md) · [Nuxt 4](../nuxt/accounting-revenue-recognition.md) · [Next.js](../nextjs/accounting-revenue-recognition.md) · [React Native](../react-native/accounting-revenue-recognition.md) · [Flutter & Dart](../flutter/accounting-revenue-recognition.md)
+- [HTTP API contract](../api/accounting-revenue-recognition.md) · [Filament 5](../filament/accounting-revenue-recognition.md) · [Livewire 4](../livewire/accounting-revenue-recognition.md) · [React + Inertia](../react/accounting-revenue-recognition.md) · [Vue + Inertia](../vue/accounting-revenue-recognition.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-revenue-recognition.md) · [Next.js](../nextjs/accounting-revenue-recognition.md) · [React Native](../react-native/accounting-revenue-recognition.md) · [Flutter & Dart](../flutter/accounting-revenue-recognition.md)
 <!-- core-implementation-plan:end -->

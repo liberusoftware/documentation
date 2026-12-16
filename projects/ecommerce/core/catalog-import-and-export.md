@@ -65,5 +65,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/catalog-import-and-export.md) · [Filament 5](../filament/catalog-import-and-export.md) · [Livewire 4](../livewire/catalog-import-and-export.md) · [React + Inertia](../react/catalog-import-and-export.md) · [Vue + Inertia](../vue/catalog-import-and-export.md) · [Nuxt 4](../nuxt/catalog-import-and-export.md) · [Next.js](../nextjs/catalog-import-and-export.md) · [React Native](../react-native/catalog-import-and-export.md) · [Flutter & Dart](../flutter/catalog-import-and-export.md)
+- [HTTP API contract](../api/catalog-import-and-export.md) · [Filament 5](../filament/catalog-import-and-export.md) · [Livewire 4](../livewire/catalog-import-and-export.md) · [React + Inertia](../react/catalog-import-and-export.md) · [Vue + Inertia](../vue/catalog-import-and-export.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/catalog-import-and-export.md) · [Next.js](../nextjs/catalog-import-and-export.md) · [React Native](../react-native/catalog-import-and-export.md) · [Flutter & Dart](../flutter/catalog-import-and-export.md)
 <!-- core-implementation-plan:end -->

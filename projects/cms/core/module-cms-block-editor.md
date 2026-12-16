@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-block-editor.md) · [Filament 5](../filament/module-cms-block-editor.md) · [Livewire 4](../livewire/module-cms-block-editor.md) · [React + Inertia](../react/module-cms-block-editor.md) · [Vue + Inertia](../vue/module-cms-block-editor.md) · [Nuxt 4](../nuxt/module-cms-block-editor.md) · [Next.js](../nextjs/module-cms-block-editor.md) · [React Native](../react-native/module-cms-block-editor.md) · [Flutter & Dart](../flutter/module-cms-block-editor.md)
+- [HTTP API contract](../api/module-cms-block-editor.md) · [Filament 5](../filament/module-cms-block-editor.md) · [Livewire 4](../livewire/module-cms-block-editor.md) · [React + Inertia](../react/module-cms-block-editor.md) · [Vue + Inertia](../vue/module-cms-block-editor.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-block-editor.md) · [Next.js](../nextjs/module-cms-block-editor.md) · [React Native](../react-native/module-cms-block-editor.md) · [Flutter & Dart](../flutter/module-cms-block-editor.md)
 <!-- core-implementation-plan:end -->

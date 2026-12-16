@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-evaluation.md) · [Filament 5](../filament/module-automation-evaluation.md) · [Livewire 4](../livewire/module-automation-evaluation.md) · [React + Inertia](../react/module-automation-evaluation.md) · [Vue + Inertia](../vue/module-automation-evaluation.md) · [Nuxt 4](../nuxt/module-automation-evaluation.md) · [Next.js](../nextjs/module-automation-evaluation.md) · [React Native](../react-native/module-automation-evaluation.md) · [Flutter & Dart](../flutter/module-automation-evaluation.md)
+- [HTTP API contract](../api/module-automation-evaluation.md) · [Filament 5](../filament/module-automation-evaluation.md) · [Livewire 4](../livewire/module-automation-evaluation.md) · [React + Inertia](../react/module-automation-evaluation.md) · [Vue + Inertia](../vue/module-automation-evaluation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-evaluation.md) · [Next.js](../nextjs/module-automation-evaluation.md) · [React Native](../react-native/module-automation-evaluation.md) · [Flutter & Dart](../flutter/module-automation-evaluation.md)
 <!-- core-implementation-plan:end -->

@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/recurring-orders.md) · [Filament 5](../filament/recurring-orders.md) · [Livewire 4](../livewire/recurring-orders.md) · [React + Inertia](../react/recurring-orders.md) · [Vue + Inertia](../vue/recurring-orders.md) · [Nuxt 4](../nuxt/recurring-orders.md) · [Next.js](../nextjs/recurring-orders.md) · [React Native](../react-native/recurring-orders.md) · [Flutter & Dart](../flutter/recurring-orders.md)
+- [HTTP API contract](../api/recurring-orders.md) · [Filament 5](../filament/recurring-orders.md) · [Livewire 4](../livewire/recurring-orders.md) · [React + Inertia](../react/recurring-orders.md) · [Vue + Inertia](../vue/recurring-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/recurring-orders.md) · [Next.js](../nextjs/recurring-orders.md) · [React Native](../react-native/recurring-orders.md) · [Flutter & Dart](../flutter/recurring-orders.md)
 <!-- core-implementation-plan:end -->

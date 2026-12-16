@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-account-planning.md) · [Filament 5](../filament/crm-account-planning.md) · [Livewire 4](../livewire/crm-account-planning.md) · [React + Inertia](../react/crm-account-planning.md) · [Vue + Inertia](../vue/crm-account-planning.md) · [Nuxt 4](../nuxt/crm-account-planning.md) · [Next.js](../nextjs/crm-account-planning.md) · [React Native](../react-native/crm-account-planning.md) · [Flutter & Dart](../flutter/crm-account-planning.md)
+- [HTTP API contract](../api/crm-account-planning.md) · [Filament 5](../filament/crm-account-planning.md) · [Livewire 4](../livewire/crm-account-planning.md) · [React + Inertia](../react/crm-account-planning.md) · [Vue + Inertia](../vue/crm-account-planning.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-account-planning.md) · [Next.js](../nextjs/crm-account-planning.md) · [React Native](../react-native/crm-account-planning.md) · [Flutter & Dart](../flutter/crm-account-planning.md)
 <!-- core-implementation-plan:end -->

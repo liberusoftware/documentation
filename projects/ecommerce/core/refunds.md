@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/refunds.md) · [Filament 5](../filament/refunds.md) · [Livewire 4](../livewire/refunds.md) · [React + Inertia](../react/refunds.md) · [Vue + Inertia](../vue/refunds.md) · [Nuxt 4](../nuxt/refunds.md) · [Next.js](../nextjs/refunds.md) · [React Native](../react-native/refunds.md) · [Flutter & Dart](../flutter/refunds.md)
+- [HTTP API contract](../api/refunds.md) · [Filament 5](../filament/refunds.md) · [Livewire 4](../livewire/refunds.md) · [React + Inertia](../react/refunds.md) · [Vue + Inertia](../vue/refunds.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/refunds.md) · [Next.js](../nextjs/refunds.md) · [React Native](../react-native/refunds.md) · [Flutter & Dart](../flutter/refunds.md)
 <!-- core-implementation-plan:end -->

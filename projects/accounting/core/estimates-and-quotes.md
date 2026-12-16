@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/estimates-and-quotes.md) · [Filament 5](../filament/estimates-and-quotes.md) · [Livewire 4](../livewire/estimates-and-quotes.md) · [React + Inertia](../react/estimates-and-quotes.md) · [Vue + Inertia](../vue/estimates-and-quotes.md) · [Nuxt 4](../nuxt/estimates-and-quotes.md) · [Next.js](../nextjs/estimates-and-quotes.md) · [React Native](../react-native/estimates-and-quotes.md) · [Flutter & Dart](../flutter/estimates-and-quotes.md)
+- [HTTP API contract](../api/estimates-and-quotes.md) · [Filament 5](../filament/estimates-and-quotes.md) · [Livewire 4](../livewire/estimates-and-quotes.md) · [React + Inertia](../react/estimates-and-quotes.md) · [Vue + Inertia](../vue/estimates-and-quotes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/estimates-and-quotes.md) · [Next.js](../nextjs/estimates-and-quotes.md) · [React Native](../react-native/estimates-and-quotes.md) · [Flutter & Dart](../flutter/estimates-and-quotes.md)
 <!-- core-implementation-plan:end -->

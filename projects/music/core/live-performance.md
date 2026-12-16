@@ -43,5 +43,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/live-performance.md) · [Filament 5](../filament/live-performance.md) · [Livewire 4](../livewire/live-performance.md) · [React + Inertia](../react/live-performance.md) · [Vue + Inertia](../vue/live-performance.md) · [Nuxt 4](../nuxt/live-performance.md) · [Next.js](../nextjs/live-performance.md) · [React Native](../react-native/live-performance.md) · [Flutter & Dart](../flutter/live-performance.md)
+- [HTTP API contract](../api/live-performance.md) · [Filament 5](../filament/live-performance.md) · [Livewire 4](../livewire/live-performance.md) · [React + Inertia](../react/live-performance.md) · [Vue + Inertia](../vue/live-performance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/live-performance.md) · [Next.js](../nextjs/live-performance.md) · [React Native](../react-native/live-performance.md) · [Flutter & Dart](../flutter/live-performance.md)
 <!-- core-implementation-plan:end -->

@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/discovery.md) · [Filament 5](../filament/discovery.md) · [Livewire 4](../livewire/discovery.md) · [React + Inertia](../react/discovery.md) · [Vue + Inertia](../vue/discovery.md) · [Nuxt 4](../nuxt/discovery.md) · [Next.js](../nextjs/discovery.md) · [React Native](../react-native/discovery.md) · [Flutter & Dart](../flutter/discovery.md)
+- [HTTP API contract](../api/discovery.md) · [Filament 5](../filament/discovery.md) · [Livewire 4](../livewire/discovery.md) · [React + Inertia](../react/discovery.md) · [Vue + Inertia](../vue/discovery.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/discovery.md) · [Next.js](../nextjs/discovery.md) · [React Native](../react-native/discovery.md) · [Flutter & Dart](../flutter/discovery.md)
 <!-- core-implementation-plan:end -->

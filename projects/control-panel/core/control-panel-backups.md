@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-backups.md) · [Filament 5](../filament/control-panel-backups.md) · [Livewire 4](../livewire/control-panel-backups.md) · [React + Inertia](../react/control-panel-backups.md) · [Vue + Inertia](../vue/control-panel-backups.md) · [Nuxt 4](../nuxt/control-panel-backups.md) · [Next.js](../nextjs/control-panel-backups.md) · [React Native](../react-native/control-panel-backups.md) · [Flutter & Dart](../flutter/control-panel-backups.md)
+- [HTTP API contract](../api/control-panel-backups.md) · [Filament 5](../filament/control-panel-backups.md) · [Livewire 4](../livewire/control-panel-backups.md) · [React + Inertia](../react/control-panel-backups.md) · [Vue + Inertia](../vue/control-panel-backups.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-backups.md) · [Next.js](../nextjs/control-panel-backups.md) · [React Native](../react-native/control-panel-backups.md) · [Flutter & Dart](../flutter/control-panel-backups.md)
 <!-- core-implementation-plan:end -->

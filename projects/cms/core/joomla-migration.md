@@ -67,5 +67,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/joomla-migration.md) · [Filament 5](../filament/joomla-migration.md) · [Livewire 4](../livewire/joomla-migration.md) · [React + Inertia](../react/joomla-migration.md) · [Vue + Inertia](../vue/joomla-migration.md) · [Nuxt 4](../nuxt/joomla-migration.md) · [Next.js](../nextjs/joomla-migration.md) · [React Native](../react-native/joomla-migration.md) · [Flutter & Dart](../flutter/joomla-migration.md)
+- [HTTP API contract](../api/joomla-migration.md) · [Filament 5](../filament/joomla-migration.md) · [Livewire 4](../livewire/joomla-migration.md) · [React + Inertia](../react/joomla-migration.md) · [Vue + Inertia](../vue/joomla-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/joomla-migration.md) · [Next.js](../nextjs/joomla-migration.md) · [React Native](../react-native/joomla-migration.md) · [Flutter & Dart](../flutter/joomla-migration.md)
 <!-- core-implementation-plan:end -->

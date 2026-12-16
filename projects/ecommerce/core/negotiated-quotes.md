@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/negotiated-quotes.md) · [Filament 5](../filament/negotiated-quotes.md) · [Livewire 4](../livewire/negotiated-quotes.md) · [React + Inertia](../react/negotiated-quotes.md) · [Vue + Inertia](../vue/negotiated-quotes.md) · [Nuxt 4](../nuxt/negotiated-quotes.md) · [Next.js](../nextjs/negotiated-quotes.md) · [React Native](../react-native/negotiated-quotes.md) · [Flutter & Dart](../flutter/negotiated-quotes.md)
+- [HTTP API contract](../api/negotiated-quotes.md) · [Filament 5](../filament/negotiated-quotes.md) · [Livewire 4](../livewire/negotiated-quotes.md) · [React + Inertia](../react/negotiated-quotes.md) · [Vue + Inertia](../vue/negotiated-quotes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/negotiated-quotes.md) · [Next.js](../nextjs/negotiated-quotes.md) · [React Native](../react-native/negotiated-quotes.md) · [Flutter & Dart](../flutter/negotiated-quotes.md)
 <!-- core-implementation-plan:end -->

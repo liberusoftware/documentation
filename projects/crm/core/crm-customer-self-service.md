@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-customer-self-service.md) · [Filament 5](../filament/crm-customer-self-service.md) · [Livewire 4](../livewire/crm-customer-self-service.md) · [React + Inertia](../react/crm-customer-self-service.md) · [Vue + Inertia](../vue/crm-customer-self-service.md) · [Nuxt 4](../nuxt/crm-customer-self-service.md) · [Next.js](../nextjs/crm-customer-self-service.md) · [React Native](../react-native/crm-customer-self-service.md) · [Flutter & Dart](../flutter/crm-customer-self-service.md)
+- [HTTP API contract](../api/crm-customer-self-service.md) · [Filament 5](../filament/crm-customer-self-service.md) · [Livewire 4](../livewire/crm-customer-self-service.md) · [React + Inertia](../react/crm-customer-self-service.md) · [Vue + Inertia](../vue/crm-customer-self-service.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-customer-self-service.md) · [Next.js](../nextjs/crm-customer-self-service.md) · [React Native](../react-native/crm-customer-self-service.md) · [Flutter & Dart](../flutter/crm-customer-self-service.md)
 <!-- core-implementation-plan:end -->

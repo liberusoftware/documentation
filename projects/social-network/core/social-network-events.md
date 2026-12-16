@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-events.md) · [Filament 5](../filament/social-network-events.md) · [Livewire 4](../livewire/social-network-events.md) · [React + Inertia](../react/social-network-events.md) · [Vue + Inertia](../vue/social-network-events.md) · [Nuxt 4](../nuxt/social-network-events.md) · [Next.js](../nextjs/social-network-events.md) · [React Native](../react-native/social-network-events.md) · [Flutter & Dart](../flutter/social-network-events.md)
+- [HTTP API contract](../api/social-network-events.md) · [Filament 5](../filament/social-network-events.md) · [Livewire 4](../livewire/social-network-events.md) · [React + Inertia](../react/social-network-events.md) · [Vue + Inertia](../vue/social-network-events.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-events.md) · [Next.js](../nextjs/social-network-events.md) · [React Native](../react-native/social-network-events.md) · [Flutter & Dart](../flutter/social-network-events.md)
 <!-- core-implementation-plan:end -->

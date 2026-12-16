@@ -92,5 +92,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounts-receivable.md) · [Filament 5](../filament/accounts-receivable.md) · [Livewire 4](../livewire/accounts-receivable.md) · [React + Inertia](../react/accounts-receivable.md) · [Vue + Inertia](../vue/accounts-receivable.md) · [Nuxt 4](../nuxt/accounts-receivable.md) · [Next.js](../nextjs/accounts-receivable.md) · [React Native](../react-native/accounts-receivable.md) · [Flutter & Dart](../flutter/accounts-receivable.md)
+- [HTTP API contract](../api/accounts-receivable.md) · [Filament 5](../filament/accounts-receivable.md) · [Livewire 4](../livewire/accounts-receivable.md) · [React + Inertia](../react/accounts-receivable.md) · [Vue + Inertia](../vue/accounts-receivable.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounts-receivable.md) · [Next.js](../nextjs/accounts-receivable.md) · [React Native](../react-native/accounts-receivable.md) · [Flutter & Dart](../flutter/accounts-receivable.md)
 <!-- core-implementation-plan:end -->

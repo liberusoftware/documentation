@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/image-processing.md) · [Filament 5](../filament/image-processing.md) · [Livewire 4](../livewire/image-processing.md) · [React + Inertia](../react/image-processing.md) · [Vue + Inertia](../vue/image-processing.md) · [Nuxt 4](../nuxt/image-processing.md) · [Next.js](../nextjs/image-processing.md) · [React Native](../react-native/image-processing.md) · [Flutter & Dart](../flutter/image-processing.md)
+- [HTTP API contract](../api/image-processing.md) · [Filament 5](../filament/image-processing.md) · [Livewire 4](../livewire/image-processing.md) · [React + Inertia](../react/image-processing.md) · [Vue + Inertia](../vue/image-processing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/image-processing.md) · [Next.js](../nextjs/image-processing.md) · [React Native](../react-native/image-processing.md) · [Flutter & Dart](../flutter/image-processing.md)
 <!-- core-implementation-plan:end -->

@@ -44,5 +44,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/audio-engine.md) · [Filament 5](../filament/audio-engine.md) · [Livewire 4](../livewire/audio-engine.md) · [React + Inertia](../react/audio-engine.md) · [Vue + Inertia](../vue/audio-engine.md) · [Nuxt 4](../nuxt/audio-engine.md) · [Next.js](../nextjs/audio-engine.md) · [React Native](../react-native/audio-engine.md) · [Flutter & Dart](../flutter/audio-engine.md)
+- [HTTP API contract](../api/audio-engine.md) · [Filament 5](../filament/audio-engine.md) · [Livewire 4](../livewire/audio-engine.md) · [React + Inertia](../react/audio-engine.md) · [Vue + Inertia](../vue/audio-engine.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/audio-engine.md) · [Next.js](../nextjs/audio-engine.md) · [React Native](../react-native/audio-engine.md) · [Flutter & Dart](../flutter/audio-engine.md)
 <!-- core-implementation-plan:end -->

@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/currency-context.md) · [Filament 5](../filament/currency-context.md) · [Livewire 4](../livewire/currency-context.md) · [React + Inertia](../react/currency-context.md) · [Vue + Inertia](../vue/currency-context.md) · [Nuxt 4](../nuxt/currency-context.md) · [Next.js](../nextjs/currency-context.md) · [React Native](../react-native/currency-context.md) · [Flutter & Dart](../flutter/currency-context.md)
+- [HTTP API contract](../api/currency-context.md) · [Filament 5](../filament/currency-context.md) · [Livewire 4](../livewire/currency-context.md) · [React + Inertia](../react/currency-context.md) · [Vue + Inertia](../vue/currency-context.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/currency-context.md) · [Next.js](../nextjs/currency-context.md) · [React Native](../react-native/currency-context.md) · [Flutter & Dart](../flutter/currency-context.md)
 <!-- core-implementation-plan:end -->

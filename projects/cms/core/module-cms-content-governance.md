@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-content-governance.md) · [Filament 5](../filament/module-cms-content-governance.md) · [Livewire 4](../livewire/module-cms-content-governance.md) · [React + Inertia](../react/module-cms-content-governance.md) · [Vue + Inertia](../vue/module-cms-content-governance.md) · [Nuxt 4](../nuxt/module-cms-content-governance.md) · [Next.js](../nextjs/module-cms-content-governance.md) · [React Native](../react-native/module-cms-content-governance.md) · [Flutter & Dart](../flutter/module-cms-content-governance.md)
+- [HTTP API contract](../api/module-cms-content-governance.md) · [Filament 5](../filament/module-cms-content-governance.md) · [Livewire 4](../livewire/module-cms-content-governance.md) · [React + Inertia](../react/module-cms-content-governance.md) · [Vue + Inertia](../vue/module-cms-content-governance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-content-governance.md) · [Next.js](../nextjs/module-cms-content-governance.md) · [React Native](../react-native/module-cms-content-governance.md) · [Flutter & Dart](../flutter/module-cms-content-governance.md)
 <!-- core-implementation-plan:end -->

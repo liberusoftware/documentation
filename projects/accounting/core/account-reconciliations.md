@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/account-reconciliations.md) · [Filament 5](../filament/account-reconciliations.md) · [Livewire 4](../livewire/account-reconciliations.md) · [React + Inertia](../react/account-reconciliations.md) · [Vue + Inertia](../vue/account-reconciliations.md) · [Nuxt 4](../nuxt/account-reconciliations.md) · [Next.js](../nextjs/account-reconciliations.md) · [React Native](../react-native/account-reconciliations.md) · [Flutter & Dart](../flutter/account-reconciliations.md)
+- [HTTP API contract](../api/account-reconciliations.md) · [Filament 5](../filament/account-reconciliations.md) · [Livewire 4](../livewire/account-reconciliations.md) · [React + Inertia](../react/account-reconciliations.md) · [Vue + Inertia](../vue/account-reconciliations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/account-reconciliations.md) · [Next.js](../nextjs/account-reconciliations.md) · [React Native](../react-native/account-reconciliations.md) · [Flutter & Dart](../flutter/account-reconciliations.md)
 <!-- core-implementation-plan:end -->

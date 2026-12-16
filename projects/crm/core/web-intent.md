@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/web-intent.md) · [Filament 5](../filament/web-intent.md) · [Livewire 4](../livewire/web-intent.md) · [React + Inertia](../react/web-intent.md) · [Vue + Inertia](../vue/web-intent.md) · [Nuxt 4](../nuxt/web-intent.md) · [Next.js](../nextjs/web-intent.md) · [React Native](../react-native/web-intent.md) · [Flutter & Dart](../flutter/web-intent.md)
+- [HTTP API contract](../api/web-intent.md) · [Filament 5](../filament/web-intent.md) · [Livewire 4](../livewire/web-intent.md) · [React + Inertia](../react/web-intent.md) · [Vue + Inertia](../vue/web-intent.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/web-intent.md) · [Next.js](../nextjs/web-intent.md) · [React Native](../react-native/web-intent.md) · [Flutter & Dart](../flutter/web-intent.md)
 <!-- core-implementation-plan:end -->

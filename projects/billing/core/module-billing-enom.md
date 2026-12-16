@@ -59,5 +59,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-enom.md) · [Filament 5](../filament/module-billing-enom.md) · [Livewire 4](../livewire/module-billing-enom.md) · [React + Inertia](../react/module-billing-enom.md) · [Vue + Inertia](../vue/module-billing-enom.md) · [Nuxt 4](../nuxt/module-billing-enom.md) · [Next.js](../nextjs/module-billing-enom.md) · [React Native](../react-native/module-billing-enom.md) · [Flutter & Dart](../flutter/module-billing-enom.md)
+- [HTTP API contract](../api/module-billing-enom.md) · [Filament 5](../filament/module-billing-enom.md) · [Livewire 4](../livewire/module-billing-enom.md) · [React + Inertia](../react/module-billing-enom.md) · [Vue + Inertia](../vue/module-billing-enom.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-enom.md) · [Next.js](../nextjs/module-billing-enom.md) · [React Native](../react-native/module-billing-enom.md) · [Flutter & Dart](../flutter/module-billing-enom.md)
 <!-- core-implementation-plan:end -->

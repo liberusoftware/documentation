@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customer-payments.md) · [Filament 5](../filament/customer-payments.md) · [Livewire 4](../livewire/customer-payments.md) · [React + Inertia](../react/customer-payments.md) · [Vue + Inertia](../vue/customer-payments.md) · [Nuxt 4](../nuxt/customer-payments.md) · [Next.js](../nextjs/customer-payments.md) · [React Native](../react-native/customer-payments.md) · [Flutter & Dart](../flutter/customer-payments.md)
+- [HTTP API contract](../api/customer-payments.md) · [Filament 5](../filament/customer-payments.md) · [Livewire 4](../livewire/customer-payments.md) · [React + Inertia](../react/customer-payments.md) · [Vue + Inertia](../vue/customer-payments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customer-payments.md) · [Next.js](../nextjs/customer-payments.md) · [React Native](../react-native/customer-payments.md) · [Flutter & Dart](../flutter/customer-payments.md)
 <!-- core-implementation-plan:end -->

@@ -89,5 +89,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/intercompany.md) · [Filament 5](../filament/intercompany.md) · [Livewire 4](../livewire/intercompany.md) · [React + Inertia](../react/intercompany.md) · [Vue + Inertia](../vue/intercompany.md) · [Nuxt 4](../nuxt/intercompany.md) · [Next.js](../nextjs/intercompany.md) · [React Native](../react-native/intercompany.md) · [Flutter & Dart](../flutter/intercompany.md)
+- [HTTP API contract](../api/intercompany.md) · [Filament 5](../filament/intercompany.md) · [Livewire 4](../livewire/intercompany.md) · [React + Inertia](../react/intercompany.md) · [Vue + Inertia](../vue/intercompany.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/intercompany.md) · [Next.js](../nextjs/intercompany.md) · [React Native](../react-native/intercompany.md) · [Flutter & Dart](../flutter/intercompany.md)
 <!-- core-implementation-plan:end -->

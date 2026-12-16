@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/account-based-marketing.md) · [Filament 5](../filament/account-based-marketing.md) · [Livewire 4](../livewire/account-based-marketing.md) · [React + Inertia](../react/account-based-marketing.md) · [Vue + Inertia](../vue/account-based-marketing.md) · [Nuxt 4](../nuxt/account-based-marketing.md) · [Next.js](../nextjs/account-based-marketing.md) · [React Native](../react-native/account-based-marketing.md) · [Flutter & Dart](../flutter/account-based-marketing.md)
+- [HTTP API contract](../api/account-based-marketing.md) · [Filament 5](../filament/account-based-marketing.md) · [Livewire 4](../livewire/account-based-marketing.md) · [React + Inertia](../react/account-based-marketing.md) · [Vue + Inertia](../vue/account-based-marketing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/account-based-marketing.md) · [Next.js](../nextjs/account-based-marketing.md) · [React Native](../react-native/account-based-marketing.md) · [Flutter & Dart](../flutter/account-based-marketing.md)
 <!-- core-implementation-plan:end -->

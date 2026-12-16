@@ -161,8 +161,8 @@ Every theme provides `theme.json`:
   "provider": "Liberu\\Themes\\Corporate\\CorporateThemeServiceProvider",
   "type": "public",
   "parent": "liberu-base",
-  "optimized_for": ["liberu-cms/project-cms-laravel-filament"],
-  "tested_with": ["liberu-cms/project-cms-laravel-filament", "liberusoftware/project-boilerplate-laravel-filament"],
+  "optimized_for": ["liberusoftware/project-cms-laravel-filament"],
+  "tested_with": ["liberusoftware/project-cms-laravel-filament", "liberusoftware/project-boilerplate-laravel-filament"],
   "supports": ["cms.pages", "cms.posts", "search"],
   "adapters": {
     "blade": {
@@ -231,7 +231,7 @@ The theme identity, semantic token names, component states, content regions, ass
 | Presentation state | progressive JS              | Livewire state                  | hooks/local state                      | composables/local state                | composables/local state                |
 | Tokens             | CSS custom properties       | CSS custom properties           | CSS custom properties or typed exports | CSS custom properties or typed exports | CSS custom properties or typed exports |
 | Module extension   | documented view names/slots | documented view/component hooks | typed component/page slots             | typed component/page slots             | typed component/slot props             |
-| Server boundary    | Laravel view model          | Livewire public state           | Inertia props/API contract             | Inertia props/API contract             | API contract/runtime config            |
+| Server boundary    | Laravel view model          | Livewire public state           | Server Inertia props & redirects       | Server Inertia props & redirects       | API contract/runtime config            |
 
 Adapters must not change token meaning, responsive states, focus behavior, copy, permission semantics, or required loading/error/empty states. If a framework cannot support a capability, the manifest declares the limitation and uses the documented fallback.
 
@@ -365,7 +365,7 @@ Every theme suite runs independently from its source repository with `composer i
 
 A shared `ThemeBoundariesTest` contract, supplied by the package testbench and executed by every theme, verifies manifest completeness, confirms the declared provider is a real Laravel service provider, resolves every parent, rejects cycles, and verifies every declared asset path exists. A render contract also proves that a child without `layouts/app.blade.php` falls back to its parent implementation.
 
-Meaningful owned PHP and Livewire code targets 100% line coverage. `composer test:coverage` enforces `--min=100` and produces Clover and HTML reports. CSS, images and static templates use render, accessibility, visual-regression, asset-build and performance evidence instead of misleading executable coverage. Files are not excluded merely to reach the target.
+Meaningful owned PHP and Livewire code follows the [coverage policy](TESTING.md#13-coverage-policy): greenfield packages enforce `--min=100` via `composer test:coverage` (producing Clover and HTML reports), while eligible host extractions may use the documented upward-ratcheting extraction floor (minimum 80% toward 100%). CSS, images and static templates use render, accessibility, visual-regression, asset-build and performance evidence instead of misleading executable coverage. Files are not excluded merely to reach the target.
 
 ### 18.1 Required repository workflows
 
@@ -374,7 +374,7 @@ Each independent theme repository owns these GitHub Actions workflows:
 | Workflow            | Required evidence                                                                                                                                              |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `install.yml`       | Clean Composer dependency resolution/install, manifest/provider validation, independent bootstrap, asset dependency install, build, and documented quick start |
-| `tests.yml`         | Pest 5 feature/Livewire/boundary/security suites, static analysis, asset validation, and 100% meaningful owned PHP coverage reports                                  |
+| `tests.yml`         | Pest 5 feature/Livewire/boundary/security suites, static analysis, asset validation, and coverage reports meeting [TESTING.md §13](TESTING.md#13-coverage-policy) |
 | `visual.yml`        | Accessibility and visual regression across representative viewports, locales, directions, color modes, parent fallback, and supported hosts                    |
 | `compatibility.yml` | Declared minimum/current PHP, Laravel, Livewire/Filament where used, parent-theme, and representative optimized/non-optimized hosts                            |
 
@@ -399,7 +399,7 @@ A theme is ready when:
 - light/dark, responsive, localization, RTL, and brand behavior are verified as applicable;
 - accessibility, visual, functional, security, and performance tests pass;
 - fallback behavior works without optional assets or providers;
-- its independent Pest 5 suite passes, meaningful owned PHP reaches the [100% coverage target](TESTING.md#13-coverage-policy), and non-executable assets have equivalent quality evidence;
+- its independent Pest 5 suite passes, meaningful owned PHP meets the [coverage policy](TESTING.md#13-coverage-policy) (100% greenfield or approved extraction ratchet), and non-executable assets have equivalent quality evidence;
 - asset rights, documentation, changelog, and migration guidance are complete;
 - its independent `liberusoftware` repository, README, tagged release, CI results, generated meaningful coverage/quality reports, and host compatibility evidence are available;
 - a clean locked Composer install places it in `/themes`, and the consuming repository has no unexpected generated diff;

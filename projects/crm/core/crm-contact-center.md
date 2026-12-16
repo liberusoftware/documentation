@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-contact-center.md) · [Filament 5](../filament/crm-contact-center.md) · [Livewire 4](../livewire/crm-contact-center.md) · [React + Inertia](../react/crm-contact-center.md) · [Vue + Inertia](../vue/crm-contact-center.md) · [Nuxt 4](../nuxt/crm-contact-center.md) · [Next.js](../nextjs/crm-contact-center.md) · [React Native](../react-native/crm-contact-center.md) · [Flutter & Dart](../flutter/crm-contact-center.md)
+- [HTTP API contract](../api/crm-contact-center.md) · [Filament 5](../filament/crm-contact-center.md) · [Livewire 4](../livewire/crm-contact-center.md) · [React + Inertia](../react/crm-contact-center.md) · [Vue + Inertia](../vue/crm-contact-center.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-contact-center.md) · [Next.js](../nextjs/crm-contact-center.md) · [React Native](../react-native/crm-contact-center.md) · [Flutter & Dart](../flutter/crm-contact-center.md)
 <!-- core-implementation-plan:end -->

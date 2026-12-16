@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/case-management.md) · [Filament 5](../filament/case-management.md) · [Livewire 4](../livewire/case-management.md) · [React + Inertia](../react/case-management.md) · [Vue + Inertia](../vue/case-management.md) · [Nuxt 4](../nuxt/case-management.md) · [Next.js](../nextjs/case-management.md) · [React Native](../react-native/case-management.md) · [Flutter & Dart](../flutter/case-management.md)
+- [HTTP API contract](../api/case-management.md) · [Filament 5](../filament/case-management.md) · [Livewire 4](../livewire/case-management.md) · [React + Inertia](../react/case-management.md) · [Vue + Inertia](../vue/case-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/case-management.md) · [Next.js](../nextjs/case-management.md) · [React Native](../react-native/case-management.md) · [Flutter & Dart](../flutter/case-management.md)
 <!-- core-implementation-plan:end -->

@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-analytics.md) · [Filament 5](../filament/social-network-analytics.md) · [Livewire 4](../livewire/social-network-analytics.md) · [React + Inertia](../react/social-network-analytics.md) · [Vue + Inertia](../vue/social-network-analytics.md) · [Nuxt 4](../nuxt/social-network-analytics.md) · [Next.js](../nextjs/social-network-analytics.md) · [React Native](../react-native/social-network-analytics.md) · [Flutter & Dart](../flutter/social-network-analytics.md)
+- [HTTP API contract](../api/social-network-analytics.md) · [Filament 5](../filament/social-network-analytics.md) · [Livewire 4](../livewire/social-network-analytics.md) · [React + Inertia](../react/social-network-analytics.md) · [Vue + Inertia](../vue/social-network-analytics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-analytics.md) · [Next.js](../nextjs/social-network-analytics.md) · [React Native](../react-native/social-network-analytics.md) · [Flutter & Dart](../flutter/social-network-analytics.md)
 <!-- core-implementation-plan:end -->

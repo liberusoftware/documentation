@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-workpapers.md) · [Filament 5](../filament/accounting-workpapers.md) · [Livewire 4](../livewire/accounting-workpapers.md) · [React + Inertia](../react/accounting-workpapers.md) · [Vue + Inertia](../vue/accounting-workpapers.md) · [Nuxt 4](../nuxt/accounting-workpapers.md) · [Next.js](../nextjs/accounting-workpapers.md) · [React Native](../react-native/accounting-workpapers.md) · [Flutter & Dart](../flutter/accounting-workpapers.md)
+- [HTTP API contract](../api/accounting-workpapers.md) · [Filament 5](../filament/accounting-workpapers.md) · [Livewire 4](../livewire/accounting-workpapers.md) · [React + Inertia](../react/accounting-workpapers.md) · [Vue + Inertia](../vue/accounting-workpapers.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-workpapers.md) · [Next.js](../nextjs/accounting-workpapers.md) · [React Native](../react-native/accounting-workpapers.md) · [Flutter & Dart](../flutter/accounting-workpapers.md)
 <!-- core-implementation-plan:end -->

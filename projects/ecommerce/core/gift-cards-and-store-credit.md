@@ -66,5 +66,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/gift-cards-and-store-credit.md) · [Filament 5](../filament/gift-cards-and-store-credit.md) · [Livewire 4](../livewire/gift-cards-and-store-credit.md) · [React + Inertia](../react/gift-cards-and-store-credit.md) · [Vue + Inertia](../vue/gift-cards-and-store-credit.md) · [Nuxt 4](../nuxt/gift-cards-and-store-credit.md) · [Next.js](../nextjs/gift-cards-and-store-credit.md) · [React Native](../react-native/gift-cards-and-store-credit.md) · [Flutter & Dart](../flutter/gift-cards-and-store-credit.md)
+- [HTTP API contract](../api/gift-cards-and-store-credit.md) · [Filament 5](../filament/gift-cards-and-store-credit.md) · [Livewire 4](../livewire/gift-cards-and-store-credit.md) · [React + Inertia](../react/gift-cards-and-store-credit.md) · [Vue + Inertia](../vue/gift-cards-and-store-credit.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/gift-cards-and-store-credit.md) · [Next.js](../nextjs/gift-cards-and-store-credit.md) · [React Native](../react-native/gift-cards-and-store-credit.md) · [Flutter & Dart](../flutter/gift-cards-and-store-credit.md)
 <!-- core-implementation-plan:end -->

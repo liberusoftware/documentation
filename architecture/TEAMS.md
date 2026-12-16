@@ -22,18 +22,18 @@ Jetstream teams are Liberu's workspace boundary. They provide membership, invita
 
 ## Authorization
 
-Use `belongsToTeam`, `hasTeamPermission`, and resource policies together. Team roles group team permissions; they are not Spatie roles. Application permissions from [POLICY.md](POLICY.md) do not override team membership or resource ownership.
+Use `belongsToTeam`, `hasTeamPermission` (for Jetstream collaboration tiers such as `read`, `create`, `update`, `delete`, `manage-team`), and module-namespaced RBAC permissions (`{module}.{resource}.{action}`) inside resource policies together. Team roles group Jetstream collaboration permissions; they are not Spatie roles, although Spatie Permission v8 may scope module RBAC grants to `teams.id` without replacing Jetstream membership. Application permissions from [POLICY.md](POLICY.md) never override team membership or resource ownership.
 
 ```php
 public function update(User $user, Tree $tree): bool
 {
     return $user->belongsToTeam($tree->team)
-        && $user->hasTeamPermission($tree->team, 'genealogy.tree.update')
-        && $user->can('update', $tree);
+        && $user->hasTeamPermission($tree->team, 'update')
+        && $user->hasPermissionTo('genealogy.trees.update');
 }
 ```
 
-The final policy may use a domain-specific action instead of combining checks inline. Keep authorization server-side and deny by default.
+Never call `$user->can('update', $tree)` recursively from inside `TreePolicy::update()`—doing so causes infinite recursion. The final policy may delegate to a domain-specific authorization service instead of combining checks inline. Keep authorization server-side and deny by default.
 
 ## Data and operations
 

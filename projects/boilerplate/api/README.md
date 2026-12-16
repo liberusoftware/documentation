@@ -1,8 +1,10 @@
 # Boilerplate API Module Specifications
 
 <!-- catalogue-status:start -->
-This index preserves **55 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
+This index preserves **68 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
 <!-- catalogue-status:end -->
+
+Served by `project-boilerplate-laravel-api` (Laravel PHP), or with `/api/v1` parity by **Laravel Go** (`project-boilerplate-laravel-go`, [standard](../../../standards/LARAVEL-GO.md)) and **Laravel Rust** (`project-boilerplate-laravel-rust`, [standard](../../../standards/LARAVEL-RUST.md)).
 
 Each file defines the optional API presentation package for exactly one matching domain module.
 
@@ -30,6 +32,17 @@ Each file defines the optional API presentation package for exactly one matching
 | [Identity API presentation packages](identity.md) | [Target/source map](../SOURCE-MAPPING.md#identity) | [core](../core/identity.md) · [nextjs](../nextjs/identity.md) |
 | [Import and Export API presentation packages](import-and-export.md) | [Target/source map](../SOURCE-MAPPING.md#import-and-export) | [core](../core/import-and-export.md) · [nextjs](../nextjs/import-and-export.md) |
 | [Import Export API](import-export.md) | [Target/source map](../SOURCE-MAPPING.md#import-export) | [core](../core/import-export.md) · [nextjs](../nextjs/import-export.md) |
+| [Integrations Google API presentation packages](integrations-google.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-google) | [core](../core/integrations-google.md) · [nextjs](../nextjs/integrations-google.md) |
+| [Integrations IMAP/POP3 API presentation packages](integrations-imap-pop3.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-imap-pop3) | [core](../core/integrations-imap-pop3.md) · [nextjs](../nextjs/integrations-imap-pop3.md) |
+| [Integrations LinkedIn API presentation packages](integrations-linkedin.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-linkedin) | [core](../core/integrations-linkedin.md) · [nextjs](../nextjs/integrations-linkedin.md) |
+| [Integrations MailChimp API presentation packages](integrations-mailchimp.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-mailchimp) | [core](../core/integrations-mailchimp.md) · [nextjs](../nextjs/integrations-mailchimp.md) |
+| [Integrations Meta API presentation packages](integrations-meta.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-meta) | [core](../core/integrations-meta.md) · [nextjs](../nextjs/integrations-meta.md) |
+| [Integrations Microsoft API presentation packages](integrations-microsoft.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-microsoft) | [core](../core/integrations-microsoft.md) · [nextjs](../nextjs/integrations-microsoft.md) |
+| [Integrations SSO API presentation packages](integrations-sso.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-sso) | [core](../core/integrations-sso.md) · [nextjs](../nextjs/integrations-sso.md) |
+| [Integrations Stripe API presentation packages](integrations-stripe.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-stripe) | [core](../core/integrations-stripe.md) · [nextjs](../nextjs/integrations-stripe.md) |
+| [Integrations Twilio API presentation packages](integrations-twilio.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-twilio) | [core](../core/integrations-twilio.md) · [nextjs](../nextjs/integrations-twilio.md) |
+| [Integrations Twitter API presentation packages](integrations-twitter.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-twitter) | [core](../core/integrations-twitter.md) · [nextjs](../nextjs/integrations-twitter.md) |
+| [Integrations Zernio API presentation packages](integrations-zernio.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-zernio) | [core](../core/integrations-zernio.md) · [nextjs](../nextjs/integrations-zernio.md) |
 | [Integrations API presentation packages](integrations.md) | [Target/source map](../SOURCE-MAPPING.md#integrations) | [core](../core/integrations.md) · [nextjs](../nextjs/integrations.md) |
 | [Jetstream Bridge API presentation packages](jetstream-bridge.md) | [Target/source map](../SOURCE-MAPPING.md#jetstream-bridge) | [core](../core/jetstream-bridge.md) · [nextjs](../nextjs/jetstream-bridge.md) |
 | [Localization Core API](localization-core.md) | [Target/source map](../SOURCE-MAPPING.md#localization-core) | [core](../core/localization-core.md) · [nextjs](../nextjs/localization-core.md) |
@@ -60,6 +73,8 @@ Each file defines the optional API presentation package for exactly one matching
 | [Sessions and Devices API presentation packages](sessions-and-devices.md) | [Target/source map](../SOURCE-MAPPING.md#sessions-and-devices) | [core](../core/sessions-and-devices.md) · [nextjs](../nextjs/sessions-and-devices.md) |
 | [Sessions Devices API](sessions-devices.md) | [Target/source map](../SOURCE-MAPPING.md#sessions-devices) | [core](../core/sessions-devices.md) · [nextjs](../nextjs/sessions-devices.md) |
 | [Settings API presentation packages](settings.md) | [Target/source map](../SOURCE-MAPPING.md#settings) | [core](../core/settings.md) · [nextjs](../nextjs/settings.md) |
+| [Tenancy API presentation packages](tenancy.md) | [Target/source map](../SOURCE-MAPPING.md#tenancy) | [core](../core/tenancy.md) · [nextjs](../nextjs/tenancy.md) |
 | [Theme Support API](theme-support.md) | [Target/source map](../SOURCE-MAPPING.md#theme-support) | [core](../core/theme-support.md) · [nextjs](../nextjs/theme-support.md) |
 | [Two-Factor Authentication API presentation packages](two-factor-authentication.md) | [Target/source map](../SOURCE-MAPPING.md#two-factor-authentication) | [core](../core/two-factor-authentication.md) · [nextjs](../nextjs/two-factor-authentication.md) |
+| [Users and Roles API presentation packages](users-roles.md) | [Target/source map](../SOURCE-MAPPING.md#users-roles) | [core](../core/users-roles.md) · [nextjs](../nextjs/users-roles.md) |
 | [Webhooks API presentation packages](webhooks.md) | [Target/source map](../SOURCE-MAPPING.md#webhooks) | [core](../core/webhooks.md) · [nextjs](../nextjs/webhooks.md) |

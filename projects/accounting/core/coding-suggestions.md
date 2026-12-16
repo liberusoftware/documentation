@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/coding-suggestions.md) · [Filament 5](../filament/coding-suggestions.md) · [Livewire 4](../livewire/coding-suggestions.md) · [React + Inertia](../react/coding-suggestions.md) · [Vue + Inertia](../vue/coding-suggestions.md) · [Nuxt 4](../nuxt/coding-suggestions.md) · [Next.js](../nextjs/coding-suggestions.md) · [React Native](../react-native/coding-suggestions.md) · [Flutter & Dart](../flutter/coding-suggestions.md)
+- [HTTP API contract](../api/coding-suggestions.md) · [Filament 5](../filament/coding-suggestions.md) · [Livewire 4](../livewire/coding-suggestions.md) · [React + Inertia](../react/coding-suggestions.md) · [Vue + Inertia](../vue/coding-suggestions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/coding-suggestions.md) · [Next.js](../nextjs/coding-suggestions.md) · [React Native](../react-native/coding-suggestions.md) · [Flutter & Dart](../flutter/coding-suggestions.md)
 <!-- core-implementation-plan:end -->

@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-paddle.md) · [Filament 5](../filament/module-billing-paddle.md) · [Livewire 4](../livewire/module-billing-paddle.md) · [React + Inertia](../react/module-billing-paddle.md) · [Vue + Inertia](../vue/module-billing-paddle.md) · [Nuxt 4](../nuxt/module-billing-paddle.md) · [Next.js](../nextjs/module-billing-paddle.md) · [React Native](../react-native/module-billing-paddle.md) · [Flutter & Dart](../flutter/module-billing-paddle.md)
+- [HTTP API contract](../api/module-billing-paddle.md) · [Filament 5](../filament/module-billing-paddle.md) · [Livewire 4](../livewire/module-billing-paddle.md) · [React + Inertia](../react/module-billing-paddle.md) · [Vue + Inertia](../vue/module-billing-paddle.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-paddle.md) · [Next.js](../nextjs/module-billing-paddle.md) · [React Native](../react-native/module-billing-paddle.md) · [Flutter & Dart](../flutter/module-billing-paddle.md)
 <!-- core-implementation-plan:end -->

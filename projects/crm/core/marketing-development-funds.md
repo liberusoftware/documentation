@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/marketing-development-funds.md) · [Filament 5](../filament/marketing-development-funds.md) · [Livewire 4](../livewire/marketing-development-funds.md) · [React + Inertia](../react/marketing-development-funds.md) · [Vue + Inertia](../vue/marketing-development-funds.md) · [Nuxt 4](../nuxt/marketing-development-funds.md) · [Next.js](../nextjs/marketing-development-funds.md) · [React Native](../react-native/marketing-development-funds.md) · [Flutter & Dart](../flutter/marketing-development-funds.md)
+- [HTTP API contract](../api/marketing-development-funds.md) · [Filament 5](../filament/marketing-development-funds.md) · [Livewire 4](../livewire/marketing-development-funds.md) · [React + Inertia](../react/marketing-development-funds.md) · [Vue + Inertia](../vue/marketing-development-funds.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/marketing-development-funds.md) · [Next.js](../nextjs/marketing-development-funds.md) · [React Native](../react-native/marketing-development-funds.md) · [Flutter & Dart](../flutter/marketing-development-funds.md)
 <!-- core-implementation-plan:end -->

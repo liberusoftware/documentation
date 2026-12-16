@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/recurring-transactions.md) · [Filament 5](../filament/recurring-transactions.md) · [Livewire 4](../livewire/recurring-transactions.md) · [React + Inertia](../react/recurring-transactions.md) · [Vue + Inertia](../vue/recurring-transactions.md) · [Nuxt 4](../nuxt/recurring-transactions.md) · [Next.js](../nextjs/recurring-transactions.md) · [React Native](../react-native/recurring-transactions.md) · [Flutter & Dart](../flutter/recurring-transactions.md)
+- [HTTP API contract](../api/recurring-transactions.md) · [Filament 5](../filament/recurring-transactions.md) · [Livewire 4](../livewire/recurring-transactions.md) · [React + Inertia](../react/recurring-transactions.md) · [Vue + Inertia](../vue/recurring-transactions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/recurring-transactions.md) · [Next.js](../nextjs/recurring-transactions.md) · [React Native](../react-native/recurring-transactions.md) · [Flutter & Dart](../flutter/recurring-transactions.md)
 <!-- core-implementation-plan:end -->

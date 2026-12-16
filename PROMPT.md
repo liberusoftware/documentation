@@ -3,7 +3,7 @@
 ```text
 /goal
 
-Refactor the repository into a complete Liberu Laravel application based on a cloned copy of `liberusoftware/project-boilerplate-laravel-filament`. Generate implementation code only for core, API, Filament, and Livewire modules. Do not create React, Vue, Nuxt, Inertia, React Native, Flutter, or any other separate presentation module in this run; those are later implementation phases. Use the module- prefix for modules and theme- prefix for themes at github.com/liberusoftware however for themes at packagist do not use the module- prefix but keep it for themes as theme- prefix
+Refactor the repository into a complete Liberu Laravel application based on a cloned copy of `liberusoftware/project-boilerplate-laravel-filament`. Generate implementation code only for core, API, Filament, and Livewire modules. Do not create React, Vue, Nuxt, Inertia, React Native, Flutter, Laravel Rust, Laravel Go, or any other separate presentation or runtime module in this run; those are later implementation phases. Use the `module-` prefix for modules and `theme-` prefix for themes on GitHub (`github.com/liberusoftware`). On Packagist/Composer, omit the `module-` prefix for new module packages (preserving existing published manifests for backwards compatibility), and keep the `theme-` prefix for themes (`liberusoftware/theme-{name}`).
 
 Use this exact repository bootstrap and promotion order:
 
@@ -91,7 +91,7 @@ At this stage:
 - Implement Socialstream integrations.
 - Implement tenancy according to `TENANCY.md`.
 - Implement policies and permissions according to `POLICY.md`.
-- Use Jetstream teams for team membership and context; do not introduce Spatie teams or roles where the documentation prohibits them.
+- Use Jetstream teams for team membership, `teams.id` ownership, and current-team context; use Spatie Permission v8 only for module/application RBAC permissions (scoped to `teams.id` where team-aware) without ever replacing Jetstream teams or team roles (see `TENANCY.md`, `TEAMS.md`, and `POLICY.md`).
 - Implement the settings architecture, including encrypted secrets and tenant-aware settings.
 - Implement the shared Blade/theme integration required by the host application and `THEMES.md`, but do not create a separate theme package or any unrequested presentation package.
 - Implement only the API, Filament, and Livewire foundations according to their standards, plus the framework-neutral core domain packages they consume.
@@ -139,7 +139,7 @@ After implementation is complete:
 - Configure repository descriptions, visibility, default branches, topics, branch protection, issue settings, and required CI checks.
 - Create or configure one public GitHub repository under the `liberusoftware` organization for every independently released package, unless an existing package repository is explicitly designated as its owner.
 - Ensure every created core, API, Filament, and Livewire package has valid Composer metadata, repository links, license, README, changelog, service provider, PHP/Laravel constraints, and dependency boundaries.
-- Use the Composer vendor namespace `liberusoftware/` for every created package. Recommended names are `liberusoftware/module-{module}`, `liberusoftware/module-{module}-api`, `liberusoftware/module-{module}-filament`, and `liberusoftware/module-{module}-livewire`; use the exact package naming decision recorded in the module ADR.
+- Use the Composer vendor namespace `liberusoftware/` for every created package. Per `architecture/MODULES.md` §9, GitHub repositories use `module-{module}`, `module-{module}-api`, `module-{module}-filament`, and `module-{module}-livewire`, while new Composer/Packagist names omit the `module-` prefix (`liberusoftware/{module}`, `liberusoftware/{module}-api`, `liberusoftware/{module}-filament`, `liberusoftware/{module}-livewire`); preserve existing published manifest identities where already released, and follow the exact package naming decision recorded in the module ADR.
 - Ensure namespaces, PSR-4 autoloading, service providers, package discovery, migrations, config publishing, translations, routes, views, assets, and dependencies are correct and do not require application `App\\` classes.
 - Tag and push a tested release for each package. Submit every created package to Packagist using the Packagist submission/API flow or configured GitHub synchronization webhook; `gh` alone does not publish a Composer package to Packagist.
 - Authenticate Packagist using an environment secret or approved secret manager, never a committed token. Verify the Packagist package page, version, source URL, dist archive, dependencies, PHP constraints, and a clean `composer require liberusoftware/<package>` install.
@@ -163,7 +163,7 @@ As the final implementation step, create or update scripts that:
 - Verify documentation links and generated indexes.
 - Produce useful CI artifacts and failure output.
 
-The final verification must require 100% coverage for the configured owned executable release scope, with documented exclusions limited to vendor code, generated files, static assets, and configuration-only paths. A failed coverage gate blocks completion. Do not lower thresholds to make tests pass.
+The final verification must enforce the coverage policy in `standards/TESTING.md#13-coverage-policy`: 100% line coverage for greenfield meaningful owned PHP, or the approved upward-ratcheting extraction floor (minimum 80%, ratcheted upward toward 100% with recorded risks/ownership) when extracting from an existing host. Exclusions are limited to vendor code, generated files, static assets, and configuration-only paths. A failed coverage gate blocks completion. Do not lower thresholds to make tests pass.
 
 ## CI and deployment requirements
 
@@ -172,7 +172,7 @@ The final verification must require 100% coverage for the configured owned execu
 - Production must not deploy directly from `main`.
 - Production deployment must require a protected version tag or GitHub Release.
 - The release must use the exact tested commit and artifact.
-- Production requires all checks to pass, including the 100% release-scope coverage gate, security scans, deployment verification, smoke tests, and environment approval.
+- Production requires all checks to pass, including the release-scope coverage gate (`standards/TESTING.md#13-coverage-policy`), security scans, deployment verification, smoke tests, and environment approval.
 - Use least-privilege GitHub Actions permissions.
 - Pin third-party GitHub Actions to full commit SHAs.
 - Protect production secrets with GitHub Environments or the appropriate deployment secret manager.
@@ -188,7 +188,7 @@ This is the final goal and must be completed after all implementation, testing, 
 4. Use `gh repo edit OWNER/REPOSITORY --default-branch main`, or the documented `gh api` fallback, to set `main` as the repository default branch.
 5. Confirm branch protection, required status checks, workflows, links, package/release configuration, and Packagist source URLs target `main`.
 6. Remove the obsolete remote `development` reference only after the new `main` branch is confirmed and protected.
-7. Determine the latest major version from existing Git tags and GitHub Releases. If no major version exists, use `v1.0.0`; otherwise increment the major component and reset minor and patch components to zero. For example, `v2.4.1` becomes `v3.0.0`.
+7. Determine the latest major version from existing Git tags and GitHub Releases using bare SemVer tags (`1.0.0`, no `v` prefix, per `standards/CI.md`). If no major version exists, use `1.0.0`; otherwise increment the major component and reset minor and patch components to zero. For example, `2.4.1` becomes `3.0.0`.
 8. Use the GitHub CLI to publish that new major GitHub Release from the final `main` branch, with release notes describing the completed refactor, core/API/Filament/Livewire package implementation, Packagist packages, compatibility changes, verification results, and documented limitations.
 
 The final repository state must have `main` as the default branch, `old` as the preserved former branch, the new major release published, and all changes committed and pushed.
@@ -203,7 +203,7 @@ The `/goal` is complete only when:
 - No React, Vue, Nuxt, Inertia, React Native, Flutter, or other deferred presentation module was generated.
 - The Liberu Composer plugin is installed and loaded successfully.
 - Tests, builds, static analysis, security checks, API validation, and deployment validation pass.
-- The 100% release-scope coverage gate passes.
+- The release-scope coverage gate (`standards/TESTING.md#13-coverage-policy`) passes.
 - CI workflows are operational.
 - Public GitHub repositories are created under `liberusoftware`.
 - Every created Composer package uses the `liberusoftware/` vendor namespace, is tagged, submitted to Packagist, and verified installable.

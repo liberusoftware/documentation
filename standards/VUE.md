@@ -1,6 +1,6 @@
 # Vue 3 standard
 
-Liberu targets Vue 3 with TypeScript and Vite. For Laravel-driven pages use Inertia 3; for independently SSR-rendered/API-consuming applications use Nuxt 4. The [Vue 3 documentation](https://vuejs.org/guide/introduction.html) and [Vue GitHub repository](https://github.com/vuejs/core) are authoritative for framework behavior.
+Liberu targets Vue 3 with TypeScript and Vite. For backend-driven Inertia 3 pages — hosted on Laravel PHP, **Laravel Go** (`net/http`/Chi/pgx), or **Laravel Rust** (Axum/Tokio/SQLx) — reuse `@liberusoftware/module-{capability}-vue-inertia`; for independently SSR-rendered/API-consuming applications use Nuxt 4. The [Vue 3 documentation](https://vuejs.org/guide/introduction.html) and [Vue GitHub repository](https://github.com/vuejs/core) are authoritative for framework behavior.
 
 ## Rules
 
@@ -10,7 +10,7 @@ Liberu targets Vue 3 with TypeScript and Vite. For Laravel-driven pages use Iner
 - Handle loading, empty, stale, error, unauthorized, forbidden, offline, and success states accessibly.
 - Use semantic HTML, keyboard operation, focus management, localization, RTL, reduced motion, and automated accessibility checks.
 
-See [INERTIA.md](INERTIA.md), [NUXT.md](NUXT.md), [TypeScript](../technologies/TYPESCRIPT.md), and [Vue style guide](https://vuejs.org/style-guide/).
+See [INERTIA.md](INERTIA.md), [LARAVEL-GO.md](LARAVEL-GO.md), [LARAVEL-RUST.md](LARAVEL-RUST.md), [NUXT.md](NUXT.md), [TypeScript](../technologies/TYPESCRIPT.md), and [Vue style guide](https://vuejs.org/style-guide/).
 
 ## Delivery checklist
 

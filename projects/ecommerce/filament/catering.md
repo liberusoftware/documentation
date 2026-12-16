@@ -26,7 +26,7 @@ Test customer and staff journeys, keyboard/screen-reader or native semantics, ti
 | Delivery boundary | Repository / specification | Responsibility |
 | --- | --- | --- |
 | Product Filament host | [`project-ecommerce-laravel-filament`](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | Panel registration, tenant/workspace context, navigation, and tracked `/modules` + `/themes` |
-| Capability Filament package | `module-ecommerce-catering-filament` | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
+| Capability Filament package | `module-ecommerce-catering-filament` (`liberusoftware/ecommerce-catering-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/catering.md) · [API plan](../api/catering.md) | Domain actions, queries, policies, and persistence |
 
 ### Filament 5 feature and surface matrix

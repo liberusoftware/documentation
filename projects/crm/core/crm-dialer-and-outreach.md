@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-dialer-and-outreach.md) · [Filament 5](../filament/crm-dialer-and-outreach.md) · [Livewire 4](../livewire/crm-dialer-and-outreach.md) · [React + Inertia](../react/crm-dialer-and-outreach.md) · [Vue + Inertia](../vue/crm-dialer-and-outreach.md) · [Nuxt 4](../nuxt/crm-dialer-and-outreach.md) · [Next.js](../nextjs/crm-dialer-and-outreach.md) · [React Native](../react-native/crm-dialer-and-outreach.md) · [Flutter & Dart](../flutter/crm-dialer-and-outreach.md)
+- [HTTP API contract](../api/crm-dialer-and-outreach.md) · [Filament 5](../filament/crm-dialer-and-outreach.md) · [Livewire 4](../livewire/crm-dialer-and-outreach.md) · [React + Inertia](../react/crm-dialer-and-outreach.md) · [Vue + Inertia](../vue/crm-dialer-and-outreach.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-dialer-and-outreach.md) · [Next.js](../nextjs/crm-dialer-and-outreach.md) · [React Native](../react-native/crm-dialer-and-outreach.md) · [Flutter & Dart](../flutter/crm-dialer-and-outreach.md)
 <!-- core-implementation-plan:end -->

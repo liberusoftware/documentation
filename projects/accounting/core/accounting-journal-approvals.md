@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-journal-approvals.md) · [Filament 5](../filament/accounting-journal-approvals.md) · [Livewire 4](../livewire/accounting-journal-approvals.md) · [React + Inertia](../react/accounting-journal-approvals.md) · [Vue + Inertia](../vue/accounting-journal-approvals.md) · [Nuxt 4](../nuxt/accounting-journal-approvals.md) · [Next.js](../nextjs/accounting-journal-approvals.md) · [React Native](../react-native/accounting-journal-approvals.md) · [Flutter & Dart](../flutter/accounting-journal-approvals.md)
+- [HTTP API contract](../api/accounting-journal-approvals.md) · [Filament 5](../filament/accounting-journal-approvals.md) · [Livewire 4](../livewire/accounting-journal-approvals.md) · [React + Inertia](../react/accounting-journal-approvals.md) · [Vue + Inertia](../vue/accounting-journal-approvals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-journal-approvals.md) · [Next.js](../nextjs/accounting-journal-approvals.md) · [React Native](../react-native/accounting-journal-approvals.md) · [Flutter & Dart](../flutter/accounting-journal-approvals.md)
 <!-- core-implementation-plan:end -->

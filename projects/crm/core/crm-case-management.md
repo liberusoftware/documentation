@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-case-management.md) · [Filament 5](../filament/crm-case-management.md) · [Livewire 4](../livewire/crm-case-management.md) · [React + Inertia](../react/crm-case-management.md) · [Vue + Inertia](../vue/crm-case-management.md) · [Nuxt 4](../nuxt/crm-case-management.md) · [Next.js](../nextjs/crm-case-management.md) · [React Native](../react-native/crm-case-management.md) · [Flutter & Dart](../flutter/crm-case-management.md)
+- [HTTP API contract](../api/crm-case-management.md) · [Filament 5](../filament/crm-case-management.md) · [Livewire 4](../livewire/crm-case-management.md) · [React + Inertia](../react/crm-case-management.md) · [Vue + Inertia](../vue/crm-case-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-case-management.md) · [Next.js](../nextjs/crm-case-management.md) · [React Native](../react-native/crm-case-management.md) · [Flutter & Dart](../flutter/crm-case-management.md)
 <!-- core-implementation-plan:end -->

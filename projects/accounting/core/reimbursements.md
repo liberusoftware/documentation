@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/reimbursements.md) · [Filament 5](../filament/reimbursements.md) · [Livewire 4](../livewire/reimbursements.md) · [React + Inertia](../react/reimbursements.md) · [Vue + Inertia](../vue/reimbursements.md) · [Nuxt 4](../nuxt/reimbursements.md) · [Next.js](../nextjs/reimbursements.md) · [React Native](../react-native/reimbursements.md) · [Flutter & Dart](../flutter/reimbursements.md)
+- [HTTP API contract](../api/reimbursements.md) · [Filament 5](../filament/reimbursements.md) · [Livewire 4](../livewire/reimbursements.md) · [React + Inertia](../react/reimbursements.md) · [Vue + Inertia](../vue/reimbursements.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/reimbursements.md) · [Next.js](../nextjs/reimbursements.md) · [React Native](../react-native/reimbursements.md) · [Flutter & Dart](../flutter/reimbursements.md)
 <!-- core-implementation-plan:end -->

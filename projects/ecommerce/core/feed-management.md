@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/feed-management.md) · [Filament 5](../filament/feed-management.md) · [Livewire 4](../livewire/feed-management.md) · [React + Inertia](../react/feed-management.md) · [Vue + Inertia](../vue/feed-management.md) · [Nuxt 4](../nuxt/feed-management.md) · [Next.js](../nextjs/feed-management.md) · [React Native](../react-native/feed-management.md) · [Flutter & Dart](../flutter/feed-management.md)
+- [HTTP API contract](../api/feed-management.md) · [Filament 5](../filament/feed-management.md) · [Livewire 4](../livewire/feed-management.md) · [React + Inertia](../react/feed-management.md) · [Vue + Inertia](../vue/feed-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/feed-management.md) · [Next.js](../nextjs/feed-management.md) · [React Native](../react-native/feed-management.md) · [Flutter & Dart](../flutter/feed-management.md)
 <!-- core-implementation-plan:end -->

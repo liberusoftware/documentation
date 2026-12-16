@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/site-factory.md) · [Filament 5](../filament/site-factory.md) · [Livewire 4](../livewire/site-factory.md) · [React + Inertia](../react/site-factory.md) · [Vue + Inertia](../vue/site-factory.md) · [Nuxt 4](../nuxt/site-factory.md) · [Next.js](../nextjs/site-factory.md) · [React Native](../react-native/site-factory.md) · [Flutter & Dart](../flutter/site-factory.md)
+- [HTTP API contract](../api/site-factory.md) · [Filament 5](../filament/site-factory.md) · [Livewire 4](../livewire/site-factory.md) · [React + Inertia](../react/site-factory.md) · [Vue + Inertia](../vue/site-factory.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/site-factory.md) · [Next.js](../nextjs/site-factory.md) · [React Native](../react-native/site-factory.md) · [Flutter & Dart](../flutter/site-factory.md)
 <!-- core-implementation-plan:end -->

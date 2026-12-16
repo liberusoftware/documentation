@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-work-management.md) · [Filament 5](../filament/crm-work-management.md) · [Livewire 4](../livewire/crm-work-management.md) · [React + Inertia](../react/crm-work-management.md) · [Vue + Inertia](../vue/crm-work-management.md) · [Nuxt 4](../nuxt/crm-work-management.md) · [Next.js](../nextjs/crm-work-management.md) · [React Native](../react-native/crm-work-management.md) · [Flutter & Dart](../flutter/crm-work-management.md)
+- [HTTP API contract](../api/crm-work-management.md) · [Filament 5](../filament/crm-work-management.md) · [Livewire 4](../livewire/crm-work-management.md) · [React + Inertia](../react/crm-work-management.md) · [Vue + Inertia](../vue/crm-work-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-work-management.md) · [Next.js](../nextjs/crm-work-management.md) · [React Native](../react-native/crm-work-management.md) · [Flutter & Dart](../flutter/crm-work-management.md)
 <!-- core-implementation-plan:end -->

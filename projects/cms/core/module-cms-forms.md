@@ -65,5 +65,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-forms.md) · [Filament 5](../filament/module-cms-forms.md) · [Livewire 4](../livewire/module-cms-forms.md) · [React + Inertia](../react/module-cms-forms.md) · [Vue + Inertia](../vue/module-cms-forms.md) · [Nuxt 4](../nuxt/module-cms-forms.md) · [Next.js](../nextjs/module-cms-forms.md) · [React Native](../react-native/module-cms-forms.md) · [Flutter & Dart](../flutter/module-cms-forms.md)
+- [HTTP API contract](../api/module-cms-forms.md) · [Filament 5](../filament/module-cms-forms.md) · [Livewire 4](../livewire/module-cms-forms.md) · [React + Inertia](../react/module-cms-forms.md) · [Vue + Inertia](../vue/module-cms-forms.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-forms.md) · [Next.js](../nextjs/module-cms-forms.md) · [React Native](../react-native/module-cms-forms.md) · [Flutter & Dart](../flutter/module-cms-forms.md)
 <!-- core-implementation-plan:end -->

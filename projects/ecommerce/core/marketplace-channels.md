@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/marketplace-channels.md) · [Filament 5](../filament/marketplace-channels.md) · [Livewire 4](../livewire/marketplace-channels.md) · [React + Inertia](../react/marketplace-channels.md) · [Vue + Inertia](../vue/marketplace-channels.md) · [Nuxt 4](../nuxt/marketplace-channels.md) · [Next.js](../nextjs/marketplace-channels.md) · [React Native](../react-native/marketplace-channels.md) · [Flutter & Dart](../flutter/marketplace-channels.md)
+- [HTTP API contract](../api/marketplace-channels.md) · [Filament 5](../filament/marketplace-channels.md) · [Livewire 4](../livewire/marketplace-channels.md) · [React + Inertia](../react/marketplace-channels.md) · [Vue + Inertia](../vue/marketplace-channels.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/marketplace-channels.md) · [Next.js](../nextjs/marketplace-channels.md) · [React Native](../react-native/marketplace-channels.md) · [Flutter & Dart](../flutter/marketplace-channels.md)
 <!-- core-implementation-plan:end -->

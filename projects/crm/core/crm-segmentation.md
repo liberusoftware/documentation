@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-segmentation.md) · [Filament 5](../filament/crm-segmentation.md) · [Livewire 4](../livewire/crm-segmentation.md) · [React + Inertia](../react/crm-segmentation.md) · [Vue + Inertia](../vue/crm-segmentation.md) · [Nuxt 4](../nuxt/crm-segmentation.md) · [Next.js](../nextjs/crm-segmentation.md) · [React Native](../react-native/crm-segmentation.md) · [Flutter & Dart](../flutter/crm-segmentation.md)
+- [HTTP API contract](../api/crm-segmentation.md) · [Filament 5](../filament/crm-segmentation.md) · [Livewire 4](../livewire/crm-segmentation.md) · [React + Inertia](../react/crm-segmentation.md) · [Vue + Inertia](../vue/crm-segmentation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-segmentation.md) · [Next.js](../nextjs/crm-segmentation.md) · [React Native](../react-native/crm-segmentation.md) · [Flutter & Dart](../flutter/crm-segmentation.md)
 <!-- core-implementation-plan:end -->

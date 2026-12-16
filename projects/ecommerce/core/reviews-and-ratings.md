@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/reviews-and-ratings.md) · [Filament 5](../filament/reviews-and-ratings.md) · [Livewire 4](../livewire/reviews-and-ratings.md) · [React + Inertia](../react/reviews-and-ratings.md) · [Vue + Inertia](../vue/reviews-and-ratings.md) · [Nuxt 4](../nuxt/reviews-and-ratings.md) · [Next.js](../nextjs/reviews-and-ratings.md) · [React Native](../react-native/reviews-and-ratings.md) · [Flutter & Dart](../flutter/reviews-and-ratings.md)
+- [HTTP API contract](../api/reviews-and-ratings.md) · [Filament 5](../filament/reviews-and-ratings.md) · [Livewire 4](../livewire/reviews-and-ratings.md) · [React + Inertia](../react/reviews-and-ratings.md) · [Vue + Inertia](../vue/reviews-and-ratings.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/reviews-and-ratings.md) · [Next.js](../nextjs/reviews-and-ratings.md) · [React Native](../react-native/reviews-and-ratings.md) · [Flutter & Dart](../flutter/reviews-and-ratings.md)
 <!-- core-implementation-plan:end -->

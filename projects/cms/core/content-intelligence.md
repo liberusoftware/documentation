@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/content-intelligence.md) · [Filament 5](../filament/content-intelligence.md) · [Livewire 4](../livewire/content-intelligence.md) · [React + Inertia](../react/content-intelligence.md) · [Vue + Inertia](../vue/content-intelligence.md) · [Nuxt 4](../nuxt/content-intelligence.md) · [Next.js](../nextjs/content-intelligence.md) · [React Native](../react-native/content-intelligence.md) · [Flutter & Dart](../flutter/content-intelligence.md)
+- [HTTP API contract](../api/content-intelligence.md) · [Filament 5](../filament/content-intelligence.md) · [Livewire 4](../livewire/content-intelligence.md) · [React + Inertia](../react/content-intelligence.md) · [Vue + Inertia](../vue/content-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/content-intelligence.md) · [Next.js](../nextjs/content-intelligence.md) · [React Native](../react-native/content-intelligence.md) · [Flutter & Dart](../flutter/content-intelligence.md)
 <!-- core-implementation-plan:end -->

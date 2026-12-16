@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payroll-journals.md) · [Filament 5](../filament/payroll-journals.md) · [Livewire 4](../livewire/payroll-journals.md) · [React + Inertia](../react/payroll-journals.md) · [Vue + Inertia](../vue/payroll-journals.md) · [Nuxt 4](../nuxt/payroll-journals.md) · [Next.js](../nextjs/payroll-journals.md) · [React Native](../react-native/payroll-journals.md) · [Flutter & Dart](../flutter/payroll-journals.md)
+- [HTTP API contract](../api/payroll-journals.md) · [Filament 5](../filament/payroll-journals.md) · [Livewire 4](../livewire/payroll-journals.md) · [React + Inertia](../react/payroll-journals.md) · [Vue + Inertia](../vue/payroll-journals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payroll-journals.md) · [Next.js](../nextjs/payroll-journals.md) · [React Native](../react-native/payroll-journals.md) · [Flutter & Dart](../flutter/payroll-journals.md)
 <!-- core-implementation-plan:end -->

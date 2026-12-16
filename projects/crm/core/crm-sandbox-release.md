@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-sandbox-release.md) · [Filament 5](../filament/crm-sandbox-release.md) · [Livewire 4](../livewire/crm-sandbox-release.md) · [React + Inertia](../react/crm-sandbox-release.md) · [Vue + Inertia](../vue/crm-sandbox-release.md) · [Nuxt 4](../nuxt/crm-sandbox-release.md) · [Next.js](../nextjs/crm-sandbox-release.md) · [React Native](../react-native/crm-sandbox-release.md) · [Flutter & Dart](../flutter/crm-sandbox-release.md)
+- [HTTP API contract](../api/crm-sandbox-release.md) · [Filament 5](../filament/crm-sandbox-release.md) · [Livewire 4](../livewire/crm-sandbox-release.md) · [React + Inertia](../react/crm-sandbox-release.md) · [Vue + Inertia](../vue/crm-sandbox-release.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-sandbox-release.md) · [Next.js](../nextjs/crm-sandbox-release.md) · [React Native](../react-native/crm-sandbox-release.md) · [Flutter & Dart](../flutter/crm-sandbox-release.md)
 <!-- core-implementation-plan:end -->

@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/product-information-management.md) · [Filament 5](../filament/product-information-management.md) · [Livewire 4](../livewire/product-information-management.md) · [React + Inertia](../react/product-information-management.md) · [Vue + Inertia](../vue/product-information-management.md) · [Nuxt 4](../nuxt/product-information-management.md) · [Next.js](../nextjs/product-information-management.md) · [React Native](../react-native/product-information-management.md) · [Flutter & Dart](../flutter/product-information-management.md)
+- [HTTP API contract](../api/product-information-management.md) · [Filament 5](../filament/product-information-management.md) · [Livewire 4](../livewire/product-information-management.md) · [React + Inertia](../react/product-information-management.md) · [Vue + Inertia](../vue/product-information-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/product-information-management.md) · [Next.js](../nextjs/product-information-management.md) · [React Native](../react-native/product-information-management.md) · [Flutter & Dart](../flutter/product-information-management.md)
 <!-- core-implementation-plan:end -->

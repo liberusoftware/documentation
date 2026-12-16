@@ -4,7 +4,13 @@
 
 Outlook Mail and Outlook Calendar integration services.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/integrations-microsoft` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Outlook Mail and Outlook Calendar integration services.
 | Providers | `[]` |
 | Capabilities | `integrations.microsoft` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -25,7 +31,7 @@ Outlook Mail and Outlook Calendar integration services.
 
 PSR-4 mappings: `{"Liberu\\Integrations\\Microsoft\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
@@ -33,11 +39,11 @@ PSR-4 mappings: `{"Liberu\\Integrations\\Microsoft\\": "src/"}`.
 | `src/Services/OutlookCalendarService.php` | `public function __construct()`<br>`public function createEvent(Task $task): void`<br>`public function updateEvent(Task $task): void`<br>`public function deleteEvent(Task $task): void`<br>`public function fetchEvents(array $params = []): array`<br>`public function syncEvents(array $events): void` |
 | `src/Services/OutlookService.php` | `public function __construct()`<br>`public function getUnreadMessages(OAuthConfiguration $config): Collection`<br>`public function getMessage($messageId, OAuthConfiguration $config)`<br>`public function sendReply($messageId, $content, OAuthConfiguration $config)`<br>`public function sendMessage($to, $subject, $content, OAuthConfiguration $config)` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **1**.
 

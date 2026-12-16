@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/proposals-and-quotes.md) · [Filament 5](../filament/proposals-and-quotes.md) · [Livewire 4](../livewire/proposals-and-quotes.md) · [React + Inertia](../react/proposals-and-quotes.md) · [Vue + Inertia](../vue/proposals-and-quotes.md) · [Nuxt 4](../nuxt/proposals-and-quotes.md) · [Next.js](../nextjs/proposals-and-quotes.md) · [React Native](../react-native/proposals-and-quotes.md) · [Flutter & Dart](../flutter/proposals-and-quotes.md)
+- [HTTP API contract](../api/proposals-and-quotes.md) · [Filament 5](../filament/proposals-and-quotes.md) · [Livewire 4](../livewire/proposals-and-quotes.md) · [React + Inertia](../react/proposals-and-quotes.md) · [Vue + Inertia](../vue/proposals-and-quotes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/proposals-and-quotes.md) · [Next.js](../nextjs/proposals-and-quotes.md) · [React Native](../react-native/proposals-and-quotes.md) · [Flutter & Dart](../flutter/proposals-and-quotes.md)
 <!-- core-implementation-plan:end -->

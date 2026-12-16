@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-plesk.md) · [Filament 5](../filament/module-billing-plesk.md) · [Livewire 4](../livewire/module-billing-plesk.md) · [React + Inertia](../react/module-billing-plesk.md) · [Vue + Inertia](../vue/module-billing-plesk.md) · [Nuxt 4](../nuxt/module-billing-plesk.md) · [Next.js](../nextjs/module-billing-plesk.md) · [React Native](../react-native/module-billing-plesk.md) · [Flutter & Dart](../flutter/module-billing-plesk.md)
+- [HTTP API contract](../api/module-billing-plesk.md) · [Filament 5](../filament/module-billing-plesk.md) · [Livewire 4](../livewire/module-billing-plesk.md) · [React + Inertia](../react/module-billing-plesk.md) · [Vue + Inertia](../vue/module-billing-plesk.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-plesk.md) · [Next.js](../nextjs/module-billing-plesk.md) · [React Native](../react-native/module-billing-plesk.md) · [Flutter & Dart](../flutter/module-billing-plesk.md)
 <!-- core-implementation-plan:end -->

@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-document-capture.md) · [Filament 5](../filament/accounting-document-capture.md) · [Livewire 4](../livewire/accounting-document-capture.md) · [React + Inertia](../react/accounting-document-capture.md) · [Vue + Inertia](../vue/accounting-document-capture.md) · [Nuxt 4](../nuxt/accounting-document-capture.md) · [Next.js](../nextjs/accounting-document-capture.md) · [React Native](../react-native/accounting-document-capture.md) · [Flutter & Dart](../flutter/accounting-document-capture.md)
+- [HTTP API contract](../api/accounting-document-capture.md) · [Filament 5](../filament/accounting-document-capture.md) · [Livewire 4](../livewire/accounting-document-capture.md) · [React + Inertia](../react/accounting-document-capture.md) · [Vue + Inertia](../vue/accounting-document-capture.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-document-capture.md) · [Next.js](../nextjs/accounting-document-capture.md) · [React Native](../react-native/accounting-document-capture.md) · [Flutter & Dart](../flutter/accounting-document-capture.md)
 <!-- core-implementation-plan:end -->

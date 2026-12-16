@@ -68,5 +68,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-template-snapshots.md) · [Filament 5](../filament/crm-template-snapshots.md) · [Livewire 4](../livewire/crm-template-snapshots.md) · [React + Inertia](../react/crm-template-snapshots.md) · [Vue + Inertia](../vue/crm-template-snapshots.md) · [Nuxt 4](../nuxt/crm-template-snapshots.md) · [Next.js](../nextjs/crm-template-snapshots.md) · [React Native](../react-native/crm-template-snapshots.md) · [Flutter & Dart](../flutter/crm-template-snapshots.md)
+- [HTTP API contract](../api/crm-template-snapshots.md) · [Filament 5](../filament/crm-template-snapshots.md) · [Livewire 4](../livewire/crm-template-snapshots.md) · [React + Inertia](../react/crm-template-snapshots.md) · [Vue + Inertia](../vue/crm-template-snapshots.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-template-snapshots.md) · [Next.js](../nextjs/crm-template-snapshots.md) · [React Native](../react-native/crm-template-snapshots.md) · [Flutter & Dart](../flutter/crm-template-snapshots.md)
 <!-- core-implementation-plan:end -->

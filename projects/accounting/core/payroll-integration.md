@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payroll-integration.md) · [Filament 5](../filament/payroll-integration.md) · [Livewire 4](../livewire/payroll-integration.md) · [React + Inertia](../react/payroll-integration.md) · [Vue + Inertia](../vue/payroll-integration.md) · [Nuxt 4](../nuxt/payroll-integration.md) · [Next.js](../nextjs/payroll-integration.md) · [React Native](../react-native/payroll-integration.md) · [Flutter & Dart](../flutter/payroll-integration.md)
+- [HTTP API contract](../api/payroll-integration.md) · [Filament 5](../filament/payroll-integration.md) · [Livewire 4](../livewire/payroll-integration.md) · [React + Inertia](../react/payroll-integration.md) · [Vue + Inertia](../vue/payroll-integration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payroll-integration.md) · [Next.js](../nextjs/payroll-integration.md) · [React Native](../react-native/payroll-integration.md) · [Flutter & Dart](../flutter/payroll-integration.md)
 <!-- core-implementation-plan:end -->

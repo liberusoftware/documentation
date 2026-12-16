@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-workforce-costing.md) · [Filament 5](../filament/accounting-workforce-costing.md) · [Livewire 4](../livewire/accounting-workforce-costing.md) · [React + Inertia](../react/accounting-workforce-costing.md) · [Vue + Inertia](../vue/accounting-workforce-costing.md) · [Nuxt 4](../nuxt/accounting-workforce-costing.md) · [Next.js](../nextjs/accounting-workforce-costing.md) · [React Native](../react-native/accounting-workforce-costing.md) · [Flutter & Dart](../flutter/accounting-workforce-costing.md)
+- [HTTP API contract](../api/accounting-workforce-costing.md) · [Filament 5](../filament/accounting-workforce-costing.md) · [Livewire 4](../livewire/accounting-workforce-costing.md) · [React + Inertia](../react/accounting-workforce-costing.md) · [Vue + Inertia](../vue/accounting-workforce-costing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-workforce-costing.md) · [Next.js](../nextjs/accounting-workforce-costing.md) · [React Native](../react-native/accounting-workforce-costing.md) · [Flutter & Dart](../flutter/accounting-workforce-costing.md)
 <!-- core-implementation-plan:end -->

@@ -83,5 +83,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/assets-and-facilities.md) · [Filament 5](../filament/assets-and-facilities.md) · [Livewire 4](../livewire/assets-and-facilities.md) · [React + Inertia](../react/assets-and-facilities.md) · [Vue + Inertia](../vue/assets-and-facilities.md) · [Nuxt 4](../nuxt/assets-and-facilities.md) · [Next.js](../nextjs/assets-and-facilities.md) · [React Native](../react-native/assets-and-facilities.md) · [Flutter & Dart](../flutter/assets-and-facilities.md)
+- [HTTP API contract](../api/assets-and-facilities.md) · [Filament 5](../filament/assets-and-facilities.md) · [Livewire 4](../livewire/assets-and-facilities.md) · [React + Inertia](../react/assets-and-facilities.md) · [Vue + Inertia](../vue/assets-and-facilities.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/assets-and-facilities.md) · [Next.js](../nextjs/assets-and-facilities.md) · [React Native](../react-native/assets-and-facilities.md) · [Flutter & Dart](../flutter/assets-and-facilities.md)
 <!-- core-implementation-plan:end -->

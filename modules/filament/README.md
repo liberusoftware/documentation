@@ -14,17 +14,18 @@ Use typed form state and validation, explicit authorization on records and actio
 | --- | ---: | --- |
 | [Accounting](../../projects/accounting/filament/README.md) | 241 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Automation](../../projects/automation/filament/README.md) | 57 | [FILAMENT](../../standards/FILAMENT.md) |
-| [Billing](../../projects/billing/filament/README.md) | 81 | [FILAMENT](../../standards/FILAMENT.md) |
-| [Boilerplate](../../projects/boilerplate/filament/README.md) | 43 | [FILAMENT](../../standards/FILAMENT.md) |
+| [Billing](../../projects/billing/filament/README.md) | 82 | [FILAMENT](../../standards/FILAMENT.md) |
+| [Boilerplate](../../projects/boilerplate/filament/README.md) | 68 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Browser Game](../../projects/browser-game/filament/README.md) | 61 | [FILAMENT](../../standards/FILAMENT.md) |
-| [CMS](../../projects/cms/filament/README.md) | 252 | [FILAMENT](../../standards/FILAMENT.md) |
+| [CMS](../../projects/cms/filament/README.md) | 249 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Control Panel](../../projects/control-panel/filament/README.md) | 61 | [FILAMENT](../../standards/FILAMENT.md) |
 | [CRM](../../projects/crm/filament/README.md) | 218 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Ecommerce](../../projects/ecommerce/filament/README.md) | 108 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Genealogy](../../projects/genealogy/filament/README.md) | 62 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Liberu platform](../../projects/liberu/filament/README.md) | 4 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Maintenance](../../projects/maintenance/filament/README.md) | 60 | [FILAMENT](../../standards/FILAMENT.md) |
-| [Real Estate](../../projects/real-estate/filament/README.md) | 70 | [FILAMENT](../../standards/FILAMENT.md) |
+| [Liberu Music DAW](../../projects/music/filament/README.md) | 22 | [FILAMENT](../../standards/FILAMENT.md) |
+| [Real Estate](../../projects/real-estate/filament/README.md) | 65 | [FILAMENT](../../standards/FILAMENT.md) |
 | [SAP enterprise suite](../../projects/sap/filament/README.md) | 16 | [FILAMENT](../../standards/FILAMENT.md) |
 | [Social Network](../../projects/social-network/filament/README.md) | 59 | [FILAMENT](../../standards/FILAMENT.md) |
 

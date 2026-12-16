@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-contact-directory.md) · [Filament 5](../filament/module-cms-contact-directory.md) · [Livewire 4](../livewire/module-cms-contact-directory.md) · [React + Inertia](../react/module-cms-contact-directory.md) · [Vue + Inertia](../vue/module-cms-contact-directory.md) · [Nuxt 4](../nuxt/module-cms-contact-directory.md) · [Next.js](../nextjs/module-cms-contact-directory.md) · [React Native](../react-native/module-cms-contact-directory.md) · [Flutter & Dart](../flutter/module-cms-contact-directory.md)
+- [HTTP API contract](../api/module-cms-contact-directory.md) · [Filament 5](../filament/module-cms-contact-directory.md) · [Livewire 4](../livewire/module-cms-contact-directory.md) · [React + Inertia](../react/module-cms-contact-directory.md) · [Vue + Inertia](../vue/module-cms-contact-directory.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-contact-directory.md) · [Next.js](../nextjs/module-cms-contact-directory.md) · [React Native](../react-native/module-cms-contact-directory.md) · [Flutter & Dart](../flutter/module-cms-contact-directory.md)
 <!-- core-implementation-plan:end -->

@@ -5,7 +5,7 @@ This is the technology-specific implementation specification for `mobile-flutter
 - Boilerplate template: https://github.com/liberusoftware/project-boilerplate-mobile-flutter
 - Reusable module foundation: https://github.com/liberusoftware/module-boilerplate-flutter
 - Capability skeleton catalog: [`modules/skeletons/mobile-flutter.md`](../../modules/skeletons/mobile-flutter.md)
-- Presentation layer directory in product docs: `flutter/`
+- Specification layer directories in product docs: `flutter/`
 - Adapter identity pattern: `module-{capability}-flutter`
 - Consumes product `-laravel-api`: yes
 

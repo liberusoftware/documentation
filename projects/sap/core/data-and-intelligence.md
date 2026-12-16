@@ -84,5 +84,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/data-and-intelligence.md) · [Filament 5](../filament/data-and-intelligence.md) · [Livewire 4](../livewire/data-and-intelligence.md) · [React + Inertia](../react/data-and-intelligence.md) · [Vue + Inertia](../vue/data-and-intelligence.md) · [Nuxt 4](../nuxt/data-and-intelligence.md) · [Next.js](../nextjs/data-and-intelligence.md) · [React Native](../react-native/data-and-intelligence.md) · [Flutter & Dart](../flutter/data-and-intelligence.md)
+- [HTTP API contract](../api/data-and-intelligence.md) · [Filament 5](../filament/data-and-intelligence.md) · [Livewire 4](../livewire/data-and-intelligence.md) · [React + Inertia](../react/data-and-intelligence.md) · [Vue + Inertia](../vue/data-and-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/data-and-intelligence.md) · [Next.js](../nextjs/data-and-intelligence.md) · [React Native](../react-native/data-and-intelligence.md) · [Flutter & Dart](../flutter/data-and-intelligence.md)
 <!-- core-implementation-plan:end -->

@@ -88,7 +88,7 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-sales-pipelines.md) · [Filament 5](../filament/crm-sales-pipelines.md) · [Livewire 4](../livewire/crm-sales-pipelines.md) · [React + Inertia](../react/crm-sales-pipelines.md) · [Vue + Inertia](../vue/crm-sales-pipelines.md) · [Nuxt 4](../nuxt/crm-sales-pipelines.md) · [Next.js](../nextjs/crm-sales-pipelines.md) · [React Native](../react-native/crm-sales-pipelines.md) · [Flutter & Dart](../flutter/crm-sales-pipelines.md)
+- [HTTP API contract](../api/crm-sales-pipelines.md) · [Filament 5](../filament/crm-sales-pipelines.md) · [Livewire 4](../livewire/crm-sales-pipelines.md) · [React + Inertia](../react/crm-sales-pipelines.md) · [Vue + Inertia](../vue/crm-sales-pipelines.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-sales-pipelines.md) · [Next.js](../nextjs/crm-sales-pipelines.md) · [React Native](../react-native/crm-sales-pipelines.md) · [Flutter & Dart](../flutter/crm-sales-pipelines.md)
 <!-- core-implementation-plan:end -->
 
 Read the [source-backed sales-pipeline walkthrough](../guides/SALES-PIPELINES.md) for actual actions, routes, permissions, UI behavior and differences from the target design.

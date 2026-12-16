@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-workspace.md) · [Filament 5](../filament/sales-workspace.md) · [Livewire 4](../livewire/sales-workspace.md) · [React + Inertia](../react/sales-workspace.md) · [Vue + Inertia](../vue/sales-workspace.md) · [Nuxt 4](../nuxt/sales-workspace.md) · [Next.js](../nextjs/sales-workspace.md) · [React Native](../react-native/sales-workspace.md) · [Flutter & Dart](../flutter/sales-workspace.md)
+- [HTTP API contract](../api/sales-workspace.md) · [Filament 5](../filament/sales-workspace.md) · [Livewire 4](../livewire/sales-workspace.md) · [React + Inertia](../react/sales-workspace.md) · [Vue + Inertia](../vue/sales-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-workspace.md) · [Next.js](../nextjs/sales-workspace.md) · [React Native](../react-native/sales-workspace.md) · [Flutter & Dart](../flutter/sales-workspace.md)
 <!-- core-implementation-plan:end -->

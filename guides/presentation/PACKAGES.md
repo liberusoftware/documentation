@@ -4,14 +4,14 @@ This runbook builds reusable libraries for the [presentation layers](README.md).
 
 ## 0. Evolving a published capability module skeleton (`module-{capability}-*`)
 
-The [capability repository catalog](../../modules/skeletons/README.md) indexes **5,679 module repositories** across all 9 presentation layers (`laravel-filament`, `laravel-inertia-vue`, `laravel-inertia-react`, `nuxt-vue`, `next-react`, `mobile-react`, `mobile-flutter`, `dart-desktop`, `dart-mobile`). New skeletons are generated from the matching `module-boilerplate-*` template and include `module-skeleton.json` recording `capabilityKey`, `presentation`, `intendedPackageIdentity`, and `foundationCommit`.
+The [capability repository catalog](../../modules/skeletons/README.md) indexes **7,238 capability slots** across all 11 delivery layers (`laravel-filament`, `laravel-inertia-vue`, `laravel-inertia-react`, `laravel-rust`, `laravel-go`, `nuxt-vue`, `next-react`, `mobile-react`, `mobile-flutter`, `dart-desktop`, `dart-mobile`). Compiled **Laravel Go** (`module-{capability}-laravel-go`, see [LARAVEL-GO.md](../../standards/LARAVEL-GO.md)) and **Laravel Rust** (`module-{capability}-laravel-rust`, see [LARAVEL-RUST.md](../../standards/LARAVEL-RUST.md)) replace Laravel PHP for the backend/API layer and directly reuse the existing `@liberusoftware/module-{capability}-react-inertia` and `@liberusoftware/module-{capability}-vue-inertia` npm packages for the frontend. New skeletons are generated from the matching `module-boilerplate-*` template and include `module-skeleton.json` recording `capabilityKey`, `presentation`, `intendedPackageIdentity`, and `foundationCommit`.
 
 When implementing a capability inside its skeleton repository:
 
 1. **Preserve provenance:** Keep `module-skeleton.json` accurate and verify the canonical capability plan linked in `projects/{product}/{layer}/{module}.md` before adding dependencies or exports.
 2. **Implement the full feature/aspect matrix:** Replace the template placeholder component/widget with the concrete views, forms, hooks/composables, and typed DTO mappers required for each feature/aspect of the module, delegating all business rules and authorization to the core/API owner.
 3. **Keep package boundaries clean:** Never import host application aliases (`@/auth`, `App\`), embed environment secrets, or register silent global routes. Inject session/transport adapters through explicit props, providers, or composables.
-4. **Promote from skeleton to release:** Only after unit/component tests, typechecks, `npm pack` (or `flutter pub publish --dry-run` / `composer validate`), clean-consumer installation, and a vertical journey in `project-{product}-{suffix}` pass should the package version advance from its initial skeleton baseline to a supported release tag.
+4. **Promote from skeleton to release:** Only after unit/component tests, typechecks, `npm pack` (or `flutter pub publish --dry-run` / `composer validate` / `go test ./...` / `cargo test --workspace`), clean-consumer installation, and a vertical journey in `project-{product}-{suffix}` pass should the package version advance from its initial skeleton baseline to a supported release tag.
 
 ## 1. Create the package contract
 

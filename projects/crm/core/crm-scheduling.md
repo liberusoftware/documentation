@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-scheduling.md) · [Filament 5](../filament/crm-scheduling.md) · [Livewire 4](../livewire/crm-scheduling.md) · [React + Inertia](../react/crm-scheduling.md) · [Vue + Inertia](../vue/crm-scheduling.md) · [Nuxt 4](../nuxt/crm-scheduling.md) · [Next.js](../nextjs/crm-scheduling.md) · [React Native](../react-native/crm-scheduling.md) · [Flutter & Dart](../flutter/crm-scheduling.md)
+- [HTTP API contract](../api/crm-scheduling.md) · [Filament 5](../filament/crm-scheduling.md) · [Livewire 4](../livewire/crm-scheduling.md) · [React + Inertia](../react/crm-scheduling.md) · [Vue + Inertia](../vue/crm-scheduling.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-scheduling.md) · [Next.js](../nextjs/crm-scheduling.md) · [React Native](../react-native/crm-scheduling.md) · [Flutter & Dart](../flutter/crm-scheduling.md)
 <!-- core-implementation-plan:end -->

@@ -1,6 +1,6 @@
 # Maintain module repositories and project-local copies
 
-Use this guide when one module has its own Git repository and also appears inside an application checkout. Read the [Composer](COMPOSER.md) or [npm](NPM.md) guide for package-manager commands, the [publishing runbook](PACKAGE-PUBLISHING.md) for releases, and the [security audit guide](SECURITY-AUDITS.md) for verification. All package names, versions and filesystem paths below are examples to replace with verified values.
+Use this guide when one module has its own Git repository and also appears inside an application checkout. Read the [Composer](COMPOSER.md) or [npm](NPM.md) guide for PHP/JavaScript package-manager commands, [Laravel Go](../standards/LARAVEL-GO.md) / [Laravel Rust](../standards/LARAVEL-RUST.md) for Go module (`go.mod` / `replace`) and Rust crate (`Cargo.toml` / workspace path) local integration, the [publishing runbook](PACKAGE-PUBLISHING.md) for releases, and the [security audit guide](SECURITY-AUDITS.md) for verification. All package names, versions and filesystem paths below are examples to replace with verified values.
 
 ## Decide which copy owns changes
 

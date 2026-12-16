@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-conversation-analytics.md) · [Filament 5](../filament/crm-conversation-analytics.md) · [Livewire 4](../livewire/crm-conversation-analytics.md) · [React + Inertia](../react/crm-conversation-analytics.md) · [Vue + Inertia](../vue/crm-conversation-analytics.md) · [Nuxt 4](../nuxt/crm-conversation-analytics.md) · [Next.js](../nextjs/crm-conversation-analytics.md) · [React Native](../react-native/crm-conversation-analytics.md) · [Flutter & Dart](../flutter/crm-conversation-analytics.md)
+- [HTTP API contract](../api/crm-conversation-analytics.md) · [Filament 5](../filament/crm-conversation-analytics.md) · [Livewire 4](../livewire/crm-conversation-analytics.md) · [React + Inertia](../react/crm-conversation-analytics.md) · [Vue + Inertia](../vue/crm-conversation-analytics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-conversation-analytics.md) · [Next.js](../nextjs/crm-conversation-analytics.md) · [React Native](../react-native/crm-conversation-analytics.md) · [Flutter & Dart](../flutter/crm-conversation-analytics.md)
 <!-- core-implementation-plan:end -->

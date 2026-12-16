@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-marketing-resources.md) · [Filament 5](../filament/crm-marketing-resources.md) · [Livewire 4](../livewire/crm-marketing-resources.md) · [React + Inertia](../react/crm-marketing-resources.md) · [Vue + Inertia](../vue/crm-marketing-resources.md) · [Nuxt 4](../nuxt/crm-marketing-resources.md) · [Next.js](../nextjs/crm-marketing-resources.md) · [React Native](../react-native/crm-marketing-resources.md) · [Flutter & Dart](../flutter/crm-marketing-resources.md)
+- [HTTP API contract](../api/crm-marketing-resources.md) · [Filament 5](../filament/crm-marketing-resources.md) · [Livewire 4](../livewire/crm-marketing-resources.md) · [React + Inertia](../react/crm-marketing-resources.md) · [Vue + Inertia](../vue/crm-marketing-resources.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-marketing-resources.md) · [Next.js](../nextjs/crm-marketing-resources.md) · [React Native](../react-native/crm-marketing-resources.md) · [Flutter & Dart](../flutter/crm-marketing-resources.md)
 <!-- core-implementation-plan:end -->

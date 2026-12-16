@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cash-collection-assistant.md) · [Filament 5](../filament/cash-collection-assistant.md) · [Livewire 4](../livewire/cash-collection-assistant.md) · [React + Inertia](../react/cash-collection-assistant.md) · [Vue + Inertia](../vue/cash-collection-assistant.md) · [Nuxt 4](../nuxt/cash-collection-assistant.md) · [Next.js](../nextjs/cash-collection-assistant.md) · [React Native](../react-native/cash-collection-assistant.md) · [Flutter & Dart](../flutter/cash-collection-assistant.md)
+- [HTTP API contract](../api/cash-collection-assistant.md) · [Filament 5](../filament/cash-collection-assistant.md) · [Livewire 4](../livewire/cash-collection-assistant.md) · [React + Inertia](../react/cash-collection-assistant.md) · [Vue + Inertia](../vue/cash-collection-assistant.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cash-collection-assistant.md) · [Next.js](../nextjs/cash-collection-assistant.md) · [React Native](../react-native/cash-collection-assistant.md) · [Flutter & Dart](../flutter/cash-collection-assistant.md)
 <!-- core-implementation-plan:end -->

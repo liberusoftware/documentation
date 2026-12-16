@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-backup-and-restore.md) · [Filament 5](../filament/module-cms-backup-and-restore.md) · [Livewire 4](../livewire/module-cms-backup-and-restore.md) · [React + Inertia](../react/module-cms-backup-and-restore.md) · [Vue + Inertia](../vue/module-cms-backup-and-restore.md) · [Nuxt 4](../nuxt/module-cms-backup-and-restore.md) · [Next.js](../nextjs/module-cms-backup-and-restore.md) · [React Native](../react-native/module-cms-backup-and-restore.md) · [Flutter & Dart](../flutter/module-cms-backup-and-restore.md)
+- [HTTP API contract](../api/module-cms-backup-and-restore.md) · [Filament 5](../filament/module-cms-backup-and-restore.md) · [Livewire 4](../livewire/module-cms-backup-and-restore.md) · [React + Inertia](../react/module-cms-backup-and-restore.md) · [Vue + Inertia](../vue/module-cms-backup-and-restore.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-backup-and-restore.md) · [Next.js](../nextjs/module-cms-backup-and-restore.md) · [React Native](../react-native/module-cms-backup-and-restore.md) · [Flutter & Dart](../flutter/module-cms-backup-and-restore.md)
 <!-- core-implementation-plan:end -->

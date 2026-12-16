@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-journey-orchestration.md) · [Filament 5](../filament/crm-journey-orchestration.md) · [Livewire 4](../livewire/crm-journey-orchestration.md) · [React + Inertia](../react/crm-journey-orchestration.md) · [Vue + Inertia](../vue/crm-journey-orchestration.md) · [Nuxt 4](../nuxt/crm-journey-orchestration.md) · [Next.js](../nextjs/crm-journey-orchestration.md) · [React Native](../react-native/crm-journey-orchestration.md) · [Flutter & Dart](../flutter/crm-journey-orchestration.md)
+- [HTTP API contract](../api/crm-journey-orchestration.md) · [Filament 5](../filament/crm-journey-orchestration.md) · [Livewire 4](../livewire/crm-journey-orchestration.md) · [React + Inertia](../react/crm-journey-orchestration.md) · [Vue + Inertia](../vue/crm-journey-orchestration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-journey-orchestration.md) · [Next.js](../nextjs/crm-journey-orchestration.md) · [React Native](../react-native/crm-journey-orchestration.md) · [Flutter & Dart](../flutter/crm-journey-orchestration.md)
 <!-- core-implementation-plan:end -->

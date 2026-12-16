@@ -1,5 +1,9 @@
 # Boilerplate: Payment PayPal Adapter Core Module
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#payment-paypal). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Package contract
 
 **Design package identifier:** `module-payment-paypal`
@@ -47,5 +51,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payment-paypal.md) · [Filament 5](../filament/payment-paypal.md) · [Livewire 4](../livewire/payment-paypal.md) · [React + Inertia](../react/payment-paypal.md) · [Vue + Inertia](../vue/payment-paypal.md) · [Nuxt 4](../nuxt/payment-paypal.md) · [Next.js](../nextjs/payment-paypal.md) · [React Native](../react-native/payment-paypal.md) · [Flutter & Dart](../flutter/payment-paypal.md)
+- [HTTP API contract](../api/payment-paypal.md) · [Filament 5](../filament/payment-paypal.md) · [Livewire 4](../livewire/payment-paypal.md) · [React + Inertia](../react/payment-paypal.md) · [Vue + Inertia](../vue/payment-paypal.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payment-paypal.md) · [Next.js](../nextjs/payment-paypal.md) · [React Native](../react-native/payment-paypal.md) · [Flutter & Dart](../flutter/payment-paypal.md)
 <!-- core-implementation-plan:end -->

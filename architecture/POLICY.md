@@ -9,12 +9,12 @@ Liberu separates resource authorization from team context. Laravel policies and 
 | Concern                                   | Authority                                    |
 | ----------------------------------------- | -------------------------------------------- |
 | Resource/action authorization             | Laravel policies and gates                   |
-| Application roles and permissions         | `spatie/laravel-permission`                  |
-| Filament resource/page/widget permissions | `bezhansalleh/filament-shield`               |
-| Workspace membership and current context  | Jetstream teams; see [TEAMS.md](TEAMS.md)    |
-| Team membership roles/permissions         | Jetstream team roles and `hasTeamPermission` |
+| Application and module RBAC permissions   | `spatie/laravel-permission` v8 (scoped to `teams.id` where team-aware) |
+| Filament resource/page/widget permissions | `bezhansalleh/filament-shield`                                         |
+| Workspace membership and current context  | Jetstream teams (`teams.id`, `team_user`); see [TEAMS.md](TEAMS.md)    |
+| Team collaboration tiers                  | Jetstream team roles (`admin`, `editor`, `contributor`, `viewer`) and `hasTeamPermission` |
 
-Spatie Permission and Shield must not replace Jetstream teams, team membership, current-team resolution, or Jetstream team roles. A user may have an application permission and still lack access to a particular team resource.
+Spatie Permission and Shield must never replace Jetstream teams, team membership, current-team resolution, or Jetstream collaboration tiers. When Spatie's team-scoping foreign key (`team_id`) is enabled for team-aware RBAC assignments, middleware and job helpers must populate it exclusively from Jetstream's verified team context (see [TENANCY.md](TENANCY.md)). A user may hold an application or module permission and still lack access to a particular team resource if they are not an active member of that team.
 
 ## Implementation rules
 

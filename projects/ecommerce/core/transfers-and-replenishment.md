@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/transfers-and-replenishment.md) · [Filament 5](../filament/transfers-and-replenishment.md) · [Livewire 4](../livewire/transfers-and-replenishment.md) · [React + Inertia](../react/transfers-and-replenishment.md) · [Vue + Inertia](../vue/transfers-and-replenishment.md) · [Nuxt 4](../nuxt/transfers-and-replenishment.md) · [Next.js](../nextjs/transfers-and-replenishment.md) · [React Native](../react-native/transfers-and-replenishment.md) · [Flutter & Dart](../flutter/transfers-and-replenishment.md)
+- [HTTP API contract](../api/transfers-and-replenishment.md) · [Filament 5](../filament/transfers-and-replenishment.md) · [Livewire 4](../livewire/transfers-and-replenishment.md) · [React + Inertia](../react/transfers-and-replenishment.md) · [Vue + Inertia](../vue/transfers-and-replenishment.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/transfers-and-replenishment.md) · [Next.js](../nextjs/transfers-and-replenishment.md) · [React Native](../react-native/transfers-and-replenishment.md) · [Flutter & Dart](../flutter/transfers-and-replenishment.md)
 <!-- core-implementation-plan:end -->

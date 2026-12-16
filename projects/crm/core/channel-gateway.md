@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/channel-gateway.md) · [Filament 5](../filament/channel-gateway.md) · [Livewire 4](../livewire/channel-gateway.md) · [React + Inertia](../react/channel-gateway.md) · [Vue + Inertia](../vue/channel-gateway.md) · [Nuxt 4](../nuxt/channel-gateway.md) · [Next.js](../nextjs/channel-gateway.md) · [React Native](../react-native/channel-gateway.md) · [Flutter & Dart](../flutter/channel-gateway.md)
+- [HTTP API contract](../api/channel-gateway.md) · [Filament 5](../filament/channel-gateway.md) · [Livewire 4](../livewire/channel-gateway.md) · [React + Inertia](../react/channel-gateway.md) · [Vue + Inertia](../vue/channel-gateway.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/channel-gateway.md) · [Next.js](../nextjs/channel-gateway.md) · [React Native](../react-native/channel-gateway.md) · [Flutter & Dart](../flutter/channel-gateway.md)
 <!-- core-implementation-plan:end -->

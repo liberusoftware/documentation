@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-invoicing.md) · [Filament 5](../filament/sales-invoicing.md) · [Livewire 4](../livewire/sales-invoicing.md) · [React + Inertia](../react/sales-invoicing.md) · [Vue + Inertia](../vue/sales-invoicing.md) · [Nuxt 4](../nuxt/sales-invoicing.md) · [Next.js](../nextjs/sales-invoicing.md) · [React Native](../react-native/sales-invoicing.md) · [Flutter & Dart](../flutter/sales-invoicing.md)
+- [HTTP API contract](../api/sales-invoicing.md) · [Filament 5](../filament/sales-invoicing.md) · [Livewire 4](../livewire/sales-invoicing.md) · [React + Inertia](../react/sales-invoicing.md) · [Vue + Inertia](../vue/sales-invoicing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-invoicing.md) · [Next.js](../nextjs/sales-invoicing.md) · [React Native](../react-native/sales-invoicing.md) · [Flutter & Dart](../flutter/sales-invoicing.md)
 <!-- core-implementation-plan:end -->

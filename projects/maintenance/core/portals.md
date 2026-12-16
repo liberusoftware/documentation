@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/portals.md) · [Filament 5](../filament/portals.md) · [Livewire 4](../livewire/portals.md) · [React + Inertia](../react/portals.md) · [Vue + Inertia](../vue/portals.md) · [Nuxt 4](../nuxt/portals.md) · [Next.js](../nextjs/portals.md) · [React Native](../react-native/portals.md) · [Flutter & Dart](../flutter/portals.md)
+- [HTTP API contract](../api/portals.md) · [Filament 5](../filament/portals.md) · [Livewire 4](../livewire/portals.md) · [React + Inertia](../react/portals.md) · [Vue + Inertia](../vue/portals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/portals.md) · [Next.js](../nextjs/portals.md) · [React Native](../react-native/portals.md) · [Flutter & Dart](../flutter/portals.md)
 <!-- core-implementation-plan:end -->

@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/product-comparison.md) · [Filament 5](../filament/product-comparison.md) · [Livewire 4](../livewire/product-comparison.md) · [React + Inertia](../react/product-comparison.md) · [Vue + Inertia](../vue/product-comparison.md) · [Nuxt 4](../nuxt/product-comparison.md) · [Next.js](../nextjs/product-comparison.md) · [React Native](../react-native/product-comparison.md) · [Flutter & Dart](../flutter/product-comparison.md)
+- [HTTP API contract](../api/product-comparison.md) · [Filament 5](../filament/product-comparison.md) · [Livewire 4](../livewire/product-comparison.md) · [React + Inertia](../react/product-comparison.md) · [Vue + Inertia](../vue/product-comparison.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/product-comparison.md) · [Next.js](../nextjs/product-comparison.md) · [React Native](../react-native/product-comparison.md) · [Flutter & Dart](../flutter/product-comparison.md)
 <!-- core-implementation-plan:end -->

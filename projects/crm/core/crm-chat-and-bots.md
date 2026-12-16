@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-chat-and-bots.md) · [Filament 5](../filament/crm-chat-and-bots.md) · [Livewire 4](../livewire/crm-chat-and-bots.md) · [React + Inertia](../react/crm-chat-and-bots.md) · [Vue + Inertia](../vue/crm-chat-and-bots.md) · [Nuxt 4](../nuxt/crm-chat-and-bots.md) · [Next.js](../nextjs/crm-chat-and-bots.md) · [React Native](../react-native/crm-chat-and-bots.md) · [Flutter & Dart](../flutter/crm-chat-and-bots.md)
+- [HTTP API contract](../api/crm-chat-and-bots.md) · [Filament 5](../filament/crm-chat-and-bots.md) · [Livewire 4](../livewire/crm-chat-and-bots.md) · [React + Inertia](../react/crm-chat-and-bots.md) · [Vue + Inertia](../vue/crm-chat-and-bots.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-chat-and-bots.md) · [Next.js](../nextjs/crm-chat-and-bots.md) · [React Native](../react-native/crm-chat-and-bots.md) · [Flutter & Dart](../flutter/crm-chat-and-bots.md)
 <!-- core-implementation-plan:end -->

@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-portals.md) · [Filament 5](../filament/module-maintenance-portals.md) · [Livewire 4](../livewire/module-maintenance-portals.md) · [React + Inertia](../react/module-maintenance-portals.md) · [Vue + Inertia](../vue/module-maintenance-portals.md) · [Nuxt 4](../nuxt/module-maintenance-portals.md) · [Next.js](../nextjs/module-maintenance-portals.md) · [React Native](../react-native/module-maintenance-portals.md) · [Flutter & Dart](../flutter/module-maintenance-portals.md)
+- [HTTP API contract](../api/module-maintenance-portals.md) · [Filament 5](../filament/module-maintenance-portals.md) · [Livewire 4](../livewire/module-maintenance-portals.md) · [React + Inertia](../react/module-maintenance-portals.md) · [Vue + Inertia](../vue/module-maintenance-portals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-portals.md) · [Next.js](../nextjs/module-maintenance-portals.md) · [React Native](../react-native/module-maintenance-portals.md) · [Flutter & Dart](../flutter/module-maintenance-portals.md)
 <!-- core-implementation-plan:end -->

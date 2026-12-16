@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/goals-and-performance.md) · [Filament 5](../filament/goals-and-performance.md) · [Livewire 4](../livewire/goals-and-performance.md) · [React + Inertia](../react/goals-and-performance.md) · [Vue + Inertia](../vue/goals-and-performance.md) · [Nuxt 4](../nuxt/goals-and-performance.md) · [Next.js](../nextjs/goals-and-performance.md) · [React Native](../react-native/goals-and-performance.md) · [Flutter & Dart](../flutter/goals-and-performance.md)
+- [HTTP API contract](../api/goals-and-performance.md) · [Filament 5](../filament/goals-and-performance.md) · [Livewire 4](../livewire/goals-and-performance.md) · [React + Inertia](../react/goals-and-performance.md) · [Vue + Inertia](../vue/goals-and-performance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/goals-and-performance.md) · [Next.js](../nextjs/goals-and-performance.md) · [React Native](../react-native/goals-and-performance.md) · [Flutter & Dart](../flutter/goals-and-performance.md)
 <!-- core-implementation-plan:end -->

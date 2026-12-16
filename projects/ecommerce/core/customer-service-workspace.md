@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customer-service-workspace.md) · [Filament 5](../filament/customer-service-workspace.md) · [Livewire 4](../livewire/customer-service-workspace.md) · [React + Inertia](../react/customer-service-workspace.md) · [Vue + Inertia](../vue/customer-service-workspace.md) · [Nuxt 4](../nuxt/customer-service-workspace.md) · [Next.js](../nextjs/customer-service-workspace.md) · [React Native](../react-native/customer-service-workspace.md) · [Flutter & Dart](../flutter/customer-service-workspace.md)
+- [HTTP API contract](../api/customer-service-workspace.md) · [Filament 5](../filament/customer-service-workspace.md) · [Livewire 4](../livewire/customer-service-workspace.md) · [React + Inertia](../react/customer-service-workspace.md) · [Vue + Inertia](../vue/customer-service-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customer-service-workspace.md) · [Next.js](../nextjs/customer-service-workspace.md) · [React Native](../react-native/customer-service-workspace.md) · [Flutter & Dart](../flutter/customer-service-workspace.md)
 <!-- core-implementation-plan:end -->

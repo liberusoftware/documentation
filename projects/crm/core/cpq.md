@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cpq.md) · [Filament 5](../filament/cpq.md) · [Livewire 4](../livewire/cpq.md) · [React + Inertia](../react/cpq.md) · [Vue + Inertia](../vue/cpq.md) · [Nuxt 4](../nuxt/cpq.md) · [Next.js](../nextjs/cpq.md) · [React Native](../react-native/cpq.md) · [Flutter & Dart](../flutter/cpq.md)
+- [HTTP API contract](../api/cpq.md) · [Filament 5](../filament/cpq.md) · [Livewire 4](../livewire/cpq.md) · [React + Inertia](../react/cpq.md) · [Vue + Inertia](../vue/cpq.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cpq.md) · [Next.js](../nextjs/cpq.md) · [React Native](../react-native/cpq.md) · [Flutter & Dart](../flutter/cpq.md)
 <!-- core-implementation-plan:end -->

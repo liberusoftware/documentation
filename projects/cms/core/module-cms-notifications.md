@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-notifications.md) · [Filament 5](../filament/module-cms-notifications.md) · [Livewire 4](../livewire/module-cms-notifications.md) · [React + Inertia](../react/module-cms-notifications.md) · [Vue + Inertia](../vue/module-cms-notifications.md) · [Nuxt 4](../nuxt/module-cms-notifications.md) · [Next.js](../nextjs/module-cms-notifications.md) · [React Native](../react-native/module-cms-notifications.md) · [Flutter & Dart](../flutter/module-cms-notifications.md)
+- [HTTP API contract](../api/module-cms-notifications.md) · [Filament 5](../filament/module-cms-notifications.md) · [Livewire 4](../livewire/module-cms-notifications.md) · [React + Inertia](../react/module-cms-notifications.md) · [Vue + Inertia](../vue/module-cms-notifications.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-notifications.md) · [Next.js](../nextjs/module-cms-notifications.md) · [React Native](../react-native/module-cms-notifications.md) · [Flutter & Dart](../flutter/module-cms-notifications.md)
 <!-- core-implementation-plan:end -->

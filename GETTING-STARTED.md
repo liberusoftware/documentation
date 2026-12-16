@@ -45,174 +45,42 @@ For an independent web, mobile or desktop client, select the matching product’
 | Need                                                  | Read                                                                                               |
 | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | Laravel application foundation and domain composition | [Liberu](projects/LIBERU.md) · [Modules](architecture/MODULES.md)                                  |
+| Dedicated HTTP API backend                            | [API standard](standards/API.md) · [API backend guide](guides/LARAVEL-API-BACKENDS.md) · [laravel-api wayfinder](projects/wayfinders/laravel-api.md) |
+| Full-stack Rust + Inertia 3                           | [Laravel Rust](standards/LARAVEL-RUST.md) · [Runbook](guides/presentation/LARAVEL-RUST.md) · [Rust modules](modules/laravel-rust/README.md) |
+| Full-stack Go + Inertia 3                             | [Laravel Go](standards/LARAVEL-GO.md) · [Runbook](guides/presentation/LARAVEL-GO.md) · [Go modules](modules/laravel-go/README.md) |
 | Administrative panels                                 | [Filament architecture](standards/FILAMENT.md) · [Filament indexes](modules/filament/README.md)    |
 | Server-driven interactive UI                          | [Livewire architecture](standards/LIVEWIRE.md) · [Livewire indexes](modules/livewire/README.md)    |
-| React application UI over Laravel routes              | [React + Inertia](standards/REACT.md) · [React indexes](modules/react/README.md)                   |
-| Vue application UI over Laravel routes                | [Vue + Inertia](standards/VUE.md) · [Vue indexes](modules/vue/README.md)                           |
+| React application UI over server Inertia routes       | [React + Inertia](standards/REACT.md) · [React indexes](modules/react/README.md)                   |
+| Vue application UI over server Inertia routes         | [Vue + Inertia](standards/VUE.md) · [Vue indexes](modules/vue/README.md)                           |
 | Vue SSR/API-consuming application                     | [Nuxt](standards/NUXT.md) · [Nuxt indexes](modules/nuxt/README.md)                                 |
-| React SSR/API-consuming application                   | [Next.js](standards/NEXTJS.md) · [Next.js indexes](modules/nextjs/README.md)                         |
+| React SSR/API-consuming application                   | [Next.js](standards/NEXTJS.md) · [Next.js indexes](modules/nextjs/README.md)                       |
 | iOS/Android client with React skills                  | [React Native](standards/REACT-NATIVE.md) · [React Native indexes](modules/react-native/README.md) |
-| iOS/Android client with Dart/Flutter skills           | [Flutter](standards/FLUTTER.md) · [Flutter indexes](modules/flutter/README.md)                     |
+| iOS/Android/Desktop client with Dart/Flutter skills   | [Flutter](standards/FLUTTER.md) · [Flutter indexes](modules/flutter/README.md) · [Dart guide](guides/presentation/DART.md) |
 
 Use one matching presentation package per domain module. Presentation packages consume the module API/public contracts; they do not duplicate authorization, persistence, or domain rules. For mobile-specific offline, device-security, and release decisions, read [mobile architecture](architecture/MOBILE.md) and [mobile standards](standards/MOBILE.md).
 
 ## Application and module indexes
 
-The links below include every `README.md` index currently under `projects/`. Application scope documents are linked from [README.md](README.md) and [TECHNOLOGIES.md](TECHNOLOGIES.md).
+Every project below has complete `features/`, `core/`, `api/`, `filament/`, `livewire/`, `react/`, `vue/`, `nextjs/`, `nuxt/`, `react-native/`, and `flutter/` indexes (Laravel Rust and Laravel Go hosts reuse `core/`, `api/`, and Inertia `react/`/`vue/` specifications). Application scope documents are also indexed in [README.md](README.md) and [projects/README.md](projects/README.md).
 
-### Accounting
-
-- [API modules](projects/accounting/api/README.md)
-- [Feature specifications](projects/accounting/features/README.md)
-- [Filament 5](projects/accounting/filament/README.md)
-- [Livewire 4](projects/accounting/livewire/README.md)
-- [Nuxt 4](projects/accounting/nuxt/README.md)
-- [React + Inertia](projects/accounting/react/README.md)
-- [Vue + Inertia](projects/accounting/vue/README.md)
-
-### Automation
-
-- [API modules](projects/automation/api/README.md)
-- [Feature specifications](projects/automation/features/README.md)
-- [Filament 5](projects/automation/filament/README.md)
-- [Livewire 4](projects/automation/livewire/README.md)
-- [Nuxt 4](projects/automation/nuxt/README.md)
-- [React + Inertia](projects/automation/react/README.md)
-- [Vue + Inertia](projects/automation/vue/README.md)
-
-### Billing
-
-- [API modules](projects/billing/api/README.md)
-- [Feature specifications](projects/billing/features/README.md)
-- [Filament 5](projects/billing/filament/README.md)
-- [Livewire 4](projects/billing/livewire/README.md)
-- [Nuxt 4](projects/billing/nuxt/README.md)
-- [React + Inertia](projects/billing/react/README.md)
-- [Vue + Inertia](projects/billing/vue/README.md)
-
-### Browser Game
-
-- [API modules](projects/browser-game/api/README.md)
-- [Feature specifications](projects/browser-game/features/README.md)
-- [Filament 5](projects/browser-game/filament/README.md)
-- [Livewire 4](projects/browser-game/livewire/README.md)
-- [Nuxt 4](projects/browser-game/nuxt/README.md)
-- [React + Inertia](projects/browser-game/react/README.md)
-- [Vue + Inertia](projects/browser-game/vue/README.md)
-
-### Cms
-
-- [API modules](projects/cms/api/README.md)
-- [Feature specifications](projects/cms/features/README.md)
-- [Filament 5](projects/cms/filament/README.md)
-- [Livewire 4](projects/cms/livewire/README.md)
-- [Nuxt 4](projects/cms/nuxt/README.md)
-- [React + Inertia](projects/cms/react/README.md)
-- [Vue + Inertia](projects/cms/vue/README.md)
-
-### Control Panel
-
-- [API modules](projects/control-panel/api/README.md)
-- [Feature specifications](projects/control-panel/features/README.md)
-- [Filament 5](projects/control-panel/filament/README.md)
-- [Livewire 4](projects/control-panel/livewire/README.md)
-- [Nuxt 4](projects/control-panel/nuxt/README.md)
-- [React + Inertia](projects/control-panel/react/README.md)
-- [Vue + Inertia](projects/control-panel/vue/README.md)
-
-### Crm
-
-- [API modules](projects/crm/api/README.md)
-- [Feature specifications](projects/crm/features/README.md)
-- [Filament 5](projects/crm/filament/README.md)
-- [Livewire 4](projects/crm/livewire/README.md)
-- [Nuxt 4](projects/crm/nuxt/README.md)
-- [React + Inertia](projects/crm/react/README.md)
-- [Vue + Inertia](projects/crm/vue/README.md)
-
-### Ecommerce
-
-- [API modules](projects/ecommerce/api/README.md)
-- [Feature specifications](projects/ecommerce/features/README.md)
-- [Filament 5](projects/ecommerce/filament/README.md)
-- [Livewire 4](projects/ecommerce/livewire/README.md)
-- [Nuxt 4](projects/ecommerce/nuxt/README.md)
-- [React + Inertia](projects/ecommerce/react/README.md)
-- [Vue + Inertia](projects/ecommerce/vue/README.md)
-
-### Genealogy
-
-- [API modules](projects/genealogy/api/README.md)
-- [Feature specifications](projects/genealogy/features/README.md)
-- [Filament 5](projects/genealogy/filament/README.md)
-- [Livewire 4](projects/genealogy/livewire/README.md)
-- [Nuxt 4](projects/genealogy/nuxt/README.md)
-- [React + Inertia](projects/genealogy/react/README.md)
-- [Vue + Inertia](projects/genealogy/vue/README.md)
-
-### Maintenance
-
-- [API modules](projects/maintenance/api/README.md)
-- [Feature specifications](projects/maintenance/features/README.md)
-- [Filament 5](projects/maintenance/filament/README.md)
-- [Livewire 4](projects/maintenance/livewire/README.md)
-- [Nuxt 4](projects/maintenance/nuxt/README.md)
-- [React + Inertia](projects/maintenance/react/README.md)
-- [Vue + Inertia](projects/maintenance/vue/README.md)
-
-### Liberu platform
-
-- [Platform scope](projects/LIBERU.md)
-- [Feature specifications](projects/liberu/features/README.md)
-- [Core modules](projects/liberu/core/README.md)
-- [API modules](projects/liberu/api/README.md)
-- [Filament 5](projects/liberu/filament/README.md)
-- [Livewire 4](projects/liberu/livewire/README.md)
-- [Nuxt 4](projects/liberu/nuxt/README.md)
-- [React + Inertia](projects/liberu/react/README.md)
-- [Vue + Inertia](projects/liberu/vue/README.md)
-
-### SAP-style Enterprise Suite
-
-- [Platform scope](projects/sap/SAP.md)
-- [Feature specifications](projects/sap/features/README.md)
-- [Core modules](projects/sap/core/README.md)
-- [API modules](projects/sap/api/README.md)
-- [Filament 5](projects/sap/filament/README.md)
-- [Livewire 4](projects/sap/livewire/README.md)
-- [Nuxt 4](projects/sap/nuxt/README.md)
-- [React + Inertia](projects/sap/react/README.md)
-- [Vue + Inertia](projects/sap/vue/README.md)
-
-### Real Estate
-
-- [API modules](projects/real-estate/api/README.md)
-- [Feature specifications](projects/real-estate/features/README.md)
-- [Filament 5](projects/real-estate/filament/README.md)
-- [Livewire 4](projects/real-estate/livewire/README.md)
-- [Nuxt 4](projects/real-estate/nuxt/README.md)
-- [React + Inertia](projects/real-estate/react/README.md)
-- [Vue + Inertia](projects/real-estate/vue/README.md)
-
-### Sap
-
-- [API modules](projects/sap/api/README.md)
-- [Feature specifications](projects/sap/features/README.md)
-- [Filament 5](projects/sap/filament/README.md)
-- [Livewire 4](projects/sap/livewire/README.md)
-- [Nuxt 4](projects/sap/nuxt/README.md)
-- [React + Inertia](projects/sap/react/README.md)
-- [Vue + Inertia](projects/sap/vue/README.md)
-
-### Social Network
-
-- [API modules](projects/social-network/api/README.md)
-- [Feature specifications](projects/social-network/features/README.md)
-- [Filament 5](projects/social-network/filament/README.md)
-- [Livewire 4](projects/social-network/livewire/README.md)
-- [Nuxt 4](projects/social-network/nuxt/README.md)
-- [React + Inertia](projects/social-network/react/README.md)
-- [Vue + Inertia](projects/social-network/vue/README.md)
+| Product | Project index | Core & Features | API & Server UI | Inertia & Web | Mobile & Desktop |
+| --- | --- | --- | --- | --- | --- |
+| Boilerplate | [Index](projects/boilerplate/README.md) | [Features](projects/boilerplate/features/README.md) · [Core](projects/boilerplate/core/README.md) | [API](projects/boilerplate/api/README.md) · [Filament](projects/boilerplate/filament/README.md) · [Livewire](projects/boilerplate/livewire/README.md) | [React](projects/boilerplate/react/README.md) · [Vue](projects/boilerplate/vue/README.md) · [Next.js](projects/boilerplate/nextjs/README.md) · [Nuxt](projects/boilerplate/nuxt/README.md) | [React Native](projects/boilerplate/react-native/README.md) · [Flutter](projects/boilerplate/flutter/README.md) |
+| Accounting ERP | [Index](projects/accounting/README.md) | [Features](projects/accounting/features/README.md) · [Core](projects/accounting/core/README.md) | [API](projects/accounting/api/README.md) · [Filament](projects/accounting/filament/README.md) · [Livewire](projects/accounting/livewire/README.md) | [React](projects/accounting/react/README.md) · [Vue](projects/accounting/vue/README.md) · [Next.js](projects/accounting/nextjs/README.md) · [Nuxt](projects/accounting/nuxt/README.md) | [React Native](projects/accounting/react-native/README.md) · [Flutter](projects/accounting/flutter/README.md) |
+| Automation | [Index](projects/automation/README.md) | [Features](projects/automation/features/README.md) · [Core](projects/automation/core/README.md) | [API](projects/automation/api/README.md) · [Filament](projects/automation/filament/README.md) · [Livewire](projects/automation/livewire/README.md) | [React](projects/automation/react/README.md) · [Vue](projects/automation/vue/README.md) · [Next.js](projects/automation/nextjs/README.md) · [Nuxt](projects/automation/nuxt/README.md) | [React Native](projects/automation/react-native/README.md) · [Flutter](projects/automation/flutter/README.md) |
+| Billing | [Index](projects/billing/README.md) | [Features](projects/billing/features/README.md) · [Core](projects/billing/core/README.md) | [API](projects/billing/api/README.md) · [Filament](projects/billing/filament/README.md) · [Livewire](projects/billing/livewire/README.md) | [React](projects/billing/react/README.md) · [Vue](projects/billing/vue/README.md) · [Next.js](projects/billing/nextjs/README.md) · [Nuxt](projects/billing/nuxt/README.md) | [React Native](projects/billing/react-native/README.md) · [Flutter](projects/billing/flutter/README.md) |
+| Browser Game | [Index](projects/browser-game/README.md) | [Features](projects/browser-game/features/README.md) · [Core](projects/browser-game/core/README.md) | [API](projects/browser-game/api/README.md) · [Filament](projects/browser-game/filament/README.md) · [Livewire](projects/browser-game/livewire/README.md) | [React](projects/browser-game/react/README.md) · [Vue](projects/browser-game/vue/README.md) · [Next.js](projects/browser-game/nextjs/README.md) · [Nuxt](projects/browser-game/nuxt/README.md) | [React Native](projects/browser-game/react-native/README.md) · [Flutter](projects/browser-game/flutter/README.md) |
+| CMS | [Index](projects/cms/README.md) | [Features](projects/cms/features/README.md) · [Core](projects/cms/core/README.md) | [API](projects/cms/api/README.md) · [Filament](projects/cms/filament/README.md) · [Livewire](projects/cms/livewire/README.md) | [React](projects/cms/react/README.md) · [Vue](projects/cms/vue/README.md) · [Next.js](projects/cms/nextjs/README.md) · [Nuxt](projects/cms/nuxt/README.md) | [React Native](projects/cms/react-native/README.md) · [Flutter](projects/cms/flutter/README.md) |
+| Control Panel | [Index](projects/control-panel/README.md) | [Features](projects/control-panel/features/README.md) · [Core](projects/control-panel/core/README.md) | [API](projects/control-panel/api/README.md) · [Filament](projects/control-panel/filament/README.md) · [Livewire](projects/control-panel/livewire/README.md) | [React](projects/control-panel/react/README.md) · [Vue](projects/control-panel/vue/README.md) · [Next.js](projects/control-panel/nextjs/README.md) · [Nuxt](projects/control-panel/nuxt/README.md) | [React Native](projects/control-panel/react-native/README.md) · [Flutter](projects/control-panel/flutter/README.md) |
+| CRM | [Index](projects/crm/README.md) | [Features](projects/crm/features/README.md) · [Core](projects/crm/core/README.md) | [API](projects/crm/api/README.md) · [Filament](projects/crm/filament/README.md) · [Livewire](projects/crm/livewire/README.md) | [React](projects/crm/react/README.md) · [Vue](projects/crm/vue/README.md) · [Next.js](projects/crm/nextjs/README.md) · [Nuxt](projects/crm/nuxt/README.md) | [React Native](projects/crm/react-native/README.md) · [Flutter](projects/crm/flutter/README.md) |
+| Ecommerce | [Index](projects/ecommerce/README.md) | [Features](projects/ecommerce/features/README.md) · [Core](projects/ecommerce/core/README.md) | [API](projects/ecommerce/api/README.md) · [Filament](projects/ecommerce/filament/README.md) · [Livewire](projects/ecommerce/livewire/README.md) | [React](projects/ecommerce/react/README.md) · [Vue](projects/ecommerce/vue/README.md) · [Next.js](projects/ecommerce/nextjs/README.md) · [Nuxt](projects/ecommerce/nuxt/README.md) | [React Native](projects/ecommerce/react-native/README.md) · [Flutter](projects/ecommerce/flutter/README.md) |
+| Genealogy | [Index](projects/genealogy/README.md) | [Features](projects/genealogy/features/README.md) · [Core](projects/genealogy/core/README.md) | [API](projects/genealogy/api/README.md) · [Filament](projects/genealogy/filament/README.md) · [Livewire](projects/genealogy/livewire/README.md) | [React](projects/genealogy/react/README.md) · [Vue](projects/genealogy/vue/README.md) · [Next.js](projects/genealogy/nextjs/README.md) · [Nuxt](projects/genealogy/nuxt/README.md) | [React Native](projects/genealogy/react-native/README.md) · [Flutter](projects/genealogy/flutter/README.md) |
+| Liberu Platform | [Index](projects/liberu/README.md) | [Features](projects/liberu/features/README.md) · [Core](projects/liberu/core/README.md) | [API](projects/liberu/api/README.md) · [Filament](projects/liberu/filament/README.md) · [Livewire](projects/liberu/livewire/README.md) | [React](projects/liberu/react/README.md) · [Vue](projects/liberu/vue/README.md) · [Next.js](projects/liberu/nextjs/README.md) · [Nuxt](projects/liberu/nuxt/README.md) | [React Native](projects/liberu/react-native/README.md) · [Flutter](projects/liberu/flutter/README.md) |
+| Maintenance | [Index](projects/maintenance/README.md) | [Features](projects/maintenance/features/README.md) · [Core](projects/maintenance/core/README.md) | [API](projects/maintenance/api/README.md) · [Filament](projects/maintenance/filament/README.md) · [Livewire](projects/maintenance/livewire/README.md) | [React](projects/maintenance/react/README.md) · [Vue](projects/maintenance/vue/README.md) · [Next.js](projects/maintenance/nextjs/README.md) · [Nuxt](projects/maintenance/nuxt/README.md) | [React Native](projects/maintenance/react-native/README.md) · [Flutter](projects/maintenance/flutter/README.md) |
+| Liberu Music DAW | [Index](projects/music/README.md) | [Features](projects/music/features/README.md) · [Core](projects/music/core/README.md) | [API](projects/music/api/README.md) · [Filament](projects/music/filament/README.md) · [Livewire](projects/music/livewire/README.md) | [React](projects/music/react/README.md) · [Vue](projects/music/vue/README.md) · [Next.js](projects/music/nextjs/README.md) · [Nuxt](projects/music/nuxt/README.md) | [React Native](projects/music/react-native/README.md) · [Flutter](projects/music/flutter/README.md) |
+| Real Estate | [Index](projects/real-estate/README.md) | [Features](projects/real-estate/features/README.md) · [Core](projects/real-estate/core/README.md) | [API](projects/real-estate/api/README.md) · [Filament](projects/real-estate/filament/README.md) · [Livewire](projects/real-estate/livewire/README.md) | [React](projects/real-estate/react/README.md) · [Vue](projects/real-estate/vue/README.md) · [Next.js](projects/real-estate/nextjs/README.md) · [Nuxt](projects/real-estate/nuxt/README.md) | [React Native](projects/real-estate/react-native/README.md) · [Flutter](projects/real-estate/flutter/README.md) |
+| SAP Enterprise Suite | [Index](projects/sap/README.md) | [Features](projects/sap/features/README.md) · [Core](projects/sap/core/README.md) | [API](projects/sap/api/README.md) · [Filament](projects/sap/filament/README.md) · [Livewire](projects/sap/livewire/README.md) | [React](projects/sap/react/README.md) · [Vue](projects/sap/vue/README.md) · [Next.js](projects/sap/nextjs/README.md) · [Nuxt](projects/sap/nuxt/README.md) | [React Native](projects/sap/react-native/README.md) · [Flutter](projects/sap/flutter/README.md) |
+| Social Network | [Index](projects/social-network/README.md) | [Features](projects/social-network/features/README.md) · [Core](projects/social-network/core/README.md) | [API](projects/social-network/api/README.md) · [Filament](projects/social-network/filament/README.md) · [Livewire](projects/social-network/livewire/README.md) | [React](projects/social-network/react/README.md) · [Vue](projects/social-network/vue/README.md) · [Next.js](projects/social-network/nextjs/README.md) · [Nuxt](projects/social-network/nuxt/README.md) | [React Native](projects/social-network/react-native/README.md) · [Flutter](projects/social-network/flutter/README.md) |
 
 ## Next steps
 
@@ -220,21 +88,13 @@ The links below include every `README.md` index currently under `projects/`. App
 - For tenancy and team-aware features, read [TENANCY.md](architecture/TENANCY.md), [TEAMS.md](architecture/TEAMS.md), and [POLICY.md](architecture/POLICY.md).
 - For persistence and asynchronous work, read [DATABASE.md](standards/DATABASE.md), [MODELS.md](standards/MODELS.md), [JOBS.md](standards/JOBS.md), and [QUEUES.md](standards/QUEUES.md).
 - For public boundaries, read [CONTRACTS.md](standards/CONTRACTS.md), [CONTROLLERS.md](standards/CONTROLLERS.md), and [API.md](standards/API.md).
+- For package lifecycles and source evidence, read [Observed source inventory](architecture/SOURCE-INVENTORY.md), [Composer guide](guides/COMPOSER.md), [npm guide](guides/NPM.md), and [Next.js module plans](modules/nextjs/README.md).
 - For a new package or presentation adapter, use the relevant issue mapping in its architecture standard and update documentation in the same change.
-
-- [Observed source inventory](architecture/SOURCE-INVENTORY.md) — distinguish checked-out modules from planned packages.
-- [Composer guide](guides/COMPOSER.md) — PHP installation, local modules, updates, and Packagist releases.
-- [npm guide](guides/NPM.md) — JavaScript workspaces, local packages, updates, and npm releases.
-- [Next.js module plans](modules/nextjs/README.md) — separate React presentation applications consuming Laravel APIs.
 
 ## Follow a source-backed module
 
-Open a project’s `DEVELOPMENT.md` for its actual root requirements and commands, then `SOURCE-MAPPING.md` to connect design names with manifest identities. The [implementation reference catalogue](modules/source/README.md) lists dependencies, registration, callable signatures, migrations, routes and test sources. Planned requirements remain separate from observed behavior; use the source-backed walkthroughs where available and verify a clean consumer before adoption.
+Open a project’s `DEVELOPMENT.md` for its actual root requirements and commands, then `SOURCE-MAPPING.md` to connect design names with manifest identities. The [implementation reference catalogue](modules/source/README.md) lists dependencies, registration, callable signatures, migrations, routes and test sources. Planned requirements remain separate from observed behavior; use the source-backed walkthroughs where available and verify a clean consumer before adoption. See [documentation maintenance](guides/DOCUMENTATION-MAINTENANCE.md) and [presentation boundaries](architecture/PRESENTATION.md).
 
-- [Maintain source-backed documentation](guides/DOCUMENTATION-MAINTENANCE.md) — discovery, regeneration, source review and validation.
+## Implement a presentation or full-stack host from a skeleton
 
-- [Presentation selection and reuse](architecture/PRESENTATION.md) — Composer/npm boundaries, Inertia versus API transport, shared React UI and per-layer operation states.
-
-## Implement a presentation from a skeleton
-
-Start with the [presentation implementation runbooks](guides/presentation/README.md) for Vue/React with Inertia, Nuxt with Vue, Next.js with React, and native React Native/Expo or Flutter applications. They include foundation composition, working page/screen patterns, library builds, npm/pub publishing and application deployment or mobile store release.
+Start with the [presentation implementation runbooks](guides/presentation/README.md) for [Vue/React with Inertia](guides/presentation/INERTIA.md), [Laravel Rust](guides/presentation/LARAVEL-RUST.md), [Laravel Go](guides/presentation/LARAVEL-GO.md), [Nuxt with Vue](guides/presentation/NUXT.md), [Next.js with React](guides/presentation/NEXTJS.md), [React Native/Expo](guides/presentation/REACT-NATIVE.md), [Flutter](guides/presentation/FLUTTER.md), and [Dart mobile/desktop](guides/presentation/DART.md). They include foundation composition, working page/screen patterns, library builds, package publishing, and application or mobile store release.

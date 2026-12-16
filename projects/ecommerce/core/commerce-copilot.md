@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/commerce-copilot.md) · [Filament 5](../filament/commerce-copilot.md) · [Livewire 4](../livewire/commerce-copilot.md) · [React + Inertia](../react/commerce-copilot.md) · [Vue + Inertia](../vue/commerce-copilot.md) · [Nuxt 4](../nuxt/commerce-copilot.md) · [Next.js](../nextjs/commerce-copilot.md) · [React Native](../react-native/commerce-copilot.md) · [Flutter & Dart](../flutter/commerce-copilot.md)
+- [HTTP API contract](../api/commerce-copilot.md) · [Filament 5](../filament/commerce-copilot.md) · [Livewire 4](../livewire/commerce-copilot.md) · [React + Inertia](../react/commerce-copilot.md) · [Vue + Inertia](../vue/commerce-copilot.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/commerce-copilot.md) · [Next.js](../nextjs/commerce-copilot.md) · [React Native](../react-native/commerce-copilot.md) · [Flutter & Dart](../flutter/commerce-copilot.md)
 <!-- core-implementation-plan:end -->

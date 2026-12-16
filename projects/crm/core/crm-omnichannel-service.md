@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-omnichannel-service.md) · [Filament 5](../filament/crm-omnichannel-service.md) · [Livewire 4](../livewire/crm-omnichannel-service.md) · [React + Inertia](../react/crm-omnichannel-service.md) · [Vue + Inertia](../vue/crm-omnichannel-service.md) · [Nuxt 4](../nuxt/crm-omnichannel-service.md) · [Next.js](../nextjs/crm-omnichannel-service.md) · [React Native](../react-native/crm-omnichannel-service.md) · [Flutter & Dart](../flutter/crm-omnichannel-service.md)
+- [HTTP API contract](../api/crm-omnichannel-service.md) · [Filament 5](../filament/crm-omnichannel-service.md) · [Livewire 4](../livewire/crm-omnichannel-service.md) · [React + Inertia](../react/crm-omnichannel-service.md) · [Vue + Inertia](../vue/crm-omnichannel-service.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-omnichannel-service.md) · [Next.js](../nextjs/crm-omnichannel-service.md) · [React Native](../react-native/crm-omnichannel-service.md) · [Flutter & Dart](../flutter/crm-omnichannel-service.md)
 <!-- core-implementation-plan:end -->

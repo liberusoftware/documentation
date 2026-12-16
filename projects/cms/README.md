@@ -4,18 +4,20 @@
 
 **Scope:** CMS modules
 
+**Go & Rust full-stack backends:** `project-cms-laravel-go` ([Laravel Go standard](../../standards/LARAVEL-GO.md) · [wayfinder](../wayfinders/laravel-go.md) · [modules](../../modules/laravel-go/README.md)) and `project-cms-laravel-rust` ([Laravel Rust standard](../../standards/LARAVEL-RUST.md) · [wayfinder](../wayfinders/laravel-rust.md) · [modules](../../modules/laravel-rust/README.md)) replace Laravel PHP for the backend/API layer (including `/api/v1` parity) while directly reusing this project's Inertia 3 React and Vue frontend modules.
+
 ## Module indexes
 
-- [Core domain modules](core/README.md) — 252 specification documents
-- [API modules](api/README.md) — 252 specification documents
-- [Feature specifications](features/README.md) — 252 specification documents
-- [Filament modules](filament/README.md) — 252 specification documents
-- [Livewire modules](livewire/README.md) — 252 specification documents
-- [React modules](react/README.md) — 252 specification documents
-- [Vue modules](vue/README.md) — 252 specification documents
-- [Nuxt modules](nuxt/README.md) — 252 specification documents
-- [Flutter modules](flutter/README.md) — 252 specification documents
-- [React Native modules](react-native/README.md) — 252 specification documents
+- [Core domain modules](core/README.md) — 249 specification documents
+- [API modules](api/README.md) — 249 specification documents
+- [Feature specifications](features/README.md) — 249 specification documents
+- [Filament modules](filament/README.md) — 249 specification documents
+- [Livewire modules](livewire/README.md) — 249 specification documents
+- [React modules](react/README.md) — 249 specification documents
+- [Vue modules](vue/README.md) — 249 specification documents
+- [Nuxt modules](nuxt/README.md) — 249 specification documents
+- [Flutter modules](flutter/README.md) — 249 specification documents
+- [React Native modules](react-native/README.md) — 249 specification documents
 
 ## Source and additional presentation options
 

@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-account-based-marketing.md) · [Filament 5](../filament/crm-account-based-marketing.md) · [Livewire 4](../livewire/crm-account-based-marketing.md) · [React + Inertia](../react/crm-account-based-marketing.md) · [Vue + Inertia](../vue/crm-account-based-marketing.md) · [Nuxt 4](../nuxt/crm-account-based-marketing.md) · [Next.js](../nextjs/crm-account-based-marketing.md) · [React Native](../react-native/crm-account-based-marketing.md) · [Flutter & Dart](../flutter/crm-account-based-marketing.md)
+- [HTTP API contract](../api/crm-account-based-marketing.md) · [Filament 5](../filament/crm-account-based-marketing.md) · [Livewire 4](../livewire/crm-account-based-marketing.md) · [React + Inertia](../react/crm-account-based-marketing.md) · [Vue + Inertia](../vue/crm-account-based-marketing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-account-based-marketing.md) · [Next.js](../nextjs/crm-account-based-marketing.md) · [React Native](../react-native/crm-account-based-marketing.md) · [Flutter & Dart](../flutter/crm-account-based-marketing.md)
 <!-- core-implementation-plan:end -->

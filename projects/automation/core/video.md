@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/video.md) · [Filament 5](../filament/video.md) · [Livewire 4](../livewire/video.md) · [React + Inertia](../react/video.md) · [Vue + Inertia](../vue/video.md) · [Nuxt 4](../nuxt/video.md) · [Next.js](../nextjs/video.md) · [React Native](../react-native/video.md) · [Flutter & Dart](../flutter/video.md)
+- [HTTP API contract](../api/video.md) · [Filament 5](../filament/video.md) · [Livewire 4](../livewire/video.md) · [React + Inertia](../react/video.md) · [Vue + Inertia](../vue/video.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/video.md) · [Next.js](../nextjs/video.md) · [React Native](../react-native/video.md) · [Flutter & Dart](../flutter/video.md)
 <!-- core-implementation-plan:end -->

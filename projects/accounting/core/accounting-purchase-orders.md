@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-purchase-orders.md) · [Filament 5](../filament/accounting-purchase-orders.md) · [Livewire 4](../livewire/accounting-purchase-orders.md) · [React + Inertia](../react/accounting-purchase-orders.md) · [Vue + Inertia](../vue/accounting-purchase-orders.md) · [Nuxt 4](../nuxt/accounting-purchase-orders.md) · [Next.js](../nextjs/accounting-purchase-orders.md) · [React Native](../react-native/accounting-purchase-orders.md) · [Flutter & Dart](../flutter/accounting-purchase-orders.md)
+- [HTTP API contract](../api/accounting-purchase-orders.md) · [Filament 5](../filament/accounting-purchase-orders.md) · [Livewire 4](../livewire/accounting-purchase-orders.md) · [React + Inertia](../react/accounting-purchase-orders.md) · [Vue + Inertia](../vue/accounting-purchase-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-purchase-orders.md) · [Next.js](../nextjs/accounting-purchase-orders.md) · [React Native](../react-native/accounting-purchase-orders.md) · [Flutter & Dart](../flutter/accounting-purchase-orders.md)
 <!-- core-implementation-plan:end -->

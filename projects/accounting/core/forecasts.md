@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/forecasts.md) · [Filament 5](../filament/forecasts.md) · [Livewire 4](../livewire/forecasts.md) · [React + Inertia](../react/forecasts.md) · [Vue + Inertia](../vue/forecasts.md) · [Nuxt 4](../nuxt/forecasts.md) · [Next.js](../nextjs/forecasts.md) · [React Native](../react-native/forecasts.md) · [Flutter & Dart](../flutter/forecasts.md)
+- [HTTP API contract](../api/forecasts.md) · [Filament 5](../filament/forecasts.md) · [Livewire 4](../livewire/forecasts.md) · [React + Inertia](../react/forecasts.md) · [Vue + Inertia](../vue/forecasts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/forecasts.md) · [Next.js](../nextjs/forecasts.md) · [React Native](../react-native/forecasts.md) · [Flutter & Dart](../flutter/forecasts.md)
 <!-- core-implementation-plan:end -->

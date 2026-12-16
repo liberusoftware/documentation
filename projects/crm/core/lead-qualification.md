@@ -89,5 +89,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/lead-qualification.md) · [Filament 5](../filament/lead-qualification.md) · [Livewire 4](../livewire/lead-qualification.md) · [React + Inertia](../react/lead-qualification.md) · [Vue + Inertia](../vue/lead-qualification.md) · [Nuxt 4](../nuxt/lead-qualification.md) · [Next.js](../nextjs/lead-qualification.md) · [React Native](../react-native/lead-qualification.md) · [Flutter & Dart](../flutter/lead-qualification.md)
+- [HTTP API contract](../api/lead-qualification.md) · [Filament 5](../filament/lead-qualification.md) · [Livewire 4](../livewire/lead-qualification.md) · [React + Inertia](../react/lead-qualification.md) · [Vue + Inertia](../vue/lead-qualification.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/lead-qualification.md) · [Next.js](../nextjs/lead-qualification.md) · [React Native](../react-native/lead-qualification.md) · [Flutter & Dart](../flutter/lead-qualification.md)
 <!-- core-implementation-plan:end -->

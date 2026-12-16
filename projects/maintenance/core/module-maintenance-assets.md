@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-assets.md) · [Filament 5](../filament/module-maintenance-assets.md) · [Livewire 4](../livewire/module-maintenance-assets.md) · [React + Inertia](../react/module-maintenance-assets.md) · [Vue + Inertia](../vue/module-maintenance-assets.md) · [Nuxt 4](../nuxt/module-maintenance-assets.md) · [Next.js](../nextjs/module-maintenance-assets.md) · [React Native](../react-native/module-maintenance-assets.md) · [Flutter & Dart](../flutter/module-maintenance-assets.md)
+- [HTTP API contract](../api/module-maintenance-assets.md) · [Filament 5](../filament/module-maintenance-assets.md) · [Livewire 4](../livewire/module-maintenance-assets.md) · [React + Inertia](../react/module-maintenance-assets.md) · [Vue + Inertia](../vue/module-maintenance-assets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-assets.md) · [Next.js](../nextjs/module-maintenance-assets.md) · [React Native](../react-native/module-maintenance-assets.md) · [Flutter & Dart](../flutter/module-maintenance-assets.md)
 <!-- core-implementation-plan:end -->

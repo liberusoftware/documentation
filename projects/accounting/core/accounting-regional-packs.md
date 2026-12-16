@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-regional-packs.md) · [Filament 5](../filament/accounting-regional-packs.md) · [Livewire 4](../livewire/accounting-regional-packs.md) · [React + Inertia](../react/accounting-regional-packs.md) · [Vue + Inertia](../vue/accounting-regional-packs.md) · [Nuxt 4](../nuxt/accounting-regional-packs.md) · [Next.js](../nextjs/accounting-regional-packs.md) · [React Native](../react-native/accounting-regional-packs.md) · [Flutter & Dart](../flutter/accounting-regional-packs.md)
+- [HTTP API contract](../api/accounting-regional-packs.md) · [Filament 5](../filament/accounting-regional-packs.md) · [Livewire 4](../livewire/accounting-regional-packs.md) · [React + Inertia](../react/accounting-regional-packs.md) · [Vue + Inertia](../vue/accounting-regional-packs.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-regional-packs.md) · [Next.js](../nextjs/accounting-regional-packs.md) · [React Native](../react-native/accounting-regional-packs.md) · [Flutter & Dart](../flutter/accounting-regional-packs.md)
 <!-- core-implementation-plan:end -->

@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/lots-and-serials.md) · [Filament 5](../filament/lots-and-serials.md) · [Livewire 4](../livewire/lots-and-serials.md) · [React + Inertia](../react/lots-and-serials.md) · [Vue + Inertia](../vue/lots-and-serials.md) · [Nuxt 4](../nuxt/lots-and-serials.md) · [Next.js](../nextjs/lots-and-serials.md) · [React Native](../react-native/lots-and-serials.md) · [Flutter & Dart](../flutter/lots-and-serials.md)
+- [HTTP API contract](../api/lots-and-serials.md) · [Filament 5](../filament/lots-and-serials.md) · [Livewire 4](../livewire/lots-and-serials.md) · [React + Inertia](../react/lots-and-serials.md) · [Vue + Inertia](../vue/lots-and-serials.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/lots-and-serials.md) · [Next.js](../nextjs/lots-and-serials.md) · [React Native](../react-native/lots-and-serials.md) · [Flutter & Dart](../flutter/lots-and-serials.md)
 <!-- core-implementation-plan:end -->

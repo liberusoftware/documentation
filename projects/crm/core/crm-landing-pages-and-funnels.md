@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-landing-pages-and-funnels.md) · [Filament 5](../filament/crm-landing-pages-and-funnels.md) · [Livewire 4](../livewire/crm-landing-pages-and-funnels.md) · [React + Inertia](../react/crm-landing-pages-and-funnels.md) · [Vue + Inertia](../vue/crm-landing-pages-and-funnels.md) · [Nuxt 4](../nuxt/crm-landing-pages-and-funnels.md) · [Next.js](../nextjs/crm-landing-pages-and-funnels.md) · [React Native](../react-native/crm-landing-pages-and-funnels.md) · [Flutter & Dart](../flutter/crm-landing-pages-and-funnels.md)
+- [HTTP API contract](../api/crm-landing-pages-and-funnels.md) · [Filament 5](../filament/crm-landing-pages-and-funnels.md) · [Livewire 4](../livewire/crm-landing-pages-and-funnels.md) · [React + Inertia](../react/crm-landing-pages-and-funnels.md) · [Vue + Inertia](../vue/crm-landing-pages-and-funnels.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-landing-pages-and-funnels.md) · [Next.js](../nextjs/crm-landing-pages-and-funnels.md) · [React Native](../react-native/crm-landing-pages-and-funnels.md) · [Flutter & Dart](../flutter/crm-landing-pages-and-funnels.md)
 <!-- core-implementation-plan:end -->

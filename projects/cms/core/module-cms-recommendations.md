@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-recommendations.md) · [Filament 5](../filament/module-cms-recommendations.md) · [Livewire 4](../livewire/module-cms-recommendations.md) · [React + Inertia](../react/module-cms-recommendations.md) · [Vue + Inertia](../vue/module-cms-recommendations.md) · [Nuxt 4](../nuxt/module-cms-recommendations.md) · [Next.js](../nextjs/module-cms-recommendations.md) · [React Native](../react-native/module-cms-recommendations.md) · [Flutter & Dart](../flutter/module-cms-recommendations.md)
+- [HTTP API contract](../api/module-cms-recommendations.md) · [Filament 5](../filament/module-cms-recommendations.md) · [Livewire 4](../livewire/module-cms-recommendations.md) · [React + Inertia](../react/module-cms-recommendations.md) · [Vue + Inertia](../vue/module-cms-recommendations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-recommendations.md) · [Next.js](../nextjs/module-cms-recommendations.md) · [React Native](../react-native/module-cms-recommendations.md) · [Flutter & Dart](../flutter/module-cms-recommendations.md)
 <!-- core-implementation-plan:end -->

@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/financial-master-data.md) · [Filament 5](../filament/financial-master-data.md) · [Livewire 4](../livewire/financial-master-data.md) · [React + Inertia](../react/financial-master-data.md) · [Vue + Inertia](../vue/financial-master-data.md) · [Nuxt 4](../nuxt/financial-master-data.md) · [Next.js](../nextjs/financial-master-data.md) · [React Native](../react-native/financial-master-data.md) · [Flutter & Dart](../flutter/financial-master-data.md)
+- [HTTP API contract](../api/financial-master-data.md) · [Filament 5](../filament/financial-master-data.md) · [Livewire 4](../livewire/financial-master-data.md) · [React + Inertia](../react/financial-master-data.md) · [Vue + Inertia](../vue/financial-master-data.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/financial-master-data.md) · [Next.js](../nextjs/financial-master-data.md) · [React Native](../react-native/financial-master-data.md) · [Flutter & Dart](../flutter/financial-master-data.md)
 <!-- core-implementation-plan:end -->

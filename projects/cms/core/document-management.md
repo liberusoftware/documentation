@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/document-management.md) · [Filament 5](../filament/document-management.md) · [Livewire 4](../livewire/document-management.md) · [React + Inertia](../react/document-management.md) · [Vue + Inertia](../vue/document-management.md) · [Nuxt 4](../nuxt/document-management.md) · [Next.js](../nextjs/document-management.md) · [React Native](../react-native/document-management.md) · [Flutter & Dart](../flutter/document-management.md)
+- [HTTP API contract](../api/document-management.md) · [Filament 5](../filament/document-management.md) · [Livewire 4](../livewire/document-management.md) · [React + Inertia](../react/document-management.md) · [Vue + Inertia](../vue/document-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/document-management.md) · [Next.js](../nextjs/document-management.md) · [React Native](../react-native/document-management.md) · [Flutter & Dart](../flutter/document-management.md)
 <!-- core-implementation-plan:end -->

@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/feedback-and-voice-of-customer.md) · [Filament 5](../filament/feedback-and-voice-of-customer.md) · [Livewire 4](../livewire/feedback-and-voice-of-customer.md) · [React + Inertia](../react/feedback-and-voice-of-customer.md) · [Vue + Inertia](../vue/feedback-and-voice-of-customer.md) · [Nuxt 4](../nuxt/feedback-and-voice-of-customer.md) · [Next.js](../nextjs/feedback-and-voice-of-customer.md) · [React Native](../react-native/feedback-and-voice-of-customer.md) · [Flutter & Dart](../flutter/feedback-and-voice-of-customer.md)
+- [HTTP API contract](../api/feedback-and-voice-of-customer.md) · [Filament 5](../filament/feedback-and-voice-of-customer.md) · [Livewire 4](../livewire/feedback-and-voice-of-customer.md) · [React + Inertia](../react/feedback-and-voice-of-customer.md) · [Vue + Inertia](../vue/feedback-and-voice-of-customer.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/feedback-and-voice-of-customer.md) · [Next.js](../nextjs/feedback-and-voice-of-customer.md) · [React Native](../react-native/feedback-and-voice-of-customer.md) · [Flutter & Dart](../flutter/feedback-and-voice-of-customer.md)
 <!-- core-implementation-plan:end -->

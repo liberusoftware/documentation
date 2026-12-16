@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/conversation-analytics.md) · [Filament 5](../filament/conversation-analytics.md) · [Livewire 4](../livewire/conversation-analytics.md) · [React + Inertia](../react/conversation-analytics.md) · [Vue + Inertia](../vue/conversation-analytics.md) · [Nuxt 4](../nuxt/conversation-analytics.md) · [Next.js](../nextjs/conversation-analytics.md) · [React Native](../react-native/conversation-analytics.md) · [Flutter & Dart](../flutter/conversation-analytics.md)
+- [HTTP API contract](../api/conversation-analytics.md) · [Filament 5](../filament/conversation-analytics.md) · [Livewire 4](../livewire/conversation-analytics.md) · [React + Inertia](../react/conversation-analytics.md) · [Vue + Inertia](../vue/conversation-analytics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/conversation-analytics.md) · [Next.js](../nextjs/conversation-analytics.md) · [React Native](../react-native/conversation-analytics.md) · [Flutter & Dart](../flutter/conversation-analytics.md)
 <!-- core-implementation-plan:end -->

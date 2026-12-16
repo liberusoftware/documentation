@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-debt-and-loans.md) · [Filament 5](../filament/accounting-debt-and-loans.md) · [Livewire 4](../livewire/accounting-debt-and-loans.md) · [React + Inertia](../react/accounting-debt-and-loans.md) · [Vue + Inertia](../vue/accounting-debt-and-loans.md) · [Nuxt 4](../nuxt/accounting-debt-and-loans.md) · [Next.js](../nextjs/accounting-debt-and-loans.md) · [React Native](../react-native/accounting-debt-and-loans.md) · [Flutter & Dart](../flutter/accounting-debt-and-loans.md)
+- [HTTP API contract](../api/accounting-debt-and-loans.md) · [Filament 5](../filament/accounting-debt-and-loans.md) · [Livewire 4](../livewire/accounting-debt-and-loans.md) · [React + Inertia](../react/accounting-debt-and-loans.md) · [Vue + Inertia](../vue/accounting-debt-and-loans.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-debt-and-loans.md) · [Next.js](../nextjs/accounting-debt-and-loans.md) · [React Native](../react-native/accounting-debt-and-loans.md) · [Flutter & Dart](../flutter/accounting-debt-and-loans.md)
 <!-- core-implementation-plan:end -->

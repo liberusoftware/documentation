@@ -3,17 +3,17 @@
 ## Canonical implementation specification
 
 **Status:** Source of truth
-**Applies to:** React pages, layouts, components, hooks, typed API clients, Inertia forms, navigation, SSR, and frontend builds
-**Target stack:** React 19.2, Inertia.js 3, `@inertiajs/react`, TypeScript, Vite, Node.js 22+, Laravel 13, PHP 8.5, and Liberu API modules
-**Related specifications:** [MODULES.md](../architecture/MODULES.md) · [API.md](../architecture/API.md) · [THEMES.md](THEMES.md) · [projects/boilerplate/BOILERPLATE.md](../projects/boilerplate/BOILERPLATE.md) · [DOCUMENTATION.md](DOCUMENTATION.md) · [TESTING.md](TESTING.md)
+**Applies to:** React pages, layouts, components, hooks, typed DTO adapters, Inertia forms, navigation, SSR, and frontend builds
+**Target stack:** React 19.2, Inertia.js 3, `@inertiajs/react`, TypeScript, Vite, Node.js 22+, and Inertia-compatible server hosts (Laravel PHP 13, Laravel Rust, and Laravel Go)
+**Related specifications:** [INERTIA.md](INERTIA.md) · [PRESENTATION.md](../architecture/PRESENTATION.md) · [MODULES.md](../architecture/MODULES.md) · [API.md](../architecture/API.md) · [THEMES.md](THEMES.md) · [LARAVEL-RUST.md](LARAVEL-RUST.md) · [LARAVEL-GO.md](LARAVEL-GO.md) · [TESTING.md](TESTING.md)
 
 ## Purpose
 
-React + Inertia is an optional presentation layer. It owns browser experience, page composition, accessibility, loading and error states, typed client behavior, and navigation over Laravel routes. Laravel remains authoritative for authentication, authorization, validation, team context, persistence, and domain rules.
+React + Inertia is an optional presentation layer shared across PHP Laravel (`project-*-laravel-inertia-react`), Laravel Rust (`project-*-laravel-rust`), and Laravel Go (`project-*-laravel-go`) full-stack hosts. It owns browser experience, page composition, accessibility, loading and error states, typed client behavior, and navigation over server-owned Inertia routes. The server host remains authoritative for authentication, authorization, validation, team context, persistence, and domain rules.
 
 The governing rule is:
 
-> Applications compose React/Inertia surfaces; each `module-*-react-inertia` package presents exactly one matching API module; the Laravel application remains the composition and authorization boundary.
+> Applications compose React/Inertia surfaces; each `module-*-react-inertia` package presents one matching domain capability through server-owned Inertia routes; the server host remains the composition and authorization boundary.
 
 ## Version baseline
 
@@ -34,21 +34,18 @@ Reusable packages use:
 module-{independent-module-name}-react-inertia
 ```
 
-The package presents one matching API module and lives under `/modules/{installer-name}`. A canonical package layout is:
+The reusable frontend adapter is an **npm library** (`@liberusoftware/module-{capability}-react-inertia` from GitHub repository `module-{capability}-react-inertia`). Keep framework-independent React UI components and DTO types separate from Inertia page/navigation wrappers so the same primitives can be shared with Next.js (`@liberusoftware/module-{capability}-nextjs`), Laravel Rust, and Laravel Go hosts. A separate PHP/Rust/Go server route bridge is optional and packaged with the host's native package manager (Composer, Cargo, or Go modules) rather than mixing npm libraries into `/modules/`. A canonical npm package layout is:
 
 ```text
-resources/js/
-├── Pages/                 # Inertia page components owned by this module
-├── Components/            # focused module UI
-├── Layouts/               # package-local layout adapters only
+src/
+├── pages/                 # Inertia page components owned by this module
+├── components/            # framework-neutral module UI primitives (reusable in Next.js)
 ├── hooks/                 # typed, module-local React hooks
-├── lib/                   # API/error/formatting adapters
+├── lib/                   # DTO/error/formatting adapters
 ├── types/                 # safe shared frontend contracts
 └── index.ts               # explicit public exports
-resources/css/
-routes/                    # package-owned route declarations, if required
-src/                      # PHP provider/manifest integration only
 tests/
+package.json
 ```
 
 Use PascalCase for React component files, `camelCase` for hooks and utilities, and explicit package prefixes for route names, DOM IDs, events, and exports. Create only directories that are used.
@@ -56,21 +53,22 @@ Use PascalCase for React component files, `camelCase` for hooks and utilities, a
 ## Ownership and dependency direction
 
 ```text
-Laravel application
-├── module-genealogy-people-react-inertia ─> module-genealogy-people-api
-├── module-billing-invoices-react-inertia ─> module-billing-invoices-api
-└── theme-* ─> supported React/Inertia extension points
+Full-stack Inertia host (Laravel PHP / Laravel Rust / Laravel Go)
+├── Server Inertia controllers/handlers ─> Public domain actions & queries (no loopback REST)
+├── @liberusoftware/module-genealogy-people-react-inertia ─> Typed Inertia props & routes
+├── @liberusoftware/module-billing-invoices-react-inertia ─> Typed Inertia props & routes
+└── theme-* ─> supported React/Inertia tokens & extension points
 
-React presentation -X-> Laravel private models/tables
-React presentation -X-> another module's private API internals
+React presentation -X-> Server private models/tables
+React presentation -X-> Loopback REST JSON for same-host Inertia visits
 ```
 
-The application owns `createInertiaApp`, root layouts, authentication integration, runtime configuration, global navigation, and cross-module workflows. A module package owns only its matching pages and adapters. Themes may style supported extension points but may not add domain behavior or replace authorization.
+The application owns `createInertiaApp`, root layouts, authentication integration, runtime configuration, global navigation, and cross-module workflows. A module package owns only its matching pages and reusable components. Themes may style supported extension points but may not add domain behavior or replace authorization.
 
-## Inertia and API consumption
+## Inertia transport and domain consumption
 
-- Use Laravel named routes and Inertia visits for same-origin page navigation; use `Link`, `router`, and `useForm` rather than duplicating server routing.
-- Consume only the matching API contract, with generated or hand-checked TypeScript types derived from its OpenAPI schema. Keep transport code behind a typed module-local boundary.
+- Use server-owned Inertia routes for same-origin page navigation and commands (`Link`, `router`, `useForm`). The server controller/handler invokes the domain module's public application actions/queries directly and returns an Inertia page or `303` redirect—do not introduce loopback REST JSON calls solely to invoke an in-process domain action (see [PRESENTATION.md](../architecture/PRESENTATION.md#requests-and-authoritative-behavior)).
+- Type page props and form payloads explicitly against the domain/API DTO contract; when an explicit HTTP API surface also exists, derive shared TypeScript DTOs from its OpenAPI 3.1 schema without coupling Inertia page visits to bare REST JSON responses.
 - Use partial reloads, deferred props, polling, remembered state, and optimistic UI only when their authorization, freshness, rollback, and failure semantics are explicit.
 - Treat page props, form data, query strings, headers, events, and uploaded files as untrusted input. Validate at the server boundary and again in the authoritative domain action.
 - Use Sanctum cookie authentication for same-site first-party Inertia applications. Never store long-lived tokens in local storage, URLs, source, SSR payloads, or logs.

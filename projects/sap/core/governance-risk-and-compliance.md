@@ -85,5 +85,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/governance-risk-and-compliance.md) · [Filament 5](../filament/governance-risk-and-compliance.md) · [Livewire 4](../livewire/governance-risk-and-compliance.md) · [React + Inertia](../react/governance-risk-and-compliance.md) · [Vue + Inertia](../vue/governance-risk-and-compliance.md) · [Nuxt 4](../nuxt/governance-risk-and-compliance.md) · [Next.js](../nextjs/governance-risk-and-compliance.md) · [React Native](../react-native/governance-risk-and-compliance.md) · [Flutter & Dart](../flutter/governance-risk-and-compliance.md)
+- [HTTP API contract](../api/governance-risk-and-compliance.md) · [Filament 5](../filament/governance-risk-and-compliance.md) · [Livewire 4](../livewire/governance-risk-and-compliance.md) · [React + Inertia](../react/governance-risk-and-compliance.md) · [Vue + Inertia](../vue/governance-risk-and-compliance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/governance-risk-and-compliance.md) · [Next.js](../nextjs/governance-risk-and-compliance.md) · [React Native](../react-native/governance-risk-and-compliance.md) · [Flutter & Dart](../flutter/governance-risk-and-compliance.md)
 <!-- core-implementation-plan:end -->

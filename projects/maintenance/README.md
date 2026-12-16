@@ -4,6 +4,8 @@
 
 **Scope:** Maintenance modules
 
+**Go & Rust full-stack backends:** `project-maintenance-laravel-go` ([Laravel Go standard](../../standards/LARAVEL-GO.md) · [wayfinder](../wayfinders/laravel-go.md) · [modules](../../modules/laravel-go/README.md)) and `project-maintenance-laravel-rust` ([Laravel Rust standard](../../standards/LARAVEL-RUST.md) · [wayfinder](../wayfinders/laravel-rust.md) · [modules](../../modules/laravel-rust/README.md)) replace Laravel PHP for the backend/API layer (including `/api/v1` parity) while directly reusing this project's Inertia 3 React and Vue frontend modules.
+
 ## Module indexes
 
 - [Core domain modules](core/README.md) — 60 specification documents

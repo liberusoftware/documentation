@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/carbon-accounting.md) · [Filament 5](../filament/carbon-accounting.md) · [Livewire 4](../livewire/carbon-accounting.md) · [React + Inertia](../react/carbon-accounting.md) · [Vue + Inertia](../vue/carbon-accounting.md) · [Nuxt 4](../nuxt/carbon-accounting.md) · [Next.js](../nextjs/carbon-accounting.md) · [React Native](../react-native/carbon-accounting.md) · [Flutter & Dart](../flutter/carbon-accounting.md)
+- [HTTP API contract](../api/carbon-accounting.md) · [Filament 5](../filament/carbon-accounting.md) · [Livewire 4](../livewire/carbon-accounting.md) · [React + Inertia](../react/carbon-accounting.md) · [Vue + Inertia](../vue/carbon-accounting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/carbon-accounting.md) · [Next.js](../nextjs/carbon-accounting.md) · [React Native](../react-native/carbon-accounting.md) · [Flutter & Dart](../flutter/carbon-accounting.md)
 <!-- core-implementation-plan:end -->

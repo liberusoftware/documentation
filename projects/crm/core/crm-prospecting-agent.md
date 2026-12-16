@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-prospecting-agent.md) · [Filament 5](../filament/crm-prospecting-agent.md) · [Livewire 4](../livewire/crm-prospecting-agent.md) · [React + Inertia](../react/crm-prospecting-agent.md) · [Vue + Inertia](../vue/crm-prospecting-agent.md) · [Nuxt 4](../nuxt/crm-prospecting-agent.md) · [Next.js](../nextjs/crm-prospecting-agent.md) · [React Native](../react-native/crm-prospecting-agent.md) · [Flutter & Dart](../flutter/crm-prospecting-agent.md)
+- [HTTP API contract](../api/crm-prospecting-agent.md) · [Filament 5](../filament/crm-prospecting-agent.md) · [Livewire 4](../livewire/crm-prospecting-agent.md) · [React + Inertia](../react/crm-prospecting-agent.md) · [Vue + Inertia](../vue/crm-prospecting-agent.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-prospecting-agent.md) · [Next.js](../nextjs/crm-prospecting-agent.md) · [React Native](../react-native/crm-prospecting-agent.md) · [Flutter & Dart](../flutter/crm-prospecting-agent.md)
 <!-- core-implementation-plan:end -->

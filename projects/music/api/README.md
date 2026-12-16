@@ -4,6 +4,8 @@
 This index preserves **22 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
 <!-- catalogue-status:end -->
 
+Served by `project-music-daw-laravel-api` (Laravel PHP), or with `/api/v1` parity by **Laravel Go** (`project-music-daw-laravel-go`, [standard](../../../standards/LARAVEL-GO.md)) and **Laravel Rust** (`project-music-daw-laravel-rust`, [standard](../../../standards/LARAVEL-RUST.md)).
+
 **Status: proposed design.** These are requirements and design identifiers, not verified source packages, published artifacts or implemented features.
 
 Proposed remote control and synchronization contracts. No endpoints are claimed to exist. HTTP and WebSocket traffic must never be a dependency of the audio callback.

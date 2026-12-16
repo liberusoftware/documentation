@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-representative-workspace.md) · [Filament 5](../filament/sales-representative-workspace.md) · [Livewire 4](../livewire/sales-representative-workspace.md) · [React + Inertia](../react/sales-representative-workspace.md) · [Vue + Inertia](../vue/sales-representative-workspace.md) · [Nuxt 4](../nuxt/sales-representative-workspace.md) · [Next.js](../nextjs/sales-representative-workspace.md) · [React Native](../react-native/sales-representative-workspace.md) · [Flutter & Dart](../flutter/sales-representative-workspace.md)
+- [HTTP API contract](../api/sales-representative-workspace.md) · [Filament 5](../filament/sales-representative-workspace.md) · [Livewire 4](../livewire/sales-representative-workspace.md) · [React + Inertia](../react/sales-representative-workspace.md) · [Vue + Inertia](../vue/sales-representative-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-representative-workspace.md) · [Next.js](../nextjs/sales-representative-workspace.md) · [React Native](../react-native/sales-representative-workspace.md) · [Flutter & Dart](../flutter/sales-representative-workspace.md)
 <!-- core-implementation-plan:end -->

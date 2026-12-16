@@ -92,5 +92,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/lead-capture.md) · [Filament 5](../filament/lead-capture.md) · [Livewire 4](../livewire/lead-capture.md) · [React + Inertia](../react/lead-capture.md) · [Vue + Inertia](../vue/lead-capture.md) · [Nuxt 4](../nuxt/lead-capture.md) · [Next.js](../nextjs/lead-capture.md) · [React Native](../react-native/lead-capture.md) · [Flutter & Dart](../flutter/lead-capture.md)
+- [HTTP API contract](../api/lead-capture.md) · [Filament 5](../filament/lead-capture.md) · [Livewire 4](../livewire/lead-capture.md) · [React + Inertia](../react/lead-capture.md) · [Vue + Inertia](../vue/lead-capture.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/lead-capture.md) · [Next.js](../nextjs/lead-capture.md) · [React Native](../react-native/lead-capture.md) · [Flutter & Dart](../flutter/lead-capture.md)
 <!-- core-implementation-plan:end -->

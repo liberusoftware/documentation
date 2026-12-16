@@ -17,10 +17,10 @@ Keep the invariant in the database as well as in application code:
 ```php
 Schema::create('module_records', function (Blueprint $table): void {
     $table->ulid('id')->primary();
-    $table->foreignUlid('organization_id')->constrained()->cascadeOnDelete();
+    $table->foreignUlid('team_id')->constrained('teams')->cascadeOnDelete();
     $table->string('status', 32);
     $table->timestampsTz();
-    $table->index(['organization_id', 'status']);
+    $table->index(['team_id', 'status']);
 });
 ```
 

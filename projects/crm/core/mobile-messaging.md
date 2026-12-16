@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/mobile-messaging.md) · [Filament 5](../filament/mobile-messaging.md) · [Livewire 4](../livewire/mobile-messaging.md) · [React + Inertia](../react/mobile-messaging.md) · [Vue + Inertia](../vue/mobile-messaging.md) · [Nuxt 4](../nuxt/mobile-messaging.md) · [Next.js](../nextjs/mobile-messaging.md) · [React Native](../react-native/mobile-messaging.md) · [Flutter & Dart](../flutter/mobile-messaging.md)
+- [HTTP API contract](../api/mobile-messaging.md) · [Filament 5](../filament/mobile-messaging.md) · [Livewire 4](../livewire/mobile-messaging.md) · [React + Inertia](../react/mobile-messaging.md) · [Vue + Inertia](../vue/mobile-messaging.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/mobile-messaging.md) · [Next.js](../nextjs/mobile-messaging.md) · [React Native](../react-native/mobile-messaging.md) · [Flutter & Dart](../flutter/mobile-messaging.md)
 <!-- core-implementation-plan:end -->

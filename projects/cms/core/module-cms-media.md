@@ -68,5 +68,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-media.md) · [Filament 5](../filament/module-cms-media.md) · [Livewire 4](../livewire/module-cms-media.md) · [React + Inertia](../react/module-cms-media.md) · [Vue + Inertia](../vue/module-cms-media.md) · [Nuxt 4](../nuxt/module-cms-media.md) · [Next.js](../nextjs/module-cms-media.md) · [React Native](../react-native/module-cms-media.md) · [Flutter & Dart](../flutter/module-cms-media.md)
+- [HTTP API contract](../api/module-cms-media.md) · [Filament 5](../filament/module-cms-media.md) · [Livewire 4](../livewire/module-cms-media.md) · [React + Inertia](../react/module-cms-media.md) · [Vue + Inertia](../vue/module-cms-media.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-media.md) · [Next.js](../nextjs/module-cms-media.md) · [React Native](../react-native/module-cms-media.md) · [Flutter & Dart](../flutter/module-cms-media.md)
 <!-- core-implementation-plan:end -->

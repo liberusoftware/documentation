@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-invoicing.md) · [Filament 5](../filament/module-billing-invoicing.md) · [Livewire 4](../livewire/module-billing-invoicing.md) · [React + Inertia](../react/module-billing-invoicing.md) · [Vue + Inertia](../vue/module-billing-invoicing.md) · [Nuxt 4](../nuxt/module-billing-invoicing.md) · [Next.js](../nextjs/module-billing-invoicing.md) · [React Native](../react-native/module-billing-invoicing.md) · [Flutter & Dart](../flutter/module-billing-invoicing.md)
+- [HTTP API contract](../api/module-billing-invoicing.md) · [Filament 5](../filament/module-billing-invoicing.md) · [Livewire 4](../livewire/module-billing-invoicing.md) · [React + Inertia](../react/module-billing-invoicing.md) · [Vue + Inertia](../vue/module-billing-invoicing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-invoicing.md) · [Next.js](../nextjs/module-billing-invoicing.md) · [React Native](../react-native/module-billing-invoicing.md) · [Flutter & Dart](../flutter/module-billing-invoicing.md)
 <!-- core-implementation-plan:end -->

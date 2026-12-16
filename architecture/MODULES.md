@@ -4,8 +4,8 @@
 
 **Status:** Source of truth
 **Applies to:** All Liberu repositories, Composer packages, applications, and distributions
-**Target stack:** Laravel 13, PHP 8.5, Filament 5, Livewire 4
-**Related specifications:** [projects/boilerplate/BOILERPLATE.md](../projects/boilerplate/BOILERPLATE.md) · [THEMES.md](../standards/THEMES.md) · [API.md](API.md) · [DOCUMENTATION.md](../standards/DOCUMENTATION.md) · [TESTING.md](../standards/TESTING.md)
+**Target stack:** Laravel 13, PHP 8.5, Filament 5, Livewire 4 — plus compiled **Go** ([Laravel Go](../standards/LARAVEL-GO.md)) and **Rust** ([Laravel Rust](../standards/LARAVEL-RUST.md)) full-stack backend/API alternatives reusing Liberu's Inertia 3 React/Vue frontend modules
+**Related specifications:** [projects/boilerplate/BOILERPLATE.md](../projects/boilerplate/BOILERPLATE.md) · [THEMES.md](../standards/THEMES.md) · [API.md](API.md) · [DOCUMENTATION.md](../standards/DOCUMENTATION.md) · [TESTING.md](../standards/TESTING.md) · [LARAVEL-GO.md](../standards/LARAVEL-GO.md) · [LARAVEL-RUST.md](../standards/LARAVEL-RUST.md)
 
 ## 1. Purpose
 
@@ -30,7 +30,8 @@ The governing principle is:
 | Capability           | Cohesive business or platform responsibility exposed through a stable public boundary                                  |
 | Module               | An installed package capability represented in the runtime registry and subject to enablement/lifecycle rules          |
 | Product              | A domain ecosystem such as CMS, Billing, or Ecommerce, normally composed from several packages                         |
-| Application          | Deployable Laravel host that selects packages, panels, routes, infrastructure, configuration, and enabled capabilities |
+| Application          | Deployable host (Laravel PHP, **Laravel Go**, or **Laravel Rust**) that selects packages/modules/crates, panels, routes, infrastructure, configuration, and enabled capabilities |
+| Go / Rust backend module | Independently versioned Go module (`module-{capability}-laravel-go`) or Cargo crate (`module-{capability}-laravel-rust` / `liberu-{capability}`) that replaces Laravel PHP for the backend/API layer while reusing Inertia 3 React/Vue frontend modules |
 | Distribution package | Implementation-free Composer metapackage that installs a supported package set for convenience                         |
 | Provider adapter     | Package implementing a provider-neutral contract for one external system or regional implementation                    |
 | Presentation package | Optional Filament, Livewire, API, or other interface adapter built on domain packages                                  |
@@ -124,13 +125,13 @@ Product packages contain behavior specific to a product ecosystem, such as `libe
 
 ### 5.6 Presentation packages
 
-Presentation is an optional adapter over domain packages. Reusable presentation packages follow their surface specifications, including `liberusoftware/module-cms-content-filament`, `liberusoftware/module-cms-pages-filament`, `liberusoftware/module-cms-content-api`, `liberusoftware/module-cms-livewire`, `liberusoftware/module-cms-content-react-native`, and `liberusoftware/module-cms-content-flutter`.
+Presentation is an optional adapter over domain packages. GitHub repositories use the `module-` slug prefix (`module-cms-content-filament`, `module-cms-pages-filament`, `module-cms-content-api`, `module-cms-content-livewire`, `module-cms-content-react-native`, `module-cms-content-flutter`), while new Composer packages omit `module-` (`liberusoftware/cms-content-filament`, `liberusoftware/cms-content-api`, `liberusoftware/cms-content-livewire`); existing published manifests retain their published identities (see §9).
 
 - A Filament package may provide plugins, resources, pages, widgets, forms, tables, actions, and navigation.
-- Every independent domain module requiring admin, application, staff, operations, tenant, or other Filament panel access has one matching `module-{independent-module-name}-filament` package. That package presents only its matching domain module, covers all panels that module requires, and follows `FILAMENT.md`; umbrella product Filament packages must not combine several independent modules.
-- A Livewire presentation package may provide interactive application components.
+- Every independent domain module requiring admin, application, staff, operations, tenant, or other Filament panel access has one matching Filament presentation package (GitHub repo `module-{independent-module-name}-filament`, new Composer identity `liberusoftware/{independent-module-name}-filament`). That package presents only its matching domain module, covers all panels that module requires, and follows `FILAMENT.md`; umbrella product Filament packages must not combine several independent modules.
+- Every independent domain module requiring Livewire UI has one matching Livewire presentation package (GitHub repo `module-{independent-module-name}-livewire`, new Composer identity `liberusoftware/{independent-module-name}-livewire`) following `LIVEWIRE.md`; umbrella product Livewire packages must not absorb unrelated independent modules.
 - A React Native or Flutter presentation package may provide mobile screens, device integrations, offline UX, and platform release configuration.
-- Every independent domain module requiring HTTP API access has one matching `module-{independent-module-name}-api` package. It presents only that domain module, covers all required API audiences, and follows `API.md`; application façades compose APIs without absorbing their ownership.
+- Every independent domain module requiring HTTP API access has one matching API presentation package (GitHub repo `module-{independent-module-name}-api`, new Composer identity `liberusoftware/{independent-module-name}-api`). It presents only that domain module, covers all required API audiences, and follows `API.md`; application façades compose APIs without absorbing their ownership.
 - Presentation packages depend on the domain contracts/actions they expose; domain packages never depend on them.
 - Blade/CSS/JavaScript/assets and theme overrides also comply with `THEMES.md`.
 
@@ -149,9 +150,9 @@ project-cms-laravel-filament/
 ├── modules/             # Composer-installed Liberu modules; tracked in Git
 │   ├── cms-core/
 │   ├── cms-content/
-│   ├── module-cms-content-filament/
+│   ├── cms-content-filament/   # (or legacy manifest basename for existing packages)
 │   ├── cms-pages/
-│   └── module-cms-pages-filament/
+│   └── cms-pages-filament/
 ├── app/                 # application-specific composition only
 ├── bootstrap/
 ├── config/
@@ -164,8 +165,8 @@ project-cms-laravel-filament/
 Module source repository:
 
 ```text
-github.com/liberusoftware/cms-content/
-├── composer.json
+github.com/liberusoftware/module-cms-content/
+├── composer.json        # name: "liberusoftware/cms-content" (new packages omit module-)
 ├── module.json
 ├── README.md
 ├── CHANGELOG.md
@@ -662,18 +663,18 @@ project-cms-laravel-filament
 ├── cms-navigation
 ├── cms-publishing
 ├── cms-workflows
-├── module-cms-content-api
-├── module-cms-pages-api
-├── module-cms-media-api
-├── module-cms-navigation-api
-├── module-cms-publishing-api
-├── module-cms-workflows-api
-├── module-cms-content-filament
-├── module-cms-pages-filament
-├── module-cms-media-filament
-├── module-cms-navigation-filament
-├── module-cms-publishing-filament
-└── module-cms-workflows-filament
+├── cms-content-api
+├── cms-pages-api
+├── cms-media-api
+├── cms-navigation-api
+├── cms-publishing-api
+├── cms-workflows-api
+├── cms-content-filament
+├── cms-pages-filament
+├── cms-media-filament
+├── cms-navigation-filament
+├── cms-publishing-filament
+└── cms-workflows-filament
 ```
 
 A custom application may install content, pages, and API without navigation, workflows, the complete CMS aggregate, or Filament.
@@ -683,8 +684,8 @@ A custom application may install content, pages, and API without navigation, wor
 ```text
 Hosting commerce application
 ├── boilerplate foundation packages
-├── cms-content + module-cms-content-filament
-├── cms-media + module-cms-media-filament
+├── cms-content + cms-content-filament
+├── cms-media + cms-media-filament
 ├── ecommerce-catalog + ecommerce-cart + ecommerce-checkout
 ├── billing-subscriptions + billing-invoices
 ├── payment-core + payment-stripe

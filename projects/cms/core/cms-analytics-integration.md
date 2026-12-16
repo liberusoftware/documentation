@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-analytics-integration.md) · [Filament 5](../filament/cms-analytics-integration.md) · [Livewire 4](../livewire/cms-analytics-integration.md) · [React + Inertia](../react/cms-analytics-integration.md) · [Vue + Inertia](../vue/cms-analytics-integration.md) · [Nuxt 4](../nuxt/cms-analytics-integration.md) · [Next.js](../nextjs/cms-analytics-integration.md) · [React Native](../react-native/cms-analytics-integration.md) · [Flutter & Dart](../flutter/cms-analytics-integration.md)
+- [HTTP API contract](../api/cms-analytics-integration.md) · [Filament 5](../filament/cms-analytics-integration.md) · [Livewire 4](../livewire/cms-analytics-integration.md) · [React + Inertia](../react/cms-analytics-integration.md) · [Vue + Inertia](../vue/cms-analytics-integration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-analytics-integration.md) · [Next.js](../nextjs/cms-analytics-integration.md) · [React Native](../react-native/cms-analytics-integration.md) · [Flutter & Dart](../flutter/cms-analytics-integration.md)
 <!-- core-implementation-plan:end -->

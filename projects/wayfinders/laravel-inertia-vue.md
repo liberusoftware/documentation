@@ -5,7 +5,7 @@ This is the technology-specific implementation specification for `laravel-inerti
 - Boilerplate template: https://github.com/liberusoftware/project-boilerplate-laravel-inertia-vue
 - Reusable module foundation: https://github.com/liberusoftware/module-boilerplate-vue-inertia
 - Capability skeleton catalog: [`modules/skeletons/laravel-inertia-vue.md`](../../modules/skeletons/laravel-inertia-vue.md)
-- Presentation layer directory in product docs: `vue/`
+- Specification layer directories in product docs: `vue/`
 - Adapter identity pattern: `module-{capability}-vue-inertia`
 - Consumes product `-laravel-api`: no (Laravel/Inertia host; HTTP API optional)
 

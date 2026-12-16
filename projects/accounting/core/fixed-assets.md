@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/fixed-assets.md) · [Filament 5](../filament/fixed-assets.md) · [Livewire 4](../livewire/fixed-assets.md) · [React + Inertia](../react/fixed-assets.md) · [Vue + Inertia](../vue/fixed-assets.md) · [Nuxt 4](../nuxt/fixed-assets.md) · [Next.js](../nextjs/fixed-assets.md) · [React Native](../react-native/fixed-assets.md) · [Flutter & Dart](../flutter/fixed-assets.md)
+- [HTTP API contract](../api/fixed-assets.md) · [Filament 5](../filament/fixed-assets.md) · [Livewire 4](../livewire/fixed-assets.md) · [React + Inertia](../react/fixed-assets.md) · [Vue + Inertia](../vue/fixed-assets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/fixed-assets.md) · [Next.js](../nextjs/fixed-assets.md) · [React Native](../react-native/fixed-assets.md) · [Flutter & Dart](../flutter/fixed-assets.md)
 <!-- core-implementation-plan:end -->

@@ -22,6 +22,8 @@ These are documented application solutions and target scopes. Source availabilit
 | Real Estate                | Properties, parties, listings, viewings, valuations, offers, sales progression, and lettings       | [liberusoftware/project-real-estate-laravel-filament](https://github.com/liberusoftware/project-real-estate-laravel-filament) | [Real Estate](projects/real-estate/REAL-ESTATE.md)          |
 | SAP-style Enterprise Suite | Finance, controlling, procurement, inventory, projects, service, people, assets, and governance    | [liberusoftware/project-enterprise-sap-laravel-filament](https://github.com/liberusoftware/project-enterprise-sap-laravel-filament) | [SAP](projects/sap/SAP.md)                                  |
 | Social Network             | Profiles, graph, publishing, feeds, communities, messaging, moderation, federation, and analytics  | [liberusoftware/project-social-network-laravel-filament](https://github.com/liberusoftware/project-social-network-laravel-filament) | [Social Network](projects/social-network/SOCIAL-NETWORK.md) |
+| Liberu Music DAW           | Recording, composition, sound design, mixing, mastering, and native audio performance              | [liberusoftware/project-music-daw-laravel-filament](https://github.com/liberusoftware/project-music-daw-laravel-filament) | [Music DAW](projects/music/MUSIC.md)                        |
+| Liberu Platform            | Cross-product platform orchestration, executive insights, workflow reconciliation, and care        | [liberusoftware/project-liberu-official-laravel-filament](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | [Liberu Platform](projects/LIBERU.md)                       |
 
 The [projects index](projects/README.md) provides the complete local scope directory. Application links above identify the repositories observed in the requested `liberusoftware` organization scan. The enterprise source host is `liberusoftware/project-enterprise-sap-laravel-filament`; its foundation implementation is distinct from the full target domain scope. The [repository standard](architecture/REPOSITORIES.md) governs repository documentation; actual source locations are recorded in the inventory.
 
@@ -34,6 +36,8 @@ Each product is gaining a `project-{product}-laravel-api` host that composes its
 | Technology solution    | Best fit                                                                                        | Repository/documentation links                                                                                                                                                                             |
 | ---------------------- | ----------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Laravel + PHP          | Application composition, domain integration, HTTP, queues, authorization, persistence, and APIs | [Laravel GitHub](https://github.com/laravel/laravel) · [Modules](architecture/MODULES.md) · [Liberu architecture](projects/LIBERU.md)                                                                      |
+| Laravel Rust           | Full-stack Rust (Axum/Tokio/SQLx) hosts with optional `/api/v1` parity reusing Liberu's Inertia 3 React/Vue frontends | [Laravel Rust standard](standards/LARAVEL-RUST.md) · [Runbook](guides/presentation/LARAVEL-RUST.md) · [Wayfinder](projects/wayfinders/laravel-rust.md) · [Rust modules](modules/laravel-rust/README.md) |
+| Laravel Go             | Full-stack Go (`net/http`/Chi/pgx) hosts with optional `/api/v1` parity reusing Liberu's Inertia 3 React/Vue frontends | [Laravel Go standard](standards/LARAVEL-GO.md) · [Runbook](guides/presentation/LARAVEL-GO.md) · [Wayfinder](projects/wayfinders/laravel-go.md) · [Go modules](modules/laravel-go/README.md) |
 | Filament 5             | Administrative panels, resources, pages, widgets, tables, forms, and operational dashboards     | [Filament GitHub](https://github.com/filamentphp/filament) · [Filament architecture](standards/FILAMENT.md) · [Filament indexes](modules/filament/README.md)                                               |
 | Livewire 4             | Server-driven interactive Laravel UI and presentation-state components                          | [Livewire GitHub](https://github.com/livewire/livewire) · [Livewire architecture](standards/LIVEWIRE.md) · [Livewire indexes](modules/livewire/README.md)                                                  |
 | React 19.2 + Inertia 3 | Rich Laravel-driven application shells with React components, typed hooks, forms, and SSR       | [React GitHub](https://github.com/facebook/react) · [Inertia GitHub](https://github.com/inertiajs/inertia) · [React architecture](standards/REACT.md) · [React indexes](modules/react/README.md)           |
@@ -54,24 +58,32 @@ module-{module}-filament
 module-{module}-livewire
 module-{module}-react-inertia
 module-{module}-vue-inertia
+module-{module}-laravel-rust
+module-{module}-laravel-go
 module-{module}-nuxt
 module-{module}-nextjs
+module-{module}-react-native
+module-{module}-flutter
+module-{module}-dart-mobile
+module-{module}-dart-desktop
 ```
 
-The current catalogue contains 1,380 feature documents across 15 scopes, plus 12 retained foundation design aliases. Core and adapter folders each preserve 1,392 documented spellings. The source maps explain the aliases and observed identities; these counts do not prove implementation or release availability. Next.js provides 1,392 module documents organized into [617 shared adapter plan groups](modules/nextjs/OWNERSHIP.md), so alternate spellings and consumers do not automatically become separate packages.
+The current catalogue contains **1,421 feature documents across 16 scopes**, plus **12 retained foundation design aliases**. Core and adapter folders each preserve **1,433 documented spellings** (excluding non-module `source-index` summary files). The source maps explain the aliases and observed identities; these counts do not prove implementation or release availability. Next.js organizes all 1,433 spellings into [657 shared adapter plan groups](modules/nextjs/OWNERSHIP.md), and the [capability skeleton matrix](modules/skeletons/README.md) tracks **658 capability groups across 11 presentations (7,238 slots)**.
 
-| Adapter index | Scope |
+| Adapter / runtime index | Scope |
 | --- | --- |
 | Core | [Domain implementation specifications](modules/core/README.md) |
-| API | [HTTP contract specifications](modules/api/README.md) |
+| API | [HTTP contract specifications](modules/api/README.md) · [Laravel API wayfinder](projects/wayfinders/laravel-api.md) |
 | Filament | [Administrative presentation specifications](modules/filament/README.md) |
 | Livewire | [Server-driven presentation specifications](modules/livewire/README.md) |
 | React + Inertia | [React presentation specifications](modules/react/README.md) |
 | Vue + Inertia | [Vue presentation specifications](modules/vue/README.md) |
-| Next.js | [Proposed API-consuming React adapters](modules/nextjs/README.md) |
+| Laravel Rust | [Full-stack Rust + Inertia specifications](modules/laravel-rust/README.md) |
+| Laravel Go | [Full-stack Go + Inertia specifications](modules/laravel-go/README.md) |
+| Next.js | [API-consuming React adapter plans](modules/nextjs/README.md) |
 | Nuxt | [API-consuming Vue presentation specifications](modules/nuxt/README.md) |
 | React Native | [Mobile React Native specifications](modules/react-native/README.md) |
-| Flutter | [Mobile Flutter specifications](modules/flutter/README.md) |
+| Flutter & Dart | [Mobile and desktop Flutter/Dart specifications](modules/flutter/README.md) |
 
 ## Shared design and architecture rules
 

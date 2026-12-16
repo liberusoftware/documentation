@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/quickbooks-online-migration.md) · [Filament 5](../filament/quickbooks-online-migration.md) · [Livewire 4](../livewire/quickbooks-online-migration.md) · [React + Inertia](../react/quickbooks-online-migration.md) · [Vue + Inertia](../vue/quickbooks-online-migration.md) · [Nuxt 4](../nuxt/quickbooks-online-migration.md) · [Next.js](../nextjs/quickbooks-online-migration.md) · [React Native](../react-native/quickbooks-online-migration.md) · [Flutter & Dart](../flutter/quickbooks-online-migration.md)
+- [HTTP API contract](../api/quickbooks-online-migration.md) · [Filament 5](../filament/quickbooks-online-migration.md) · [Livewire 4](../livewire/quickbooks-online-migration.md) · [React + Inertia](../react/quickbooks-online-migration.md) · [Vue + Inertia](../vue/quickbooks-online-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/quickbooks-online-migration.md) · [Next.js](../nextjs/quickbooks-online-migration.md) · [React Native](../react-native/quickbooks-online-migration.md) · [Flutter & Dart](../flutter/quickbooks-online-migration.md)
 <!-- core-implementation-plan:end -->

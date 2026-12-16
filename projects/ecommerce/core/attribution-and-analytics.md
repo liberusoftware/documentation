@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/attribution-and-analytics.md) · [Filament 5](../filament/attribution-and-analytics.md) · [Livewire 4](../livewire/attribution-and-analytics.md) · [React + Inertia](../react/attribution-and-analytics.md) · [Vue + Inertia](../vue/attribution-and-analytics.md) · [Nuxt 4](../nuxt/attribution-and-analytics.md) · [Next.js](../nextjs/attribution-and-analytics.md) · [React Native](../react-native/attribution-and-analytics.md) · [Flutter & Dart](../flutter/attribution-and-analytics.md)
+- [HTTP API contract](../api/attribution-and-analytics.md) · [Filament 5](../filament/attribution-and-analytics.md) · [Livewire 4](../livewire/attribution-and-analytics.md) · [React + Inertia](../react/attribution-and-analytics.md) · [Vue + Inertia](../vue/attribution-and-analytics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/attribution-and-analytics.md) · [Next.js](../nextjs/attribution-and-analytics.md) · [React Native](../react-native/attribution-and-analytics.md) · [Flutter & Dart](../flutter/attribution-and-analytics.md)
 <!-- core-implementation-plan:end -->

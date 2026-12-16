@@ -4,7 +4,7 @@ This record preserves the work history and corrections for the full documentatio
 
 ## Current evidence and corrections
 
-The initial 13-repository discovery was incomplete: it stopped at page 19. The corrected discovery tool consumed all 24 public organization API pages and found **14** `-laravel` repositories, including `project-enterprise-sap-laravel-filament` on page 23. All 14 are now cloned under `/home/liberu/projects`; their origins, clean worktrees and pinned HEADs were verified against the inventory. Earlier statements below that no SAP source repository existed are superseded.
+The initial 13-repository discovery was incomplete: it stopped at page 19. The corrected discovery tool consumed all 24 public organization API pages and found **14** `-laravel-filament` application repositories, including `project-enterprise-sap-laravel-filament` on page 23. All 14 are cloned under `${LIBERU_PROJECTS_DIR}`; their origins, clean worktrees and pinned HEADs were verified against the inventory. Earlier statements below that no SAP source repository existed are superseded.
 
 The first duplicate totals also counted compatibility symlinks. The corrected inventory records **2,356 immediate module directory entries**, including **70 symlink aliases** and **13 non-package physical directories**. There are **2,273 physical package locations** and **1,721 manifest identities**. The corrected shared comparison covers **133 repeated physical identities**: **89** match the selected runtime/metadata inputs and **44** differ. Earlier 203/114 totals are historical intermediate results, not current duplication counts.
 
@@ -20,7 +20,7 @@ The first duplicate totals also counted compatibility symlinks. The corrected in
 
 ## Initial progress on 2026-10-25 (superseded counts noted above)
 
-- Discovered all public organization repositories through the paginated GitHub API, filtered names ending in `-laravel`, and cloned all 13 into `/home/liberu/projects`.
+- Discovered all public organization repositories through the paginated GitHub API, filtered Laravel application repositories, and cloned them into `${LIBERU_PROJECTS_DIR}`.
 - Scanned all immediate module directories: 2,316 directories across those repositories, including zero in Ecommerce. Recorded exact manifest identities, descriptions, versions, dependencies, scripts, and source commit IDs in `source-inventory.json` and project inventories.
 - Identified 203 repeated manifest/package identities as candidates for shared ownership review. Matching identities are not proof of interchangeable code.
 - Added the Next.js standard and proposed adapter indexes covering all 1,380 current feature specifications in all 15 project scopes. Distinguished framework-independent React reuse from framework routing and protocol integration.

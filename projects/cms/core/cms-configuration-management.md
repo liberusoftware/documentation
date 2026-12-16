@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-configuration-management.md) · [Filament 5](../filament/cms-configuration-management.md) · [Livewire 4](../livewire/cms-configuration-management.md) · [React + Inertia](../react/cms-configuration-management.md) · [Vue + Inertia](../vue/cms-configuration-management.md) · [Nuxt 4](../nuxt/cms-configuration-management.md) · [Next.js](../nextjs/cms-configuration-management.md) · [React Native](../react-native/cms-configuration-management.md) · [Flutter & Dart](../flutter/cms-configuration-management.md)
+- [HTTP API contract](../api/cms-configuration-management.md) · [Filament 5](../filament/cms-configuration-management.md) · [Livewire 4](../livewire/cms-configuration-management.md) · [React + Inertia](../react/cms-configuration-management.md) · [Vue + Inertia](../vue/cms-configuration-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-configuration-management.md) · [Next.js](../nextjs/cms-configuration-management.md) · [React Native](../react-native/cms-configuration-management.md) · [Flutter & Dart](../flutter/cms-configuration-management.md)
 <!-- core-implementation-plan:end -->

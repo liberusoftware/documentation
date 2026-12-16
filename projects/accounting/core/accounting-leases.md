@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-leases.md) · [Filament 5](../filament/accounting-leases.md) · [Livewire 4](../livewire/accounting-leases.md) · [React + Inertia](../react/accounting-leases.md) · [Vue + Inertia](../vue/accounting-leases.md) · [Nuxt 4](../nuxt/accounting-leases.md) · [Next.js](../nextjs/accounting-leases.md) · [React Native](../react-native/accounting-leases.md) · [Flutter & Dart](../flutter/accounting-leases.md)
+- [HTTP API contract](../api/accounting-leases.md) · [Filament 5](../filament/accounting-leases.md) · [Livewire 4](../livewire/accounting-leases.md) · [React + Inertia](../react/accounting-leases.md) · [Vue + Inertia](../vue/accounting-leases.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-leases.md) · [Next.js](../nextjs/accounting-leases.md) · [React Native](../react-native/accounting-leases.md) · [Flutter & Dart](../flutter/accounting-leases.md)
 <!-- core-implementation-plan:end -->

@@ -42,5 +42,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/video-timecode.md) · [Filament 5](../filament/video-timecode.md) · [Livewire 4](../livewire/video-timecode.md) · [React + Inertia](../react/video-timecode.md) · [Vue + Inertia](../vue/video-timecode.md) · [Nuxt 4](../nuxt/video-timecode.md) · [Next.js](../nextjs/video-timecode.md) · [React Native](../react-native/video-timecode.md) · [Flutter & Dart](../flutter/video-timecode.md)
+- [HTTP API contract](../api/video-timecode.md) · [Filament 5](../filament/video-timecode.md) · [Livewire 4](../livewire/video-timecode.md) · [React + Inertia](../react/video-timecode.md) · [Vue + Inertia](../vue/video-timecode.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/video-timecode.md) · [Next.js](../nextjs/video-timecode.md) · [React Native](../react-native/video-timecode.md) · [Flutter & Dart](../flutter/video-timecode.md)
 <!-- core-implementation-plan:end -->

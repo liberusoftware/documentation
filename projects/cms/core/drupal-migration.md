@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/drupal-migration.md) · [Filament 5](../filament/drupal-migration.md) · [Livewire 4](../livewire/drupal-migration.md) · [React + Inertia](../react/drupal-migration.md) · [Vue + Inertia](../vue/drupal-migration.md) · [Nuxt 4](../nuxt/drupal-migration.md) · [Next.js](../nextjs/drupal-migration.md) · [React Native](../react-native/drupal-migration.md) · [Flutter & Dart](../flutter/drupal-migration.md)
+- [HTTP API contract](../api/drupal-migration.md) · [Filament 5](../filament/drupal-migration.md) · [Livewire 4](../livewire/drupal-migration.md) · [React + Inertia](../react/drupal-migration.md) · [Vue + Inertia](../vue/drupal-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/drupal-migration.md) · [Next.js](../nextjs/drupal-migration.md) · [React Native](../react-native/drupal-migration.md) · [Flutter & Dart](../flutter/drupal-migration.md)
 <!-- core-implementation-plan:end -->

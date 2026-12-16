@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/options-and-customization.md) · [Filament 5](../filament/options-and-customization.md) · [Livewire 4](../livewire/options-and-customization.md) · [React + Inertia](../react/options-and-customization.md) · [Vue + Inertia](../vue/options-and-customization.md) · [Nuxt 4](../nuxt/options-and-customization.md) · [Next.js](../nextjs/options-and-customization.md) · [React Native](../react-native/options-and-customization.md) · [Flutter & Dart](../flutter/options-and-customization.md)
+- [HTTP API contract](../api/options-and-customization.md) · [Filament 5](../filament/options-and-customization.md) · [Livewire 4](../livewire/options-and-customization.md) · [React + Inertia](../react/options-and-customization.md) · [Vue + Inertia](../vue/options-and-customization.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/options-and-customization.md) · [Next.js](../nextjs/options-and-customization.md) · [React Native](../react-native/options-and-customization.md) · [Flutter & Dart](../flutter/options-and-customization.md)
 <!-- core-implementation-plan:end -->

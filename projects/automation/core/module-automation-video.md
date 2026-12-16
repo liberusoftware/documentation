@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-video.md) · [Filament 5](../filament/module-automation-video.md) · [Livewire 4](../livewire/module-automation-video.md) · [React + Inertia](../react/module-automation-video.md) · [Vue + Inertia](../vue/module-automation-video.md) · [Nuxt 4](../nuxt/module-automation-video.md) · [Next.js](../nextjs/module-automation-video.md) · [React Native](../react-native/module-automation-video.md) · [Flutter & Dart](../flutter/module-automation-video.md)
+- [HTTP API contract](../api/module-automation-video.md) · [Filament 5](../filament/module-automation-video.md) · [Livewire 4](../livewire/module-automation-video.md) · [React + Inertia](../react/module-automation-video.md) · [Vue + Inertia](../vue/module-automation-video.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-video.md) · [Next.js](../nextjs/module-automation-video.md) · [React Native](../react-native/module-automation-video.md) · [Flutter & Dart](../flutter/module-automation-video.md)
 <!-- core-implementation-plan:end -->

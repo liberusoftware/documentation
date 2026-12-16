@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-connectors.md) · [Filament 5](../filament/module-automation-connectors.md) · [Livewire 4](../livewire/module-automation-connectors.md) · [React + Inertia](../react/module-automation-connectors.md) · [Vue + Inertia](../vue/module-automation-connectors.md) · [Nuxt 4](../nuxt/module-automation-connectors.md) · [Next.js](../nextjs/module-automation-connectors.md) · [React Native](../react-native/module-automation-connectors.md) · [Flutter & Dart](../flutter/module-automation-connectors.md)
+- [HTTP API contract](../api/module-automation-connectors.md) · [Filament 5](../filament/module-automation-connectors.md) · [Livewire 4](../livewire/module-automation-connectors.md) · [React + Inertia](../react/module-automation-connectors.md) · [Vue + Inertia](../vue/module-automation-connectors.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-connectors.md) · [Next.js](../nextjs/module-automation-connectors.md) · [React Native](../react-native/module-automation-connectors.md) · [Flutter & Dart](../flutter/module-automation-connectors.md)
 <!-- core-implementation-plan:end -->

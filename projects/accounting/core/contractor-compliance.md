@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/contractor-compliance.md) · [Filament 5](../filament/contractor-compliance.md) · [Livewire 4](../livewire/contractor-compliance.md) · [React + Inertia](../react/contractor-compliance.md) · [Vue + Inertia](../vue/contractor-compliance.md) · [Nuxt 4](../nuxt/contractor-compliance.md) · [Next.js](../nextjs/contractor-compliance.md) · [React Native](../react-native/contractor-compliance.md) · [Flutter & Dart](../flutter/contractor-compliance.md)
+- [HTTP API contract](../api/contractor-compliance.md) · [Filament 5](../filament/contractor-compliance.md) · [Livewire 4](../livewire/contractor-compliance.md) · [React + Inertia](../react/contractor-compliance.md) · [Vue + Inertia](../vue/contractor-compliance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/contractor-compliance.md) · [Next.js](../nextjs/contractor-compliance.md) · [React Native](../react-native/contractor-compliance.md) · [Flutter & Dart](../flutter/contractor-compliance.md)
 <!-- core-implementation-plan:end -->

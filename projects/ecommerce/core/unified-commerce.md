@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/unified-commerce.md) · [Filament 5](../filament/unified-commerce.md) · [Livewire 4](../livewire/unified-commerce.md) · [React + Inertia](../react/unified-commerce.md) · [Vue + Inertia](../vue/unified-commerce.md) · [Nuxt 4](../nuxt/unified-commerce.md) · [Next.js](../nextjs/unified-commerce.md) · [React Native](../react-native/unified-commerce.md) · [Flutter & Dart](../flutter/unified-commerce.md)
+- [HTTP API contract](../api/unified-commerce.md) · [Filament 5](../filament/unified-commerce.md) · [Livewire 4](../livewire/unified-commerce.md) · [React + Inertia](../react/unified-commerce.md) · [Vue + Inertia](../vue/unified-commerce.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/unified-commerce.md) · [Next.js](../nextjs/unified-commerce.md) · [React Native](../react-native/unified-commerce.md) · [Flutter & Dart](../flutter/unified-commerce.md)
 <!-- core-implementation-plan:end -->

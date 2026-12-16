@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-service-analytics.md) · [Filament 5](../filament/crm-service-analytics.md) · [Livewire 4](../livewire/crm-service-analytics.md) · [React + Inertia](../react/crm-service-analytics.md) · [Vue + Inertia](../vue/crm-service-analytics.md) · [Nuxt 4](../nuxt/crm-service-analytics.md) · [Next.js](../nextjs/crm-service-analytics.md) · [React Native](../react-native/crm-service-analytics.md) · [Flutter & Dart](../flutter/crm-service-analytics.md)
+- [HTTP API contract](../api/crm-service-analytics.md) · [Filament 5](../filament/crm-service-analytics.md) · [Livewire 4](../livewire/crm-service-analytics.md) · [React + Inertia](../react/crm-service-analytics.md) · [Vue + Inertia](../vue/crm-service-analytics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-service-analytics.md) · [Next.js](../nextjs/crm-service-analytics.md) · [React Native](../react-native/crm-service-analytics.md) · [Flutter & Dart](../flutter/crm-service-analytics.md)
 <!-- core-implementation-plan:end -->

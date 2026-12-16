@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/deposits-and-clearing.md) · [Filament 5](../filament/deposits-and-clearing.md) · [Livewire 4](../livewire/deposits-and-clearing.md) · [React + Inertia](../react/deposits-and-clearing.md) · [Vue + Inertia](../vue/deposits-and-clearing.md) · [Nuxt 4](../nuxt/deposits-and-clearing.md) · [Next.js](../nextjs/deposits-and-clearing.md) · [React Native](../react-native/deposits-and-clearing.md) · [Flutter & Dart](../flutter/deposits-and-clearing.md)
+- [HTTP API contract](../api/deposits-and-clearing.md) · [Filament 5](../filament/deposits-and-clearing.md) · [Livewire 4](../livewire/deposits-and-clearing.md) · [React + Inertia](../react/deposits-and-clearing.md) · [Vue + Inertia](../vue/deposits-and-clearing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/deposits-and-clearing.md) · [Next.js](../nextjs/deposits-and-clearing.md) · [React Native](../react-native/deposits-and-clearing.md) · [Flutter & Dart](../flutter/deposits-and-clearing.md)
 <!-- core-implementation-plan:end -->

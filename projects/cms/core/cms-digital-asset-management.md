@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-digital-asset-management.md) · [Filament 5](../filament/cms-digital-asset-management.md) · [Livewire 4](../livewire/cms-digital-asset-management.md) · [React + Inertia](../react/cms-digital-asset-management.md) · [Vue + Inertia](../vue/cms-digital-asset-management.md) · [Nuxt 4](../nuxt/cms-digital-asset-management.md) · [Next.js](../nextjs/cms-digital-asset-management.md) · [React Native](../react-native/cms-digital-asset-management.md) · [Flutter & Dart](../flutter/cms-digital-asset-management.md)
+- [HTTP API contract](../api/cms-digital-asset-management.md) · [Filament 5](../filament/cms-digital-asset-management.md) · [Livewire 4](../livewire/cms-digital-asset-management.md) · [React + Inertia](../react/cms-digital-asset-management.md) · [Vue + Inertia](../vue/cms-digital-asset-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-digital-asset-management.md) · [Next.js](../nextjs/cms-digital-asset-management.md) · [React Native](../react-native/cms-digital-asset-management.md) · [Flutter & Dart](../flutter/cms-digital-asset-management.md)
 <!-- core-implementation-plan:end -->

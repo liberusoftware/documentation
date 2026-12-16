@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-image.md) · [Filament 5](../filament/module-automation-image.md) · [Livewire 4](../livewire/module-automation-image.md) · [React + Inertia](../react/module-automation-image.md) · [Vue + Inertia](../vue/module-automation-image.md) · [Nuxt 4](../nuxt/module-automation-image.md) · [Next.js](../nextjs/module-automation-image.md) · [React Native](../react-native/module-automation-image.md) · [Flutter & Dart](../flutter/module-automation-image.md)
+- [HTTP API contract](../api/module-automation-image.md) · [Filament 5](../filament/module-automation-image.md) · [Livewire 4](../livewire/module-automation-image.md) · [React + Inertia](../react/module-automation-image.md) · [Vue + Inertia](../vue/module-automation-image.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-image.md) · [Next.js](../nextjs/module-automation-image.md) · [React Native](../react-native/module-automation-image.md) · [Flutter & Dart](../flutter/module-automation-image.md)
 <!-- core-implementation-plan:end -->

@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/predictive-models.md) · [Filament 5](../filament/predictive-models.md) · [Livewire 4](../livewire/predictive-models.md) · [React + Inertia](../react/predictive-models.md) · [Vue + Inertia](../vue/predictive-models.md) · [Nuxt 4](../nuxt/predictive-models.md) · [Next.js](../nextjs/predictive-models.md) · [React Native](../react-native/predictive-models.md) · [Flutter & Dart](../flutter/predictive-models.md)
+- [HTTP API contract](../api/predictive-models.md) · [Filament 5](../filament/predictive-models.md) · [Livewire 4](../livewire/predictive-models.md) · [React + Inertia](../react/predictive-models.md) · [Vue + Inertia](../vue/predictive-models.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/predictive-models.md) · [Next.js](../nextjs/predictive-models.md) · [React Native](../react-native/predictive-models.md) · [Flutter & Dart](../flutter/predictive-models.md)
 <!-- core-implementation-plan:end -->

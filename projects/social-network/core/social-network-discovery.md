@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-discovery.md) · [Filament 5](../filament/social-network-discovery.md) · [Livewire 4](../livewire/social-network-discovery.md) · [React + Inertia](../react/social-network-discovery.md) · [Vue + Inertia](../vue/social-network-discovery.md) · [Nuxt 4](../nuxt/social-network-discovery.md) · [Next.js](../nextjs/social-network-discovery.md) · [React Native](../react-native/social-network-discovery.md) · [Flutter & Dart](../flutter/social-network-discovery.md)
+- [HTTP API contract](../api/social-network-discovery.md) · [Filament 5](../filament/social-network-discovery.md) · [Livewire 4](../livewire/social-network-discovery.md) · [React + Inertia](../react/social-network-discovery.md) · [Vue + Inertia](../vue/social-network-discovery.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-discovery.md) · [Next.js](../nextjs/social-network-discovery.md) · [React Native](../react-native/social-network-discovery.md) · [Flutter & Dart](../flutter/social-network-discovery.md)
 <!-- core-implementation-plan:end -->

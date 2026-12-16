@@ -4,7 +4,13 @@
 
 OIDC and SAML SSO connections, controllers, middleware, and JIT provisioning.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/integrations-sso` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ OIDC and SAML SSO connections, controllers, middleware, and JIT provisioning.
 | Providers | `[]` |
 | Capabilities | `integrations.sso` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -27,7 +33,7 @@ OIDC and SAML SSO connections, controllers, middleware, and JIT provisioning.
 
 PSR-4 mappings: `{"Liberu\\Integrations\\Sso\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
@@ -50,11 +56,11 @@ PSR-4 mappings: `{"Liberu\\Integrations\\Sso\\": "src/"}`.
 | `src/Support/SsoEnforcement.php` | `public function enforcingTeamFor(User $user): ?Team`<br>`public function loginRouteFor(Team $team): string` |
 | `src/Support/SsoLogoutState.php` | `public function set(string $url): void`<br>`public function url(): ?string` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **18**.
 

@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/year-end.md) · [Filament 5](../filament/year-end.md) · [Livewire 4](../livewire/year-end.md) · [React + Inertia](../react/year-end.md) · [Vue + Inertia](../vue/year-end.md) · [Nuxt 4](../nuxt/year-end.md) · [Next.js](../nextjs/year-end.md) · [React Native](../react-native/year-end.md) · [Flutter & Dart](../flutter/year-end.md)
+- [HTTP API contract](../api/year-end.md) · [Filament 5](../filament/year-end.md) · [Livewire 4](../livewire/year-end.md) · [React + Inertia](../react/year-end.md) · [Vue + Inertia](../vue/year-end.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/year-end.md) · [Next.js](../nextjs/year-end.md) · [React Native](../react-native/year-end.md) · [Flutter & Dart](../flutter/year-end.md)
 <!-- core-implementation-plan:end -->

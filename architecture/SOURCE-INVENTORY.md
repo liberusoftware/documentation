@@ -1,13 +1,13 @@
 # Source module inventory
 
-These records come from public `liberusoftware` repositories ending in `-laravel`, discovered through the paginated GitHub organization repositories API on 2026-10-25 and cloned into `/home/liberu/projects`. Commit-pinned links identify the scanned source. Source presence does not establish stability or registry availability.
+These records come from public `liberusoftware` Laravel Filament application repositories (`project-*-laravel-filament`), discovered through the paginated GitHub organization repositories API on 2026-10-25 and cloned into `${LIBERU_PROJECTS_DIR}`. Commit-pinned links identify the scanned source. Source presence does not establish stability or registry availability.
 
 ## Reproduce the scan
 
 Keep `repositories.json` in the projects directory as the discovery input. Refresh that list from every page of `https://api.github.com/orgs/liberusoftware/repos?per_page=100`, selecting names ending in `-laravel`. Clone missing repositories, then run:
 
 ```bash
-python3 tools/sync_source_inventory.py --projects /home/liberu/projects
+python3 tools/sync_source_inventory.py --projects "${LIBERU_PROJECTS_DIR}"
 ```
 
 The scanner rejects dirty checkouts, records each HEAD, inspects immediate children of `modules/`, and reads their `composer.json` and `package.json`. It also records tracked files under application source roots and manifest paths outside `modules/`. It does not install or execute package code. Directories without either manifest remain visible. Dependencies, scripts, and source path lists are preserved in [the machine-readable snapshot](source-inventory.json). Semantic capability mapping still requires reading the code: a directory count cannot establish whether a capability exists.

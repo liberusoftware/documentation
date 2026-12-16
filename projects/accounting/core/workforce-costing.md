@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/workforce-costing.md) · [Filament 5](../filament/workforce-costing.md) · [Livewire 4](../livewire/workforce-costing.md) · [React + Inertia](../react/workforce-costing.md) · [Vue + Inertia](../vue/workforce-costing.md) · [Nuxt 4](../nuxt/workforce-costing.md) · [Next.js](../nextjs/workforce-costing.md) · [React Native](../react-native/workforce-costing.md) · [Flutter & Dart](../flutter/workforce-costing.md)
+- [HTTP API contract](../api/workforce-costing.md) · [Filament 5](../filament/workforce-costing.md) · [Livewire 4](../livewire/workforce-costing.md) · [React + Inertia](../react/workforce-costing.md) · [Vue + Inertia](../vue/workforce-costing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/workforce-costing.md) · [Next.js](../nextjs/workforce-costing.md) · [React Native](../react-native/workforce-costing.md) · [Flutter & Dart](../flutter/workforce-costing.md)
 <!-- core-implementation-plan:end -->

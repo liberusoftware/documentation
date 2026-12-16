@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/usage-wallet-and-rebilling.md) · [Filament 5](../filament/usage-wallet-and-rebilling.md) · [Livewire 4](../livewire/usage-wallet-and-rebilling.md) · [React + Inertia](../react/usage-wallet-and-rebilling.md) · [Vue + Inertia](../vue/usage-wallet-and-rebilling.md) · [Nuxt 4](../nuxt/usage-wallet-and-rebilling.md) · [Next.js](../nextjs/usage-wallet-and-rebilling.md) · [React Native](../react-native/usage-wallet-and-rebilling.md) · [Flutter & Dart](../flutter/usage-wallet-and-rebilling.md)
+- [HTTP API contract](../api/usage-wallet-and-rebilling.md) · [Filament 5](../filament/usage-wallet-and-rebilling.md) · [Livewire 4](../livewire/usage-wallet-and-rebilling.md) · [React + Inertia](../react/usage-wallet-and-rebilling.md) · [Vue + Inertia](../vue/usage-wallet-and-rebilling.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/usage-wallet-and-rebilling.md) · [Next.js](../nextjs/usage-wallet-and-rebilling.md) · [React Native](../react-native/usage-wallet-and-rebilling.md) · [Flutter & Dart](../flutter/usage-wallet-and-rebilling.md)
 <!-- core-implementation-plan:end -->

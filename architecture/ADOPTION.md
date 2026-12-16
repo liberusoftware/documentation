@@ -27,4 +27,4 @@ Every profile uses the same core module boundaries, public contracts, migrations
 
 Every project records its chosen profile, data classification, availability target, recovery point/time objectives, expected users and workload, hosting constraints, support owner, backup/restore evidence, and upgrade path. A profile change requires evidence and an ADR when it changes trust boundaries, data residency, public contracts, or recovery guarantees.
 
-See [MODULES.md](MODULES.md), [SECURITY.md](SECURITY.md), [TENANCY.md](TENANCY.md), [POLICY.md](POLICY.md), and the matching standards in [standards/ADOPTION.md](../standards/ADOPTION.md).
+See [MODULES.md](MODULES.md), [SECURITY.md](SECURITY.md), [TENANCY.md](TENANCY.md), [POLICY.md](POLICY.md), [Laravel Go](../standards/LARAVEL-GO.md), [Laravel Rust](../standards/LARAVEL-RUST.md), and the matching standards in [standards/ADOPTION.md](../standards/ADOPTION.md).

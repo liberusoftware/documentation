@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/media-and-documents.md) · [Filament 5](../filament/media-and-documents.md) · [Livewire 4](../livewire/media-and-documents.md) · [React + Inertia](../react/media-and-documents.md) · [Vue + Inertia](../vue/media-and-documents.md) · [Nuxt 4](../nuxt/media-and-documents.md) · [Next.js](../nextjs/media-and-documents.md) · [React Native](../react-native/media-and-documents.md) · [Flutter & Dart](../flutter/media-and-documents.md)
+- [HTTP API contract](../api/media-and-documents.md) · [Filament 5](../filament/media-and-documents.md) · [Livewire 4](../livewire/media-and-documents.md) · [React + Inertia](../react/media-and-documents.md) · [Vue + Inertia](../vue/media-and-documents.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/media-and-documents.md) · [Next.js](../nextjs/media-and-documents.md) · [React Native](../react-native/media-and-documents.md) · [Flutter & Dart](../flutter/media-and-documents.md)
 <!-- core-implementation-plan:end -->

@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/corporate-cards.md) · [Filament 5](../filament/corporate-cards.md) · [Livewire 4](../livewire/corporate-cards.md) · [React + Inertia](../react/corporate-cards.md) · [Vue + Inertia](../vue/corporate-cards.md) · [Nuxt 4](../nuxt/corporate-cards.md) · [Next.js](../nextjs/corporate-cards.md) · [React Native](../react-native/corporate-cards.md) · [Flutter & Dart](../flutter/corporate-cards.md)
+- [HTTP API contract](../api/corporate-cards.md) · [Filament 5](../filament/corporate-cards.md) · [Livewire 4](../livewire/corporate-cards.md) · [React + Inertia](../react/corporate-cards.md) · [Vue + Inertia](../vue/corporate-cards.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/corporate-cards.md) · [Next.js](../nextjs/corporate-cards.md) · [React Native](../react-native/corporate-cards.md) · [Flutter & Dart](../flutter/corporate-cards.md)
 <!-- core-implementation-plan:end -->

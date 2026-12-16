@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-bank-feeds.md) · [Filament 5](../filament/accounting-bank-feeds.md) · [Livewire 4](../livewire/accounting-bank-feeds.md) · [React + Inertia](../react/accounting-bank-feeds.md) · [Vue + Inertia](../vue/accounting-bank-feeds.md) · [Nuxt 4](../nuxt/accounting-bank-feeds.md) · [Next.js](../nextjs/accounting-bank-feeds.md) · [React Native](../react-native/accounting-bank-feeds.md) · [Flutter & Dart](../flutter/accounting-bank-feeds.md)
+- [HTTP API contract](../api/accounting-bank-feeds.md) · [Filament 5](../filament/accounting-bank-feeds.md) · [Livewire 4](../livewire/accounting-bank-feeds.md) · [React + Inertia](../react/accounting-bank-feeds.md) · [Vue + Inertia](../vue/accounting-bank-feeds.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-bank-feeds.md) · [Next.js](../nextjs/accounting-bank-feeds.md) · [React Native](../react-native/accounting-bank-feeds.md) · [Flutter & Dart](../flutter/accounting-bank-feeds.md)
 <!-- core-implementation-plan:end -->

@@ -6,7 +6,7 @@ Compared **133 repeated identities**: **89 have matching runtime files and selec
 
 ## Method and reproduction
 
-Run `python3 tools/compare_shared_modules.py --projects /home/liberu/projects` after regenerating the source inventory. Dirty checkouts and changed HEADs are rejected.
+Run `python3 tools/compare_shared_modules.py --projects "${LIBERU_PROJECTS_DIR}"` after regenerating the source inventory. Dirty checkouts and changed HEADs are rejected.
 
 Runtime comparison includes `src/`, `database/`, `routes/`, `resources/`, `config/`, `lang/`, and `module.json`. Each relative filename and its SHA-256 content digest contribute to the group fingerprint. Selected Composer/npm runtime metadata is compared separately; tests have separate fingerprints. Documentation, release metadata, root build tools, and other files outside those roots are not part of the runtime equality claim. A version/default change in `module.json` counts as a difference.
 

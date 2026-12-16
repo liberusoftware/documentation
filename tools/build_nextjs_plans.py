@@ -77,7 +77,8 @@ def main():
     proposals=defaultdict(set)
     for key in groups:
         project,stem=homes[key]
-        name=('module-'+key.split('/')[-1].removeprefix('module-')+'-nextjs') if not key.startswith('planned:') else f'module-{project}-{stem}-nextjs'
+        base=(key.split('/')[-1].removeprefix('module-') if not key.startswith('planned:') else (stem if project=='boilerplate' else (stem if stem.startswith(project+'-') else f'{project}-{stem}')))
+        name=f'module-{base}-nextjs'
         proposals[name].add(key)
     collision_keys=set().union(*(keys for keys in proposals.values() if len(keys)>1)) if any(len(v)>1 for v in proposals.values()) else set()
     output={};canonical_written=0;aliases_written=0;preserved=0
@@ -92,7 +93,8 @@ def main():
             for choice in mapping[consumer_project]['designs'][consumer_stem]['layers']['api']:
                 api_sources.setdefault(choice['identity'],(consumer_project,choice))
         api=[choice for _,choice in api_sources.values()]
-        name=('module-'+key.split('/')[-1].removeprefix('module-')+'-nextjs') if not key.startswith('planned:') else f'module-{project}-{stem}-nextjs'
+        base=(key.split('/')[-1].removeprefix('module-') if not key.startswith('planned:') else (stem if project=='boilerplate' else (stem if stem.startswith(project+'-') else f'{project}-{stem}')))
+        name=f'module-{base}-nextjs'
         title=title_for(project,stem)
         keep_existing=home.exists() and MARKER not in home.read_text()
         if keep_existing:
@@ -110,7 +112,12 @@ def main():
             slug=PROJECT_SLUGS.get(project,project)
             cap_key=f'liberusoftware/music-{stem}' if project=='music' else key
             skel=skeleton_lookup.get((cap_key,'next-react'))
-            skel_repo_cell=(f'[{skel["repository"]}](https://github.com/liberusoftware/{skel["repository"]}) (`{skel["intendedPackageIdentity"]}`)' if skel and skel.get('state') in ('published','verified-existing') else f'`{name}` (pending repository provisioning)')
+            if skel and skel.get('state') in ('published','verified-existing'):
+                skel_repo_cell=f'[{skel["repository"]}](https://github.com/liberusoftware/{skel["repository"]}) (`{skel["intendedPackageIdentity"]}`)'
+            elif skel:
+                skel_repo_cell=f'`{skel["repository"]}` (`{skel["intendedPackageIdentity"]}`, planned skeleton)'
+            else:
+                skel_repo_cell=f'`{name}` (planned skeleton)'
             domain_mod=design.get('design_alias') or stem
             lines=[f'# {title}: Next.js presentation plan','',MARKER,'',
                    '**Status:** proposed adapter over a published capability skeleton, not a certified npm release. The source entry points below describe reviewed locations/signatures; screen, route and component decisions are implementation targets until the API and UI contracts are verified.','',
@@ -122,7 +129,7 @@ def main():
                    '| Delivery boundary | Repository / specification | Role in implementation |',
                    '| --- | --- | --- |',
                    f'| Product Next.js host skeleton | [`project-{slug}-next-react`](https://github.com/liberusoftware/project-{slug}-next-react) | Application App Router shell, session/BFF boundary, layout, and route composition ([template](https://github.com/liberusoftware/project-boilerplate-next-react) · [wayfinder](../../wayfinders/next-react.md) · [runbook](../../../guides/presentation/NEXTJS.md)) |',
-                   f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) | Product HTTP composition root publishing versioned `/api/v1` contracts ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
+                   f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Product HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` contracts ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                    f'| Capability Next.js module skeleton | {skel_repo_cell} | Reusable React Server/Client component and typed DTO adapter ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |','']
             if len(pairs)>1:
                 lines += [f'This plan is the shared documentation home for **{len(pairs)} existing design spellings/consumer scopes** that map to the same core identity. They reference one adapter plan rather than create competing implementations. Source variants still need compatibility review before a common release.','']

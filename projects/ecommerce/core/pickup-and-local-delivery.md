@@ -65,5 +65,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/pickup-and-local-delivery.md) · [Filament 5](../filament/pickup-and-local-delivery.md) · [Livewire 4](../livewire/pickup-and-local-delivery.md) · [React + Inertia](../react/pickup-and-local-delivery.md) · [Vue + Inertia](../vue/pickup-and-local-delivery.md) · [Nuxt 4](../nuxt/pickup-and-local-delivery.md) · [Next.js](../nextjs/pickup-and-local-delivery.md) · [React Native](../react-native/pickup-and-local-delivery.md) · [Flutter & Dart](../flutter/pickup-and-local-delivery.md)
+- [HTTP API contract](../api/pickup-and-local-delivery.md) · [Filament 5](../filament/pickup-and-local-delivery.md) · [Livewire 4](../livewire/pickup-and-local-delivery.md) · [React + Inertia](../react/pickup-and-local-delivery.md) · [Vue + Inertia](../vue/pickup-and-local-delivery.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/pickup-and-local-delivery.md) · [Next.js](../nextjs/pickup-and-local-delivery.md) · [React Native](../react-native/pickup-and-local-delivery.md) · [Flutter & Dart](../flutter/pickup-and-local-delivery.md)
 <!-- core-implementation-plan:end -->

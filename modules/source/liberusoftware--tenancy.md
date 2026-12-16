@@ -4,7 +4,13 @@
 
 Shared Filament and Jetstream team tenancy with scoped runtime context and Eloquent isolation.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/tenancy` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Shared Filament and Jetstream team tenancy with scoped runtime context and Eloqu
 | Providers | `["Liberu\\Foundation\\Tenancy\\TenancyServiceProvider"]` |
 | Capabilities | `foundation.tenancy` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -28,7 +34,7 @@ Shared Filament and Jetstream team tenancy with scoped runtime context and Eloqu
 
 PSR-4 mappings: `{"Liberu\\Foundation\\Tenancy\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
@@ -42,11 +48,11 @@ PSR-4 mappings: `{"Liberu\\Foundation\\Tenancy\\": "src/"}`.
 | `src/TenancyServiceProvider.php` | `public function register(): void` |
 | `src/TenantContext.php` | `public function set(?int $teamId): void`<br>`public function clear(): void`<br>`public function forUser(?Authenticatable $user): ?int`<br>`public function currentId(): ?int` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **2**.
 

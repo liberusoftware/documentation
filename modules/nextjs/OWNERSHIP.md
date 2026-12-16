@@ -1,6 +1,6 @@
 # Next.js adapter ownership and reuse
 
-The documentation preserves **1420 module spellings** across **16 scopes**, with **645 adapter plan groups**. 775 consumer/alias documents reference shared homes rather than claiming separate implementations. These are design/documentation homes, not a registry availability or stability claim.
+The documentation preserves **1433 module spellings** across **16 scopes**, with **657 adapter plan groups**. 776 consumer/alias documents reference shared homes rather than claiming separate implementations. These are design/documentation homes, not a registry availability or stability claim.
 
 Groups use exact observed core identities where one name match exists. Different PHP identities are not silently merged by similar spelling. Planned scopes without a source match remain separate, including all Ecommerce modules. Source variants and PHP/API compatibility must be reviewed before a shared npm release.
 
@@ -160,7 +160,7 @@ Groups use exact observed core identities where one name match exists. Different
 | `liberusoftware/module-accounting-workpapers` | [Plan](../../projects/accounting/nextjs/workpapers.md) | 2 |
 | `liberusoftware/module-accounting-xero-migration` | [Plan](../../projects/accounting/nextjs/xero-migration.md) | 2 |
 | `liberusoftware/module-accounting-year-end` | [Plan](../../projects/accounting/nextjs/year-end.md) | 2 |
-| `liberusoftware/module-billing-billing-core` | [Plan](../../projects/billing/nextjs/billing-core.md) | 2 |
+| `liberusoftware/module-billing-billing-core` | [Plan](../../projects/billing/nextjs/billing-core.md) | 3 |
 | `liberusoftware/module-billing-catalog` | [Plan](../../projects/billing/nextjs/catalog.md) | 2 |
 | `liberusoftware/module-billing-collections` | [Plan](../../projects/billing/nextjs/collections.md) | 2 |
 | `liberusoftware/module-billing-communications` | [Plan](../../projects/billing/nextjs/communications.md) | 2 |
@@ -463,10 +463,20 @@ Groups use exact observed core identities where one name match exists. Different
 | `liberusoftware/theme-support` | [Plan](../../projects/boilerplate/nextjs/theme-support.md) | 11 |
 | `liberusoftware/two-factor-authentication` | [Plan](../../projects/boilerplate/nextjs/two-factor-authentication.md) | 11 |
 | `liberusoftware/webhooks` | [Plan](../../projects/boilerplate/nextjs/webhooks.md) | 11 |
-| `planned:billing:module-billing-core` | [Plan](../../projects/billing/nextjs/module-billing-core.md) | 1 |
 | `planned:billing:referrals` | [Plan](../../projects/billing/nextjs/referrals.md) | 1 |
 | `planned:boilerplate:affiliate-contracts` | [Plan](../../projects/boilerplate/nextjs/affiliate-contracts.md) | 1 |
 | `planned:boilerplate:affiliates` | [Plan](../../projects/boilerplate/nextjs/affiliates.md) | 1 |
+| `planned:boilerplate:integrations-google` | [Plan](../../projects/boilerplate/nextjs/integrations-google.md) | 1 |
+| `planned:boilerplate:integrations-imap-pop3` | [Plan](../../projects/boilerplate/nextjs/integrations-imap-pop3.md) | 1 |
+| `planned:boilerplate:integrations-linkedin` | [Plan](../../projects/boilerplate/nextjs/integrations-linkedin.md) | 1 |
+| `planned:boilerplate:integrations-mailchimp` | [Plan](../../projects/boilerplate/nextjs/integrations-mailchimp.md) | 1 |
+| `planned:boilerplate:integrations-meta` | [Plan](../../projects/boilerplate/nextjs/integrations-meta.md) | 1 |
+| `planned:boilerplate:integrations-microsoft` | [Plan](../../projects/boilerplate/nextjs/integrations-microsoft.md) | 1 |
+| `planned:boilerplate:integrations-sso` | [Plan](../../projects/boilerplate/nextjs/integrations-sso.md) | 1 |
+| `planned:boilerplate:integrations-stripe` | [Plan](../../projects/boilerplate/nextjs/integrations-stripe.md) | 1 |
+| `planned:boilerplate:integrations-twilio` | [Plan](../../projects/boilerplate/nextjs/integrations-twilio.md) | 1 |
+| `planned:boilerplate:integrations-twitter` | [Plan](../../projects/boilerplate/nextjs/integrations-twitter.md) | 1 |
+| `planned:boilerplate:integrations-zernio` | [Plan](../../projects/boilerplate/nextjs/integrations-zernio.md) | 1 |
 | `planned:boilerplate:passkeys` | [Plan](../../projects/boilerplate/nextjs/passkeys.md) | 1 |
 | `planned:boilerplate:payment-adyen` | [Plan](../../projects/boilerplate/nextjs/payment-adyen.md) | 1 |
 | `planned:boilerplate:payment-contracts` | [Plan](../../projects/boilerplate/nextjs/payment-contracts.md) | 1 |
@@ -477,6 +487,8 @@ Groups use exact observed core identities where one name match exists. Different
 | `planned:boilerplate:payment-paypal` | [Plan](../../projects/boilerplate/nextjs/payment-paypal.md) | 1 |
 | `planned:boilerplate:payment-square` | [Plan](../../projects/boilerplate/nextjs/payment-square.md) | 1 |
 | `planned:boilerplate:payment-stripe` | [Plan](../../projects/boilerplate/nextjs/payment-stripe.md) | 1 |
+| `planned:boilerplate:tenancy` | [Plan](../../projects/boilerplate/nextjs/tenancy.md) | 1 |
+| `planned:boilerplate:users-roles` | [Plan](../../projects/boilerplate/nextjs/users-roles.md) | 1 |
 | `planned:cms:audit-and-history` | [Plan](../../projects/cms/nextjs/audit-and-history.md) | 1 |
 | `planned:cms:cms` | [Plan](../../projects/cms/nextjs/cms.md) | 1 |
 | `planned:cms:content-entities` | [Plan](../../projects/cms/nextjs/content-entities.md) | 1 |

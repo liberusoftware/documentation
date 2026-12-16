@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/block-editor.md) · [Filament 5](../filament/block-editor.md) · [Livewire 4](../livewire/block-editor.md) · [React + Inertia](../react/block-editor.md) · [Vue + Inertia](../vue/block-editor.md) · [Nuxt 4](../nuxt/block-editor.md) · [Next.js](../nextjs/block-editor.md) · [React Native](../react-native/block-editor.md) · [Flutter & Dart](../flutter/block-editor.md)
+- [HTTP API contract](../api/block-editor.md) · [Filament 5](../filament/block-editor.md) · [Livewire 4](../livewire/block-editor.md) · [React + Inertia](../react/block-editor.md) · [Vue + Inertia](../vue/block-editor.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/block-editor.md) · [Next.js](../nextjs/block-editor.md) · [React Native](../react-native/block-editor.md) · [Flutter & Dart](../flutter/block-editor.md)
 <!-- core-implementation-plan:end -->

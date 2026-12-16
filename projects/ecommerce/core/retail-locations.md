@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/retail-locations.md) · [Filament 5](../filament/retail-locations.md) · [Livewire 4](../livewire/retail-locations.md) · [React + Inertia](../react/retail-locations.md) · [Vue + Inertia](../vue/retail-locations.md) · [Nuxt 4](../nuxt/retail-locations.md) · [Next.js](../nextjs/retail-locations.md) · [React Native](../react-native/retail-locations.md) · [Flutter & Dart](../flutter/retail-locations.md)
+- [HTTP API contract](../api/retail-locations.md) · [Filament 5](../filament/retail-locations.md) · [Livewire 4](../livewire/retail-locations.md) · [React + Inertia](../react/retail-locations.md) · [Vue + Inertia](../vue/retail-locations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/retail-locations.md) · [Next.js](../nextjs/retail-locations.md) · [React Native](../react-native/retail-locations.md) · [Flutter & Dart](../flutter/retail-locations.md)
 <!-- core-implementation-plan:end -->

@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-web-intent.md) · [Filament 5](../filament/crm-web-intent.md) · [Livewire 4](../livewire/crm-web-intent.md) · [React + Inertia](../react/crm-web-intent.md) · [Vue + Inertia](../vue/crm-web-intent.md) · [Nuxt 4](../nuxt/crm-web-intent.md) · [Next.js](../nextjs/crm-web-intent.md) · [React Native](../react-native/crm-web-intent.md) · [Flutter & Dart](../flutter/crm-web-intent.md)
+- [HTTP API contract](../api/crm-web-intent.md) · [Filament 5](../filament/crm-web-intent.md) · [Livewire 4](../livewire/crm-web-intent.md) · [React + Inertia](../react/crm-web-intent.md) · [Vue + Inertia](../vue/crm-web-intent.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-web-intent.md) · [Next.js](../nextjs/crm-web-intent.md) · [React Native](../react-native/crm-web-intent.md) · [Flutter & Dart](../flutter/crm-web-intent.md)
 <!-- core-implementation-plan:end -->

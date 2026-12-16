@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/campaigns.md) · [Filament 5](../filament/campaigns.md) · [Livewire 4](../livewire/campaigns.md) · [React + Inertia](../react/campaigns.md) · [Vue + Inertia](../vue/campaigns.md) · [Nuxt 4](../nuxt/campaigns.md) · [Next.js](../nextjs/campaigns.md) · [React Native](../react-native/campaigns.md) · [Flutter & Dart](../flutter/campaigns.md)
+- [HTTP API contract](../api/campaigns.md) · [Filament 5](../filament/campaigns.md) · [Livewire 4](../livewire/campaigns.md) · [React + Inertia](../react/campaigns.md) · [Vue + Inertia](../vue/campaigns.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/campaigns.md) · [Next.js](../nextjs/campaigns.md) · [React Native](../react-native/campaigns.md) · [Flutter & Dart](../flutter/campaigns.md)
 <!-- core-implementation-plan:end -->

@@ -3,8 +3,8 @@
 ## Composition and Implementation Scope
 
 **Status:** Canonical Liberu deployment plan
-**Target stack:** Laravel 13, PHP 8.5, Filament 5, Livewire 4
-**Architecture:** [MODULES.md](../architecture/MODULES.md) · [projects/boilerplate/BOILERPLATE.md](../projects/boilerplate/BOILERPLATE.md) · [THEMES.md](../standards/THEMES.md) · [API.md](../architecture/API.md)
+**Target stack:** Laravel 13, PHP 8.5, Filament 5, Livewire 4 — with compiled **Go** ([Laravel Go](../standards/LARAVEL-GO.md)) and **Rust** ([Laravel Rust](../standards/LARAVEL-RUST.md)) full-stack backend/API alternatives reusing Liberu's Inertia 3 React/Vue frontend modules
+**Architecture:** [MODULES.md](../architecture/MODULES.md) · [projects/boilerplate/BOILERPLATE.md](../projects/boilerplate/BOILERPLATE.md) · [THEMES.md](../standards/THEMES.md) · [API.md](../architecture/API.md) · [LARAVEL-GO.md](../standards/LARAVEL-GO.md) · [LARAVEL-RUST.md](../standards/LARAVEL-RUST.md)
 
 ## 1. Purpose
 

@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/knowledge-base.md) · [Filament 5](../filament/knowledge-base.md) · [Livewire 4](../livewire/knowledge-base.md) · [React + Inertia](../react/knowledge-base.md) · [Vue + Inertia](../vue/knowledge-base.md) · [Nuxt 4](../nuxt/knowledge-base.md) · [Next.js](../nextjs/knowledge-base.md) · [React Native](../react-native/knowledge-base.md) · [Flutter & Dart](../flutter/knowledge-base.md)
+- [HTTP API contract](../api/knowledge-base.md) · [Filament 5](../filament/knowledge-base.md) · [Livewire 4](../livewire/knowledge-base.md) · [React + Inertia](../react/knowledge-base.md) · [Vue + Inertia](../vue/knowledge-base.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/knowledge-base.md) · [Next.js](../nextjs/knowledge-base.md) · [React Native](../react-native/knowledge-base.md) · [Flutter & Dart](../flutter/knowledge-base.md)
 <!-- core-implementation-plan:end -->

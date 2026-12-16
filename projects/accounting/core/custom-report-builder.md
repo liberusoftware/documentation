@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/custom-report-builder.md) · [Filament 5](../filament/custom-report-builder.md) · [Livewire 4](../livewire/custom-report-builder.md) · [React + Inertia](../react/custom-report-builder.md) · [Vue + Inertia](../vue/custom-report-builder.md) · [Nuxt 4](../nuxt/custom-report-builder.md) · [Next.js](../nextjs/custom-report-builder.md) · [React Native](../react-native/custom-report-builder.md) · [Flutter & Dart](../flutter/custom-report-builder.md)
+- [HTTP API contract](../api/custom-report-builder.md) · [Filament 5](../filament/custom-report-builder.md) · [Livewire 4](../livewire/custom-report-builder.md) · [React + Inertia](../react/custom-report-builder.md) · [Vue + Inertia](../vue/custom-report-builder.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/custom-report-builder.md) · [Next.js](../nextjs/custom-report-builder.md) · [React Native](../react-native/custom-report-builder.md) · [Flutter & Dart](../flutter/custom-report-builder.md)
 <!-- core-implementation-plan:end -->

@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/consent-and-preferences.md) · [Filament 5](../filament/consent-and-preferences.md) · [Livewire 4](../livewire/consent-and-preferences.md) · [React + Inertia](../react/consent-and-preferences.md) · [Vue + Inertia](../vue/consent-and-preferences.md) · [Nuxt 4](../nuxt/consent-and-preferences.md) · [Next.js](../nextjs/consent-and-preferences.md) · [React Native](../react-native/consent-and-preferences.md) · [Flutter & Dart](../flutter/consent-and-preferences.md)
+- [HTTP API contract](../api/consent-and-preferences.md) · [Filament 5](../filament/consent-and-preferences.md) · [Livewire 4](../livewire/consent-and-preferences.md) · [React + Inertia](../react/consent-and-preferences.md) · [Vue + Inertia](../vue/consent-and-preferences.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/consent-and-preferences.md) · [Next.js](../nextjs/consent-and-preferences.md) · [React Native](../react-native/consent-and-preferences.md) · [Flutter & Dart](../flutter/consent-and-preferences.md)
 <!-- core-implementation-plan:end -->

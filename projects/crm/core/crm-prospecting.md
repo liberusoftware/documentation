@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-prospecting.md) · [Filament 5](../filament/crm-prospecting.md) · [Livewire 4](../livewire/crm-prospecting.md) · [React + Inertia](../react/crm-prospecting.md) · [Vue + Inertia](../vue/crm-prospecting.md) · [Nuxt 4](../nuxt/crm-prospecting.md) · [Next.js](../nextjs/crm-prospecting.md) · [React Native](../react-native/crm-prospecting.md) · [Flutter & Dart](../flutter/crm-prospecting.md)
+- [HTTP API contract](../api/crm-prospecting.md) · [Filament 5](../filament/crm-prospecting.md) · [Livewire 4](../livewire/crm-prospecting.md) · [React + Inertia](../react/crm-prospecting.md) · [Vue + Inertia](../vue/crm-prospecting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-prospecting.md) · [Next.js](../nextjs/crm-prospecting.md) · [React Native](../react-native/crm-prospecting.md) · [Flutter & Dart](../flutter/crm-prospecting.md)
 <!-- core-implementation-plan:end -->

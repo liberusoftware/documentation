@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-tax-returns.md) · [Filament 5](../filament/accounting-tax-returns.md) · [Livewire 4](../livewire/accounting-tax-returns.md) · [React + Inertia](../react/accounting-tax-returns.md) · [Vue + Inertia](../vue/accounting-tax-returns.md) · [Nuxt 4](../nuxt/accounting-tax-returns.md) · [Next.js](../nextjs/accounting-tax-returns.md) · [React Native](../react-native/accounting-tax-returns.md) · [Flutter & Dart](../flutter/accounting-tax-returns.md)
+- [HTTP API contract](../api/accounting-tax-returns.md) · [Filament 5](../filament/accounting-tax-returns.md) · [Livewire 4](../livewire/accounting-tax-returns.md) · [React + Inertia](../react/accounting-tax-returns.md) · [Vue + Inertia](../vue/accounting-tax-returns.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-tax-returns.md) · [Next.js](../nextjs/accounting-tax-returns.md) · [React Native](../react-native/accounting-tax-returns.md) · [Flutter & Dart](../flutter/accounting-tax-returns.md)
 <!-- core-implementation-plan:end -->

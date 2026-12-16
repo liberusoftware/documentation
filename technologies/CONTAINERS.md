@@ -1,6 +1,6 @@
 # Containers and local services technology reference
 
-Containers are an optional delivery and development tool for consistent PHP, Node.js, database, queue, and browser-test environments. A small personal deployment may use native services; enterprise deployments should document image provenance, patching, secrets, backups, and resource limits.
+Containers are an optional delivery and development tool for consistent PHP, Go ([Laravel Go](LARAVEL-GO.md)), Rust ([Laravel Rust](LARAVEL-RUST.md)), Node.js, database, queue, and browser-test environments. Compiled Go and Rust hosts ship as minimal multi-stage container images alongside their Vite-built Inertia React/Vue assets. A small personal deployment may use native services; enterprise deployments should document image provenance, patching, secrets, backups, and resource limits.
 
 ## Practical baseline
 

@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-static-publishing.md) · [Filament 5](../filament/module-cms-static-publishing.md) · [Livewire 4](../livewire/module-cms-static-publishing.md) · [React + Inertia](../react/module-cms-static-publishing.md) · [Vue + Inertia](../vue/module-cms-static-publishing.md) · [Nuxt 4](../nuxt/module-cms-static-publishing.md) · [Next.js](../nextjs/module-cms-static-publishing.md) · [React Native](../react-native/module-cms-static-publishing.md) · [Flutter & Dart](../flutter/module-cms-static-publishing.md)
+- [HTTP API contract](../api/module-cms-static-publishing.md) · [Filament 5](../filament/module-cms-static-publishing.md) · [Livewire 4](../livewire/module-cms-static-publishing.md) · [React + Inertia](../react/module-cms-static-publishing.md) · [Vue + Inertia](../vue/module-cms-static-publishing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-static-publishing.md) · [Next.js](../nextjs/module-cms-static-publishing.md) · [React Native](../react-native/module-cms-static-publishing.md) · [Flutter & Dart](../flutter/module-cms-static-publishing.md)
 <!-- core-implementation-plan:end -->

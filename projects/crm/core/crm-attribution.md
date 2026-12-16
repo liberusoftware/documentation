@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-attribution.md) · [Filament 5](../filament/crm-attribution.md) · [Livewire 4](../livewire/crm-attribution.md) · [React + Inertia](../react/crm-attribution.md) · [Vue + Inertia](../vue/crm-attribution.md) · [Nuxt 4](../nuxt/crm-attribution.md) · [Next.js](../nextjs/crm-attribution.md) · [React Native](../react-native/crm-attribution.md) · [Flutter & Dart](../flutter/crm-attribution.md)
+- [HTTP API contract](../api/crm-attribution.md) · [Filament 5](../filament/crm-attribution.md) · [Livewire 4](../livewire/crm-attribution.md) · [React + Inertia](../react/crm-attribution.md) · [Vue + Inertia](../vue/crm-attribution.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-attribution.md) · [Next.js](../nextjs/crm-attribution.md) · [React Native](../react-native/crm-attribution.md) · [Flutter & Dart](../flutter/crm-attribution.md)
 <!-- core-implementation-plan:end -->

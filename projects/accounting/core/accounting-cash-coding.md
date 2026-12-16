@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-cash-coding.md) · [Filament 5](../filament/accounting-cash-coding.md) · [Livewire 4](../livewire/accounting-cash-coding.md) · [React + Inertia](../react/accounting-cash-coding.md) · [Vue + Inertia](../vue/accounting-cash-coding.md) · [Nuxt 4](../nuxt/accounting-cash-coding.md) · [Next.js](../nextjs/accounting-cash-coding.md) · [React Native](../react-native/accounting-cash-coding.md) · [Flutter & Dart](../flutter/accounting-cash-coding.md)
+- [HTTP API contract](../api/accounting-cash-coding.md) · [Filament 5](../filament/accounting-cash-coding.md) · [Livewire 4](../livewire/accounting-cash-coding.md) · [React + Inertia](../react/accounting-cash-coding.md) · [Vue + Inertia](../vue/accounting-cash-coding.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-cash-coding.md) · [Next.js](../nextjs/accounting-cash-coding.md) · [React Native](../react-native/accounting-cash-coding.md) · [Flutter & Dart](../flutter/accounting-cash-coding.md)
 <!-- core-implementation-plan:end -->

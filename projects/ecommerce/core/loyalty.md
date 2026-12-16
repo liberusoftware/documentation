@@ -65,5 +65,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/loyalty.md) · [Filament 5](../filament/loyalty.md) · [Livewire 4](../livewire/loyalty.md) · [React + Inertia](../react/loyalty.md) · [Vue + Inertia](../vue/loyalty.md) · [Nuxt 4](../nuxt/loyalty.md) · [Next.js](../nextjs/loyalty.md) · [React Native](../react-native/loyalty.md) · [Flutter & Dart](../flutter/loyalty.md)
+- [HTTP API contract](../api/loyalty.md) · [Filament 5](../filament/loyalty.md) · [Livewire 4](../livewire/loyalty.md) · [React + Inertia](../react/loyalty.md) · [Vue + Inertia](../vue/loyalty.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/loyalty.md) · [Next.js](../nextjs/loyalty.md) · [React Native](../react-native/loyalty.md) · [Flutter & Dart](../flutter/loyalty.md)
 <!-- core-implementation-plan:end -->

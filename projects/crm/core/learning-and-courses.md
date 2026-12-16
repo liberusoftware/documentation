@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/learning-and-courses.md) · [Filament 5](../filament/learning-and-courses.md) · [Livewire 4](../livewire/learning-and-courses.md) · [React + Inertia](../react/learning-and-courses.md) · [Vue + Inertia](../vue/learning-and-courses.md) · [Nuxt 4](../nuxt/learning-and-courses.md) · [Next.js](../nextjs/learning-and-courses.md) · [React Native](../react-native/learning-and-courses.md) · [Flutter & Dart](../flutter/learning-and-courses.md)
+- [HTTP API contract](../api/learning-and-courses.md) · [Filament 5](../filament/learning-and-courses.md) · [Livewire 4](../livewire/learning-and-courses.md) · [React + Inertia](../react/learning-and-courses.md) · [Vue + Inertia](../vue/learning-and-courses.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/learning-and-courses.md) · [Next.js](../nextjs/learning-and-courses.md) · [React Native](../react-native/learning-and-courses.md) · [Flutter & Dart](../flutter/learning-and-courses.md)
 <!-- core-implementation-plan:end -->

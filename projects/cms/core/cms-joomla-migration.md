@@ -67,5 +67,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-joomla-migration.md) · [Filament 5](../filament/cms-joomla-migration.md) · [Livewire 4](../livewire/cms-joomla-migration.md) · [React + Inertia](../react/cms-joomla-migration.md) · [Vue + Inertia](../vue/cms-joomla-migration.md) · [Nuxt 4](../nuxt/cms-joomla-migration.md) · [Next.js](../nextjs/cms-joomla-migration.md) · [React Native](../react-native/cms-joomla-migration.md) · [Flutter & Dart](../flutter/cms-joomla-migration.md)
+- [HTTP API contract](../api/cms-joomla-migration.md) · [Filament 5](../filament/cms-joomla-migration.md) · [Livewire 4](../livewire/cms-joomla-migration.md) · [React + Inertia](../react/cms-joomla-migration.md) · [Vue + Inertia](../vue/cms-joomla-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-joomla-migration.md) · [Next.js](../nextjs/cms-joomla-migration.md) · [React Native](../react-native/cms-joomla-migration.md) · [Flutter & Dart](../flutter/cms-joomla-migration.md)
 <!-- core-implementation-plan:end -->

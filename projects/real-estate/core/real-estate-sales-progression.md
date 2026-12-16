@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-sales-progression.md) · [Filament 5](../filament/real-estate-sales-progression.md) · [Livewire 4](../livewire/real-estate-sales-progression.md) · [React + Inertia](../react/real-estate-sales-progression.md) · [Vue + Inertia](../vue/real-estate-sales-progression.md) · [Nuxt 4](../nuxt/real-estate-sales-progression.md) · [Next.js](../nextjs/real-estate-sales-progression.md) · [React Native](../react-native/real-estate-sales-progression.md) · [Flutter & Dart](../flutter/real-estate-sales-progression.md)
+- [HTTP API contract](../api/real-estate-sales-progression.md) · [Filament 5](../filament/real-estate-sales-progression.md) · [Livewire 4](../livewire/real-estate-sales-progression.md) · [React + Inertia](../react/real-estate-sales-progression.md) · [Vue + Inertia](../vue/real-estate-sales-progression.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-sales-progression.md) · [Next.js](../nextjs/real-estate-sales-progression.md) · [React Native](../react-native/real-estate-sales-progression.md) · [Flutter & Dart](../flutter/real-estate-sales-progression.md)
 <!-- core-implementation-plan:end -->

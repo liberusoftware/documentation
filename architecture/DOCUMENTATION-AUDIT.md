@@ -1,58 +1,238 @@
-# Documentation objective audit
-
-This audit covers the requested documentation improvement, source discovery/synchronization, presentation planning, enterprise composition and package lifecycle guidance. It does not certify that every planned application feature or package is implemented, released or production ready. Source facts are tied to the recorded commits, including when active project worktrees later change.
-
-## Requirement and evidence review
-
-| Requested outcome | Evidence inspected | Result and scope |
-| --- | --- | --- |
-| Comprehensive documentation organized using the existing parts | Root getting-started/installation/technology navigation; architecture/standards/technology references; project feature/core/API/presentation indexes; task guides and source references | Covered. Existing parts and module paths are retained; complete indexes expose every sibling document and distinguish specifications from releases. |
-| Improve every project and module | 16 project scope maps (including Music DAW); 1,395 feature documents plus 12 retained foundation spellings; 1,407 core/adapter/task document sets; 1,721 source references spanning 2,273 physical package locations | Covered. Every module document across all 16 projects includes a multi-aspect feature breakdown, cross-technology delivery matrix, skeleton repository links, `-laravel-api` backend integration, and observed source entry points. |
-| Improve all presentation layers | Core/API and Filament, Livewire, React/Inertia, Vue/Inertia, Nuxt, Next.js, React Native, Flutter mobile, Dart mobile, and Dart desktop documents; presentation runbooks; capability skeleton catalogs; wayfinder specifications | Covered. Every technology layer has a structured feature/aspect implementation matrix, skeleton repository mapping (`project-*` and `module-*`), shared `-laravel-api` backend integration, and verification gates. |
-| Add Next.js modules | 1,407 Next.js documents, the 632-group ownership registry and 775 consumer/alias links | Covered. Plans include domain surfaces, skeleton repositories (`module-*-nextjs`), `project-{slug}-next-react` hosts, `project-{slug}-laravel-api` backend integration, and available source query/command/route/model evidence. |
-| Explain React/Inertia reuse with Next.js correctly | Next.js/Inertia standards, presentation guide, 2,752 clarified React/Vue plans, source-backed pipeline walkthrough and enterprise plans | Covered. Framework-independent UI/DTOs can be shared; Inertia visits/redirects and Next.js routing/session/server-client integration remain distinct. A REST JSON response is not an Inertia page. |
-| Expand SAP enterprise design across domains and layers | Observed SAP foundation map; composition design; 16 detailed domain briefs; explicit API examples/request schemas; 128 aligned core/presentation plans, 16 Next.js plans and 16 task guides | Covered. Business records, state transitions, permissions, owner integrations, failures and layer delivery are concrete design targets. The 40-module foundation host is not presented as implementation of the whole enterprise suite. |
-| Provide Composer guidance for PHP modules | Composer lifecycle guide, module authoring/release guides, actual project scripts and module-manager command sources | Covered. Installation, custom installer/tracked trees, enablement, path development, constraints/locks, project/package updates, troubleshooting and Packagist release verification are explained. |
-| Provide npm guidance for JavaScript modules | npm lifecycle guide, Next.js/presentation standards, project root package metadata and scripts | Covered. Workspaces/local packages, peers/exports/builds, tarball/clean-consumer verification, updates, scoped publishing and release channels are explained. Private application roots and non-npm/Dart distribution are distinguished. |
-| Explain updating modules while using project clones and publishing where relevant | Both lifecycle guides, 14 project development guides and documentation-maintenance workflow | Covered. Application-owned source, installed tracked copies, independent repositories and submodules have separate update responsibilities; publishing is a maintainer workflow rather than an action performed by this documentation scan. |
-| Reduce avoidable duplication and reuse existing products in SAP | Shared ownership rules; 133 repeated-identity comparisons; 44 package-specific adoption profiles; platform reuse guide; Next.js registry and SAP composition | Covered as documentation/design work. One writer is retained per business responsibility, alternate spellings do not mandate new implementations, and distinct schemas/namespaces are not silently merged. Stability and migration/consumer evidence are required before adoption. |
-| Clone every listed `-laravel` project under the requested directory | Full public organization discovery through 24 API pages; 14-repository snapshot and clone/inventory records | Covered for the recorded discovery. `project-enterprise-sap-laravel-filament`, found on page 23, is included. Original clones remain under `/home/liberu/projects`; concurrent edits are preserved. |
-| Scan contained modules, add newly observed modules and synchronize data | Inventory, source reference index, per-project inventories/maps and package references; recursive tracked-manifest check | Covered. All 2,273 tracked physical Composer manifests under `modules/` are direct module manifests; no additional nested manifests were found. Seventy compatibility aliases and 13 non-package directories are recorded separately. Every observed package has a reference, including unmatched/shared foundation entries. |
-| Preserve Ecommerce modules, including implementations outside `modules/` | Original scope byte comparison; all 1,191 pre-existing Ecommerce documentation files; application capability map and task/source indexes | Covered. No original module file is removed and the original product scope is byte-for-byte preserved. Application-owned catalog, checkout, orders, payments, store context and other implementations remain documented. |
-| Commit and push using the requested identity after content is complete | Repository-local Git configuration, delivered commit author and remote branch SHA | Delivery is verified directly in Git after the content/validation gate. This document is not self-referential proof of its own commit or push. |
-
-## Semantic review, beyond file existence
-
-The review traced CRM sales pipelines through actual create/move/close actions, policy/query/controller code and Filament/Livewire adapters. Its walkthrough records concrete differences such as direct resource saves versus domain actions, pagination shape, closed-state rules, host coupling and uncertain retry behavior rather than asserting uniform parity.
-
-The Ecommerce map follows application-owned services/controllers/models outside the immediate package folder. It distinguishes the shared checkout engine and headless orchestration, stored shipping quotes, inventory reservation/release, payment outcomes, order states, store selection and authorization. Source comments or old extraction research are not treated as stronger evidence than the inspected code.
-
-The enterprise review follows explicit domain commands and results across all supported layers. Procurement receipts, financial posting, usage settlement, custody, delegation, reporting and other examples keep operation acceptance separate from the confirmed business result. Product owners retain their ledgers/records; the enterprise layer owns only its orchestration and authorized projections.
-
-Shared-package profiles verify pinned file hashes and identify actual schema/contract/provider differences. The platform reuse review also distinguishes execution/configuration records from outcome/case/snapshot records and records the overlapping revenue/care namespace/table family. Neither matching names nor apparently stable manifest versions establish safe consolidation.
-
-The final navigation review found and corrected stale project counts and incomplete layer/task indexes. API review removed invented payload keys and unrestricted prototype schema fragments, including six damaged files with unrelated frontend content/truncated examples. Cross-module metadata and project module code-fence checks complement the broader source and content review.
-
-## Verification and its limits
-
-Run the documented maintenance sequence and these checks to reproduce the audit:
-
-```bash
-python3 tools/audit_documentation_coverage.py --projects /tmp/liberu-documentation-sources --report /tmp/documentation-coverage.json
-python3 tools/check_documentation.py --report /tmp/documentation-links.json
-python3 tools/repair_standard_links.py --check
-/tmp/liberu-docs-checks/bin/python tools/check_enterprise_api_examples.py
-/tmp/liberu-docs-checks/bin/python tools/check_rendered_documentation.py --slugger-module /tmp/liberu-docs-checks/node/node_modules/github-slugger/index.js --report /tmp/rendered-documentation.json --preview-dir /tmp/liberu-docs-previews
-git diff --check
-```
-
-Prepare the isolated source views and optional rendering/schema dependencies using the [maintenance guide](../guides/DOCUMENTATION-MAINTENANCE.md). The coverage audit checks exact source/reference and spelling/layer/task sets, index completeness, canonical-plan destinations, source snapshot HEADs, metadata and module fences. The rendered check verifies GFM-like parsing and heading/explicit-anchor destinations; representative HTML previews support structural/readability review. Schema checks validate the 16 documentation request specimens and their domain/API alignment.
-
-These results are assessed together with the semantic/source reviews above. They are not evidence of a passing application suite, production browser behavior, registry publication or successful data migration. Future implementation/release gates in the design documents are work for the owning software projects, not unperformed claims of this documentation change.
-
-## Authoritative references
-
-- [Source discovery and inventory](SOURCE-INVENTORY.md), [discovered repositories](source-repositories.json), [package implementation references](../modules/source/README.md) and [source/design mappings](source-design-mapping.json).
-- [Presentation/package boundaries](PRESENTATION.md), [Next.js adapter ownership](../modules/nextjs/OWNERSHIP.md) and [project index](../projects/README.md).
-- [Shared-package adoption profiles](shared-adoption/README.md), [platform reuse](../projects/liberu/REUSE.md) and [enterprise composition](../projects/sap/COMPOSITION.md).
-- [Composer](../guides/COMPOSER.md), [npm](../guides/NPM.md), [documentation maintenance](../guides/DOCUMENTATION-MAINTENANCE.md) and the [work record](DOCUMENTATION-WORK.md).
+{
+  "projects": {
+    "accounting": {
+      "core": 241,
+      "api": 241,
+      "filament": 241,
+      "livewire": 241,
+      "react": 241,
+      "vue": 241,
+      "nuxt": 241,
+      "nextjs": 241,
+      "react-native": 241,
+      "flutter": 241,
+      "features": 241,
+      "task_guides": 241
+    },
+    "automation": {
+      "core": 57,
+      "api": 57,
+      "filament": 57,
+      "livewire": 57,
+      "react": 57,
+      "vue": 57,
+      "nuxt": 57,
+      "nextjs": 57,
+      "react-native": 57,
+      "flutter": 57,
+      "features": 57,
+      "task_guides": 57
+    },
+    "billing": {
+      "core": 82,
+      "api": 82,
+      "filament": 82,
+      "livewire": 82,
+      "react": 82,
+      "vue": 82,
+      "nuxt": 82,
+      "nextjs": 82,
+      "react-native": 82,
+      "flutter": 82,
+      "features": 82,
+      "task_guides": 82
+    },
+    "boilerplate": {
+      "core": 68,
+      "api": 68,
+      "filament": 68,
+      "livewire": 68,
+      "react": 68,
+      "vue": 68,
+      "nuxt": 68,
+      "nextjs": 68,
+      "react-native": 68,
+      "flutter": 68,
+      "features": 56,
+      "task_guides": 68
+    },
+    "browser-game": {
+      "core": 61,
+      "api": 61,
+      "filament": 61,
+      "livewire": 61,
+      "react": 61,
+      "vue": 61,
+      "nuxt": 61,
+      "nextjs": 61,
+      "react-native": 61,
+      "flutter": 61,
+      "features": 61,
+      "task_guides": 61
+    },
+    "cms": {
+      "core": 249,
+      "api": 249,
+      "filament": 249,
+      "livewire": 249,
+      "react": 249,
+      "vue": 249,
+      "nuxt": 249,
+      "nextjs": 249,
+      "react-native": 249,
+      "flutter": 249,
+      "features": 249,
+      "task_guides": 249
+    },
+    "control-panel": {
+      "core": 61,
+      "api": 61,
+      "filament": 61,
+      "livewire": 61,
+      "react": 61,
+      "vue": 61,
+      "nuxt": 61,
+      "nextjs": 61,
+      "react-native": 61,
+      "flutter": 61,
+      "features": 61,
+      "task_guides": 61
+    },
+    "crm": {
+      "core": 218,
+      "api": 218,
+      "filament": 218,
+      "livewire": 218,
+      "react": 218,
+      "vue": 218,
+      "nuxt": 218,
+      "nextjs": 218,
+      "react-native": 218,
+      "flutter": 218,
+      "features": 218,
+      "task_guides": 218
+    },
+    "ecommerce": {
+      "core": 108,
+      "api": 108,
+      "filament": 108,
+      "livewire": 108,
+      "react": 108,
+      "vue": 108,
+      "nuxt": 108,
+      "nextjs": 108,
+      "react-native": 108,
+      "flutter": 108,
+      "features": 108,
+      "task_guides": 108
+    },
+    "genealogy": {
+      "core": 62,
+      "api": 62,
+      "filament": 62,
+      "livewire": 62,
+      "react": 62,
+      "vue": 62,
+      "nuxt": 62,
+      "nextjs": 62,
+      "react-native": 62,
+      "flutter": 62,
+      "features": 62,
+      "task_guides": 62
+    },
+    "liberu": {
+      "core": 4,
+      "api": 4,
+      "filament": 4,
+      "livewire": 4,
+      "react": 4,
+      "vue": 4,
+      "nuxt": 4,
+      "nextjs": 4,
+      "react-native": 4,
+      "flutter": 4,
+      "features": 4,
+      "task_guides": 4
+    },
+    "maintenance": {
+      "core": 60,
+      "api": 60,
+      "filament": 60,
+      "livewire": 60,
+      "react": 60,
+      "vue": 60,
+      "nuxt": 60,
+      "nextjs": 60,
+      "react-native": 60,
+      "flutter": 60,
+      "features": 60,
+      "task_guides": 60
+    },
+    "music": {
+      "core": 22,
+      "api": 22,
+      "filament": 22,
+      "livewire": 22,
+      "react": 22,
+      "vue": 22,
+      "nuxt": 22,
+      "nextjs": 22,
+      "react-native": 22,
+      "flutter": 22,
+      "features": 22,
+      "task_guides": 22
+    },
+    "real-estate": {
+      "core": 65,
+      "api": 65,
+      "filament": 65,
+      "livewire": 65,
+      "react": 65,
+      "vue": 65,
+      "nuxt": 65,
+      "nextjs": 65,
+      "react-native": 65,
+      "flutter": 65,
+      "features": 65,
+      "task_guides": 65
+    },
+    "sap": {
+      "core": 16,
+      "api": 16,
+      "filament": 16,
+      "livewire": 16,
+      "react": 16,
+      "vue": 16,
+      "nuxt": 16,
+      "nextjs": 16,
+      "react-native": 16,
+      "flutter": 16,
+      "features": 16,
+      "task_guides": 16
+    },
+    "social-network": {
+      "core": 59,
+      "api": 59,
+      "filament": 59,
+      "livewire": 59,
+      "react": 59,
+      "vue": 59,
+      "nuxt": 59,
+      "nextjs": 59,
+      "react-native": 59,
+      "flutter": 59,
+      "features": 59,
+      "task_guides": 59
+    }
+  },
+  "source_repositories": 14,
+  "physical_package_locations": 2273,
+  "package_identities": 1721,
+  "nextjs_plan_groups": 657,
+  "nextjs_consumer_alias_documents": 776,
+  "shared_adoption_profiles": 44,
+  "domain_metadata_fields_checked": 11765,
+  "module_fences_checked": 14330,
+  "failures": [],
+  "scope": "Coverage, navigation, metadata and pinned-source integrity. Does not prove semantic completeness, runtime parity, package stability or rendered browser behavior; use the written objective audit and source review."
+}

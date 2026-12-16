@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/platform-orchestration.md) · [Filament 5](../filament/platform-orchestration.md) · [Livewire 4](../livewire/platform-orchestration.md) · [React + Inertia](../react/platform-orchestration.md) · [Vue + Inertia](../vue/platform-orchestration.md) · [Nuxt 4](../nuxt/platform-orchestration.md) · [Next.js](../nextjs/platform-orchestration.md) · [React Native](../react-native/platform-orchestration.md) · [Flutter & Dart](../flutter/platform-orchestration.md)
+- [HTTP API contract](../api/platform-orchestration.md) · [Filament 5](../filament/platform-orchestration.md) · [Livewire 4](../livewire/platform-orchestration.md) · [React + Inertia](../react/platform-orchestration.md) · [Vue + Inertia](../vue/platform-orchestration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/platform-orchestration.md) · [Next.js](../nextjs/platform-orchestration.md) · [React Native](../react-native/platform-orchestration.md) · [Flutter & Dart](../flutter/platform-orchestration.md)
 <!-- core-implementation-plan:end -->

@@ -65,5 +65,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-accessibility-assistant.md) · [Filament 5](../filament/cms-accessibility-assistant.md) · [Livewire 4](../livewire/cms-accessibility-assistant.md) · [React + Inertia](../react/cms-accessibility-assistant.md) · [Vue + Inertia](../vue/cms-accessibility-assistant.md) · [Nuxt 4](../nuxt/cms-accessibility-assistant.md) · [Next.js](../nextjs/cms-accessibility-assistant.md) · [React Native](../react-native/cms-accessibility-assistant.md) · [Flutter & Dart](../flutter/cms-accessibility-assistant.md)
+- [HTTP API contract](../api/cms-accessibility-assistant.md) · [Filament 5](../filament/cms-accessibility-assistant.md) · [Livewire 4](../livewire/cms-accessibility-assistant.md) · [React + Inertia](../react/cms-accessibility-assistant.md) · [Vue + Inertia](../vue/cms-accessibility-assistant.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-accessibility-assistant.md) · [Next.js](../nextjs/cms-accessibility-assistant.md) · [React Native](../react-native/cms-accessibility-assistant.md) · [Flutter & Dart](../flutter/cms-accessibility-assistant.md)
 <!-- core-implementation-plan:end -->

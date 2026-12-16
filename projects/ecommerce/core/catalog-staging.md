@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/catalog-staging.md) · [Filament 5](../filament/catalog-staging.md) · [Livewire 4](../livewire/catalog-staging.md) · [React + Inertia](../react/catalog-staging.md) · [Vue + Inertia](../vue/catalog-staging.md) · [Nuxt 4](../nuxt/catalog-staging.md) · [Next.js](../nextjs/catalog-staging.md) · [React Native](../react-native/catalog-staging.md) · [Flutter & Dart](../flutter/catalog-staging.md)
+- [HTTP API contract](../api/catalog-staging.md) · [Filament 5](../filament/catalog-staging.md) · [Livewire 4](../livewire/catalog-staging.md) · [React + Inertia](../react/catalog-staging.md) · [Vue + Inertia](../vue/catalog-staging.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/catalog-staging.md) · [Next.js](../nextjs/catalog-staging.md) · [React Native](../react-native/catalog-staging.md) · [Flutter & Dart](../flutter/catalog-staging.md)
 <!-- core-implementation-plan:end -->

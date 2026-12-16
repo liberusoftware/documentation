@@ -59,5 +59,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/localization-core.md) · [Filament 5](../filament/localization-core.md) · [Livewire 4](../livewire/localization-core.md) · [React + Inertia](../react/localization-core.md) · [Vue + Inertia](../vue/localization-core.md) · [Nuxt 4](../nuxt/localization-core.md) · [Next.js](../nextjs/localization-core.md) · [React Native](../react-native/localization-core.md) · [Flutter & Dart](../flutter/localization-core.md)
+- [HTTP API contract](../api/localization-core.md) · [Filament 5](../filament/localization-core.md) · [Livewire 4](../livewire/localization-core.md) · [React + Inertia](../react/localization-core.md) · [Vue + Inertia](../vue/localization-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/localization-core.md) · [Next.js](../nextjs/localization-core.md) · [React Native](../react-native/localization-core.md) · [Flutter & Dart](../flutter/localization-core.md)
 <!-- core-implementation-plan:end -->

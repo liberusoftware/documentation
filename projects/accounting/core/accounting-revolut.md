@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-revolut.md) · [Filament 5](../filament/accounting-revolut.md) · [Livewire 4](../livewire/accounting-revolut.md) · [React + Inertia](../react/accounting-revolut.md) · [Vue + Inertia](../vue/accounting-revolut.md) · [Nuxt 4](../nuxt/accounting-revolut.md) · [Next.js](../nextjs/accounting-revolut.md) · [React Native](../react-native/accounting-revolut.md) · [Flutter & Dart](../flutter/accounting-revolut.md)
+- [HTTP API contract](../api/accounting-revolut.md) · [Filament 5](../filament/accounting-revolut.md) · [Livewire 4](../livewire/accounting-revolut.md) · [React + Inertia](../react/accounting-revolut.md) · [Vue + Inertia](../vue/accounting-revolut.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-revolut.md) · [Next.js](../nextjs/accounting-revolut.md) · [React Native](../react-native/accounting-revolut.md) · [Flutter & Dart](../flutter/accounting-revolut.md)
 <!-- core-implementation-plan:end -->

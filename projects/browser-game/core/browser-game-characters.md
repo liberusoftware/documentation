@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/browser-game-characters.md) · [Filament 5](../filament/browser-game-characters.md) · [Livewire 4](../livewire/browser-game-characters.md) · [React + Inertia](../react/browser-game-characters.md) · [Vue + Inertia](../vue/browser-game-characters.md) · [Nuxt 4](../nuxt/browser-game-characters.md) · [Next.js](../nextjs/browser-game-characters.md) · [React Native](../react-native/browser-game-characters.md) · [Flutter & Dart](../flutter/browser-game-characters.md)
+- [HTTP API contract](../api/browser-game-characters.md) · [Filament 5](../filament/browser-game-characters.md) · [Livewire 4](../livewire/browser-game-characters.md) · [React + Inertia](../react/browser-game-characters.md) · [Vue + Inertia](../vue/browser-game-characters.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/browser-game-characters.md) · [Next.js](../nextjs/browser-game-characters.md) · [React Native](../react-native/browser-game-characters.md) · [Flutter & Dart](../flutter/browser-game-characters.md)
 <!-- core-implementation-plan:end -->

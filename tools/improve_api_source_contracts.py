@@ -71,7 +71,7 @@ def main():
                 '',
                 '### Product API backend and client integration',
                 '',
-                f'This module API adapter is composed into [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api), the shared Laravel HTTP backend for independent web, mobile, and desktop clients ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [repository map](../../REPOSITORIES.md#laravel-applications)).',
+                f'This module API adapter is composed into [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-{slug}-laravel-go`) and Rust (`project-{slug}-laravel-rust`) backends that replace Laravel PHP for the backend/API layer ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md) · [repository map](../../REPOSITORIES.md#laravel-applications)).',
                 '',
                 '| Consuming client surface | Host repository | Module adapter plan | Transport and auth contract |',
                 '| --- | --- | --- | --- |',

@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-events-and-webinars.md) · [Filament 5](../filament/crm-events-and-webinars.md) · [Livewire 4](../livewire/crm-events-and-webinars.md) · [React + Inertia](../react/crm-events-and-webinars.md) · [Vue + Inertia](../vue/crm-events-and-webinars.md) · [Nuxt 4](../nuxt/crm-events-and-webinars.md) · [Next.js](../nextjs/crm-events-and-webinars.md) · [React Native](../react-native/crm-events-and-webinars.md) · [Flutter & Dart](../flutter/crm-events-and-webinars.md)
+- [HTTP API contract](../api/crm-events-and-webinars.md) · [Filament 5](../filament/crm-events-and-webinars.md) · [Livewire 4](../livewire/crm-events-and-webinars.md) · [React + Inertia](../react/crm-events-and-webinars.md) · [Vue + Inertia](../vue/crm-events-and-webinars.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-events-and-webinars.md) · [Next.js](../nextjs/crm-events-and-webinars.md) · [React Native](../react-native/crm-events-and-webinars.md) · [Flutter & Dart](../flutter/crm-events-and-webinars.md)
 <!-- core-implementation-plan:end -->

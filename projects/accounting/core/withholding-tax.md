@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/withholding-tax.md) · [Filament 5](../filament/withholding-tax.md) · [Livewire 4](../livewire/withholding-tax.md) · [React + Inertia](../react/withholding-tax.md) · [Vue + Inertia](../vue/withholding-tax.md) · [Nuxt 4](../nuxt/withholding-tax.md) · [Next.js](../nextjs/withholding-tax.md) · [React Native](../react-native/withholding-tax.md) · [Flutter & Dart](../flutter/withholding-tax.md)
+- [HTTP API contract](../api/withholding-tax.md) · [Filament 5](../filament/withholding-tax.md) · [Livewire 4](../livewire/withholding-tax.md) · [React + Inertia](../react/withholding-tax.md) · [Vue + Inertia](../vue/withholding-tax.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/withholding-tax.md) · [Next.js](../nextjs/withholding-tax.md) · [React Native](../react-native/withholding-tax.md) · [Flutter & Dart](../flutter/withholding-tax.md)
 <!-- core-implementation-plan:end -->

@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-automation-pack.md) · [Filament 5](../filament/accounting-automation-pack.md) · [Livewire 4](../livewire/accounting-automation-pack.md) · [React + Inertia](../react/accounting-automation-pack.md) · [Vue + Inertia](../vue/accounting-automation-pack.md) · [Nuxt 4](../nuxt/accounting-automation-pack.md) · [Next.js](../nextjs/accounting-automation-pack.md) · [React Native](../react-native/accounting-automation-pack.md) · [Flutter & Dart](../flutter/accounting-automation-pack.md)
+- [HTTP API contract](../api/accounting-automation-pack.md) · [Filament 5](../filament/accounting-automation-pack.md) · [Livewire 4](../livewire/accounting-automation-pack.md) · [React + Inertia](../react/accounting-automation-pack.md) · [Vue + Inertia](../vue/accounting-automation-pack.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-automation-pack.md) · [Next.js](../nextjs/accounting-automation-pack.md) · [React Native](../react-native/accounting-automation-pack.md) · [Flutter & Dart](../flutter/accounting-automation-pack.md)
 <!-- core-implementation-plan:end -->

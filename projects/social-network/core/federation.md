@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/federation.md) · [Filament 5](../filament/federation.md) · [Livewire 4](../livewire/federation.md) · [React + Inertia](../react/federation.md) · [Vue + Inertia](../vue/federation.md) · [Nuxt 4](../nuxt/federation.md) · [Next.js](../nextjs/federation.md) · [React Native](../react-native/federation.md) · [Flutter & Dart](../flutter/federation.md)
+- [HTTP API contract](../api/federation.md) · [Filament 5](../filament/federation.md) · [Livewire 4](../livewire/federation.md) · [React + Inertia](../react/federation.md) · [Vue + Inertia](../vue/federation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/federation.md) · [Next.js](../nextjs/federation.md) · [React Native](../react-native/federation.md) · [Flutter & Dart](../flutter/federation.md)
 <!-- core-implementation-plan:end -->

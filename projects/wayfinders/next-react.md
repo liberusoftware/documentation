@@ -5,7 +5,7 @@ This is the technology-specific implementation specification for `next-react` pr
 - Boilerplate template: https://github.com/liberusoftware/project-boilerplate-next-react
 - Reusable module foundation: https://github.com/liberusoftware/module-boilerplate-nextjs
 - Capability skeleton catalog: [`modules/skeletons/next-react.md`](../../modules/skeletons/next-react.md)
-- Presentation layer directory in product docs: `nextjs/`
+- Specification layer directories in product docs: `nextjs/`
 - Adapter identity pattern: `module-{capability}-nextjs`
 - Consumes product `-laravel-api`: yes
 

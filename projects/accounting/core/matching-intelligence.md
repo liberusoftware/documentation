@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/matching-intelligence.md) · [Filament 5](../filament/matching-intelligence.md) · [Livewire 4](../livewire/matching-intelligence.md) · [React + Inertia](../react/matching-intelligence.md) · [Vue + Inertia](../vue/matching-intelligence.md) · [Nuxt 4](../nuxt/matching-intelligence.md) · [Next.js](../nextjs/matching-intelligence.md) · [React Native](../react-native/matching-intelligence.md) · [Flutter & Dart](../flutter/matching-intelligence.md)
+- [HTTP API contract](../api/matching-intelligence.md) · [Filament 5](../filament/matching-intelligence.md) · [Livewire 4](../livewire/matching-intelligence.md) · [React + Inertia](../react/matching-intelligence.md) · [Vue + Inertia](../vue/matching-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/matching-intelligence.md) · [Next.js](../nextjs/matching-intelligence.md) · [React Native](../react-native/matching-intelligence.md) · [Flutter & Dart](../flutter/matching-intelligence.md)
 <!-- core-implementation-plan:end -->

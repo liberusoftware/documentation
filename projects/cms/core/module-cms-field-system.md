@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-field-system.md) · [Filament 5](../filament/module-cms-field-system.md) · [Livewire 4](../livewire/module-cms-field-system.md) · [React + Inertia](../react/module-cms-field-system.md) · [Vue + Inertia](../vue/module-cms-field-system.md) · [Nuxt 4](../nuxt/module-cms-field-system.md) · [Next.js](../nextjs/module-cms-field-system.md) · [React Native](../react-native/module-cms-field-system.md) · [Flutter & Dart](../flutter/module-cms-field-system.md)
+- [HTTP API contract](../api/module-cms-field-system.md) · [Filament 5](../filament/module-cms-field-system.md) · [Livewire 4](../livewire/module-cms-field-system.md) · [React + Inertia](../react/module-cms-field-system.md) · [Vue + Inertia](../vue/module-cms-field-system.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-field-system.md) · [Next.js](../nextjs/module-cms-field-system.md) · [React Native](../react-native/module-cms-field-system.md) · [Flutter & Dart](../flutter/module-cms-field-system.md)
 <!-- core-implementation-plan:end -->

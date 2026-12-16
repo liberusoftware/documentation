@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/affiliate-management.md) · [Filament 5](../filament/affiliate-management.md) · [Livewire 4](../livewire/affiliate-management.md) · [React + Inertia](../react/affiliate-management.md) · [Vue + Inertia](../vue/affiliate-management.md) · [Nuxt 4](../nuxt/affiliate-management.md) · [Next.js](../nextjs/affiliate-management.md) · [React Native](../react-native/affiliate-management.md) · [Flutter & Dart](../flutter/affiliate-management.md)
+- [HTTP API contract](../api/affiliate-management.md) · [Filament 5](../filament/affiliate-management.md) · [Livewire 4](../livewire/affiliate-management.md) · [React + Inertia](../react/affiliate-management.md) · [Vue + Inertia](../vue/affiliate-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/affiliate-management.md) · [Next.js](../nextjs/affiliate-management.md) · [React Native](../react-native/affiliate-management.md) · [Flutter & Dart](../flutter/affiliate-management.md)
 <!-- core-implementation-plan:end -->

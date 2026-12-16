@@ -66,5 +66,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/product-types.md) · [Filament 5](../filament/product-types.md) · [Livewire 4](../livewire/product-types.md) · [React + Inertia](../react/product-types.md) · [Vue + Inertia](../vue/product-types.md) · [Nuxt 4](../nuxt/product-types.md) · [Next.js](../nextjs/product-types.md) · [React Native](../react-native/product-types.md) · [Flutter & Dart](../flutter/product-types.md)
+- [HTTP API contract](../api/product-types.md) · [Filament 5](../filament/product-types.md) · [Livewire 4](../livewire/product-types.md) · [React + Inertia](../react/product-types.md) · [Vue + Inertia](../vue/product-types.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/product-types.md) · [Next.js](../nextjs/product-types.md) · [React Native](../react-native/product-types.md) · [Flutter & Dart](../flutter/product-types.md)
 <!-- core-implementation-plan:end -->

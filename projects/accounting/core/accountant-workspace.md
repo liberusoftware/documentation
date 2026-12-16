@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accountant-workspace.md) · [Filament 5](../filament/accountant-workspace.md) · [Livewire 4](../livewire/accountant-workspace.md) · [React + Inertia](../react/accountant-workspace.md) · [Vue + Inertia](../vue/accountant-workspace.md) · [Nuxt 4](../nuxt/accountant-workspace.md) · [Next.js](../nextjs/accountant-workspace.md) · [React Native](../react-native/accountant-workspace.md) · [Flutter & Dart](../flutter/accountant-workspace.md)
+- [HTTP API contract](../api/accountant-workspace.md) · [Filament 5](../filament/accountant-workspace.md) · [Livewire 4](../livewire/accountant-workspace.md) · [React + Inertia](../react/accountant-workspace.md) · [Vue + Inertia](../vue/accountant-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accountant-workspace.md) · [Next.js](../nextjs/accountant-workspace.md) · [React Native](../react-native/accountant-workspace.md) · [Flutter & Dart](../flutter/accountant-workspace.md)
 <!-- core-implementation-plan:end -->

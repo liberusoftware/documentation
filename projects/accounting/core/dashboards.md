@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/dashboards.md) · [Filament 5](../filament/dashboards.md) · [Livewire 4](../livewire/dashboards.md) · [React + Inertia](../react/dashboards.md) · [Vue + Inertia](../vue/dashboards.md) · [Nuxt 4](../nuxt/dashboards.md) · [Next.js](../nextjs/dashboards.md) · [React Native](../react-native/dashboards.md) · [Flutter & Dart](../flutter/dashboards.md)
+- [HTTP API contract](../api/dashboards.md) · [Filament 5](../filament/dashboards.md) · [Livewire 4](../livewire/dashboards.md) · [React + Inertia](../react/dashboards.md) · [Vue + Inertia](../vue/dashboards.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/dashboards.md) · [Next.js](../nextjs/dashboards.md) · [React Native](../react-native/dashboards.md) · [Flutter & Dart](../flutter/dashboards.md)
 <!-- core-implementation-plan:end -->

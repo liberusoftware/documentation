@@ -14,17 +14,18 @@ Use strict TypeScript types generated or checked against the API contract, CSRF/
 | --- | ---: | --- |
 | [Accounting](../../projects/accounting/react/README.md) | 241 | [REACT](../../standards/REACT.md) |
 | [Automation](../../projects/automation/react/README.md) | 57 | [REACT](../../standards/REACT.md) |
-| [Billing](../../projects/billing/react/README.md) | 81 | [REACT](../../standards/REACT.md) |
-| [Boilerplate](../../projects/boilerplate/react/README.md) | 43 | [REACT](../../standards/REACT.md) |
+| [Billing](../../projects/billing/react/README.md) | 82 | [REACT](../../standards/REACT.md) |
+| [Boilerplate](../../projects/boilerplate/react/README.md) | 68 | [REACT](../../standards/REACT.md) |
 | [Browser Game](../../projects/browser-game/react/README.md) | 61 | [REACT](../../standards/REACT.md) |
-| [CMS](../../projects/cms/react/README.md) | 252 | [REACT](../../standards/REACT.md) |
+| [CMS](../../projects/cms/react/README.md) | 249 | [REACT](../../standards/REACT.md) |
 | [Control Panel](../../projects/control-panel/react/README.md) | 61 | [REACT](../../standards/REACT.md) |
 | [CRM](../../projects/crm/react/README.md) | 218 | [REACT](../../standards/REACT.md) |
 | [Ecommerce](../../projects/ecommerce/react/README.md) | 108 | [REACT](../../standards/REACT.md) |
 | [Genealogy](../../projects/genealogy/react/README.md) | 62 | [REACT](../../standards/REACT.md) |
 | [Liberu platform](../../projects/liberu/react/README.md) | 4 | [REACT](../../standards/REACT.md) |
 | [Maintenance](../../projects/maintenance/react/README.md) | 60 | [REACT](../../standards/REACT.md) |
-| [Real Estate](../../projects/real-estate/react/README.md) | 70 | [REACT](../../standards/REACT.md) |
+| [Liberu Music DAW](../../projects/music/react/README.md) | 22 | [REACT](../../standards/REACT.md) |
+| [Real Estate](../../projects/real-estate/react/README.md) | 65 | [REACT](../../standards/REACT.md) |
 | [SAP enterprise suite](../../projects/sap/react/README.md) | 16 | [REACT](../../standards/REACT.md) |
 | [Social Network](../../projects/social-network/react/README.md) | 59 | [REACT](../../standards/REACT.md) |
 

@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/identity-socialstream.md) · [Filament 5](../filament/identity-socialstream.md) · [Livewire 4](../livewire/identity-socialstream.md) · [React + Inertia](../react/identity-socialstream.md) · [Vue + Inertia](../vue/identity-socialstream.md) · [Nuxt 4](../nuxt/identity-socialstream.md) · [Next.js](../nextjs/identity-socialstream.md) · [React Native](../react-native/identity-socialstream.md) · [Flutter & Dart](../flutter/identity-socialstream.md)
+- [HTTP API contract](../api/identity-socialstream.md) · [Filament 5](../filament/identity-socialstream.md) · [Livewire 4](../livewire/identity-socialstream.md) · [React + Inertia](../react/identity-socialstream.md) · [Vue + Inertia](../vue/identity-socialstream.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/identity-socialstream.md) · [Next.js](../nextjs/identity-socialstream.md) · [React Native](../react-native/identity-socialstream.md) · [Flutter & Dart](../flutter/identity-socialstream.md)
 <!-- core-implementation-plan:end -->

@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/matching.md) · [Filament 5](../filament/matching.md) · [Livewire 4](../livewire/matching.md) · [React + Inertia](../react/matching.md) · [Vue + Inertia](../vue/matching.md) · [Nuxt 4](../nuxt/matching.md) · [Next.js](../nextjs/matching.md) · [React Native](../react-native/matching.md) · [Flutter & Dart](../flutter/matching.md)
+- [HTTP API contract](../api/matching.md) · [Filament 5](../filament/matching.md) · [Livewire 4](../livewire/matching.md) · [React + Inertia](../react/matching.md) · [Vue + Inertia](../vue/matching.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/matching.md) · [Next.js](../nextjs/matching.md) · [React Native](../react-native/matching.md) · [Flutter & Dart](../flutter/matching.md)
 <!-- core-implementation-plan:end -->

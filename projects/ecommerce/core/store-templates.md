@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/store-templates.md) · [Filament 5](../filament/store-templates.md) · [Livewire 4](../livewire/store-templates.md) · [React + Inertia](../react/store-templates.md) · [Vue + Inertia](../vue/store-templates.md) · [Nuxt 4](../nuxt/store-templates.md) · [Next.js](../nextjs/store-templates.md) · [React Native](../react-native/store-templates.md) · [Flutter & Dart](../flutter/store-templates.md)
+- [HTTP API contract](../api/store-templates.md) · [Filament 5](../filament/store-templates.md) · [Livewire 4](../livewire/store-templates.md) · [React + Inertia](../react/store-templates.md) · [Vue + Inertia](../vue/store-templates.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/store-templates.md) · [Next.js](../nextjs/store-templates.md) · [React Native](../react-native/store-templates.md) · [Flutter & Dart](../flutter/store-templates.md)
 <!-- core-implementation-plan:end -->

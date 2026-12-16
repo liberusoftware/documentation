@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-security-operations.md) · [Filament 5](../filament/cms-security-operations.md) · [Livewire 4](../livewire/cms-security-operations.md) · [React + Inertia](../react/cms-security-operations.md) · [Vue + Inertia](../vue/cms-security-operations.md) · [Nuxt 4](../nuxt/cms-security-operations.md) · [Next.js](../nextjs/cms-security-operations.md) · [React Native](../react-native/cms-security-operations.md) · [Flutter & Dart](../flutter/cms-security-operations.md)
+- [HTTP API contract](../api/cms-security-operations.md) · [Filament 5](../filament/cms-security-operations.md) · [Livewire 4](../livewire/cms-security-operations.md) · [React + Inertia](../react/cms-security-operations.md) · [Vue + Inertia](../vue/cms-security-operations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-security-operations.md) · [Next.js](../nextjs/cms-security-operations.md) · [React Native](../react-native/cms-security-operations.md) · [Flutter & Dart](../flutter/cms-security-operations.md)
 <!-- core-implementation-plan:end -->

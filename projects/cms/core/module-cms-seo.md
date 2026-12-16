@@ -67,5 +67,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-seo.md) · [Filament 5](../filament/module-cms-seo.md) · [Livewire 4](../livewire/module-cms-seo.md) · [React + Inertia](../react/module-cms-seo.md) · [Vue + Inertia](../vue/module-cms-seo.md) · [Nuxt 4](../nuxt/module-cms-seo.md) · [Next.js](../nextjs/module-cms-seo.md) · [React Native](../react-native/module-cms-seo.md) · [Flutter & Dart](../flutter/module-cms-seo.md)
+- [HTTP API contract](../api/module-cms-seo.md) · [Filament 5](../filament/module-cms-seo.md) · [Livewire 4](../livewire/module-cms-seo.md) · [React + Inertia](../react/module-cms-seo.md) · [Vue + Inertia](../vue/module-cms-seo.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-seo.md) · [Next.js](../nextjs/module-cms-seo.md) · [React Native](../react-native/module-cms-seo.md) · [Flutter & Dart](../flutter/module-cms-seo.md)
 <!-- core-implementation-plan:end -->

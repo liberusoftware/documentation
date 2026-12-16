@@ -1,6 +1,6 @@
 # Module indexes
 
-Browse the [capability repository catalogs](skeletons/README.md) for all nine presentations, actual repository availability and package identities.
+Browse the [capability repository catalogs](skeletons/README.md) for all eleven presentations (including full-stack Laravel Rust and Laravel Go), actual repository availability and package identities.
 
 This directory maps Liberu’s reusable module scopes. The indexes separate framework-neutral domain capabilities from technology-specific implementations.
 
@@ -15,8 +15,10 @@ This directory maps Liberu’s reusable module scopes. The indexes separate fram
 - [API implementations](api/README.md) — HTTP contracts and API adapters.
 - [Filament implementations](filament/README.md) — administrative and operational UI.
 - [Livewire implementations](livewire/README.md) — server-driven Laravel UI.
-- [React + Inertia implementations](react/README.md) — React presentation adapters.
-- [Vue + Inertia implementations](vue/README.md) — Vue presentation adapters.
+- [React + Inertia implementations](react/README.md) — React presentation adapters (reused by Laravel Rust and Laravel Go).
+- [Vue + Inertia implementations](vue/README.md) — Vue presentation adapters (reused by Laravel Rust and Laravel Go).
+- [Laravel Rust implementations](laravel-rust/README.md) — full-stack Rust (Axum/Tokio/SQLx) capability crates reusing Inertia 3 React/Vue frontends.
+- [Laravel Go implementations](laravel-go/README.md) — full-stack Go (`net/http`/Chi/pgx) capability modules reusing Inertia 3 React/Vue frontends.
 - [Next.js plans](nextjs/README.md) — independently deployed React presentation adapters consuming Laravel APIs.
 - [Nuxt implementations](nuxt/README.md) — Nuxt application adapters.
 - [Mobile implementations](mobile/README.md) — shared mobile boundaries and platform adapters.

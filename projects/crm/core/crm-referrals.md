@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-referrals.md) · [Filament 5](../filament/crm-referrals.md) · [Livewire 4](../livewire/crm-referrals.md) · [React + Inertia](../react/crm-referrals.md) · [Vue + Inertia](../vue/crm-referrals.md) · [Nuxt 4](../nuxt/crm-referrals.md) · [Next.js](../nextjs/crm-referrals.md) · [React Native](../react-native/crm-referrals.md) · [Flutter & Dart](../flutter/crm-referrals.md)
+- [HTTP API contract](../api/crm-referrals.md) · [Filament 5](../filament/crm-referrals.md) · [Livewire 4](../livewire/crm-referrals.md) · [React + Inertia](../react/crm-referrals.md) · [Vue + Inertia](../vue/crm-referrals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-referrals.md) · [Next.js](../nextjs/crm-referrals.md) · [React Native](../react-native/crm-referrals.md) · [Flutter & Dart](../flutter/crm-referrals.md)
 <!-- core-implementation-plan:end -->

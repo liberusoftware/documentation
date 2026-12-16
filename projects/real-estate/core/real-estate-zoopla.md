@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-zoopla.md) · [Filament 5](../filament/real-estate-zoopla.md) · [Livewire 4](../livewire/real-estate-zoopla.md) · [React + Inertia](../react/real-estate-zoopla.md) · [Vue + Inertia](../vue/real-estate-zoopla.md) · [Nuxt 4](../nuxt/real-estate-zoopla.md) · [Next.js](../nextjs/real-estate-zoopla.md) · [React Native](../react-native/real-estate-zoopla.md) · [Flutter & Dart](../flutter/real-estate-zoopla.md)
+- [HTTP API contract](../api/real-estate-zoopla.md) · [Filament 5](../filament/real-estate-zoopla.md) · [Livewire 4](../livewire/real-estate-zoopla.md) · [React + Inertia](../react/real-estate-zoopla.md) · [Vue + Inertia](../vue/real-estate-zoopla.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-zoopla.md) · [Next.js](../nextjs/real-estate-zoopla.md) · [React Native](../react-native/real-estate-zoopla.md) · [Flutter & Dart](../flutter/real-estate-zoopla.md)
 <!-- core-implementation-plan:end -->

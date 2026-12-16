@@ -7,7 +7,7 @@ Use this guide when an application or module changes, when a dependency is adopt
 | Part | What it establishes | What requires additional evidence |
 | --- | --- | --- |
 | Project scope and `features/` | Intended product capability and boundaries | Whether each requirement is implemented |
-| `core/`, `api/` and presentation plans | Target package and adapter responsibilities | Actual package identity, routes and compatibility |
+| `core/`, `api/` and presentation plans | Target package and adapter responsibilities (including Laravel PHP, compiled **Laravel Go** / **Laravel Rust** backend/API hosts, and reused Inertia React/Vue frontends) | Actual package identity, routes and compatibility |
 | `SOURCE-MODULES.md` | Commit-pinned module manifests, aliases and application source roots | Runtime behavior, enablement and registry publication |
 | `modules/source/` | Exact metadata, callable signatures, migrations, route/schema paths and tests present | Correctness, complete public API, passing tests and safe adoption |
 | `SOURCE-MAPPING.md` | Name-based connections between designs and sources | Semantic equivalence where names or ownership differ |
@@ -21,19 +21,19 @@ Every source-backed claim should identify its repository/commit or an actual rel
 From the documentation repository:
 
 ```bash
-python3 tools/clone_laravel_projects.py --projects /home/liberu/projects
+python3 tools/clone_laravel_projects.py --projects "${LIBERU_PROJECTS_DIR}"
 ```
 
 The tool reads all GitHub organization repository pages until the final partial page, selects public names ending in `-laravel`, records the discovery list and clones missing repositories. It preserves existing checkouts and their branches. `--list-only` refreshes discovery without cloning. A failed API page stops discovery rather than replacing the snapshot with an incomplete list.
 
-The discovery list lives in both `/home/liberu/projects/repositories.json` and [the repository snapshot](../architecture/source-repositories.json). Private repositories require separate authorized access and are outside a public listing's evidence. Existing clones must be reviewed/fetched separately when intentionally updating the source snapshot; the clone tool does not move their HEADs or discard local work.
+The discovery list lives in both `${LIBERU_PROJECTS_DIR}/repositories.json` and [the repository snapshot](../architecture/source-repositories.json). Private repositories require separate authorized access and are outside a public listing's evidence. Existing clones must be reviewed/fetched separately when intentionally updating the source snapshot; the clone tool does not move their HEADs or discard local work.
 
 ## Reproduce a pinned snapshot while project work continues
 
 If active project clones have uncommitted edits, preserve that work and prepare isolated views of the inventory commits:
 
 ```bash
-python3 tools/prepare_source_snapshot.py --projects /home/liberu/projects --output /tmp/liberu-documentation-sources
+python3 tools/prepare_source_snapshot.py --projects "${LIBERU_PROJECTS_DIR}" --output /tmp/liberu-documentation-sources
 ```
 
 The tool creates detached Git worktrees at the recorded commits and validates their HEADs/clean state. It does not reset active branches or overwrite active source files. An existing snapshot with another commit or local changes fails rather than being replaced; choose a fresh output directory in that case. Git worktree metadata is shared with the original repository.
@@ -45,9 +45,9 @@ Pass `--projects /tmp/liberu-documentation-sources` to the inventory, comparison
 Finish or preserve source edits before scanning. The tools reject dirty checkouts and require the pinned HEADs to match rather than linking uncommitted behavior to a public commit URL.
 
 ```bash
-python3 tools/sync_source_inventory.py --projects /home/liberu/projects
-python3 tools/compare_shared_modules.py --projects /home/liberu/projects
-python3 tools/build_source_reference.py --projects /home/liberu/projects
+python3 tools/sync_source_inventory.py --projects "${LIBERU_PROJECTS_DIR}"
+python3 tools/compare_shared_modules.py --projects "${LIBERU_PROJECTS_DIR}"
+python3 tools/build_source_reference.py --projects "${LIBERU_PROJECTS_DIR}"
 python3 tools/reconcile_source_modules.py
 python3 tools/build_project_guides.py
 python3 tools/build_nextjs_plans.py

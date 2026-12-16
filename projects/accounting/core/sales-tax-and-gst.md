@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-tax-and-gst.md) · [Filament 5](../filament/sales-tax-and-gst.md) · [Livewire 4](../livewire/sales-tax-and-gst.md) · [React + Inertia](../react/sales-tax-and-gst.md) · [Vue + Inertia](../vue/sales-tax-and-gst.md) · [Nuxt 4](../nuxt/sales-tax-and-gst.md) · [Next.js](../nextjs/sales-tax-and-gst.md) · [React Native](../react-native/sales-tax-and-gst.md) · [Flutter & Dart](../flutter/sales-tax-and-gst.md)
+- [HTTP API contract](../api/sales-tax-and-gst.md) · [Filament 5](../filament/sales-tax-and-gst.md) · [Livewire 4](../livewire/sales-tax-and-gst.md) · [React + Inertia](../react/sales-tax-and-gst.md) · [Vue + Inertia](../vue/sales-tax-and-gst.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-tax-and-gst.md) · [Next.js](../nextjs/sales-tax-and-gst.md) · [React Native](../react-native/sales-tax-and-gst.md) · [Flutter & Dart](../flutter/sales-tax-and-gst.md)
 <!-- core-implementation-plan:end -->

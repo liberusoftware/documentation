@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-audit-support.md) · [Filament 5](../filament/accounting-audit-support.md) · [Livewire 4](../livewire/accounting-audit-support.md) · [React + Inertia](../react/accounting-audit-support.md) · [Vue + Inertia](../vue/accounting-audit-support.md) · [Nuxt 4](../nuxt/accounting-audit-support.md) · [Next.js](../nextjs/accounting-audit-support.md) · [React Native](../react-native/accounting-audit-support.md) · [Flutter & Dart](../flutter/accounting-audit-support.md)
+- [HTTP API contract](../api/accounting-audit-support.md) · [Filament 5](../filament/accounting-audit-support.md) · [Livewire 4](../livewire/accounting-audit-support.md) · [React + Inertia](../react/accounting-audit-support.md) · [Vue + Inertia](../vue/accounting-audit-support.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-audit-support.md) · [Next.js](../nextjs/accounting-audit-support.md) · [React Native](../react-native/accounting-audit-support.md) · [Flutter & Dart](../flutter/accounting-audit-support.md)
 <!-- core-implementation-plan:end -->

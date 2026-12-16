@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-agency-workspace.md) · [Filament 5](../filament/crm-agency-workspace.md) · [Livewire 4](../livewire/crm-agency-workspace.md) · [React + Inertia](../react/crm-agency-workspace.md) · [Vue + Inertia](../vue/crm-agency-workspace.md) · [Nuxt 4](../nuxt/crm-agency-workspace.md) · [Next.js](../nextjs/crm-agency-workspace.md) · [React Native](../react-native/crm-agency-workspace.md) · [Flutter & Dart](../flutter/crm-agency-workspace.md)
+- [HTTP API contract](../api/crm-agency-workspace.md) · [Filament 5](../filament/crm-agency-workspace.md) · [Livewire 4](../livewire/crm-agency-workspace.md) · [React + Inertia](../react/crm-agency-workspace.md) · [Vue + Inertia](../vue/crm-agency-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-agency-workspace.md) · [Next.js](../nextjs/crm-agency-workspace.md) · [React Native](../react-native/crm-agency-workspace.md) · [Flutter & Dart](../flutter/crm-agency-workspace.md)
 <!-- core-implementation-plan:end -->

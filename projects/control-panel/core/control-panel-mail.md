@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-mail.md) · [Filament 5](../filament/control-panel-mail.md) · [Livewire 4](../livewire/control-panel-mail.md) · [React + Inertia](../react/control-panel-mail.md) · [Vue + Inertia](../vue/control-panel-mail.md) · [Nuxt 4](../nuxt/control-panel-mail.md) · [Next.js](../nextjs/control-panel-mail.md) · [React Native](../react-native/control-panel-mail.md) · [Flutter & Dart](../flutter/control-panel-mail.md)
+- [HTTP API contract](../api/control-panel-mail.md) · [Filament 5](../filament/control-panel-mail.md) · [Livewire 4](../livewire/control-panel-mail.md) · [React + Inertia](../react/control-panel-mail.md) · [Vue + Inertia](../vue/control-panel-mail.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-mail.md) · [Next.js](../nextjs/control-panel-mail.md) · [React Native](../react-native/control-panel-mail.md) · [Flutter & Dart](../flutter/control-panel-mail.md)
 <!-- core-implementation-plan:end -->

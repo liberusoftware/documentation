@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/fraud-and-risk.md) · [Filament 5](../filament/fraud-and-risk.md) · [Livewire 4](../livewire/fraud-and-risk.md) · [React + Inertia](../react/fraud-and-risk.md) · [Vue + Inertia](../vue/fraud-and-risk.md) · [Nuxt 4](../nuxt/fraud-and-risk.md) · [Next.js](../nextjs/fraud-and-risk.md) · [React Native](../react-native/fraud-and-risk.md) · [Flutter & Dart](../flutter/fraud-and-risk.md)
+- [HTTP API contract](../api/fraud-and-risk.md) · [Filament 5](../filament/fraud-and-risk.md) · [Livewire 4](../livewire/fraud-and-risk.md) · [React + Inertia](../react/fraud-and-risk.md) · [Vue + Inertia](../vue/fraud-and-risk.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/fraud-and-risk.md) · [Next.js](../nextjs/fraud-and-risk.md) · [React Native](../react-native/fraud-and-risk.md) · [Flutter & Dart](../flutter/fraud-and-risk.md)
 <!-- core-implementation-plan:end -->

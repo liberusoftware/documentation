@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/forms-and-surveys.md) · [Filament 5](../filament/forms-and-surveys.md) · [Livewire 4](../livewire/forms-and-surveys.md) · [React + Inertia](../react/forms-and-surveys.md) · [Vue + Inertia](../vue/forms-and-surveys.md) · [Nuxt 4](../nuxt/forms-and-surveys.md) · [Next.js](../nextjs/forms-and-surveys.md) · [React Native](../react-native/forms-and-surveys.md) · [Flutter & Dart](../flutter/forms-and-surveys.md)
+- [HTTP API contract](../api/forms-and-surveys.md) · [Filament 5](../filament/forms-and-surveys.md) · [Livewire 4](../livewire/forms-and-surveys.md) · [React + Inertia](../react/forms-and-surveys.md) · [Vue + Inertia](../vue/forms-and-surveys.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/forms-and-surveys.md) · [Next.js](../nextjs/forms-and-surveys.md) · [React Native](../react-native/forms-and-surveys.md) · [Flutter & Dart](../flutter/forms-and-surveys.md)
 <!-- core-implementation-plan:end -->

@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-gamification.md) · [Filament 5](../filament/genealogy-gamification.md) · [Livewire 4](../livewire/genealogy-gamification.md) · [React + Inertia](../react/genealogy-gamification.md) · [Vue + Inertia](../vue/genealogy-gamification.md) · [Nuxt 4](../nuxt/genealogy-gamification.md) · [Next.js](../nextjs/genealogy-gamification.md) · [React Native](../react-native/genealogy-gamification.md) · [Flutter & Dart](../flutter/genealogy-gamification.md)
+- [HTTP API contract](../api/genealogy-gamification.md) · [Filament 5](../filament/genealogy-gamification.md) · [Livewire 4](../livewire/genealogy-gamification.md) · [React + Inertia](../react/genealogy-gamification.md) · [Vue + Inertia](../vue/genealogy-gamification.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-gamification.md) · [Next.js](../nextjs/genealogy-gamification.md) · [React Native](../react-native/genealogy-gamification.md) · [Flutter & Dart](../flutter/genealogy-gamification.md)
 <!-- core-implementation-plan:end -->

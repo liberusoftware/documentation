@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/bundles-and-kits.md) · [Filament 5](../filament/bundles-and-kits.md) · [Livewire 4](../livewire/bundles-and-kits.md) · [React + Inertia](../react/bundles-and-kits.md) · [Vue + Inertia](../vue/bundles-and-kits.md) · [Nuxt 4](../nuxt/bundles-and-kits.md) · [Next.js](../nextjs/bundles-and-kits.md) · [React Native](../react-native/bundles-and-kits.md) · [Flutter & Dart](../flutter/bundles-and-kits.md)
+- [HTTP API contract](../api/bundles-and-kits.md) · [Filament 5](../filament/bundles-and-kits.md) · [Livewire 4](../livewire/bundles-and-kits.md) · [React + Inertia](../react/bundles-and-kits.md) · [Vue + Inertia](../vue/bundles-and-kits.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/bundles-and-kits.md) · [Next.js](../nextjs/bundles-and-kits.md) · [React Native](../react-native/bundles-and-kits.md) · [Flutter & Dart](../flutter/bundles-and-kits.md)
 <!-- core-implementation-plan:end -->

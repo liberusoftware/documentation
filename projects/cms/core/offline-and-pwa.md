@@ -68,5 +68,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/offline-and-pwa.md) · [Filament 5](../filament/offline-and-pwa.md) · [Livewire 4](../livewire/offline-and-pwa.md) · [React + Inertia](../react/offline-and-pwa.md) · [Vue + Inertia](../vue/offline-and-pwa.md) · [Nuxt 4](../nuxt/offline-and-pwa.md) · [Next.js](../nextjs/offline-and-pwa.md) · [React Native](../react-native/offline-and-pwa.md) · [Flutter & Dart](../flutter/offline-and-pwa.md)
+- [HTTP API contract](../api/offline-and-pwa.md) · [Filament 5](../filament/offline-and-pwa.md) · [Livewire 4](../livewire/offline-and-pwa.md) · [React + Inertia](../react/offline-and-pwa.md) · [Vue + Inertia](../vue/offline-and-pwa.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/offline-and-pwa.md) · [Next.js](../nextjs/offline-and-pwa.md) · [React Native](../react-native/offline-and-pwa.md) · [Flutter & Dart](../flutter/offline-and-pwa.md)
 <!-- core-implementation-plan:end -->

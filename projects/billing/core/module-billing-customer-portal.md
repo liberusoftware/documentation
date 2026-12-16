@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-customer-portal.md) · [Filament 5](../filament/module-billing-customer-portal.md) · [Livewire 4](../livewire/module-billing-customer-portal.md) · [React + Inertia](../react/module-billing-customer-portal.md) · [Vue + Inertia](../vue/module-billing-customer-portal.md) · [Nuxt 4](../nuxt/module-billing-customer-portal.md) · [Next.js](../nextjs/module-billing-customer-portal.md) · [React Native](../react-native/module-billing-customer-portal.md) · [Flutter & Dart](../flutter/module-billing-customer-portal.md)
+- [HTTP API contract](../api/module-billing-customer-portal.md) · [Filament 5](../filament/module-billing-customer-portal.md) · [Livewire 4](../livewire/module-billing-customer-portal.md) · [React + Inertia](../react/module-billing-customer-portal.md) · [Vue + Inertia](../vue/module-billing-customer-portal.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-customer-portal.md) · [Next.js](../nextjs/module-billing-customer-portal.md) · [React Native](../react-native/module-billing-customer-portal.md) · [Flutter & Dart](../flutter/module-billing-customer-portal.md)
 <!-- core-implementation-plan:end -->

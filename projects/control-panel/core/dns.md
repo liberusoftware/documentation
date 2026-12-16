@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/dns.md) · [Filament 5](../filament/dns.md) · [Livewire 4](../livewire/dns.md) · [React + Inertia](../react/dns.md) · [Vue + Inertia](../vue/dns.md) · [Nuxt 4](../nuxt/dns.md) · [Next.js](../nextjs/dns.md) · [React Native](../react-native/dns.md) · [Flutter & Dart](../flutter/dns.md)
+- [HTTP API contract](../api/dns.md) · [Filament 5](../filament/dns.md) · [Livewire 4](../livewire/dns.md) · [React + Inertia](../react/dns.md) · [Vue + Inertia](../vue/dns.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/dns.md) · [Next.js](../nextjs/dns.md) · [React Native](../react-native/dns.md) · [Flutter & Dart](../flutter/dns.md)
 <!-- core-implementation-plan:end -->

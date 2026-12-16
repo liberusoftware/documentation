@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-media.md) · [Filament 5](../filament/genealogy-media.md) · [Livewire 4](../livewire/genealogy-media.md) · [React + Inertia](../react/genealogy-media.md) · [Vue + Inertia](../vue/genealogy-media.md) · [Nuxt 4](../nuxt/genealogy-media.md) · [Next.js](../nextjs/genealogy-media.md) · [React Native](../react-native/genealogy-media.md) · [Flutter & Dart](../flutter/genealogy-media.md)
+- [HTTP API contract](../api/genealogy-media.md) · [Filament 5](../filament/genealogy-media.md) · [Livewire 4](../livewire/genealogy-media.md) · [React + Inertia](../react/genealogy-media.md) · [Vue + Inertia](../vue/genealogy-media.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-media.md) · [Next.js](../nextjs/genealogy-media.md) · [React Native](../react-native/genealogy-media.md) · [Flutter & Dart](../flutter/genealogy-media.md)
 <!-- core-implementation-plan:end -->

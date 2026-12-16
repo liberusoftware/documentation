@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/enrichment.md) · [Filament 5](../filament/enrichment.md) · [Livewire 4](../livewire/enrichment.md) · [React + Inertia](../react/enrichment.md) · [Vue + Inertia](../vue/enrichment.md) · [Nuxt 4](../nuxt/enrichment.md) · [Next.js](../nextjs/enrichment.md) · [React Native](../react-native/enrichment.md) · [Flutter & Dart](../flutter/enrichment.md)
+- [HTTP API contract](../api/enrichment.md) · [Filament 5](../filament/enrichment.md) · [Livewire 4](../livewire/enrichment.md) · [React + Inertia](../react/enrichment.md) · [Vue + Inertia](../vue/enrichment.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/enrichment.md) · [Next.js](../nextjs/enrichment.md) · [React Native](../react-native/enrichment.md) · [Flutter & Dart](../flutter/enrichment.md)
 <!-- core-implementation-plan:end -->

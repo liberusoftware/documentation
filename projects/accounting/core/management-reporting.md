@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/management-reporting.md) · [Filament 5](../filament/management-reporting.md) · [Livewire 4](../livewire/management-reporting.md) · [React + Inertia](../react/management-reporting.md) · [Vue + Inertia](../vue/management-reporting.md) · [Nuxt 4](../nuxt/management-reporting.md) · [Next.js](../nextjs/management-reporting.md) · [React Native](../react-native/management-reporting.md) · [Flutter & Dart](../flutter/management-reporting.md)
+- [HTTP API contract](../api/management-reporting.md) · [Filament 5](../filament/management-reporting.md) · [Livewire 4](../livewire/management-reporting.md) · [React + Inertia](../react/management-reporting.md) · [Vue + Inertia](../vue/management-reporting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/management-reporting.md) · [Next.js](../nextjs/management-reporting.md) · [React Native](../react-native/management-reporting.md) · [Flutter & Dart](../flutter/management-reporting.md)
 <!-- core-implementation-plan:end -->

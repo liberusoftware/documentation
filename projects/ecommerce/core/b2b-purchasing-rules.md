@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/b2b-purchasing-rules.md) · [Filament 5](../filament/b2b-purchasing-rules.md) · [Livewire 4](../livewire/b2b-purchasing-rules.md) · [React + Inertia](../react/b2b-purchasing-rules.md) · [Vue + Inertia](../vue/b2b-purchasing-rules.md) · [Nuxt 4](../nuxt/b2b-purchasing-rules.md) · [Next.js](../nextjs/b2b-purchasing-rules.md) · [React Native](../react-native/b2b-purchasing-rules.md) · [Flutter & Dart](../flutter/b2b-purchasing-rules.md)
+- [HTTP API contract](../api/b2b-purchasing-rules.md) · [Filament 5](../filament/b2b-purchasing-rules.md) · [Livewire 4](../livewire/b2b-purchasing-rules.md) · [React + Inertia](../react/b2b-purchasing-rules.md) · [Vue + Inertia](../vue/b2b-purchasing-rules.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/b2b-purchasing-rules.md) · [Next.js](../nextjs/b2b-purchasing-rules.md) · [React Native](../react-native/b2b-purchasing-rules.md) · [Flutter & Dart](../flutter/b2b-purchasing-rules.md)
 <!-- core-implementation-plan:end -->

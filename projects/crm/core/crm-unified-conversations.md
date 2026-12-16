@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-unified-conversations.md) · [Filament 5](../filament/crm-unified-conversations.md) · [Livewire 4](../livewire/crm-unified-conversations.md) · [React + Inertia](../react/crm-unified-conversations.md) · [Vue + Inertia](../vue/crm-unified-conversations.md) · [Nuxt 4](../nuxt/crm-unified-conversations.md) · [Next.js](../nextjs/crm-unified-conversations.md) · [React Native](../react-native/crm-unified-conversations.md) · [Flutter & Dart](../flutter/crm-unified-conversations.md)
+- [HTTP API contract](../api/crm-unified-conversations.md) · [Filament 5](../filament/crm-unified-conversations.md) · [Livewire 4](../livewire/crm-unified-conversations.md) · [React + Inertia](../react/crm-unified-conversations.md) · [Vue + Inertia](../vue/crm-unified-conversations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-unified-conversations.md) · [Next.js](../nextjs/crm-unified-conversations.md) · [React Native](../react-native/crm-unified-conversations.md) · [Flutter & Dart](../flutter/crm-unified-conversations.md)
 <!-- core-implementation-plan:end -->

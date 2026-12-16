@@ -4,7 +4,13 @@
 
 Facebook, Facebook Ads, Facebook Messenger, Instagram, and WhatsApp Business integration services.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/integrations-meta` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Facebook, Facebook Ads, Facebook Messenger, Instagram, and WhatsApp Business int
 | Providers | `[]` |
 | Capabilities | `integrations.meta` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -26,7 +32,7 @@ Facebook, Facebook Ads, Facebook Messenger, Instagram, and WhatsApp Business int
 
 PSR-4 mappings: `{"Liberu\\Integrations\\Meta\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
@@ -38,11 +44,11 @@ PSR-4 mappings: `{"Liberu\\Integrations\\Meta\\": "src/"}`.
 | `src/Services/InstagramService.php` | `public function getRecentMedia(ConnectedAccount $account)`<br>`public function postMedia(ConnectedAccount $account, $imageUrl, $caption)`<br>`public function getAllConnectedAccounts()`<br>`public function getPrimaryAccount()` |
 | `src/Services/WhatsAppBusinessService.php` | `public function __construct()`<br>`public function getUnreadMessages(?OAuthConfiguration $config = null): Collection`<br>`public function getMessages(?OAuthConfiguration $config = null): Collection`<br>`public function getMessage(string $messageId, ?OAuthConfiguration $config = null)`<br>`public function sendReply($to, $body, ?OAuthConfiguration $config = null)`<br>`public function sendMessage($to, $body, ?OAuthConfiguration $config = null)` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **1**.
 

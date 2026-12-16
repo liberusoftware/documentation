@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-payroll-integration.md) · [Filament 5](../filament/accounting-payroll-integration.md) · [Livewire 4](../livewire/accounting-payroll-integration.md) · [React + Inertia](../react/accounting-payroll-integration.md) · [Vue + Inertia](../vue/accounting-payroll-integration.md) · [Nuxt 4](../nuxt/accounting-payroll-integration.md) · [Next.js](../nextjs/accounting-payroll-integration.md) · [React Native](../react-native/accounting-payroll-integration.md) · [Flutter & Dart](../flutter/accounting-payroll-integration.md)
+- [HTTP API contract](../api/accounting-payroll-integration.md) · [Filament 5](../filament/accounting-payroll-integration.md) · [Livewire 4](../livewire/accounting-payroll-integration.md) · [React + Inertia](../react/accounting-payroll-integration.md) · [Vue + Inertia](../vue/accounting-payroll-integration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-payroll-integration.md) · [Next.js](../nextjs/accounting-payroll-integration.md) · [React Native](../react-native/accounting-payroll-integration.md) · [Flutter & Dart](../flutter/accounting-payroll-integration.md)
 <!-- core-implementation-plan:end -->

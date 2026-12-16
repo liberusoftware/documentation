@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-cash-position.md) · [Filament 5](../filament/accounting-cash-position.md) · [Livewire 4](../livewire/accounting-cash-position.md) · [React + Inertia](../react/accounting-cash-position.md) · [Vue + Inertia](../vue/accounting-cash-position.md) · [Nuxt 4](../nuxt/accounting-cash-position.md) · [Next.js](../nextjs/accounting-cash-position.md) · [React Native](../react-native/accounting-cash-position.md) · [Flutter & Dart](../flutter/accounting-cash-position.md)
+- [HTTP API contract](../api/accounting-cash-position.md) · [Filament 5](../filament/accounting-cash-position.md) · [Livewire 4](../livewire/accounting-cash-position.md) · [React + Inertia](../react/accounting-cash-position.md) · [Vue + Inertia](../vue/accounting-cash-position.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-cash-position.md) · [Next.js](../nextjs/accounting-cash-position.md) · [React Native](../react-native/accounting-cash-position.md) · [Flutter & Dart](../flutter/accounting-cash-position.md)
 <!-- core-implementation-plan:end -->

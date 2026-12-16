@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-scheduling.md) · [Filament 5](../filament/module-maintenance-scheduling.md) · [Livewire 4](../livewire/module-maintenance-scheduling.md) · [React + Inertia](../react/module-maintenance-scheduling.md) · [Vue + Inertia](../vue/module-maintenance-scheduling.md) · [Nuxt 4](../nuxt/module-maintenance-scheduling.md) · [Next.js](../nextjs/module-maintenance-scheduling.md) · [React Native](../react-native/module-maintenance-scheduling.md) · [Flutter & Dart](../flutter/module-maintenance-scheduling.md)
+- [HTTP API contract](../api/module-maintenance-scheduling.md) · [Filament 5](../filament/module-maintenance-scheduling.md) · [Livewire 4](../livewire/module-maintenance-scheduling.md) · [React + Inertia](../react/module-maintenance-scheduling.md) · [Vue + Inertia](../vue/module-maintenance-scheduling.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-scheduling.md) · [Next.js](../nextjs/module-maintenance-scheduling.md) · [React Native](../react-native/module-maintenance-scheduling.md) · [Flutter & Dart](../flutter/module-maintenance-scheduling.md)
 <!-- core-implementation-plan:end -->

@@ -84,5 +84,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/enterprise-foundation.md) · [Filament 5](../filament/enterprise-foundation.md) · [Livewire 4](../livewire/enterprise-foundation.md) · [React + Inertia](../react/enterprise-foundation.md) · [Vue + Inertia](../vue/enterprise-foundation.md) · [Nuxt 4](../nuxt/enterprise-foundation.md) · [Next.js](../nextjs/enterprise-foundation.md) · [React Native](../react-native/enterprise-foundation.md) · [Flutter & Dart](../flutter/enterprise-foundation.md)
+- [HTTP API contract](../api/enterprise-foundation.md) · [Filament 5](../filament/enterprise-foundation.md) · [Livewire 4](../livewire/enterprise-foundation.md) · [React + Inertia](../react/enterprise-foundation.md) · [Vue + Inertia](../vue/enterprise-foundation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/enterprise-foundation.md) · [Next.js](../nextjs/enterprise-foundation.md) · [React Native](../react-native/enterprise-foundation.md) · [Flutter & Dart](../flutter/enterprise-foundation.md)
 <!-- core-implementation-plan:end -->

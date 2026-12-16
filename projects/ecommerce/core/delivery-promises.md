@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/delivery-promises.md) · [Filament 5](../filament/delivery-promises.md) · [Livewire 4](../livewire/delivery-promises.md) · [React + Inertia](../react/delivery-promises.md) · [Vue + Inertia](../vue/delivery-promises.md) · [Nuxt 4](../nuxt/delivery-promises.md) · [Next.js](../nextjs/delivery-promises.md) · [React Native](../react-native/delivery-promises.md) · [Flutter & Dart](../flutter/delivery-promises.md)
+- [HTTP API contract](../api/delivery-promises.md) · [Filament 5](../filament/delivery-promises.md) · [Livewire 4](../livewire/delivery-promises.md) · [React + Inertia](../react/delivery-promises.md) · [Vue + Inertia](../vue/delivery-promises.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/delivery-promises.md) · [Next.js](../nextjs/delivery-promises.md) · [React Native](../react-native/delivery-promises.md) · [Flutter & Dart](../flutter/delivery-promises.md)
 <!-- core-implementation-plan:end -->

@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/time-tracking.md) · [Filament 5](../filament/time-tracking.md) · [Livewire 4](../livewire/time-tracking.md) · [React + Inertia](../react/time-tracking.md) · [Vue + Inertia](../vue/time-tracking.md) · [Nuxt 4](../nuxt/time-tracking.md) · [Next.js](../nextjs/time-tracking.md) · [React Native](../react-native/time-tracking.md) · [Flutter & Dart](../flutter/time-tracking.md)
+- [HTTP API contract](../api/time-tracking.md) · [Filament 5](../filament/time-tracking.md) · [Livewire 4](../livewire/time-tracking.md) · [React + Inertia](../react/time-tracking.md) · [Vue + Inertia](../vue/time-tracking.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/time-tracking.md) · [Next.js](../nextjs/time-tracking.md) · [React Native](../react-native/time-tracking.md) · [Flutter & Dart](../flutter/time-tracking.md)
 <!-- core-implementation-plan:end -->

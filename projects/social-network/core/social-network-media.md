@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-media.md) · [Filament 5](../filament/social-network-media.md) · [Livewire 4](../livewire/social-network-media.md) · [React + Inertia](../react/social-network-media.md) · [Vue + Inertia](../vue/social-network-media.md) · [Nuxt 4](../nuxt/social-network-media.md) · [Next.js](../nextjs/social-network-media.md) · [React Native](../react-native/social-network-media.md) · [Flutter & Dart](../flutter/social-network-media.md)
+- [HTTP API contract](../api/social-network-media.md) · [Filament 5](../filament/social-network-media.md) · [Livewire 4](../livewire/social-network-media.md) · [React + Inertia](../react/social-network-media.md) · [Vue + Inertia](../vue/social-network-media.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-media.md) · [Next.js](../nextjs/social-network-media.md) · [React Native](../react-native/social-network-media.md) · [Flutter & Dart](../flutter/social-network-media.md)
 <!-- core-implementation-plan:end -->

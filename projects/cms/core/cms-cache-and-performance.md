@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-cache-and-performance.md) · [Filament 5](../filament/cms-cache-and-performance.md) · [Livewire 4](../livewire/cms-cache-and-performance.md) · [React + Inertia](../react/cms-cache-and-performance.md) · [Vue + Inertia](../vue/cms-cache-and-performance.md) · [Nuxt 4](../nuxt/cms-cache-and-performance.md) · [Next.js](../nextjs/cms-cache-and-performance.md) · [React Native](../react-native/cms-cache-and-performance.md) · [Flutter & Dart](../flutter/cms-cache-and-performance.md)
+- [HTTP API contract](../api/cms-cache-and-performance.md) · [Filament 5](../filament/cms-cache-and-performance.md) · [Livewire 4](../livewire/cms-cache-and-performance.md) · [React + Inertia](../react/cms-cache-and-performance.md) · [Vue + Inertia](../vue/cms-cache-and-performance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-cache-and-performance.md) · [Next.js](../nextjs/cms-cache-and-performance.md) · [React Native](../react-native/cms-cache-and-performance.md) · [Flutter & Dart](../flutter/cms-cache-and-performance.md)
 <!-- core-implementation-plan:end -->

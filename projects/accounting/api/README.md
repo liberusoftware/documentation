@@ -4,6 +4,8 @@
 This index preserves **241 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
 <!-- catalogue-status:end -->
 
+Served by `project-accounting-erp-laravel-api` (Laravel PHP), or with `/api/v1` parity by **Laravel Go** (`project-accounting-erp-laravel-go`, [standard](../../../standards/LARAVEL-GO.md)) and **Laravel Rust** (`project-accounting-erp-laravel-rust`, [standard](../../../standards/LARAVEL-RUST.md)).
+
 Each file defines the optional API presentation package for exactly one matching domain module.
 
 | Module document | Source/target reference | Related plans |

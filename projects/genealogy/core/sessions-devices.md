@@ -65,5 +65,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sessions-devices.md) · [Filament 5](../filament/sessions-devices.md) · [Livewire 4](../livewire/sessions-devices.md) · [React + Inertia](../react/sessions-devices.md) · [Vue + Inertia](../vue/sessions-devices.md) · [Nuxt 4](../nuxt/sessions-devices.md) · [Next.js](../nextjs/sessions-devices.md) · [React Native](../react-native/sessions-devices.md) · [Flutter & Dart](../flutter/sessions-devices.md)
+- [HTTP API contract](../api/sessions-devices.md) · [Filament 5](../filament/sessions-devices.md) · [Livewire 4](../livewire/sessions-devices.md) · [React + Inertia](../react/sessions-devices.md) · [Vue + Inertia](../vue/sessions-devices.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sessions-devices.md) · [Next.js](../nextjs/sessions-devices.md) · [React Native](../react-native/sessions-devices.md) · [Flutter & Dart](../flutter/sessions-devices.md)
 <!-- core-implementation-plan:end -->

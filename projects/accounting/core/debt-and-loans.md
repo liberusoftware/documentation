@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/debt-and-loans.md) · [Filament 5](../filament/debt-and-loans.md) · [Livewire 4](../livewire/debt-and-loans.md) · [React + Inertia](../react/debt-and-loans.md) · [Vue + Inertia](../vue/debt-and-loans.md) · [Nuxt 4](../nuxt/debt-and-loans.md) · [Next.js](../nextjs/debt-and-loans.md) · [React Native](../react-native/debt-and-loans.md) · [Flutter & Dart](../flutter/debt-and-loans.md)
+- [HTTP API contract](../api/debt-and-loans.md) · [Filament 5](../filament/debt-and-loans.md) · [Livewire 4](../livewire/debt-and-loans.md) · [React + Inertia](../react/debt-and-loans.md) · [Vue + Inertia](../vue/debt-and-loans.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/debt-and-loans.md) · [Next.js](../nextjs/debt-and-loans.md) · [React Native](../react-native/debt-and-loans.md) · [Flutter & Dart](../flutter/debt-and-loans.md)
 <!-- core-implementation-plan:end -->

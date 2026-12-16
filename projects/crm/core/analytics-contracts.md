@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/analytics-contracts.md) · [Filament 5](../filament/analytics-contracts.md) · [Livewire 4](../livewire/analytics-contracts.md) · [React + Inertia](../react/analytics-contracts.md) · [Vue + Inertia](../vue/analytics-contracts.md) · [Nuxt 4](../nuxt/analytics-contracts.md) · [Next.js](../nextjs/analytics-contracts.md) · [React Native](../react-native/analytics-contracts.md) · [Flutter & Dart](../flutter/analytics-contracts.md)
+- [HTTP API contract](../api/analytics-contracts.md) · [Filament 5](../filament/analytics-contracts.md) · [Livewire 4](../livewire/analytics-contracts.md) · [React + Inertia](../react/analytics-contracts.md) · [Vue + Inertia](../vue/analytics-contracts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/analytics-contracts.md) · [Next.js](../nextjs/analytics-contracts.md) · [React Native](../react-native/analytics-contracts.md) · [Flutter & Dart](../flutter/analytics-contracts.md)
 <!-- core-implementation-plan:end -->

@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-project-billing.md) · [Filament 5](../filament/accounting-project-billing.md) · [Livewire 4](../livewire/accounting-project-billing.md) · [React + Inertia](../react/accounting-project-billing.md) · [Vue + Inertia](../vue/accounting-project-billing.md) · [Nuxt 4](../nuxt/accounting-project-billing.md) · [Next.js](../nextjs/accounting-project-billing.md) · [React Native](../react-native/accounting-project-billing.md) · [Flutter & Dart](../flutter/accounting-project-billing.md)
+- [HTTP API contract](../api/accounting-project-billing.md) · [Filament 5](../filament/accounting-project-billing.md) · [Livewire 4](../livewire/accounting-project-billing.md) · [React + Inertia](../react/accounting-project-billing.md) · [Vue + Inertia](../vue/accounting-project-billing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-project-billing.md) · [Next.js](../nextjs/accounting-project-billing.md) · [React Native](../react-native/accounting-project-billing.md) · [Flutter & Dart](../flutter/accounting-project-billing.md)
 <!-- core-implementation-plan:end -->

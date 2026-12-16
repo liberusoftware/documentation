@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-field-service-coordination.md) · [Filament 5](../filament/crm-field-service-coordination.md) · [Livewire 4](../livewire/crm-field-service-coordination.md) · [React + Inertia](../react/crm-field-service-coordination.md) · [Vue + Inertia](../vue/crm-field-service-coordination.md) · [Nuxt 4](../nuxt/crm-field-service-coordination.md) · [Next.js](../nextjs/crm-field-service-coordination.md) · [React Native](../react-native/crm-field-service-coordination.md) · [Flutter & Dart](../flutter/crm-field-service-coordination.md)
+- [HTTP API contract](../api/crm-field-service-coordination.md) · [Filament 5](../filament/crm-field-service-coordination.md) · [Livewire 4](../livewire/crm-field-service-coordination.md) · [React + Inertia](../react/crm-field-service-coordination.md) · [Vue + Inertia](../vue/crm-field-service-coordination.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-field-service-coordination.md) · [Next.js](../nextjs/crm-field-service-coordination.md) · [React Native](../react-native/crm-field-service-coordination.md) · [Flutter & Dart](../flutter/crm-field-service-coordination.md)
 <!-- core-implementation-plan:end -->

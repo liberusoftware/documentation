@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/prospecting-agent.md) · [Filament 5](../filament/prospecting-agent.md) · [Livewire 4](../livewire/prospecting-agent.md) · [React + Inertia](../react/prospecting-agent.md) · [Vue + Inertia](../vue/prospecting-agent.md) · [Nuxt 4](../nuxt/prospecting-agent.md) · [Next.js](../nextjs/prospecting-agent.md) · [React Native](../react-native/prospecting-agent.md) · [Flutter & Dart](../flutter/prospecting-agent.md)
+- [HTTP API contract](../api/prospecting-agent.md) · [Filament 5](../filament/prospecting-agent.md) · [Livewire 4](../livewire/prospecting-agent.md) · [React + Inertia](../react/prospecting-agent.md) · [Vue + Inertia](../vue/prospecting-agent.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/prospecting-agent.md) · [Next.js](../nextjs/prospecting-agent.md) · [React Native](../react-native/prospecting-agent.md) · [Flutter & Dart](../flutter/prospecting-agent.md)
 <!-- core-implementation-plan:end -->

@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-sla-and-entitlements.md) · [Filament 5](../filament/crm-sla-and-entitlements.md) · [Livewire 4](../livewire/crm-sla-and-entitlements.md) · [React + Inertia](../react/crm-sla-and-entitlements.md) · [Vue + Inertia](../vue/crm-sla-and-entitlements.md) · [Nuxt 4](../nuxt/crm-sla-and-entitlements.md) · [Next.js](../nextjs/crm-sla-and-entitlements.md) · [React Native](../react-native/crm-sla-and-entitlements.md) · [Flutter & Dart](../flutter/crm-sla-and-entitlements.md)
+- [HTTP API contract](../api/crm-sla-and-entitlements.md) · [Filament 5](../filament/crm-sla-and-entitlements.md) · [Livewire 4](../livewire/crm-sla-and-entitlements.md) · [React + Inertia](../react/crm-sla-and-entitlements.md) · [Vue + Inertia](../vue/crm-sla-and-entitlements.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-sla-and-entitlements.md) · [Next.js](../nextjs/crm-sla-and-entitlements.md) · [React Native](../react-native/crm-sla-and-entitlements.md) · [Flutter & Dart](../flutter/crm-sla-and-entitlements.md)
 <!-- core-implementation-plan:end -->

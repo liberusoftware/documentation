@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/moderation-and-analytics.md) · [Filament 5](../filament/moderation-and-analytics.md) · [Livewire 4](../livewire/moderation-and-analytics.md) · [React + Inertia](../react/moderation-and-analytics.md) · [Vue + Inertia](../vue/moderation-and-analytics.md) · [Nuxt 4](../nuxt/moderation-and-analytics.md) · [Next.js](../nextjs/moderation-and-analytics.md) · [React Native](../react-native/moderation-and-analytics.md) · [Flutter & Dart](../flutter/moderation-and-analytics.md)
+- [HTTP API contract](../api/moderation-and-analytics.md) · [Filament 5](../filament/moderation-and-analytics.md) · [Livewire 4](../livewire/moderation-and-analytics.md) · [React + Inertia](../react/moderation-and-analytics.md) · [Vue + Inertia](../vue/moderation-and-analytics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/moderation-and-analytics.md) · [Next.js](../nextjs/moderation-and-analytics.md) · [React Native](../react-native/moderation-and-analytics.md) · [Flutter & Dart](../flutter/moderation-and-analytics.md)
 <!-- core-implementation-plan:end -->

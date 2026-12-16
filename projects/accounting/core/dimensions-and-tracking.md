@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/dimensions-and-tracking.md) · [Filament 5](../filament/dimensions-and-tracking.md) · [Livewire 4](../livewire/dimensions-and-tracking.md) · [React + Inertia](../react/dimensions-and-tracking.md) · [Vue + Inertia](../vue/dimensions-and-tracking.md) · [Nuxt 4](../nuxt/dimensions-and-tracking.md) · [Next.js](../nextjs/dimensions-and-tracking.md) · [React Native](../react-native/dimensions-and-tracking.md) · [Flutter & Dart](../flutter/dimensions-and-tracking.md)
+- [HTTP API contract](../api/dimensions-and-tracking.md) · [Filament 5](../filament/dimensions-and-tracking.md) · [Livewire 4](../livewire/dimensions-and-tracking.md) · [React + Inertia](../react/dimensions-and-tracking.md) · [Vue + Inertia](../vue/dimensions-and-tracking.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/dimensions-and-tracking.md) · [Next.js](../nextjs/dimensions-and-tracking.md) · [React Native](../react-native/dimensions-and-tracking.md) · [Flutter & Dart](../flutter/dimensions-and-tracking.md)
 <!-- core-implementation-plan:end -->

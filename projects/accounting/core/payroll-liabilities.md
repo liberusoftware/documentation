@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payroll-liabilities.md) · [Filament 5](../filament/payroll-liabilities.md) · [Livewire 4](../livewire/payroll-liabilities.md) · [React + Inertia](../react/payroll-liabilities.md) · [Vue + Inertia](../vue/payroll-liabilities.md) · [Nuxt 4](../nuxt/payroll-liabilities.md) · [Next.js](../nextjs/payroll-liabilities.md) · [React Native](../react-native/payroll-liabilities.md) · [Flutter & Dart](../flutter/payroll-liabilities.md)
+- [HTTP API contract](../api/payroll-liabilities.md) · [Filament 5](../filament/payroll-liabilities.md) · [Livewire 4](../livewire/payroll-liabilities.md) · [React + Inertia](../react/payroll-liabilities.md) · [Vue + Inertia](../vue/payroll-liabilities.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payroll-liabilities.md) · [Next.js](../nextjs/payroll-liabilities.md) · [React Native](../react-native/payroll-liabilities.md) · [Flutter & Dart](../flutter/payroll-liabilities.md)
 <!-- core-implementation-plan:end -->

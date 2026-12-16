@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-channel-sales.md) · [Filament 5](../filament/crm-channel-sales.md) · [Livewire 4](../livewire/crm-channel-sales.md) · [React + Inertia](../react/crm-channel-sales.md) · [Vue + Inertia](../vue/crm-channel-sales.md) · [Nuxt 4](../nuxt/crm-channel-sales.md) · [Next.js](../nextjs/crm-channel-sales.md) · [React Native](../react-native/crm-channel-sales.md) · [Flutter & Dart](../flutter/crm-channel-sales.md)
+- [HTTP API contract](../api/crm-channel-sales.md) · [Filament 5](../filament/crm-channel-sales.md) · [Livewire 4](../livewire/crm-channel-sales.md) · [React + Inertia](../react/crm-channel-sales.md) · [Vue + Inertia](../vue/crm-channel-sales.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-channel-sales.md) · [Next.js](../nextjs/crm-channel-sales.md) · [React Native](../react-native/crm-channel-sales.md) · [Flutter & Dart](../flutter/crm-channel-sales.md)
 <!-- core-implementation-plan:end -->

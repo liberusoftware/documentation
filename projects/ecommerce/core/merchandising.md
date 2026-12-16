@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/merchandising.md) · [Filament 5](../filament/merchandising.md) · [Livewire 4](../livewire/merchandising.md) · [React + Inertia](../react/merchandising.md) · [Vue + Inertia](../vue/merchandising.md) · [Nuxt 4](../nuxt/merchandising.md) · [Next.js](../nextjs/merchandising.md) · [React Native](../react-native/merchandising.md) · [Flutter & Dart](../flutter/merchandising.md)
+- [HTTP API contract](../api/merchandising.md) · [Filament 5](../filament/merchandising.md) · [Livewire 4](../livewire/merchandising.md) · [React + Inertia](../react/merchandising.md) · [Vue + Inertia](../vue/merchandising.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/merchandising.md) · [Next.js](../nextjs/merchandising.md) · [React Native](../react-native/merchandising.md) · [Flutter & Dart](../flutter/merchandising.md)
 <!-- core-implementation-plan:end -->

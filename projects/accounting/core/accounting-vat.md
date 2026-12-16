@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-vat.md) · [Filament 5](../filament/accounting-vat.md) · [Livewire 4](../livewire/accounting-vat.md) · [React + Inertia](../react/accounting-vat.md) · [Vue + Inertia](../vue/accounting-vat.md) · [Nuxt 4](../nuxt/accounting-vat.md) · [Next.js](../nextjs/accounting-vat.md) · [React Native](../react-native/accounting-vat.md) · [Flutter & Dart](../flutter/accounting-vat.md)
+- [HTTP API contract](../api/accounting-vat.md) · [Filament 5](../filament/accounting-vat.md) · [Livewire 4](../livewire/accounting-vat.md) · [React + Inertia](../react/accounting-vat.md) · [Vue + Inertia](../vue/accounting-vat.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-vat.md) · [Next.js](../nextjs/accounting-vat.md) · [React Native](../react-native/accounting-vat.md) · [Flutter & Dart](../flutter/accounting-vat.md)
 <!-- core-implementation-plan:end -->

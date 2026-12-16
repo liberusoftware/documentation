@@ -1,6 +1,6 @@
 # Publish and adopt module releases
 
-This runbook connects a canonical module repository to Packagist/Composer or npm and then to each consuming application. Use it with [repository ownership and local copies](MODULE-REPOSITORIES.md), [Composer](COMPOSER.md), [npm](NPM.md), and [security audits](SECURITY-AUDITS.md). Examples are templates; replace identities and versions before use. This documentation update does not register accounts, submit packages or publish artifacts.
+This runbook connects a canonical module repository to Packagist/Composer, npm, Go module tags (`module-{capability}-laravel-go`, see [LARAVEL-GO.md](../standards/LARAVEL-GO.md)), or Rust Cargo crates (`module-{capability}-laravel-rust` / `liberu-{capability}`, see [LARAVEL-RUST.md](../standards/LARAVEL-RUST.md)) and then to each consuming application. Use it with [repository ownership and local copies](MODULE-REPOSITORIES.md), [Composer](COMPOSER.md), [npm](NPM.md), and [security audits](SECURITY-AUDITS.md). Examples are templates; replace identities and versions before use. This documentation update does not register accounts, submit packages or publish artifacts.
 
 ## Establish the release owner
 

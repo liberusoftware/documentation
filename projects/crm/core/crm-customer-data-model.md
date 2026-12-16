@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-customer-data-model.md) · [Filament 5](../filament/crm-customer-data-model.md) · [Livewire 4](../livewire/crm-customer-data-model.md) · [React + Inertia](../react/crm-customer-data-model.md) · [Vue + Inertia](../vue/crm-customer-data-model.md) · [Nuxt 4](../nuxt/crm-customer-data-model.md) · [Next.js](../nextjs/crm-customer-data-model.md) · [React Native](../react-native/crm-customer-data-model.md) · [Flutter & Dart](../flutter/crm-customer-data-model.md)
+- [HTTP API contract](../api/crm-customer-data-model.md) · [Filament 5](../filament/crm-customer-data-model.md) · [Livewire 4](../livewire/crm-customer-data-model.md) · [React + Inertia](../react/crm-customer-data-model.md) · [Vue + Inertia](../vue/crm-customer-data-model.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-customer-data-model.md) · [Next.js](../nextjs/crm-customer-data-model.md) · [React Native](../react-native/crm-customer-data-model.md) · [Flutter & Dart](../flutter/crm-customer-data-model.md)
 <!-- core-implementation-plan:end -->

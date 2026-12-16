@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/saved-lists.md) · [Filament 5](../filament/saved-lists.md) · [Livewire 4](../livewire/saved-lists.md) · [React + Inertia](../react/saved-lists.md) · [Vue + Inertia](../vue/saved-lists.md) · [Nuxt 4](../nuxt/saved-lists.md) · [Next.js](../nextjs/saved-lists.md) · [React Native](../react-native/saved-lists.md) · [Flutter & Dart](../flutter/saved-lists.md)
+- [HTTP API contract](../api/saved-lists.md) · [Filament 5](../filament/saved-lists.md) · [Livewire 4](../livewire/saved-lists.md) · [React + Inertia](../react/saved-lists.md) · [Vue + Inertia](../vue/saved-lists.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/saved-lists.md) · [Next.js](../nextjs/saved-lists.md) · [React Native](../react-native/saved-lists.md) · [Flutter & Dart](../flutter/saved-lists.md)
 <!-- core-implementation-plan:end -->

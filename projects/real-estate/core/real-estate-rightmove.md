@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-rightmove.md) · [Filament 5](../filament/real-estate-rightmove.md) · [Livewire 4](../livewire/real-estate-rightmove.md) · [React + Inertia](../react/real-estate-rightmove.md) · [Vue + Inertia](../vue/real-estate-rightmove.md) · [Nuxt 4](../nuxt/real-estate-rightmove.md) · [Next.js](../nextjs/real-estate-rightmove.md) · [React Native](../react-native/real-estate-rightmove.md) · [Flutter & Dart](../flutter/real-estate-rightmove.md)
+- [HTTP API contract](../api/real-estate-rightmove.md) · [Filament 5](../filament/real-estate-rightmove.md) · [Livewire 4](../livewire/real-estate-rightmove.md) · [React + Inertia](../react/real-estate-rightmove.md) · [Vue + Inertia](../vue/real-estate-rightmove.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-rightmove.md) · [Next.js](../nextjs/real-estate-rightmove.md) · [React Native](../react-native/real-estate-rightmove.md) · [Flutter & Dart](../flutter/real-estate-rightmove.md)
 <!-- core-implementation-plan:end -->

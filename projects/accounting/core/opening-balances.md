@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/opening-balances.md) · [Filament 5](../filament/opening-balances.md) · [Livewire 4](../livewire/opening-balances.md) · [React + Inertia](../react/opening-balances.md) · [Vue + Inertia](../vue/opening-balances.md) · [Nuxt 4](../nuxt/opening-balances.md) · [Next.js](../nextjs/opening-balances.md) · [React Native](../react-native/opening-balances.md) · [Flutter & Dart](../flutter/opening-balances.md)
+- [HTTP API contract](../api/opening-balances.md) · [Filament 5](../filament/opening-balances.md) · [Livewire 4](../livewire/opening-balances.md) · [React + Inertia](../react/opening-balances.md) · [Vue + Inertia](../vue/opening-balances.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/opening-balances.md) · [Next.js](../nextjs/opening-balances.md) · [React Native](../react-native/opening-balances.md) · [Flutter & Dart](../flutter/opening-balances.md)
 <!-- core-implementation-plan:end -->

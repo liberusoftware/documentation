@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-bill-payments.md) · [Filament 5](../filament/accounting-bill-payments.md) · [Livewire 4](../livewire/accounting-bill-payments.md) · [React + Inertia](../react/accounting-bill-payments.md) · [Vue + Inertia](../vue/accounting-bill-payments.md) · [Nuxt 4](../nuxt/accounting-bill-payments.md) · [Next.js](../nextjs/accounting-bill-payments.md) · [React Native](../react-native/accounting-bill-payments.md) · [Flutter & Dart](../flutter/accounting-bill-payments.md)
+- [HTTP API contract](../api/accounting-bill-payments.md) · [Filament 5](../filament/accounting-bill-payments.md) · [Livewire 4](../livewire/accounting-bill-payments.md) · [React + Inertia](../react/accounting-bill-payments.md) · [Vue + Inertia](../vue/accounting-bill-payments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-bill-payments.md) · [Next.js](../nextjs/accounting-bill-payments.md) · [React Native](../react-native/accounting-bill-payments.md) · [Flutter & Dart](../flutter/accounting-bill-payments.md)
 <!-- core-implementation-plan:end -->

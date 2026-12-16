@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-data-operations.md) · [Filament 5](../filament/crm-data-operations.md) · [Livewire 4](../livewire/crm-data-operations.md) · [React + Inertia](../react/crm-data-operations.md) · [Vue + Inertia](../vue/crm-data-operations.md) · [Nuxt 4](../nuxt/crm-data-operations.md) · [Next.js](../nextjs/crm-data-operations.md) · [React Native](../react-native/crm-data-operations.md) · [Flutter & Dart](../flutter/crm-data-operations.md)
+- [HTTP API contract](../api/crm-data-operations.md) · [Filament 5](../filament/crm-data-operations.md) · [Livewire 4](../livewire/crm-data-operations.md) · [React + Inertia](../react/crm-data-operations.md) · [Vue + Inertia](../vue/crm-data-operations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-data-operations.md) · [Next.js](../nextjs/crm-data-operations.md) · [React Native](../react-native/crm-data-operations.md) · [Flutter & Dart](../flutter/crm-data-operations.md)
 <!-- core-implementation-plan:end -->

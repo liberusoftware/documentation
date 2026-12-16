@@ -84,5 +84,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-and-crm.md) · [Filament 5](../filament/sales-and-crm.md) · [Livewire 4](../livewire/sales-and-crm.md) · [React + Inertia](../react/sales-and-crm.md) · [Vue + Inertia](../vue/sales-and-crm.md) · [Nuxt 4](../nuxt/sales-and-crm.md) · [Next.js](../nextjs/sales-and-crm.md) · [React Native](../react-native/sales-and-crm.md) · [Flutter & Dart](../flutter/sales-and-crm.md)
+- [HTTP API contract](../api/sales-and-crm.md) · [Filament 5](../filament/sales-and-crm.md) · [Livewire 4](../livewire/sales-and-crm.md) · [React + Inertia](../react/sales-and-crm.md) · [Vue + Inertia](../vue/sales-and-crm.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-and-crm.md) · [Next.js](../nextjs/sales-and-crm.md) · [React Native](../react-native/sales-and-crm.md) · [Flutter & Dart](../flutter/sales-and-crm.md)
 <!-- core-implementation-plan:end -->

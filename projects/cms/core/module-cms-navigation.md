@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-navigation.md) · [Filament 5](../filament/module-cms-navigation.md) · [Livewire 4](../livewire/module-cms-navigation.md) · [React + Inertia](../react/module-cms-navigation.md) · [Vue + Inertia](../vue/module-cms-navigation.md) · [Nuxt 4](../nuxt/module-cms-navigation.md) · [Next.js](../nextjs/module-cms-navigation.md) · [React Native](../react-native/module-cms-navigation.md) · [Flutter & Dart](../flutter/module-cms-navigation.md)
+- [HTTP API contract](../api/module-cms-navigation.md) · [Filament 5](../filament/module-cms-navigation.md) · [Livewire 4](../livewire/module-cms-navigation.md) · [React + Inertia](../react/module-cms-navigation.md) · [Vue + Inertia](../vue/module-cms-navigation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-navigation.md) · [Next.js](../nextjs/module-cms-navigation.md) · [React Native](../react-native/module-cms-navigation.md) · [Flutter & Dart](../flutter/module-cms-navigation.md)
 <!-- core-implementation-plan:end -->

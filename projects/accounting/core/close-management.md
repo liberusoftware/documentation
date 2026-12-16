@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/close-management.md) · [Filament 5](../filament/close-management.md) · [Livewire 4](../livewire/close-management.md) · [React + Inertia](../react/close-management.md) · [Vue + Inertia](../vue/close-management.md) · [Nuxt 4](../nuxt/close-management.md) · [Next.js](../nextjs/close-management.md) · [React Native](../react-native/close-management.md) · [Flutter & Dart](../flutter/close-management.md)
+- [HTTP API contract](../api/close-management.md) · [Filament 5](../filament/close-management.md) · [Livewire 4](../livewire/close-management.md) · [React + Inertia](../react/close-management.md) · [Vue + Inertia](../vue/close-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/close-management.md) · [Next.js](../nextjs/close-management.md) · [React Native](../react-native/close-management.md) · [Flutter & Dart](../flutter/close-management.md)
 <!-- core-implementation-plan:end -->

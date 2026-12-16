@@ -62,5 +62,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/webhooks.md) · [Filament 5](../filament/webhooks.md) · [Livewire 4](../livewire/webhooks.md) · [React + Inertia](../react/webhooks.md) · [Vue + Inertia](../vue/webhooks.md) · [Nuxt 4](../nuxt/webhooks.md) · [Next.js](../nextjs/webhooks.md) · [React Native](../react-native/webhooks.md) · [Flutter & Dart](../flutter/webhooks.md)
+- [HTTP API contract](../api/webhooks.md) · [Filament 5](../filament/webhooks.md) · [Livewire 4](../livewire/webhooks.md) · [React + Inertia](../react/webhooks.md) · [Vue + Inertia](../vue/webhooks.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/webhooks.md) · [Next.js](../nextjs/webhooks.md) · [React Native](../react-native/webhooks.md) · [Flutter & Dart](../flutter/webhooks.md)
 <!-- core-implementation-plan:end -->

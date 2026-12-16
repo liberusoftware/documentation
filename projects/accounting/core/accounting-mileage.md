@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-mileage.md) · [Filament 5](../filament/accounting-mileage.md) · [Livewire 4](../livewire/accounting-mileage.md) · [React + Inertia](../react/accounting-mileage.md) · [Vue + Inertia](../vue/accounting-mileage.md) · [Nuxt 4](../nuxt/accounting-mileage.md) · [Next.js](../nextjs/accounting-mileage.md) · [React Native](../react-native/accounting-mileage.md) · [Flutter & Dart](../flutter/accounting-mileage.md)
+- [HTTP API contract](../api/accounting-mileage.md) · [Filament 5](../filament/accounting-mileage.md) · [Livewire 4](../livewire/accounting-mileage.md) · [React + Inertia](../react/accounting-mileage.md) · [Vue + Inertia](../vue/accounting-mileage.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-mileage.md) · [Next.js](../nextjs/accounting-mileage.md) · [React Native](../react-native/accounting-mileage.md) · [Flutter & Dart](../flutter/accounting-mileage.md)
 <!-- core-implementation-plan:end -->

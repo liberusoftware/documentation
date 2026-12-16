@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/segmentation.md) · [Filament 5](../filament/segmentation.md) · [Livewire 4](../livewire/segmentation.md) · [React + Inertia](../react/segmentation.md) · [Vue + Inertia](../vue/segmentation.md) · [Nuxt 4](../nuxt/segmentation.md) · [Next.js](../nextjs/segmentation.md) · [React Native](../react-native/segmentation.md) · [Flutter & Dart](../flutter/segmentation.md)
+- [HTTP API contract](../api/segmentation.md) · [Filament 5](../filament/segmentation.md) · [Livewire 4](../livewire/segmentation.md) · [React + Inertia](../react/segmentation.md) · [Vue + Inertia](../vue/segmentation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/segmentation.md) · [Next.js](../nextjs/segmentation.md) · [React Native](../react-native/segmentation.md) · [Flutter & Dart](../flutter/segmentation.md)
 <!-- core-implementation-plan:end -->

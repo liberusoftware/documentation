@@ -482,6 +482,197 @@ LAYERS = {
 - Unit/widget tests do not replace native desktop build verification.''',
         },
     ),
+    'laravel-rust': (
+        'react',
+        'Laravel Rust',
+        {
+            'boilerplate': 'https://github.com/liberusoftware/project-boilerplate-laravel-rust',
+            'module_foundation': 'https://github.com/liberusoftware/module-boilerplate-laravel-rust',
+            'skeleton_catalog': 'modules/skeletons/laravel-rust.md',
+            'api_client': False,
+            'boundary': (
+                'Self-contained full-stack Rust (Axum/Tokio/SQLx) host owning domain rules, tenancy (`teams.id`), '
+                'sessions/CSRF, migrations, jobs, optional `/api/v1` parity, and Inertia 3 server responses while '
+                'reusing Liberu\'s existing React 19.2 / Vue 3 Inertia frontend specifications and packages.'
+            ),
+            'standards': [
+                ('Laravel Rust standard', 'standards/LARAVEL-RUST.md'),
+                ('Inertia standard', 'standards/INERTIA.md'),
+                ('React standard', 'standards/REACT.md'),
+                ('Vue standard', 'standards/VUE.md'),
+                ('API architecture', 'architecture/API.md'),
+                ('Themes', 'standards/THEMES.md'),
+            ],
+            'guides': [
+                ('Foundation and presentation build', 'guides/presentation/README.md'),
+                ('Laravel Rust full-stack runbook', 'guides/presentation/LARAVEL-RUST.md'),
+                ('Inertia Vue/React frontend runbook (reused)', 'guides/presentation/INERTIA.md'),
+            ],
+            'module_index': 'modules/laravel-rust/README.md',
+            'adapter_pattern': 'module-{capability}-laravel-rust',
+            'method': [
+                'Start from `project-boilerplate-laravel-rust`; verify `rust-toolchain.toml`, `Cargo.lock`, and `package-lock.json`; configure `.env`; run `cargo run -- migrate`, `cargo test --workspace`, and `npm ci && npm run typecheck && npm run build`.',
+                'Verify the Axum/Tower middleware pipeline registers RequestID, Session, CSRF, `AuthenticatedTeamContext` (`teams.id`), and `InertiaLayer` once in strict order; share only minimal allowlisted actor/team/flash props.',
+                'Reuse Liberu\'s existing Inertia 3 frontend verbatim (`guides/presentation/INERTIA.md` §2–§4): React 19.2 (`@inertiajs/react`) or Vue 3 (`@inertiajs/vue3`), Vite 7 manifest asset versioning (`409` + `X-Inertia-Location`), and semantic theme tokens.',
+                'For each capability: read `features/`, `core/`, `api/`, and `react/` (or `vue/`) plans plus `SOURCE-MAPPING.md`; scaffold or require the matching `module-{capability}-laravel-rust` crate (`liberu-{capability}`) with zero dependency on the host binary crate.',
+                'Implement module-owned SQL migrations (`team_id` indexed first, ULID PKs, `i64` minor-unit money), domain invariants, policy traits, transactional actions + outbox events, and cursor-paginated queries.',
+                'Expose Axum Inertia handlers invoking public actions/queries directly (no loopback REST JSON) returning `Inertia::render(...)` or `303 See Other` redirects, plus optional `/api/v1` endpoints conforming 100% to `architecture/API.md` (OpenAPI 3.1, RFC 9457 Problem Details, `Idempotency-Key`, `If-Match`).',
+                'Compose the reused `@liberusoftware/module-{capability}-react-inertia` (or `-vue-inertia`) npm pages explicitly under `resources/js/Pages`—never fork domain rules into browser TypeScript.',
+                'Deliver one vertical journey end-to-end (session + team context → authorized read → CSRF mutation → `303` redirect → updated props) with loading/empty/denied/validation/conflict states and accessibility.',
+                'Prove evidence: `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, `cargo llvm-cov`, `cargo audit`, two-team `404` concealment, clean locked builds, and frontend `npm run typecheck && npm run build`.',
+            ],
+            'spec': '''### Host ownership
+- This repository is a self-contained full-stack Rust application host (Axum/Tokio/SQLx) with Inertia 3 web delivery and optional `/api/v1` parity. It does not proxy domain logic to `-laravel-api`.
+- Reusable capability crates (`{adapter}` / `liberu-{capability}`) own domain rules, migrations, policies, actions, queries, jobs, and server handlers; the reused Inertia React/Vue frontend owns UI presentation only.
+- Routes, middleware, authentication, tenancy (`teams.id`), validation, redirects, and shared props remain Rust server-owned.
+
+### Transport and session
+- Web mutations use `HttpOnly`/`Secure`/`SameSite=Lax` session cookies + CSRF + Inertia 3 protocol (`X-Inertia`, `X-Inertia-Version`, partial reloads, deferred props, `303 See Other` redirects).
+- Optional `/api/v1` routes conform strictly to `architecture/API.md` and `standards/API.md` (OpenAPI 3.1, RFC 9457 Problem Details, `X-Team-ID`, `Idempotency-Key`, `If-Match`, `RateLimit`, Standard Webhooks).
+- Handlers invoke authorized public actions/queries in-process—never loopback REST calls for Inertia visits.
+
+### Package and directory contracts
+- Backend capability crates follow `{adapter}` (`liberu-{capability}`) with zero dependency on the host binary crate.
+- Frontend UI reuses existing `@liberusoftware/module-{capability}-react-inertia` or `@liberusoftware/module-{capability}-vue-inertia` packages and `guides/presentation/INERTIA.md`.
+- Themes supply semantic tokens via `THEMES.md`; do not invent a Rust-specific design system.
+
+### Security and tenancy
+- Enforce fail-closed `teams.id` isolation via `AuthenticatedTeamContext` extractors and policy traits on every query, mutation, job, cache, and export; conceal cross-tenant lookups with `404`.
+- Allowlist `serde::Serialize` Inertia props; encrypt settings with AEAD + key rotation; forbid `unwrap()`/`expect()` in request paths.
+- Revision conflicts (`409`/`412`) and duplicate submits (`Idempotency-Key`) must be visible and recoverable without silent overwrite.
+
+### Verification and release
+- Enforce `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, `cargo llvm-cov` (following `standards/TESTING.md` coverage policy), `cargo audit`, and frontend `npm run typecheck && npm run build`.
+- Release from locked `Cargo.lock` + `package-lock.json` with bare SemVer tags and container/migration rollback notes.''',
+        },
+    ),
+    'laravel-go': (
+        'react',
+        'Laravel Go',
+        {
+            'boilerplate': 'https://github.com/liberusoftware/project-boilerplate-laravel-go',
+            'module_foundation': 'https://github.com/liberusoftware/module-boilerplate-laravel-go',
+            'skeleton_catalog': 'modules/skeletons/laravel-go.md',
+            'api_client': False,
+            'boundary': (
+                'Self-contained full-stack Go (`net/http`/Chi/pgx) host owning domain rules, tenancy (`teams.id`), '
+                'sessions/CSRF, embedded migrations, worker queues, optional `/api/v1` parity, and Inertia 3 server '
+                'responses while reusing Liberu\'s existing React 19.2 / Vue 3 Inertia frontend specifications and packages.'
+            ),
+            'standards': [
+                ('Laravel Go standard', 'standards/LARAVEL-GO.md'),
+                ('Inertia standard', 'standards/INERTIA.md'),
+                ('React standard', 'standards/REACT.md'),
+                ('Vue standard', 'standards/VUE.md'),
+                ('API architecture', 'architecture/API.md'),
+                ('Themes', 'standards/THEMES.md'),
+            ],
+            'guides': [
+                ('Foundation and presentation build', 'guides/presentation/README.md'),
+                ('Laravel Go full-stack runbook', 'guides/presentation/LARAVEL-GO.md'),
+                ('Inertia Vue/React frontend runbook (reused)', 'guides/presentation/INERTIA.md'),
+            ],
+            'module_index': 'modules/laravel-go/README.md',
+            'adapter_pattern': 'module-{capability}-laravel-go',
+            'method': [
+                'Start from `project-boilerplate-laravel-go`; verify pinned Go toolchain in `go.mod`, `go.sum`, and `package-lock.json`; configure `.env`; run `go run ./cmd/app migrate`, `go test -race ./...`, and `npm ci && npm run typecheck && npm run build`.',
+                'Verify the `http.Handler` middleware chain registers RequestID, Session, CSRF, `TeamContext` (`teams.id`), and `Inertia` once in strict order; share only minimal allowlisted actor/team/flash props.',
+                'Reuse Liberu\'s existing Inertia 3 frontend verbatim (`guides/presentation/INERTIA.md` §2–§4): React 19.2 (`@inertiajs/react`) or Vue 3 (`@inertiajs/vue3`), Vite 7 manifest asset versioning (`409` + `X-Inertia-Location`), and semantic theme tokens.',
+                'For each capability: read `features/`, `core/`, `api/`, and `react/` (or `vue/`) plans plus `SOURCE-MAPPING.md`; scaffold or require `github.com/liberusoftware/module-{capability}-laravel-go` with zero imports from host `cmd/` or `internal/`.',
+                'Implement embedded SQL migrations (`team_id` indexed first, ULID PKs, `int64` minor-unit money), domain value objects/state machines, policy interfaces, context-aware transactional actions + outbox events, and cursor-paginated queries.',
+                'Expose `http.Handler` Inertia controllers invoking public actions/queries directly (no loopback REST JSON) returning `inertia.Render(...)` or `303 See Other` redirects, plus optional `/api/v1` endpoints conforming 100% to `architecture/API.md` (OpenAPI 3.1, RFC 9457 Problem Details, `Idempotency-Key`, `If-Match`).',
+                'Compose the reused `@liberusoftware/module-{capability}-react-inertia` (or `-vue-inertia`) npm pages explicitly under `resources/js/Pages`—never fork domain rules into browser TypeScript.',
+                'Deliver one vertical journey end-to-end (session + team context → authorized read → CSRF mutation → `303` redirect → updated props) with loading/empty/denied/validation/conflict states and accessibility.',
+                'Prove evidence: `gofmt`, `go vet ./...`, `golangci-lint`, `go test -race -coverprofile=coverage.out ./...`, `govulncheck ./...`, two-team `404` concealment, clean locked builds, and frontend `npm run typecheck && npm run build`.',
+            ],
+            'spec': '''### Host ownership
+- This repository is a self-contained full-stack Go application host (`net/http`/Chi/pgx) with Inertia 3 web delivery and optional `/api/v1` parity. It does not proxy domain logic to `-laravel-api`.
+- Reusable Go modules (`github.com/liberusoftware/{adapter}`) own domain rules, embedded migrations, policies, actions, queries, workers, and HTTP handlers; the reused Inertia React/Vue frontend owns UI presentation only.
+- Routes, middleware, authentication, tenancy (`teams.id`), validation, redirects, and shared props remain Go server-owned.
+
+### Transport and session
+- Web mutations use `HttpOnly`/`Secure`/`SameSite=Lax` session cookies + CSRF + Inertia 3 protocol (`X-Inertia`, `X-Inertia-Version`, partial reloads, deferred props, `303 See Other` redirects).
+- Optional `/api/v1` routes conform strictly to `architecture/API.md` and `standards/API.md` (OpenAPI 3.1, RFC 9457 Problem Details, `X-Team-ID`, `Idempotency-Key`, `If-Match`, `RateLimit`, Standard Webhooks).
+- Handlers invoke authorized public actions/queries in-process—never loopback REST calls for Inertia visits.
+
+### Package and directory contracts
+- Backend capability modules follow `github.com/liberusoftware/{adapter}` with strict `internal/` encapsulation and zero imports of host packages.
+- Frontend UI reuses existing `@liberusoftware/module-{capability}-react-inertia` or `@liberusoftware/module-{capability}-vue-inertia` packages and `guides/presentation/INERTIA.md`.
+- Themes supply semantic tokens via `THEMES.md`; do not invent a Go-specific design system.
+
+### Security and tenancy
+- Propagate verified `TeamContext` via `context.Context`; enforce policy interfaces on every query, mutation, background worker, cache, and export; conceal cross-tenant lookups with `404`.
+- Allowlist JSON-tagged DTO structs for Inertia props; encrypt settings with AEAD (`crypto/cipher`) + key rotation; avoid request-scoped global state.
+- Revision conflicts (`409`/`412`) and duplicate submits (`Idempotency-Key`) must be visible and recoverable without silent overwrite.
+
+### Verification and release
+- Enforce `gofmt`, `go vet`, `golangci-lint`, `go test -race -cover` (following `standards/TESTING.md` coverage policy), `govulncheck`, and frontend `npm run typecheck && npm run build`.
+- Release from locked `go.sum` + `package-lock.json` with graceful shutdown and migration rollback notes.''',
+        },
+    ),
+}
+
+STANDALONE_SPECS = {
+    'laravel-api': (
+        'api',
+        'Laravel API Backend',
+        {
+            'boilerplate': 'https://github.com/liberusoftware/project-boilerplate-laravel-api',
+            'module_foundation': 'https://github.com/liberusoftware/module-boilerplate-filament',
+            'skeleton_catalog': 'modules/api/README.md',
+            'api_client': False,
+            'boundary': (
+                'Dedicated Laravel 13 / PHP 8.5 HTTP API composition root serving Next.js, Nuxt, React Native, '
+                'Flutter, and Dart clients over versioned `/api/v1` OpenAPI 3.1 contracts with RFC 9457 Problem Details, '
+                'Sanctum/OAuth 2 PKCE, `X-Team-ID` tenancy, `Idempotency-Key`, and `If-Match` concurrency.'
+            ),
+            'standards': [
+                ('API architecture', 'architecture/API.md'),
+                ('API implementation standard', 'standards/API.md'),
+                ('Laravel standard', 'standards/LARAVEL.md'),
+                ('Modules architecture', 'architecture/MODULES.md'),
+                ('Tenancy specification', 'architecture/TENANCY.md'),
+                ('Policies and permissions', 'architecture/POLICY.md'),
+            ],
+            'guides': [
+                ('Laravel API backends guide', 'guides/LARAVEL-API-BACKENDS.md'),
+                ('Composer lifecycle guide', 'guides/COMPOSER.md'),
+            ],
+            'module_index': 'modules/api/README.md',
+            'adapter_pattern': 'module-{capability}-api',
+            'method': [
+                'Start from `project-boilerplate-laravel-api`; install from `composer.lock`; configure `.env`; run `php artisan migrate` and `php artisan test`.',
+                'Configure the canonical `/api/v1` middleware pipeline in strict order per `standards/API.md` §3: RequestID/CorrelationID, content negotiation, CORS, Sanctum/OAuth 2 auth, token abilities, `ResolveApiTeamContext` (`X-Team-ID`), rate limiting, and `EnforceIdempotencyKey`.',
+                'Register the global RFC 9457 `application/problem+json` exception renderer in `bootstrap/app.php` so every `4xx`/`5xx` returns canonical Liberu Problem Details with `request_id` and zero stack-trace leakage.',
+                'Install each required core domain package and its one-to-one API adapter (`module-{capability}-api` repo / `liberusoftware/{capability}-api` Composer package) via Composer, keeping `/modules` committed alongside `composer.lock`.',
+                'Author and validate `openapi/v1/{capability}.yaml` (OpenAPI 3.1.0, `x-liberu-*` metadata, `additionalProperties: false` on request bodies, explicit error/pagination/operation schemas) before implementing controllers.',
+                'Implement thin single-action controllers, FormRequests, Policy checks, and explicit DTO `JsonResource` classes—never serialize raw Eloquent models.',
+                'Enforce `Idempotency-Key` (SHA-256 fingerprint, 24h retention, `Idempotency-Replayed: true`, `409`/`428`), strong `ETag`/`If-Match` (`412`/`428`), cursor pagination (`page[size]`/`page[after]`), and `202 Accepted` async `Operation` resources.',
+                'Bundle enabled module fragments into `openapi/v1/bundled.yaml` in CI; fail on collisions, Spectral lint errors, or unintended breaking changes (`oasdiff`).',
+                'Prove evidence: Pest 5 contract, auth, two-team `404` concealment, idempotency, concurrency, rate-limit, webhook signing, and coverage-gate suites pass on a clean locked install.',
+            ],
+            'spec': '''### Host ownership
+- This repository is the product's dedicated Laravel 13 / PHP 8.5 HTTP API composition root serving independent Next.js, Nuxt, React Native, Flutter, and Dart clients.
+- Domain modules own business rules, policies, persistence, and events; one-to-one API adapters (`{adapter}` / `liberusoftware/{capability}-api`) own FormRequests, Controllers, DTO Resources, and OpenAPI 3.1 fragments.
+- Keep installed `/modules` committed alongside `composer.lock`; never collapse multiple independent domain modules into a monolithic controller layer.
+
+### Transport and session
+- Expose versioned `/api/v1/{module}/{resources}` REST endpoints plus `GET /api/v1/health` and `GET /api/v1/meta`.
+- Support Sanctum stateful SPA/BFF, revocable Sanctum tokens, OAuth 2.0 Authorization Code + PKCE (`S256` only), and service credentials per `architecture/API.md` §13.
+- Use flat `data`/`links`/`meta` JSON envelopes, `application/merge-patch+json` for `PATCH`, RFC 9457 `application/problem+json` errors, IETF `RateLimit`/`Retry-After` headers, and Standard Webhooks signing.
+
+### Package and directory contracts
+- GitHub repositories use `module-{capability}-api`; new Composer packages omit `module-` (`liberusoftware/{capability}-api`) while existing published manifests remain authoritative (`MODULES.md` §9).
+- Every API adapter ships `openapi/v1/{capability}.yaml` and passes one-to-one boundary + zero-`App\\` architecture tests.
+
+### Security and tenancy
+- Resolve workspace context from token claims or `X-Team-ID` validated against active `team_user` membership; reject unknown query parameters with `422` and conceal cross-tenant lookups with `404`.
+- Enforce both token scopes (`abilities:`/`ability:`) and domain policies; never expose unallowlisted model attributes or secrets.
+
+### Verification and release
+- Enforce OpenAPI 3.1 bundling, linting, breaking-change detection, full HTTP status/error contract tests, and the `standards/TESTING.md` coverage gate before tagging bare SemVer releases.''',
+        },
+    ),
 }
 
 
@@ -490,7 +681,16 @@ def link(path: str) -> str:
 
 
 def render_wayfinder_doc(suffix: str) -> str:
-    layer, label, profile = LAYERS[suffix]
+    layer, label, profile = LAYERS[suffix] if suffix in LAYERS else STANDALONE_SPECS[suffix]
+    if suffix == 'laravel-api':
+        api_relation = 'is the product `-laravel-api` host itself'
+        layer_note = f'`{layer}/`'
+    elif suffix in ('laravel-rust', 'laravel-go'):
+        api_relation = 'no (self-contained full-stack host with Inertia 3 + optional `/api/v1` parity)'
+        layer_note = '`core/`, `api/`, and reused Inertia `react/` or `vue/`'
+    else:
+        api_relation = 'yes' if profile['api_client'] else 'no (Laravel/Inertia host; HTTP API optional)'
+        layer_note = f'`{layer}/`'
     lines = [
         f'# Wayfinder technical specification: {label}',
         '',
@@ -500,9 +700,9 @@ def render_wayfinder_doc(suffix: str) -> str:
         f'- Boilerplate template: {profile["boilerplate"]}',
         f'- Reusable module foundation: {profile["module_foundation"]}',
         f'- Capability skeleton catalog: [`{profile["skeleton_catalog"]}`](../../{profile["skeleton_catalog"]})',
-        f'- Presentation layer directory in product docs: `{layer}/`',
+        f'- Specification layer directories in product docs: {layer_note}',
         f'- Adapter identity pattern: `{profile["adapter_pattern"]}`',
-        f'- Consumes product `-laravel-api`: {"yes" if profile["api_client"] else "no (Laravel/Inertia host; HTTP API optional)"}',
+        f'- Consumes product `-laravel-api`: {api_relation}',
         '',
         '## Delivery boundary',
         '',
@@ -545,14 +745,15 @@ def write_wayfinder_docs(root):
     index = [
         '# Technology wayfinder specifications',
         '',
-        'Each non-Filament project host has a GitHub wayfinder issue. These pages are the durable, technology-specific '
-        'implementation method and technical specification those issues follow. Product capability checklists remain in the issues; '
-        'framework depth lives in standards and presentation runbooks linked from each page.',
+        'Each non-Filament project host has a durable, technology-specific implementation method and technical specification here. '
+        'Product wayfinder issues embed the method and a condensed specification and link here for the full reference. '
+        'Product capability checklists remain in the issues; framework depth lives in standards and runbooks linked from each page.',
         '',
-        '| Technology | Specification | Boilerplate | Module foundation | Skeleton catalog |',
+        '| Technology | Specification | Boilerplate | Module foundation | Skeleton / module catalog |',
         '| --- | --- | --- | --- | --- |',
     ]
-    for suffix, (_, label, profile) in LAYERS.items():
+    all_specs = list(STANDALONE_SPECS.items()) + list(LAYERS.items())
+    for suffix, (_, label, profile) in all_specs:
         path = out / f'{suffix}.md'
         path.write_text(render_wayfinder_doc(suffix))
         index.append(
@@ -560,8 +761,7 @@ def write_wayfinder_docs(root):
         )
     index += [
         '',
-        'Filament programmes and `-laravel-api` backend hosts are outside the general wayfinder publisher; see '
-        '[IMPLEMENTATION-WAYFINDERS.md](../IMPLEMENTATION-WAYFINDERS.md) and [LARAVEL-API-BACKENDS.md](../../guides/LARAVEL-API-BACKENDS.md).',
+        'Existing `-laravel-filament` programmes remain tracked separately; `-laravel-api` backend hosts are documented via [laravel-api.md](laravel-api.md) and [LARAVEL-API-BACKENDS.md](../../guides/LARAVEL-API-BACKENDS.md). See [IMPLEMENTATION-WAYFINDERS.md](../IMPLEMENTATION-WAYFINDERS.md) for the publisher workflow.',
         '',
     ]
     (out / 'README.md').write_text('\n'.join(index))

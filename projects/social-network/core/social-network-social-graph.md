@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-social-graph.md) · [Filament 5](../filament/social-network-social-graph.md) · [Livewire 4](../livewire/social-network-social-graph.md) · [React + Inertia](../react/social-network-social-graph.md) · [Vue + Inertia](../vue/social-network-social-graph.md) · [Nuxt 4](../nuxt/social-network-social-graph.md) · [Next.js](../nextjs/social-network-social-graph.md) · [React Native](../react-native/social-network-social-graph.md) · [Flutter & Dart](../flutter/social-network-social-graph.md)
+- [HTTP API contract](../api/social-network-social-graph.md) · [Filament 5](../filament/social-network-social-graph.md) · [Livewire 4](../livewire/social-network-social-graph.md) · [React + Inertia](../react/social-network-social-graph.md) · [Vue + Inertia](../vue/social-network-social-graph.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-social-graph.md) · [Next.js](../nextjs/social-network-social-graph.md) · [React Native](../react-native/social-network-social-graph.md) · [Flutter & Dart](../flutter/social-network-social-graph.md)
 <!-- core-implementation-plan:end -->

@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/general-ledger.md) · [Filament 5](../filament/general-ledger.md) · [Livewire 4](../livewire/general-ledger.md) · [React + Inertia](../react/general-ledger.md) · [Vue + Inertia](../vue/general-ledger.md) · [Nuxt 4](../nuxt/general-ledger.md) · [Next.js](../nextjs/general-ledger.md) · [React Native](../react-native/general-ledger.md) · [Flutter & Dart](../flutter/general-ledger.md)
+- [HTTP API contract](../api/general-ledger.md) · [Filament 5](../filament/general-ledger.md) · [Livewire 4](../livewire/general-ledger.md) · [React + Inertia](../react/general-ledger.md) · [Vue + Inertia](../vue/general-ledger.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/general-ledger.md) · [Next.js](../nextjs/general-ledger.md) · [React Native](../react-native/general-ledger.md) · [Flutter & Dart](../flutter/general-ledger.md)
 <!-- core-implementation-plan:end -->

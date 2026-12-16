@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-sitemaps.md) · [Filament 5](../filament/cms-sitemaps.md) · [Livewire 4](../livewire/cms-sitemaps.md) · [React + Inertia](../react/cms-sitemaps.md) · [Vue + Inertia](../vue/cms-sitemaps.md) · [Nuxt 4](../nuxt/cms-sitemaps.md) · [Next.js](../nextjs/cms-sitemaps.md) · [React Native](../react-native/cms-sitemaps.md) · [Flutter & Dart](../flutter/cms-sitemaps.md)
+- [HTTP API contract](../api/cms-sitemaps.md) · [Filament 5](../filament/cms-sitemaps.md) · [Livewire 4](../livewire/cms-sitemaps.md) · [React + Inertia](../react/cms-sitemaps.md) · [Vue + Inertia](../vue/cms-sitemaps.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-sitemaps.md) · [Next.js](../nextjs/cms-sitemaps.md) · [React Native](../react-native/cms-sitemaps.md) · [Flutter & Dart](../flutter/cms-sitemaps.md)
 <!-- core-implementation-plan:end -->

@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/telephony.md) · [Filament 5](../filament/telephony.md) · [Livewire 4](../livewire/telephony.md) · [React + Inertia](../react/telephony.md) · [Vue + Inertia](../vue/telephony.md) · [Nuxt 4](../nuxt/telephony.md) · [Next.js](../nextjs/telephony.md) · [React Native](../react-native/telephony.md) · [Flutter & Dart](../flutter/telephony.md)
+- [HTTP API contract](../api/telephony.md) · [Filament 5](../filament/telephony.md) · [Livewire 4](../livewire/telephony.md) · [React + Inertia](../react/telephony.md) · [Vue + Inertia](../vue/telephony.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/telephony.md) · [Next.js](../nextjs/telephony.md) · [React Native](../react-native/telephony.md) · [Flutter & Dart](../flutter/telephony.md)
 <!-- core-implementation-plan:end -->

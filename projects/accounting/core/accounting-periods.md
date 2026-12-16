@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-periods.md) · [Filament 5](../filament/accounting-periods.md) · [Livewire 4](../livewire/accounting-periods.md) · [React + Inertia](../react/accounting-periods.md) · [Vue + Inertia](../vue/accounting-periods.md) · [Nuxt 4](../nuxt/accounting-periods.md) · [Next.js](../nextjs/accounting-periods.md) · [React Native](../react-native/accounting-periods.md) · [Flutter & Dart](../flutter/accounting-periods.md)
+- [HTTP API contract](../api/accounting-periods.md) · [Filament 5](../filament/accounting-periods.md) · [Livewire 4](../livewire/accounting-periods.md) · [React + Inertia](../react/accounting-periods.md) · [Vue + Inertia](../vue/accounting-periods.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-periods.md) · [Next.js](../nextjs/accounting-periods.md) · [React Native](../react-native/accounting-periods.md) · [Flutter & Dart](../flutter/accounting-periods.md)
 <!-- core-implementation-plan:end -->

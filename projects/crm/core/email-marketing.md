@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/email-marketing.md) · [Filament 5](../filament/email-marketing.md) · [Livewire 4](../livewire/email-marketing.md) · [React + Inertia](../react/email-marketing.md) · [Vue + Inertia](../vue/email-marketing.md) · [Nuxt 4](../nuxt/email-marketing.md) · [Next.js](../nextjs/email-marketing.md) · [React Native](../react-native/email-marketing.md) · [Flutter & Dart](../flutter/email-marketing.md)
+- [HTTP API contract](../api/email-marketing.md) · [Filament 5](../filament/email-marketing.md) · [Livewire 4](../livewire/email-marketing.md) · [React + Inertia](../react/email-marketing.md) · [Vue + Inertia](../vue/email-marketing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/email-marketing.md) · [Next.js](../nextjs/email-marketing.md) · [React Native](../react-native/email-marketing.md) · [Flutter & Dart](../flutter/email-marketing.md)
 <!-- core-implementation-plan:end -->

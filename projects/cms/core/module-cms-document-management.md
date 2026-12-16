@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-document-management.md) · [Filament 5](../filament/module-cms-document-management.md) · [Livewire 4](../livewire/module-cms-document-management.md) · [React + Inertia](../react/module-cms-document-management.md) · [Vue + Inertia](../vue/module-cms-document-management.md) · [Nuxt 4](../nuxt/module-cms-document-management.md) · [Next.js](../nextjs/module-cms-document-management.md) · [React Native](../react-native/module-cms-document-management.md) · [Flutter & Dart](../flutter/module-cms-document-management.md)
+- [HTTP API contract](../api/module-cms-document-management.md) · [Filament 5](../filament/module-cms-document-management.md) · [Livewire 4](../livewire/module-cms-document-management.md) · [React + Inertia](../react/module-cms-document-management.md) · [Vue + Inertia](../vue/module-cms-document-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-document-management.md) · [Next.js](../nextjs/module-cms-document-management.md) · [React Native](../react-native/module-cms-document-management.md) · [Flutter & Dart](../flutter/module-cms-document-management.md)
 <!-- core-implementation-plan:end -->

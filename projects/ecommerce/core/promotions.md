@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/promotions.md) · [Filament 5](../filament/promotions.md) · [Livewire 4](../livewire/promotions.md) · [React + Inertia](../react/promotions.md) · [Vue + Inertia](../vue/promotions.md) · [Nuxt 4](../nuxt/promotions.md) · [Next.js](../nextjs/promotions.md) · [React Native](../react-native/promotions.md) · [Flutter & Dart](../flutter/promotions.md)
+- [HTTP API contract](../api/promotions.md) · [Filament 5](../filament/promotions.md) · [Livewire 4](../livewire/promotions.md) · [React + Inertia](../react/promotions.md) · [Vue + Inertia](../vue/promotions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/promotions.md) · [Next.js](../nextjs/promotions.md) · [React Native](../react-native/promotions.md) · [Flutter & Dart](../flutter/promotions.md)
 <!-- core-implementation-plan:end -->

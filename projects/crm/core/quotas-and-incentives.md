@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/quotas-and-incentives.md) · [Filament 5](../filament/quotas-and-incentives.md) · [Livewire 4](../livewire/quotas-and-incentives.md) · [React + Inertia](../react/quotas-and-incentives.md) · [Vue + Inertia](../vue/quotas-and-incentives.md) · [Nuxt 4](../nuxt/quotas-and-incentives.md) · [Next.js](../nextjs/quotas-and-incentives.md) · [React Native](../react-native/quotas-and-incentives.md) · [Flutter & Dart](../flutter/quotas-and-incentives.md)
+- [HTTP API contract](../api/quotas-and-incentives.md) · [Filament 5](../filament/quotas-and-incentives.md) · [Livewire 4](../livewire/quotas-and-incentives.md) · [React + Inertia](../react/quotas-and-incentives.md) · [Vue + Inertia](../vue/quotas-and-incentives.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/quotas-and-incentives.md) · [Next.js](../nextjs/quotas-and-incentives.md) · [React Native](../react-native/quotas-and-incentives.md) · [Flutter & Dart](../flutter/quotas-and-incentives.md)
 <!-- core-implementation-plan:end -->

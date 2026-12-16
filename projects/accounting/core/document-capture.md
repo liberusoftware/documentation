@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/document-capture.md) · [Filament 5](../filament/document-capture.md) · [Livewire 4](../livewire/document-capture.md) · [React + Inertia](../react/document-capture.md) · [Vue + Inertia](../vue/document-capture.md) · [Nuxt 4](../nuxt/document-capture.md) · [Next.js](../nextjs/document-capture.md) · [React Native](../react-native/document-capture.md) · [Flutter & Dart](../flutter/document-capture.md)
+- [HTTP API contract](../api/document-capture.md) · [Filament 5](../filament/document-capture.md) · [Livewire 4](../livewire/document-capture.md) · [React + Inertia](../react/document-capture.md) · [Vue + Inertia](../vue/document-capture.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/document-capture.md) · [Next.js](../nextjs/document-capture.md) · [React Native](../react-native/document-capture.md) · [Flutter & Dart](../flutter/document-capture.md)
 <!-- core-implementation-plan:end -->

@@ -88,5 +88,5 @@ Minimum rules: `next_contact_at` blocks automated contact until reached; opt-out
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/dialer-and-outreach.md) · [Filament 5](../filament/dialer-and-outreach.md) · [Livewire 4](../livewire/dialer-and-outreach.md) · [React + Inertia](../react/dialer-and-outreach.md) · [Vue + Inertia](../vue/dialer-and-outreach.md) · [Nuxt 4](../nuxt/dialer-and-outreach.md) · [Next.js](../nextjs/dialer-and-outreach.md) · [React Native](../react-native/dialer-and-outreach.md) · [Flutter & Dart](../flutter/dialer-and-outreach.md)
+- [HTTP API contract](../api/dialer-and-outreach.md) · [Filament 5](../filament/dialer-and-outreach.md) · [Livewire 4](../livewire/dialer-and-outreach.md) · [React + Inertia](../react/dialer-and-outreach.md) · [Vue + Inertia](../vue/dialer-and-outreach.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/dialer-and-outreach.md) · [Next.js](../nextjs/dialer-and-outreach.md) · [React Native](../react-native/dialer-and-outreach.md) · [Flutter & Dart](../flutter/dialer-and-outreach.md)
 <!-- core-implementation-plan:end -->

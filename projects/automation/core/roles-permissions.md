@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/roles-permissions.md) · [Filament 5](../filament/roles-permissions.md) · [Livewire 4](../livewire/roles-permissions.md) · [React + Inertia](../react/roles-permissions.md) · [Vue + Inertia](../vue/roles-permissions.md) · [Nuxt 4](../nuxt/roles-permissions.md) · [Next.js](../nextjs/roles-permissions.md) · [React Native](../react-native/roles-permissions.md) · [Flutter & Dart](../flutter/roles-permissions.md)
+- [HTTP API contract](../api/roles-permissions.md) · [Filament 5](../filament/roles-permissions.md) · [Livewire 4](../livewire/roles-permissions.md) · [React + Inertia](../react/roles-permissions.md) · [Vue + Inertia](../vue/roles-permissions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/roles-permissions.md) · [Next.js](../nextjs/roles-permissions.md) · [React Native](../react-native/roles-permissions.md) · [Flutter & Dart](../flutter/roles-permissions.md)
 <!-- core-implementation-plan:end -->

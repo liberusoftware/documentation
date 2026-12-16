@@ -4,7 +4,13 @@
 
 Shared users, role lookup, user policies, and user factories.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/users-roles` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Shared users, role lookup, user policies, and user factories.
 | Providers | `["Liberu\\Foundation\\UsersRoles\\UsersRolesServiceProvider"]` |
 | Capabilities | `foundation.users-roles` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -28,7 +34,7 @@ Shared users, role lookup, user policies, and user factories.
 
 PSR-4 mappings: `{"Liberu\\Foundation\\UsersRoles\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
@@ -39,11 +45,11 @@ PSR-4 mappings: `{"Liberu\\Foundation\\UsersRoles\\": "src/"}`.
 | `src/Services/UserRoleLookup.php` | `public function hasRoleInAnyTeam(Model $user, string|array $roles): bool` |
 | `src/UsersRolesServiceProvider.php` | `public function boot(): void` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - `database/migrations/0001_01_01_000000_create_users_table.php`
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **1**.
 

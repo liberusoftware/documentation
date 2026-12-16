@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/browser-game-crafting.md) · [Filament 5](../filament/browser-game-crafting.md) · [Livewire 4](../livewire/browser-game-crafting.md) · [React + Inertia](../react/browser-game-crafting.md) · [Vue + Inertia](../vue/browser-game-crafting.md) · [Nuxt 4](../nuxt/browser-game-crafting.md) · [Next.js](../nextjs/browser-game-crafting.md) · [React Native](../react-native/browser-game-crafting.md) · [Flutter & Dart](../flutter/browser-game-crafting.md)
+- [HTTP API contract](../api/browser-game-crafting.md) · [Filament 5](../filament/browser-game-crafting.md) · [Livewire 4](../livewire/browser-game-crafting.md) · [React + Inertia](../react/browser-game-crafting.md) · [Vue + Inertia](../vue/browser-game-crafting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/browser-game-crafting.md) · [Next.js](../nextjs/browser-game-crafting.md) · [React Native](../react-native/browser-game-crafting.md) · [Flutter & Dart](../flutter/browser-game-crafting.md)
 <!-- core-implementation-plan:end -->

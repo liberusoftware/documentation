@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-loyalty.md) · [Filament 5](../filament/crm-loyalty.md) · [Livewire 4](../livewire/crm-loyalty.md) · [React + Inertia](../react/crm-loyalty.md) · [Vue + Inertia](../vue/crm-loyalty.md) · [Nuxt 4](../nuxt/crm-loyalty.md) · [Next.js](../nextjs/crm-loyalty.md) · [React Native](../react-native/crm-loyalty.md) · [Flutter & Dart](../flutter/crm-loyalty.md)
+- [HTTP API contract](../api/crm-loyalty.md) · [Filament 5](../filament/crm-loyalty.md) · [Livewire 4](../livewire/crm-loyalty.md) · [React + Inertia](../react/crm-loyalty.md) · [Vue + Inertia](../vue/crm-loyalty.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-loyalty.md) · [Next.js](../nextjs/crm-loyalty.md) · [React Native](../react-native/crm-loyalty.md) · [Flutter & Dart](../flutter/crm-loyalty.md)
 <!-- core-implementation-plan:end -->

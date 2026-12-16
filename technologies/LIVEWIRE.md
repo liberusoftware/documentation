@@ -7,20 +7,34 @@ Livewire 4 provides server-driven interactive Laravel components. Liberu uses it
 ```php
 <?php
 
-use Livewire\\Component;
+declare(strict_types=1);
 
-new class extends Component {
+namespace Liberu\Modules\Records\Livewire;
+
+use Illuminate\Contracts\View\View;
+use Liberu\Records\Contracts\ListRecordsQuery;
+use Liberu\Records\Data\RecordFilter;
+use Livewire\Attributes\Url;
+use Livewire\Component;
+use Livewire\WithPagination;
+
+final class RecordIndex extends Component
+{
+    use WithPagination;
+
+    #[Url]
     public string $search = '';
 
-    public function render()
+    public function render(ListRecordsQuery $query): View
     {
-        return view('livewire.records.index', [
-            'records' => Record::query()
-                ->where('name', 'like', "%{$this->search}%")
-                ->paginate(25),
+        return view('module-records::livewire.records.index', [
+            'records' => $query->paginate(
+                actor: auth()->user(),
+                filter: new RecordFilter(search: $this->search, perPage: 25),
+            ),
         ]);
     }
-};
+}
 ```
 
 Validate and authorize every action on the server, lock or validate component state, avoid exposing secrets, preserve tenant context, and make loading, empty, denied, and failure states accessible. Components coordinate a core action; they do not become the domain model.

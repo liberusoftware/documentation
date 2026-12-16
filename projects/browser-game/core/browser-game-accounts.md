@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/browser-game-accounts.md) · [Filament 5](../filament/browser-game-accounts.md) · [Livewire 4](../livewire/browser-game-accounts.md) · [React + Inertia](../react/browser-game-accounts.md) · [Vue + Inertia](../vue/browser-game-accounts.md) · [Nuxt 4](../nuxt/browser-game-accounts.md) · [Next.js](../nextjs/browser-game-accounts.md) · [React Native](../react-native/browser-game-accounts.md) · [Flutter & Dart](../flutter/browser-game-accounts.md)
+- [HTTP API contract](../api/browser-game-accounts.md) · [Filament 5](../filament/browser-game-accounts.md) · [Livewire 4](../livewire/browser-game-accounts.md) · [React + Inertia](../react/browser-game-accounts.md) · [Vue + Inertia](../vue/browser-game-accounts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/browser-game-accounts.md) · [Next.js](../nextjs/browser-game-accounts.md) · [React Native](../react-native/browser-game-accounts.md) · [Flutter & Dart](../flutter/browser-game-accounts.md)
 <!-- core-implementation-plan:end -->

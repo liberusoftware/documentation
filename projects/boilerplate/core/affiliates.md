@@ -1,5 +1,9 @@
 # Boilerplate: Affiliates and Partner Programs Core Module
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#affiliates). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Package contract
 
 **Design package identifier:** `module-affiliates`
@@ -48,5 +52,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/affiliates.md) · [Filament 5](../filament/affiliates.md) · [Livewire 4](../livewire/affiliates.md) · [React + Inertia](../react/affiliates.md) · [Vue + Inertia](../vue/affiliates.md) · [Nuxt 4](../nuxt/affiliates.md) · [Next.js](../nextjs/affiliates.md) · [React Native](../react-native/affiliates.md) · [Flutter & Dart](../flutter/affiliates.md)
+- [HTTP API contract](../api/affiliates.md) · [Filament 5](../filament/affiliates.md) · [Livewire 4](../livewire/affiliates.md) · [React + Inertia](../react/affiliates.md) · [Vue + Inertia](../vue/affiliates.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/affiliates.md) · [Next.js](../nextjs/affiliates.md) · [React Native](../react-native/affiliates.md) · [Flutter & Dart](../flutter/affiliates.md)
 <!-- core-implementation-plan:end -->

@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-multisite.md) · [Filament 5](../filament/module-cms-multisite.md) · [Livewire 4](../livewire/module-cms-multisite.md) · [React + Inertia](../react/module-cms-multisite.md) · [Vue + Inertia](../vue/module-cms-multisite.md) · [Nuxt 4](../nuxt/module-cms-multisite.md) · [Next.js](../nextjs/module-cms-multisite.md) · [React Native](../react-native/module-cms-multisite.md) · [Flutter & Dart](../flutter/module-cms-multisite.md)
+- [HTTP API contract](../api/module-cms-multisite.md) · [Filament 5](../filament/module-cms-multisite.md) · [Livewire 4](../livewire/module-cms-multisite.md) · [React + Inertia](../react/module-cms-multisite.md) · [Vue + Inertia](../vue/module-cms-multisite.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-multisite.md) · [Next.js](../nextjs/module-cms-multisite.md) · [React Native](../react-native/module-cms-multisite.md) · [Flutter & Dart](../flutter/module-cms-multisite.md)
 <!-- core-implementation-plan:end -->

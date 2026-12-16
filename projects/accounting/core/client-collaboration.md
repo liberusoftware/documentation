@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/client-collaboration.md) · [Filament 5](../filament/client-collaboration.md) · [Livewire 4](../livewire/client-collaboration.md) · [React + Inertia](../react/client-collaboration.md) · [Vue + Inertia](../vue/client-collaboration.md) · [Nuxt 4](../nuxt/client-collaboration.md) · [Next.js](../nextjs/client-collaboration.md) · [React Native](../react-native/client-collaboration.md) · [Flutter & Dart](../flutter/client-collaboration.md)
+- [HTTP API contract](../api/client-collaboration.md) · [Filament 5](../filament/client-collaboration.md) · [Livewire 4](../livewire/client-collaboration.md) · [React + Inertia](../react/client-collaboration.md) · [Vue + Inertia](../vue/client-collaboration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/client-collaboration.md) · [Next.js](../nextjs/client-collaboration.md) · [React Native](../react-native/client-collaboration.md) · [Flutter & Dart](../flutter/client-collaboration.md)
 <!-- core-implementation-plan:end -->

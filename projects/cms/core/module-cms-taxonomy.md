@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-taxonomy.md) · [Filament 5](../filament/module-cms-taxonomy.md) · [Livewire 4](../livewire/module-cms-taxonomy.md) · [React + Inertia](../react/module-cms-taxonomy.md) · [Vue + Inertia](../vue/module-cms-taxonomy.md) · [Nuxt 4](../nuxt/module-cms-taxonomy.md) · [Next.js](../nextjs/module-cms-taxonomy.md) · [React Native](../react-native/module-cms-taxonomy.md) · [Flutter & Dart](../flutter/module-cms-taxonomy.md)
+- [HTTP API contract](../api/module-cms-taxonomy.md) · [Filament 5](../filament/module-cms-taxonomy.md) · [Livewire 4](../livewire/module-cms-taxonomy.md) · [React + Inertia](../react/module-cms-taxonomy.md) · [Vue + Inertia](../vue/module-cms-taxonomy.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-taxonomy.md) · [Next.js](../nextjs/module-cms-taxonomy.md) · [React Native](../react-native/module-cms-taxonomy.md) · [Flutter & Dart](../flutter/module-cms-taxonomy.md)
 <!-- core-implementation-plan:end -->

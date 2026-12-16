@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-customer-success.md) · [Filament 5](../filament/crm-customer-success.md) · [Livewire 4](../livewire/crm-customer-success.md) · [React + Inertia](../react/crm-customer-success.md) · [Vue + Inertia](../vue/crm-customer-success.md) · [Nuxt 4](../nuxt/crm-customer-success.md) · [Next.js](../nextjs/crm-customer-success.md) · [React Native](../react-native/crm-customer-success.md) · [Flutter & Dart](../flutter/crm-customer-success.md)
+- [HTTP API contract](../api/crm-customer-success.md) · [Filament 5](../filament/crm-customer-success.md) · [Livewire 4](../livewire/crm-customer-success.md) · [React + Inertia](../react/crm-customer-success.md) · [Vue + Inertia](../vue/crm-customer-success.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-customer-success.md) · [Next.js](../nextjs/crm-customer-success.md) · [React Native](../react-native/crm-customer-success.md) · [Flutter & Dart](../flutter/crm-customer-success.md)
 <!-- core-implementation-plan:end -->

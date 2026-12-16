@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/monitoring.md) · [Filament 5](../filament/monitoring.md) · [Livewire 4](../livewire/monitoring.md) · [React + Inertia](../react/monitoring.md) · [Vue + Inertia](../vue/monitoring.md) · [Nuxt 4](../nuxt/monitoring.md) · [Next.js](../nextjs/monitoring.md) · [React Native](../react-native/monitoring.md) · [Flutter & Dart](../flutter/monitoring.md)
+- [HTTP API contract](../api/monitoring.md) · [Filament 5](../filament/monitoring.md) · [Livewire 4](../livewire/monitoring.md) · [React + Inertia](../react/monitoring.md) · [Vue + Inertia](../vue/monitoring.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/monitoring.md) · [Next.js](../nextjs/monitoring.md) · [React Native](../react-native/monitoring.md) · [Flutter & Dart](../flutter/monitoring.md)
 <!-- core-implementation-plan:end -->

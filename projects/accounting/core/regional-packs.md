@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/regional-packs.md) · [Filament 5](../filament/regional-packs.md) · [Livewire 4](../livewire/regional-packs.md) · [React + Inertia](../react/regional-packs.md) · [Vue + Inertia](../vue/regional-packs.md) · [Nuxt 4](../nuxt/regional-packs.md) · [Next.js](../nextjs/regional-packs.md) · [React Native](../react-native/regional-packs.md) · [Flutter & Dart](../flutter/regional-packs.md)
+- [HTTP API contract](../api/regional-packs.md) · [Filament 5](../filament/regional-packs.md) · [Livewire 4](../livewire/regional-packs.md) · [React + Inertia](../react/regional-packs.md) · [Vue + Inertia](../vue/regional-packs.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/regional-packs.md) · [Next.js](../nextjs/regional-packs.md) · [React Native](../react-native/regional-packs.md) · [Flutter & Dart](../flutter/regional-packs.md)
 <!-- core-implementation-plan:end -->

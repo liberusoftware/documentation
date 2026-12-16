@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/scheduler-queues.md) · [Filament 5](../filament/scheduler-queues.md) · [Livewire 4](../livewire/scheduler-queues.md) · [React + Inertia](../react/scheduler-queues.md) · [Vue + Inertia](../vue/scheduler-queues.md) · [Nuxt 4](../nuxt/scheduler-queues.md) · [Next.js](../nextjs/scheduler-queues.md) · [React Native](../react-native/scheduler-queues.md) · [Flutter & Dart](../flutter/scheduler-queues.md)
+- [HTTP API contract](../api/scheduler-queues.md) · [Filament 5](../filament/scheduler-queues.md) · [Livewire 4](../livewire/scheduler-queues.md) · [React + Inertia](../react/scheduler-queues.md) · [Vue + Inertia](../vue/scheduler-queues.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/scheduler-queues.md) · [Next.js](../nextjs/scheduler-queues.md) · [React Native](../react-native/scheduler-queues.md) · [Flutter & Dart](../flutter/scheduler-queues.md)
 <!-- core-implementation-plan:end -->

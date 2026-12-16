@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-white-label.md) · [Filament 5](../filament/crm-white-label.md) · [Livewire 4](../livewire/crm-white-label.md) · [React + Inertia](../react/crm-white-label.md) · [Vue + Inertia](../vue/crm-white-label.md) · [Nuxt 4](../nuxt/crm-white-label.md) · [Next.js](../nextjs/crm-white-label.md) · [React Native](../react-native/crm-white-label.md) · [Flutter & Dart](../flutter/crm-white-label.md)
+- [HTTP API contract](../api/crm-white-label.md) · [Filament 5](../filament/crm-white-label.md) · [Livewire 4](../livewire/crm-white-label.md) · [React + Inertia](../react/crm-white-label.md) · [Vue + Inertia](../vue/crm-white-label.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-white-label.md) · [Next.js](../nextjs/crm-white-label.md) · [React Native](../react-native/crm-white-label.md) · [Flutter & Dart](../flutter/crm-white-label.md)
 <!-- core-implementation-plan:end -->

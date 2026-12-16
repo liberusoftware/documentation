@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-bank-rules.md) · [Filament 5](../filament/accounting-bank-rules.md) · [Livewire 4](../livewire/accounting-bank-rules.md) · [React + Inertia](../react/accounting-bank-rules.md) · [Vue + Inertia](../vue/accounting-bank-rules.md) · [Nuxt 4](../nuxt/accounting-bank-rules.md) · [Next.js](../nextjs/accounting-bank-rules.md) · [React Native](../react-native/accounting-bank-rules.md) · [Flutter & Dart](../flutter/accounting-bank-rules.md)
+- [HTTP API contract](../api/accounting-bank-rules.md) · [Filament 5](../filament/accounting-bank-rules.md) · [Livewire 4](../livewire/accounting-bank-rules.md) · [React + Inertia](../react/accounting-bank-rules.md) · [Vue + Inertia](../vue/accounting-bank-rules.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-bank-rules.md) · [Next.js](../nextjs/accounting-bank-rules.md) · [React Native](../react-native/accounting-bank-rules.md) · [Flutter & Dart](../flutter/accounting-bank-rules.md)
 <!-- core-implementation-plan:end -->

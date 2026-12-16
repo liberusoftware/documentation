@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-procurement.md) · [Filament 5](../filament/module-maintenance-procurement.md) · [Livewire 4](../livewire/module-maintenance-procurement.md) · [React + Inertia](../react/module-maintenance-procurement.md) · [Vue + Inertia](../vue/module-maintenance-procurement.md) · [Nuxt 4](../nuxt/module-maintenance-procurement.md) · [Next.js](../nextjs/module-maintenance-procurement.md) · [React Native](../react-native/module-maintenance-procurement.md) · [Flutter & Dart](../flutter/module-maintenance-procurement.md)
+- [HTTP API contract](../api/module-maintenance-procurement.md) · [Filament 5](../filament/module-maintenance-procurement.md) · [Livewire 4](../livewire/module-maintenance-procurement.md) · [React + Inertia](../react/module-maintenance-procurement.md) · [Vue + Inertia](../vue/module-maintenance-procurement.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-procurement.md) · [Next.js](../nextjs/module-maintenance-procurement.md) · [React Native](../react-native/module-maintenance-procurement.md) · [Flutter & Dart](../flutter/module-maintenance-procurement.md)
 <!-- core-implementation-plan:end -->

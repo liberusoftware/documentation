@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/backups.md) · [Filament 5](../filament/backups.md) · [Livewire 4](../livewire/backups.md) · [React + Inertia](../react/backups.md) · [Vue + Inertia](../vue/backups.md) · [Nuxt 4](../nuxt/backups.md) · [Next.js](../nextjs/backups.md) · [React Native](../react-native/backups.md) · [Flutter & Dart](../flutter/backups.md)
+- [HTTP API contract](../api/backups.md) · [Filament 5](../filament/backups.md) · [Livewire 4](../livewire/backups.md) · [React + Inertia](../react/backups.md) · [Vue + Inertia](../vue/backups.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/backups.md) · [Next.js](../nextjs/backups.md) · [React Native](../react-native/backups.md) · [Flutter & Dart](../flutter/backups.md)
 <!-- core-implementation-plan:end -->

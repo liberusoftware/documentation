@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-approvals.md) · [Filament 5](../filament/module-automation-approvals.md) · [Livewire 4](../livewire/module-automation-approvals.md) · [React + Inertia](../react/module-automation-approvals.md) · [Vue + Inertia](../vue/module-automation-approvals.md) · [Nuxt 4](../nuxt/module-automation-approvals.md) · [Next.js](../nextjs/module-automation-approvals.md) · [React Native](../react-native/module-automation-approvals.md) · [Flutter & Dart](../flutter/module-automation-approvals.md)
+- [HTTP API contract](../api/module-automation-approvals.md) · [Filament 5](../filament/module-automation-approvals.md) · [Livewire 4](../livewire/module-automation-approvals.md) · [React + Inertia](../react/module-automation-approvals.md) · [Vue + Inertia](../vue/module-automation-approvals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-approvals.md) · [Next.js](../nextjs/module-automation-approvals.md) · [React Native](../react-native/module-automation-approvals.md) · [Flutter & Dart](../flutter/module-automation-approvals.md)
 <!-- core-implementation-plan:end -->

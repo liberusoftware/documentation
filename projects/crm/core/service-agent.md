@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/service-agent.md) · [Filament 5](../filament/service-agent.md) · [Livewire 4](../livewire/service-agent.md) · [React + Inertia](../react/service-agent.md) · [Vue + Inertia](../vue/service-agent.md) · [Nuxt 4](../nuxt/service-agent.md) · [Next.js](../nextjs/service-agent.md) · [React Native](../react-native/service-agent.md) · [Flutter & Dart](../flutter/service-agent.md)
+- [HTTP API contract](../api/service-agent.md) · [Filament 5](../filament/service-agent.md) · [Livewire 4](../livewire/service-agent.md) · [React + Inertia](../react/service-agent.md) · [Vue + Inertia](../vue/service-agent.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/service-agent.md) · [Next.js](../nextjs/service-agent.md) · [React Native](../react-native/service-agent.md) · [Flutter & Dart](../flutter/service-agent.md)
 <!-- core-implementation-plan:end -->

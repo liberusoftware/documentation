@@ -49,5 +49,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/audit.md) · [Filament 5](../filament/audit.md) · [Livewire 4](../livewire/audit.md) · [React + Inertia](../react/audit.md) · [Vue + Inertia](../vue/audit.md) · [Nuxt 4](../nuxt/audit.md) · [Next.js](../nextjs/audit.md) · [React Native](../react-native/audit.md) · [Flutter & Dart](../flutter/audit.md)
+- [HTTP API contract](../api/audit.md) · [Filament 5](../filament/audit.md) · [Livewire 4](../livewire/audit.md) · [React + Inertia](../react/audit.md) · [Vue + Inertia](../vue/audit.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/audit.md) · [Next.js](../nextjs/audit.md) · [React Native](../react-native/audit.md) · [Flutter & Dart](../flutter/audit.md)
 <!-- core-implementation-plan:end -->

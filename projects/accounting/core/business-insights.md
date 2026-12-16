@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/business-insights.md) · [Filament 5](../filament/business-insights.md) · [Livewire 4](../livewire/business-insights.md) · [React + Inertia](../react/business-insights.md) · [Vue + Inertia](../vue/business-insights.md) · [Nuxt 4](../nuxt/business-insights.md) · [Next.js](../nextjs/business-insights.md) · [React Native](../react-native/business-insights.md) · [Flutter & Dart](../flutter/business-insights.md)
+- [HTTP API contract](../api/business-insights.md) · [Filament 5](../filament/business-insights.md) · [Livewire 4](../livewire/business-insights.md) · [React + Inertia](../react/business-insights.md) · [Vue + Inertia](../vue/business-insights.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/business-insights.md) · [Next.js](../nextjs/business-insights.md) · [React Native](../react-native/business-insights.md) · [Flutter & Dart](../flutter/business-insights.md)
 <!-- core-implementation-plan:end -->

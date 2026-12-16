@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-advertising.md) · [Filament 5](../filament/crm-advertising.md) · [Livewire 4](../livewire/crm-advertising.md) · [React + Inertia](../react/crm-advertising.md) · [Vue + Inertia](../vue/crm-advertising.md) · [Nuxt 4](../nuxt/crm-advertising.md) · [Next.js](../nextjs/crm-advertising.md) · [React Native](../react-native/crm-advertising.md) · [Flutter & Dart](../flutter/crm-advertising.md)
+- [HTTP API contract](../api/crm-advertising.md) · [Filament 5](../filament/crm-advertising.md) · [Livewire 4](../livewire/crm-advertising.md) · [React + Inertia](../react/crm-advertising.md) · [Vue + Inertia](../vue/crm-advertising.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-advertising.md) · [Next.js](../nextjs/crm-advertising.md) · [React Native](../react-native/crm-advertising.md) · [Flutter & Dart](../flutter/crm-advertising.md)
 <!-- core-implementation-plan:end -->

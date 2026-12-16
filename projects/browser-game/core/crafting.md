@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crafting.md) · [Filament 5](../filament/crafting.md) · [Livewire 4](../livewire/crafting.md) · [React + Inertia](../react/crafting.md) · [Vue + Inertia](../vue/crafting.md) · [Nuxt 4](../nuxt/crafting.md) · [Next.js](../nextjs/crafting.md) · [React Native](../react-native/crafting.md) · [Flutter & Dart](../flutter/crafting.md)
+- [HTTP API contract](../api/crafting.md) · [Filament 5](../filament/crafting.md) · [Livewire 4](../livewire/crafting.md) · [React + Inertia](../react/crafting.md) · [Vue + Inertia](../vue/crafting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crafting.md) · [Next.js](../nextjs/crafting.md) · [React Native](../react-native/crafting.md) · [Flutter & Dart](../flutter/crafting.md)
 <!-- core-implementation-plan:end -->

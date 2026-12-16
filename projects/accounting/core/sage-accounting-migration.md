@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sage-accounting-migration.md) · [Filament 5](../filament/sage-accounting-migration.md) · [Livewire 4](../livewire/sage-accounting-migration.md) · [React + Inertia](../react/sage-accounting-migration.md) · [Vue + Inertia](../vue/sage-accounting-migration.md) · [Nuxt 4](../nuxt/sage-accounting-migration.md) · [Next.js](../nextjs/sage-accounting-migration.md) · [React Native](../react-native/sage-accounting-migration.md) · [Flutter & Dart](../flutter/sage-accounting-migration.md)
+- [HTTP API contract](../api/sage-accounting-migration.md) · [Filament 5](../filament/sage-accounting-migration.md) · [Livewire 4](../livewire/sage-accounting-migration.md) · [React + Inertia](../react/sage-accounting-migration.md) · [Vue + Inertia](../vue/sage-accounting-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sage-accounting-migration.md) · [Next.js](../nextjs/sage-accounting-migration.md) · [React Native](../react-native/sage-accounting-migration.md) · [Flutter & Dart](../flutter/sage-accounting-migration.md)
 <!-- core-implementation-plan:end -->

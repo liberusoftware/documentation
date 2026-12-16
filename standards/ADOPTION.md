@@ -4,7 +4,7 @@ Enterprise quality means reliable behavior, secure boundaries, recoverable data,
 
 ## Quality baseline for every installation
 
-- Use the supported PHP 8.5/Laravel 13 baseline, locked dependencies, strict server-side validation, authorization policies, secure secret handling, HTTPS in production, and documented updates.
+- Use the supported backend baseline — PHP 8.5/Laravel 13, compiled **Laravel Go** ([LARAVEL-GO.md](LARAVEL-GO.md)), or compiled **Laravel Rust** ([LARAVEL-RUST.md](LARAVEL-RUST.md)) — with locked dependencies, strict server-side validation, authorization policies, secure secret handling, HTTPS in production, and documented updates.
 - Keep modules independently installable and use their public contracts; do not copy domain logic into an application or presentation adapter.
 - Own migrations, constraints, indexes, retention, export, deletion, backups, and recovery in the module that owns the data.
 - Log actionable failures without credentials or unnecessary personal data, expose health information safely, and provide a tested backup/restore procedure.
@@ -31,4 +31,4 @@ Enterprise quality means reliable behavior, secure boundaries, recoverable data,
 
 Before release, record the chosen profile and verify formatting, static analysis, architecture checks, security checks, tests, migrations, backups/restores, documentation, compatibility, and the smallest representative user journey. Enterprise controls are additive; they must not change the public behavior of the core package or make personal/SME installations second-class forks.
 
-See [GUIDELINES.md](GUIDELINES.md), [LARAVEL.md](LARAVEL.md), [DATABASE.md](DATABASE.md), [TESTING.md](TESTING.md), [CI.md](CI.md), [DOCUMENTATION.md](DOCUMENTATION.md), and [../architecture/ADOPTION.md](../architecture/ADOPTION.md).
+See [GUIDELINES.md](GUIDELINES.md), [LARAVEL.md](LARAVEL.md), [LARAVEL-GO.md](LARAVEL-GO.md), [LARAVEL-RUST.md](LARAVEL-RUST.md), [DATABASE.md](DATABASE.md), [TESTING.md](TESTING.md), [CI.md](CI.md), [DOCUMENTATION.md](DOCUMENTATION.md), and [../architecture/ADOPTION.md](../architecture/ADOPTION.md).

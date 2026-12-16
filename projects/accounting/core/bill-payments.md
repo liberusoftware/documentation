@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/bill-payments.md) · [Filament 5](../filament/bill-payments.md) · [Livewire 4](../livewire/bill-payments.md) · [React + Inertia](../react/bill-payments.md) · [Vue + Inertia](../vue/bill-payments.md) · [Nuxt 4](../nuxt/bill-payments.md) · [Next.js](../nextjs/bill-payments.md) · [React Native](../react-native/bill-payments.md) · [Flutter & Dart](../flutter/bill-payments.md)
+- [HTTP API contract](../api/bill-payments.md) · [Filament 5](../filament/bill-payments.md) · [Livewire 4](../livewire/bill-payments.md) · [React + Inertia](../react/bill-payments.md) · [Vue + Inertia](../vue/bill-payments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/bill-payments.md) · [Next.js](../nextjs/bill-payments.md) · [React Native](../react-native/bill-payments.md) · [Flutter & Dart](../flutter/bill-payments.md)
 <!-- core-implementation-plan:end -->

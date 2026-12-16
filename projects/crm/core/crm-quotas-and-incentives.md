@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-quotas-and-incentives.md) · [Filament 5](../filament/crm-quotas-and-incentives.md) · [Livewire 4](../livewire/crm-quotas-and-incentives.md) · [React + Inertia](../react/crm-quotas-and-incentives.md) · [Vue + Inertia](../vue/crm-quotas-and-incentives.md) · [Nuxt 4](../nuxt/crm-quotas-and-incentives.md) · [Next.js](../nextjs/crm-quotas-and-incentives.md) · [React Native](../react-native/crm-quotas-and-incentives.md) · [Flutter & Dart](../flutter/crm-quotas-and-incentives.md)
+- [HTTP API contract](../api/crm-quotas-and-incentives.md) · [Filament 5](../filament/crm-quotas-and-incentives.md) · [Livewire 4](../livewire/crm-quotas-and-incentives.md) · [React + Inertia](../react/crm-quotas-and-incentives.md) · [Vue + Inertia](../vue/crm-quotas-and-incentives.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-quotas-and-incentives.md) · [Next.js](../nextjs/crm-quotas-and-incentives.md) · [React Native](../react-native/crm-quotas-and-incentives.md) · [Flutter & Dart](../flutter/crm-quotas-and-incentives.md)
 <!-- core-implementation-plan:end -->

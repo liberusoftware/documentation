@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/spreadsheet-migration.md) · [Filament 5](../filament/spreadsheet-migration.md) · [Livewire 4](../livewire/spreadsheet-migration.md) · [React + Inertia](../react/spreadsheet-migration.md) · [Vue + Inertia](../vue/spreadsheet-migration.md) · [Nuxt 4](../nuxt/spreadsheet-migration.md) · [Next.js](../nextjs/spreadsheet-migration.md) · [React Native](../react-native/spreadsheet-migration.md) · [Flutter & Dart](../flutter/spreadsheet-migration.md)
+- [HTTP API contract](../api/spreadsheet-migration.md) · [Filament 5](../filament/spreadsheet-migration.md) · [Livewire 4](../livewire/spreadsheet-migration.md) · [React + Inertia](../react/spreadsheet-migration.md) · [Vue + Inertia](../vue/spreadsheet-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/spreadsheet-migration.md) · [Next.js](../nextjs/spreadsheet-migration.md) · [React Native](../react-native/spreadsheet-migration.md) · [Flutter & Dart](../flutter/spreadsheet-migration.md)
 <!-- core-implementation-plan:end -->

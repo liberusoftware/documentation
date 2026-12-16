@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-revenue-lifecycle.md) · [Filament 5](../filament/crm-revenue-lifecycle.md) · [Livewire 4](../livewire/crm-revenue-lifecycle.md) · [React + Inertia](../react/crm-revenue-lifecycle.md) · [Vue + Inertia](../vue/crm-revenue-lifecycle.md) · [Nuxt 4](../nuxt/crm-revenue-lifecycle.md) · [Next.js](../nextjs/crm-revenue-lifecycle.md) · [React Native](../react-native/crm-revenue-lifecycle.md) · [Flutter & Dart](../flutter/crm-revenue-lifecycle.md)
+- [HTTP API contract](../api/crm-revenue-lifecycle.md) · [Filament 5](../filament/crm-revenue-lifecycle.md) · [Livewire 4](../livewire/crm-revenue-lifecycle.md) · [React + Inertia](../react/crm-revenue-lifecycle.md) · [Vue + Inertia](../vue/crm-revenue-lifecycle.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-revenue-lifecycle.md) · [Next.js](../nextjs/crm-revenue-lifecycle.md) · [React Native](../react-native/crm-revenue-lifecycle.md) · [Flutter & Dart](../flutter/crm-revenue-lifecycle.md)
 <!-- core-implementation-plan:end -->

@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/client-onboarding.md) · [Filament 5](../filament/client-onboarding.md) · [Livewire 4](../livewire/client-onboarding.md) · [React + Inertia](../react/client-onboarding.md) · [Vue + Inertia](../vue/client-onboarding.md) · [Nuxt 4](../nuxt/client-onboarding.md) · [Next.js](../nextjs/client-onboarding.md) · [React Native](../react-native/client-onboarding.md) · [Flutter & Dart](../flutter/client-onboarding.md)
+- [HTTP API contract](../api/client-onboarding.md) · [Filament 5](../filament/client-onboarding.md) · [Livewire 4](../livewire/client-onboarding.md) · [React + Inertia](../react/client-onboarding.md) · [Vue + Inertia](../vue/client-onboarding.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/client-onboarding.md) · [Next.js](../nextjs/client-onboarding.md) · [React Native](../react-native/client-onboarding.md) · [Flutter & Dart](../flutter/client-onboarding.md)
 <!-- core-implementation-plan:end -->

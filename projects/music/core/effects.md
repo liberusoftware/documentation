@@ -44,5 +44,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/effects.md) · [Filament 5](../filament/effects.md) · [Livewire 4](../livewire/effects.md) · [React + Inertia](../react/effects.md) · [Vue + Inertia](../vue/effects.md) · [Nuxt 4](../nuxt/effects.md) · [Next.js](../nextjs/effects.md) · [React Native](../react-native/effects.md) · [Flutter & Dart](../flutter/effects.md)
+- [HTTP API contract](../api/effects.md) · [Filament 5](../filament/effects.md) · [Livewire 4](../livewire/effects.md) · [React + Inertia](../react/effects.md) · [Vue + Inertia](../vue/effects.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/effects.md) · [Next.js](../nextjs/effects.md) · [React Native](../react-native/effects.md) · [Flutter & Dart](../flutter/effects.md)
 <!-- core-implementation-plan:end -->

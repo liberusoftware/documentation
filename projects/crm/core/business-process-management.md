@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/business-process-management.md) · [Filament 5](../filament/business-process-management.md) · [Livewire 4](../livewire/business-process-management.md) · [React + Inertia](../react/business-process-management.md) · [Vue + Inertia](../vue/business-process-management.md) · [Nuxt 4](../nuxt/business-process-management.md) · [Next.js](../nextjs/business-process-management.md) · [React Native](../react-native/business-process-management.md) · [Flutter & Dart](../flutter/business-process-management.md)
+- [HTTP API contract](../api/business-process-management.md) · [Filament 5](../filament/business-process-management.md) · [Livewire 4](../livewire/business-process-management.md) · [React + Inertia](../react/business-process-management.md) · [Vue + Inertia](../vue/business-process-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/business-process-management.md) · [Next.js](../nextjs/business-process-management.md) · [React Native](../react-native/business-process-management.md) · [Flutter & Dart](../flutter/business-process-management.md)
 <!-- core-implementation-plan:end -->

@@ -44,5 +44,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/google-analytics.md) · [Filament 5](../filament/google-analytics.md) · [Livewire 4](../livewire/google-analytics.md) · [React + Inertia](../react/google-analytics.md) · [Vue + Inertia](../vue/google-analytics.md) · [Nuxt 4](../nuxt/google-analytics.md) · [Next.js](../nextjs/google-analytics.md) · [React Native](../react-native/google-analytics.md) · [Flutter & Dart](../flutter/google-analytics.md)
+- [HTTP API contract](../api/google-analytics.md) · [Filament 5](../filament/google-analytics.md) · [Livewire 4](../livewire/google-analytics.md) · [React + Inertia](../react/google-analytics.md) · [Vue + Inertia](../vue/google-analytics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/google-analytics.md) · [Next.js](../nextjs/google-analytics.md) · [React Native](../react-native/google-analytics.md) · [Flutter & Dart](../flutter/google-analytics.md)
 <!-- core-implementation-plan:end -->

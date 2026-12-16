@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-federation.md) · [Filament 5](../filament/social-network-federation.md) · [Livewire 4](../livewire/social-network-federation.md) · [React + Inertia](../react/social-network-federation.md) · [Vue + Inertia](../vue/social-network-federation.md) · [Nuxt 4](../nuxt/social-network-federation.md) · [Next.js](../nextjs/social-network-federation.md) · [React Native](../react-native/social-network-federation.md) · [Flutter & Dart](../flutter/social-network-federation.md)
+- [HTTP API contract](../api/social-network-federation.md) · [Filament 5](../filament/social-network-federation.md) · [Livewire 4](../livewire/social-network-federation.md) · [React + Inertia](../react/social-network-federation.md) · [Vue + Inertia](../vue/social-network-federation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-federation.md) · [Next.js](../nextjs/social-network-federation.md) · [React Native](../react-native/social-network-federation.md) · [Flutter & Dart](../flutter/social-network-federation.md)
 <!-- core-implementation-plan:end -->

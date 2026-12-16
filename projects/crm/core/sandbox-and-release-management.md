@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sandbox-and-release-management.md) · [Filament 5](../filament/sandbox-and-release-management.md) · [Livewire 4](../livewire/sandbox-and-release-management.md) · [React + Inertia](../react/sandbox-and-release-management.md) · [Vue + Inertia](../vue/sandbox-and-release-management.md) · [Nuxt 4](../nuxt/sandbox-and-release-management.md) · [Next.js](../nextjs/sandbox-and-release-management.md) · [React Native](../react-native/sandbox-and-release-management.md) · [Flutter & Dart](../flutter/sandbox-and-release-management.md)
+- [HTTP API contract](../api/sandbox-and-release-management.md) · [Filament 5](../filament/sandbox-and-release-management.md) · [Livewire 4](../livewire/sandbox-and-release-management.md) · [React + Inertia](../react/sandbox-and-release-management.md) · [Vue + Inertia](../vue/sandbox-and-release-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sandbox-and-release-management.md) · [Next.js](../nextjs/sandbox-and-release-management.md) · [React Native](../react-native/sandbox-and-release-management.md) · [Flutter & Dart](../flutter/sandbox-and-release-management.md)
 <!-- core-implementation-plan:end -->

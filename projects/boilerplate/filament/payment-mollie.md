@@ -1,5 +1,9 @@
 # Boilerplate: Payment Mollie Adapter Filament
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#payment-mollie). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Canonical one-to-one Filament 5 implementation
 
 **Filament package:** `module-payment-mollie-filament`  
@@ -48,7 +52,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Delivery boundary | Repository / specification | Responsibility |
 | --- | --- | --- |
 | Product Filament host | [`project-boilerplate-laravel-filament`](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | Panel registration, tenant/workspace context, navigation, and tracked `/modules` + `/themes` |
-| Capability Filament package | `module-boilerplate-payment-mollie-filament` | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
+| Capability Filament package | `module-payment-mollie-filament` (`liberusoftware/payment-mollie-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-mollie.md) · [API plan](../api/payment-mollie.md) | Domain actions, queries, policies, and persistence |
 
 ### Filament 5 feature and surface matrix

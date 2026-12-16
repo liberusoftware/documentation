@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/construction-tax.md) · [Filament 5](../filament/construction-tax.md) · [Livewire 4](../livewire/construction-tax.md) · [React + Inertia](../react/construction-tax.md) · [Vue + Inertia](../vue/construction-tax.md) · [Nuxt 4](../nuxt/construction-tax.md) · [Next.js](../nextjs/construction-tax.md) · [React Native](../react-native/construction-tax.md) · [Flutter & Dart](../flutter/construction-tax.md)
+- [HTTP API contract](../api/construction-tax.md) · [Filament 5](../filament/construction-tax.md) · [Livewire 4](../livewire/construction-tax.md) · [React + Inertia](../react/construction-tax.md) · [Vue + Inertia](../vue/construction-tax.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/construction-tax.md) · [Next.js](../nextjs/construction-tax.md) · [React Native](../react-native/construction-tax.md) · [Flutter & Dart](../flutter/construction-tax.md)
 <!-- core-implementation-plan:end -->

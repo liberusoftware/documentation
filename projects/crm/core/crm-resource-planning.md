@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-resource-planning.md) · [Filament 5](../filament/crm-resource-planning.md) · [Livewire 4](../livewire/crm-resource-planning.md) · [React + Inertia](../react/crm-resource-planning.md) · [Vue + Inertia](../vue/crm-resource-planning.md) · [Nuxt 4](../nuxt/crm-resource-planning.md) · [Next.js](../nextjs/crm-resource-planning.md) · [React Native](../react-native/crm-resource-planning.md) · [Flutter & Dart](../flutter/crm-resource-planning.md)
+- [HTTP API contract](../api/crm-resource-planning.md) · [Filament 5](../filament/crm-resource-planning.md) · [Livewire 4](../livewire/crm-resource-planning.md) · [React + Inertia](../react/crm-resource-planning.md) · [Vue + Inertia](../vue/crm-resource-planning.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-resource-planning.md) · [Next.js](../nextjs/crm-resource-planning.md) · [React Native](../react-native/crm-resource-planning.md) · [Flutter & Dart](../flutter/crm-resource-planning.md)
 <!-- core-implementation-plan:end -->

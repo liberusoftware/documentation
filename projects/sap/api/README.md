@@ -4,6 +4,8 @@
 This index preserves **16 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
 <!-- catalogue-status:end -->
 
+Served by `project-enterprise-sap-laravel-api` (Laravel PHP), or with `/api/v1` parity by **Laravel Go** (`project-enterprise-sap-laravel-go`, [standard](../../../standards/LARAVEL-GO.md)) and **Laravel Rust** (`project-enterprise-sap-laravel-rust`, [standard](../../../standards/LARAVEL-RUST.md)).
+
 **Source:** [SAP.md](../SAP.md)
 **Architecture:** [API.md](../../../architecture/API.md) · [MODULES.md](../../../architecture/MODULES.md) · [TESTING.md](../../../standards/TESTING.md)
 

@@ -4,7 +4,13 @@
 
 Stripe billing and subscription integration service.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/integrations-stripe` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Stripe billing and subscription integration service.
 | Providers | `[]` |
 | Capabilities | `integrations.stripe` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -26,18 +32,18 @@ Stripe billing and subscription integration service.
 
 PSR-4 mappings: `{"Liberu\\Integrations\\Stripe\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
 | `src/IntegrationsStripeServiceProvider.php` | `public function register(): void` |
 | `src/Services/StripeService.php` | `public function __construct()`<br>`public function createSubscription(Team $team, string $paymentMethodId, string $plan = 'monthly'): TeamSubscription`<br>`public function updatePaymentMethod(Team $team, string $paymentMethodId): void`<br>`public function resolvePriceId(string $plan, array $planConfig): string`<br>`public function cancelSubscription(TeamSubscription $subscription): void`<br>`public function updateSubscriptionQuantity(TeamSubscription $subscription, int $quantity): void` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **1**.
 

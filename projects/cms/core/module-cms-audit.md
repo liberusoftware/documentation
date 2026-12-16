@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-audit.md) · [Filament 5](../filament/module-cms-audit.md) · [Livewire 4](../livewire/module-cms-audit.md) · [React + Inertia](../react/module-cms-audit.md) · [Vue + Inertia](../vue/module-cms-audit.md) · [Nuxt 4](../nuxt/module-cms-audit.md) · [Next.js](../nextjs/module-cms-audit.md) · [React Native](../react-native/module-cms-audit.md) · [Flutter & Dart](../flutter/module-cms-audit.md)
+- [HTTP API contract](../api/module-cms-audit.md) · [Filament 5](../filament/module-cms-audit.md) · [Livewire 4](../livewire/module-cms-audit.md) · [React + Inertia](../react/module-cms-audit.md) · [Vue + Inertia](../vue/module-cms-audit.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-audit.md) · [Next.js](../nextjs/module-cms-audit.md) · [React Native](../react-native/module-cms-audit.md) · [Flutter & Dart](../flutter/module-cms-audit.md)
 <!-- core-implementation-plan:end -->

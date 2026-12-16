@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/goods-and-service-receipts.md) · [Filament 5](../filament/goods-and-service-receipts.md) · [Livewire 4](../livewire/goods-and-service-receipts.md) · [React + Inertia](../react/goods-and-service-receipts.md) · [Vue + Inertia](../vue/goods-and-service-receipts.md) · [Nuxt 4](../nuxt/goods-and-service-receipts.md) · [Next.js](../nextjs/goods-and-service-receipts.md) · [React Native](../react-native/goods-and-service-receipts.md) · [Flutter & Dart](../flutter/goods-and-service-receipts.md)
+- [HTTP API contract](../api/goods-and-service-receipts.md) · [Filament 5](../filament/goods-and-service-receipts.md) · [Livewire 4](../livewire/goods-and-service-receipts.md) · [React + Inertia](../react/goods-and-service-receipts.md) · [Vue + Inertia](../vue/goods-and-service-receipts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/goods-and-service-receipts.md) · [Next.js](../nextjs/goods-and-service-receipts.md) · [React Native](../react-native/goods-and-service-receipts.md) · [Flutter & Dart](../flutter/goods-and-service-receipts.md)
 <!-- core-implementation-plan:end -->

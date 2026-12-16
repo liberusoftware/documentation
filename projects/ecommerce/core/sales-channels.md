@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-channels.md) · [Filament 5](../filament/sales-channels.md) · [Livewire 4](../livewire/sales-channels.md) · [React + Inertia](../react/sales-channels.md) · [Vue + Inertia](../vue/sales-channels.md) · [Nuxt 4](../nuxt/sales-channels.md) · [Next.js](../nextjs/sales-channels.md) · [React Native](../react-native/sales-channels.md) · [Flutter & Dart](../flutter/sales-channels.md)
+- [HTTP API contract](../api/sales-channels.md) · [Filament 5](../filament/sales-channels.md) · [Livewire 4](../livewire/sales-channels.md) · [React + Inertia](../react/sales-channels.md) · [Vue + Inertia](../vue/sales-channels.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-channels.md) · [Next.js](../nextjs/sales-channels.md) · [React Native](../react-native/sales-channels.md) · [Flutter & Dart](../flutter/sales-channels.md)
 <!-- core-implementation-plan:end -->

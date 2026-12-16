@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/order-tracking.md) · [Filament 5](../filament/order-tracking.md) · [Livewire 4](../livewire/order-tracking.md) · [React + Inertia](../react/order-tracking.md) · [Vue + Inertia](../vue/order-tracking.md) · [Nuxt 4](../nuxt/order-tracking.md) · [Next.js](../nextjs/order-tracking.md) · [React Native](../react-native/order-tracking.md) · [Flutter & Dart](../flutter/order-tracking.md)
+- [HTTP API contract](../api/order-tracking.md) · [Filament 5](../filament/order-tracking.md) · [Livewire 4](../livewire/order-tracking.md) · [React + Inertia](../react/order-tracking.md) · [Vue + Inertia](../vue/order-tracking.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/order-tracking.md) · [Next.js](../nextjs/order-tracking.md) · [React Native](../react-native/order-tracking.md) · [Flutter & Dart](../flutter/order-tracking.md)
 <!-- core-implementation-plan:end -->

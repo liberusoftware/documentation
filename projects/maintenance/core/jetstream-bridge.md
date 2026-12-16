@@ -68,5 +68,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/jetstream-bridge.md) · [Filament 5](../filament/jetstream-bridge.md) · [Livewire 4](../livewire/jetstream-bridge.md) · [React + Inertia](../react/jetstream-bridge.md) · [Vue + Inertia](../vue/jetstream-bridge.md) · [Nuxt 4](../nuxt/jetstream-bridge.md) · [Next.js](../nextjs/jetstream-bridge.md) · [React Native](../react-native/jetstream-bridge.md) · [Flutter & Dart](../flutter/jetstream-bridge.md)
+- [HTTP API contract](../api/jetstream-bridge.md) · [Filament 5](../filament/jetstream-bridge.md) · [Livewire 4](../livewire/jetstream-bridge.md) · [React + Inertia](../react/jetstream-bridge.md) · [Vue + Inertia](../vue/jetstream-bridge.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/jetstream-bridge.md) · [Next.js](../nextjs/jetstream-bridge.md) · [React Native](../react-native/jetstream-bridge.md) · [Flutter & Dart](../flutter/jetstream-bridge.md)
 <!-- core-implementation-plan:end -->

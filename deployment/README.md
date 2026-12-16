@@ -6,7 +6,7 @@ This guide indexes the supported deployment shapes. The application repository's
 
 | Target                  | Use when                                                                                                                 | Required operational controls                                                                                                                                                  |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Standalone host         | You need a conventional PHP deployment on a managed VM or bare-metal host                                                | PHP-FPM/web server, queue and scheduler supervision, TLS, backups, health checks, and rollback                                                                                 |
+| Standalone host         | You need a conventional PHP deployment on a managed VM or bare-metal host, or a single-binary **Laravel Go** / **Laravel Rust** service behind a TLS reverse proxy | PHP-FPM/web server (or compiled Go/Rust binary), queue and scheduler supervision, TLS, backups, health checks, and rollback |
 | Docker Compose          | You need reproducible application, worker, database, cache, and frontend services on one host or development environment | Pinned images, non-root containers, persistent volumes, secrets, health checks, resource limits, backups, and migration ordering                                               |
 | Kubernetes (k3s or k8s) | You need declarative reconciliation, rolling releases, horizontal scaling, or multi-node operation                       | Namespaces, RBAC, NetworkPolicies, Secrets, probes, resource requests/limits, persistent storage, ingress/TLS, PodDisruptionBudgets, observability, and restore-tested backups |
 
@@ -56,6 +56,8 @@ Provisioning must be authenticated, least-privilege, idempotent, observable, and
 ## References
 
 - [Laravel deployment](https://laravel.com/docs/13.x/deployment)
+- [Laravel Go deployment and runtime](../guides/presentation/LARAVEL-GO.md) · [Laravel Go standard](../standards/LARAVEL-GO.md)
+- [Laravel Rust deployment and runtime](../guides/presentation/LARAVEL-RUST.md) · [Laravel Rust standard](../standards/LARAVEL-RUST.md)
 - [Docker Compose](https://docs.docker.com/compose/)
 - [Kubernetes overview](https://kubernetes.io/docs/concepts/overview/)
 - [Docker](DOCKER.md)

@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/digital-asset-management.md) · [Filament 5](../filament/digital-asset-management.md) · [Livewire 4](../livewire/digital-asset-management.md) · [React + Inertia](../react/digital-asset-management.md) · [Vue + Inertia](../vue/digital-asset-management.md) · [Nuxt 4](../nuxt/digital-asset-management.md) · [Next.js](../nextjs/digital-asset-management.md) · [React Native](../react-native/digital-asset-management.md) · [Flutter & Dart](../flutter/digital-asset-management.md)
+- [HTTP API contract](../api/digital-asset-management.md) · [Filament 5](../filament/digital-asset-management.md) · [Livewire 4](../livewire/digital-asset-management.md) · [React + Inertia](../react/digital-asset-management.md) · [Vue + Inertia](../vue/digital-asset-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/digital-asset-management.md) · [Next.js](../nextjs/digital-asset-management.md) · [React Native](../react-native/digital-asset-management.md) · [Flutter & Dart](../flutter/digital-asset-management.md)
 <!-- core-implementation-plan:end -->

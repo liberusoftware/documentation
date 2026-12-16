@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-monitoring.md) · [Filament 5](../filament/control-panel-monitoring.md) · [Livewire 4](../livewire/control-panel-monitoring.md) · [React + Inertia](../react/control-panel-monitoring.md) · [Vue + Inertia](../vue/control-panel-monitoring.md) · [Nuxt 4](../nuxt/control-panel-monitoring.md) · [Next.js](../nextjs/control-panel-monitoring.md) · [React Native](../react-native/control-panel-monitoring.md) · [Flutter & Dart](../flutter/control-panel-monitoring.md)
+- [HTTP API contract](../api/control-panel-monitoring.md) · [Filament 5](../filament/control-panel-monitoring.md) · [Livewire 4](../livewire/control-panel-monitoring.md) · [React + Inertia](../react/control-panel-monitoring.md) · [Vue + Inertia](../vue/control-panel-monitoring.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-monitoring.md) · [Next.js](../nextjs/control-panel-monitoring.md) · [React Native](../react-native/control-panel-monitoring.md) · [Flutter & Dart](../flutter/control-panel-monitoring.md)
 <!-- core-implementation-plan:end -->

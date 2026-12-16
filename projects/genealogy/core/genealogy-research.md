@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-research.md) · [Filament 5](../filament/genealogy-research.md) · [Livewire 4](../livewire/genealogy-research.md) · [React + Inertia](../react/genealogy-research.md) · [Vue + Inertia](../vue/genealogy-research.md) · [Nuxt 4](../nuxt/genealogy-research.md) · [Next.js](../nextjs/genealogy-research.md) · [React Native](../react-native/genealogy-research.md) · [Flutter & Dart](../flutter/genealogy-research.md)
+- [HTTP API contract](../api/genealogy-research.md) · [Filament 5](../filament/genealogy-research.md) · [Livewire 4](../livewire/genealogy-research.md) · [React + Inertia](../react/genealogy-research.md) · [Vue + Inertia](../vue/genealogy-research.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-research.md) · [Next.js](../nextjs/genealogy-research.md) · [React Native](../react-native/genealogy-research.md) · [Flutter & Dart](../flutter/genealogy-research.md)
 <!-- core-implementation-plan:end -->

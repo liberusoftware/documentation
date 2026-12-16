@@ -50,5 +50,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/search.md) · [Filament 5](../filament/search.md) · [Livewire 4](../livewire/search.md) · [React + Inertia](../react/search.md) · [Vue + Inertia](../vue/search.md) · [Nuxt 4](../nuxt/search.md) · [Next.js](../nextjs/search.md) · [React Native](../react-native/search.md) · [Flutter & Dart](../flutter/search.md)
+- [HTTP API contract](../api/search.md) · [Filament 5](../filament/search.md) · [Livewire 4](../livewire/search.md) · [React + Inertia](../react/search.md) · [Vue + Inertia](../vue/search.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/search.md) · [Next.js](../nextjs/search.md) · [React Native](../react-native/search.md) · [Flutter & Dart](../flutter/search.md)
 <!-- core-implementation-plan:end -->

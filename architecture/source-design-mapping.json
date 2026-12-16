@@ -11582,11 +11582,6 @@
                 "directory": "billing-core",
                 "identity": "liberusoftware/module-billing-billing-core",
                 "reference": "modules/source/liberusoftware--module-billing-billing-core.md"
-              },
-              {
-                "directory": "module-billing-billing-core",
-                "identity": "liberusoftware/module-billing-billing-core",
-                "reference": "modules/source/liberusoftware--module-billing-billing-core.md"
               }
             ],
             "api": [
@@ -13523,6 +13518,171 @@
             "nextjs": []
           }
         },
+        "integrations-google": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-imap-pop3": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-linkedin": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-mailchimp": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-meta": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-microsoft": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-sso": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-stripe": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-twilio": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-twitter": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "integrations-zernio": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
         "jetstream-bridge": {
           "design_alias": null,
           "layers": {
@@ -14138,6 +14298,21 @@
             "nextjs": []
           }
         },
+        "tenancy": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
         "theme-support": {
           "design_alias": null,
           "layers": {
@@ -14175,6 +14350,21 @@
                 "reference": "modules/source/liberusoftware--two-factor-authentication.md"
               }
             ],
+            "api": [],
+            "filament": [],
+            "livewire": [],
+            "react": [],
+            "vue": [],
+            "nuxt": [],
+            "react-native": [],
+            "flutter": [],
+            "nextjs": []
+          }
+        },
+        "users-roles": {
+          "design_alias": null,
+          "layers": {
+            "core": [],
             "api": [],
             "filament": [],
             "livewire": [],

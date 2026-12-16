@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/chart-of-accounts.md) · [Filament 5](../filament/chart-of-accounts.md) · [Livewire 4](../livewire/chart-of-accounts.md) · [React + Inertia](../react/chart-of-accounts.md) · [Vue + Inertia](../vue/chart-of-accounts.md) · [Nuxt 4](../nuxt/chart-of-accounts.md) · [Next.js](../nextjs/chart-of-accounts.md) · [React Native](../react-native/chart-of-accounts.md) · [Flutter & Dart](../flutter/chart-of-accounts.md)
+- [HTTP API contract](../api/chart-of-accounts.md) · [Filament 5](../filament/chart-of-accounts.md) · [Livewire 4](../livewire/chart-of-accounts.md) · [React + Inertia](../react/chart-of-accounts.md) · [Vue + Inertia](../vue/chart-of-accounts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/chart-of-accounts.md) · [Next.js](../nextjs/chart-of-accounts.md) · [React Native](../react-native/chart-of-accounts.md) · [Flutter & Dart](../flutter/chart-of-accounts.md)
 <!-- core-implementation-plan:end -->

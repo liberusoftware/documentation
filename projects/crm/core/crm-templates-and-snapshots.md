@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-templates-and-snapshots.md) · [Filament 5](../filament/crm-templates-and-snapshots.md) · [Livewire 4](../livewire/crm-templates-and-snapshots.md) · [React + Inertia](../react/crm-templates-and-snapshots.md) · [Vue + Inertia](../vue/crm-templates-and-snapshots.md) · [Nuxt 4](../nuxt/crm-templates-and-snapshots.md) · [Next.js](../nextjs/crm-templates-and-snapshots.md) · [React Native](../react-native/crm-templates-and-snapshots.md) · [Flutter & Dart](../flutter/crm-templates-and-snapshots.md)
+- [HTTP API contract](../api/crm-templates-and-snapshots.md) · [Filament 5](../filament/crm-templates-and-snapshots.md) · [Livewire 4](../livewire/crm-templates-and-snapshots.md) · [React + Inertia](../react/crm-templates-and-snapshots.md) · [Vue + Inertia](../vue/crm-templates-and-snapshots.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-templates-and-snapshots.md) · [Next.js](../nextjs/crm-templates-and-snapshots.md) · [React Native](../react-native/crm-templates-and-snapshots.md) · [Flutter & Dart](../flutter/crm-templates-and-snapshots.md)
 <!-- core-implementation-plan:end -->

@@ -46,5 +46,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/revenue-and-care-orchestration.md) · [Filament 5](../filament/revenue-and-care-orchestration.md) · [Livewire 4](../livewire/revenue-and-care-orchestration.md) · [React + Inertia](../react/revenue-and-care-orchestration.md) · [Vue + Inertia](../vue/revenue-and-care-orchestration.md) · [Nuxt 4](../nuxt/revenue-and-care-orchestration.md) · [Next.js](../nextjs/revenue-and-care-orchestration.md) · [React Native](../react-native/revenue-and-care-orchestration.md) · [Flutter & Dart](../flutter/revenue-and-care-orchestration.md)
+- [HTTP API contract](../api/revenue-and-care-orchestration.md) · [Filament 5](../filament/revenue-and-care-orchestration.md) · [Livewire 4](../livewire/revenue-and-care-orchestration.md) · [React + Inertia](../react/revenue-and-care-orchestration.md) · [Vue + Inertia](../vue/revenue-and-care-orchestration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/revenue-and-care-orchestration.md) · [Next.js](../nextjs/revenue-and-care-orchestration.md) · [React Native](../react-native/revenue-and-care-orchestration.md) · [Flutter & Dart](../flutter/revenue-and-care-orchestration.md)
 <!-- core-implementation-plan:end -->

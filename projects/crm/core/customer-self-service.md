@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customer-self-service.md) · [Filament 5](../filament/customer-self-service.md) · [Livewire 4](../livewire/customer-self-service.md) · [React + Inertia](../react/customer-self-service.md) · [Vue + Inertia](../vue/customer-self-service.md) · [Nuxt 4](../nuxt/customer-self-service.md) · [Next.js](../nextjs/customer-self-service.md) · [React Native](../react-native/customer-self-service.md) · [Flutter & Dart](../flutter/customer-self-service.md)
+- [HTTP API contract](../api/customer-self-service.md) · [Filament 5](../filament/customer-self-service.md) · [Livewire 4](../livewire/customer-self-service.md) · [React + Inertia](../react/customer-self-service.md) · [Vue + Inertia](../vue/customer-self-service.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customer-self-service.md) · [Next.js](../nextjs/customer-self-service.md) · [React Native](../react-native/customer-self-service.md) · [Flutter & Dart](../flutter/customer-self-service.md)
 <!-- core-implementation-plan:end -->

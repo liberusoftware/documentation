@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-rules.md) · [Filament 5](../filament/module-automation-rules.md) · [Livewire 4](../livewire/module-automation-rules.md) · [React + Inertia](../react/module-automation-rules.md) · [Vue + Inertia](../vue/module-automation-rules.md) · [Nuxt 4](../nuxt/module-automation-rules.md) · [Next.js](../nextjs/module-automation-rules.md) · [React Native](../react-native/module-automation-rules.md) · [Flutter & Dart](../flutter/module-automation-rules.md)
+- [HTTP API contract](../api/module-automation-rules.md) · [Filament 5](../filament/module-automation-rules.md) · [Livewire 4](../livewire/module-automation-rules.md) · [React + Inertia](../react/module-automation-rules.md) · [Vue + Inertia](../vue/module-automation-rules.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-rules.md) · [Next.js](../nextjs/module-automation-rules.md) · [React Native](../react-native/module-automation-rules.md) · [Flutter & Dart](../flutter/module-automation-rules.md)
 <!-- core-implementation-plan:end -->

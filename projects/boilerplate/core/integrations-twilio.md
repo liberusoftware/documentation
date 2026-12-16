@@ -1,7 +1,7 @@
 # Boilerplate: Integrations Twilio Core Module
 
 <!-- source-reconciliation:start -->
-**Source reconciliation:** [observed source modules](../SOURCE-MODULES.md). Observed identity: [`liberusoftware/integrations-twilio`](../../../modules/source/liberusoftware--integrations-twilio.md).
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#integrations-twilio). Extracted package reference: [`liberusoftware/integrations-twilio`](../../../modules/source/liberusoftware--integrations-twilio.md) (outside the earlier pinned repository snapshot; confirm manifest before adopting). Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
 <!-- source-reconciliation:end -->
 
 **Package identifier:** `liberusoftware/integrations-twilio` (`module-integrations-twilio`)
@@ -35,3 +35,21 @@ This package is the authoritative, independently installable implementation of *
 - Verified with Pest 5 targeting 100% line coverage across `src/`.
 - Consumers install `liberusoftware/integrations-twilio` via Composer and enable `integrations-twilio` via Module Manager without copying source.
 - See [DDD patterns](../../../standards/DOMAIN-DRIVEN-DESIGN-PATTERNS.md), [API standards](../../../architecture/API.md), and [testing standards](../../../standards/TESTING.md).
+
+<!-- core-implementation-plan:start -->
+## Module features, domain aspects, and source architecture
+
+### Feature and domain aspect implementation matrix
+
+| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
+| --- | --- | --- |
+| **Integrations Twilio** | Model `integrations twilio` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+
+### Observed domain and transport source evidence
+
+No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.
+
+### Consuming adapter specifications
+
+- [HTTP API contract](../api/integrations-twilio.md) · [Filament 5](../filament/integrations-twilio.md) · [Livewire 4](../livewire/integrations-twilio.md) · [React + Inertia](../react/integrations-twilio.md) · [Vue + Inertia](../vue/integrations-twilio.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/integrations-twilio.md) · [Next.js](../nextjs/integrations-twilio.md) · [React Native](../react-native/integrations-twilio.md) · [Flutter & Dart](../flutter/integrations-twilio.md)
+<!-- core-implementation-plan:end -->

@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/navigation.md) · [Filament 5](../filament/navigation.md) · [Livewire 4](../livewire/navigation.md) · [React + Inertia](../react/navigation.md) · [Vue + Inertia](../vue/navigation.md) · [Nuxt 4](../nuxt/navigation.md) · [Next.js](../nextjs/navigation.md) · [React Native](../react-native/navigation.md) · [Flutter & Dart](../flutter/navigation.md)
+- [HTTP API contract](../api/navigation.md) · [Filament 5](../filament/navigation.md) · [Livewire 4](../livewire/navigation.md) · [React + Inertia](../react/navigation.md) · [Vue + Inertia](../vue/navigation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/navigation.md) · [Next.js](../nextjs/navigation.md) · [React Native](../react-native/navigation.md) · [Flutter & Dart](../flutter/navigation.md)
 <!-- core-implementation-plan:end -->

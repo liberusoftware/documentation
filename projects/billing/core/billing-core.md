@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/billing-core.md) · [Filament 5](../filament/billing-core.md) · [Livewire 4](../livewire/billing-core.md) · [React + Inertia](../react/billing-core.md) · [Vue + Inertia](../vue/billing-core.md) · [Nuxt 4](../nuxt/billing-core.md) · [Next.js](../nextjs/billing-core.md) · [React Native](../react-native/billing-core.md) · [Flutter & Dart](../flutter/billing-core.md)
+- [HTTP API contract](../api/billing-core.md) · [Filament 5](../filament/billing-core.md) · [Livewire 4](../livewire/billing-core.md) · [React + Inertia](../react/billing-core.md) · [Vue + Inertia](../vue/billing-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/billing-core.md) · [Next.js](../nextjs/billing-core.md) · [React Native](../react-native/billing-core.md) · [Flutter & Dart](../flutter/billing-core.md)
 <!-- core-implementation-plan:end -->

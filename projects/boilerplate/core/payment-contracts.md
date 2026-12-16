@@ -1,5 +1,9 @@
 # Boilerplate: Payment Contracts Core Module
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#payment-contracts). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Package contract
 
 **Design package identifier:** `module-payment-contracts`
@@ -47,5 +51,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payment-contracts.md) · [Filament 5](../filament/payment-contracts.md) · [Livewire 4](../livewire/payment-contracts.md) · [React + Inertia](../react/payment-contracts.md) · [Vue + Inertia](../vue/payment-contracts.md) · [Nuxt 4](../nuxt/payment-contracts.md) · [Next.js](../nextjs/payment-contracts.md) · [React Native](../react-native/payment-contracts.md) · [Flutter & Dart](../flutter/payment-contracts.md)
+- [HTTP API contract](../api/payment-contracts.md) · [Filament 5](../filament/payment-contracts.md) · [Livewire 4](../livewire/payment-contracts.md) · [React + Inertia](../react/payment-contracts.md) · [Vue + Inertia](../vue/payment-contracts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payment-contracts.md) · [Next.js](../nextjs/payment-contracts.md) · [React Native](../react-native/payment-contracts.md) · [Flutter & Dart](../flutter/payment-contracts.md)
 <!-- core-implementation-plan:end -->

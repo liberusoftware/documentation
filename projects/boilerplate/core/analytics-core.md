@@ -44,5 +44,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/analytics-core.md) · [Filament 5](../filament/analytics-core.md) · [Livewire 4](../livewire/analytics-core.md) · [React + Inertia](../react/analytics-core.md) · [Vue + Inertia](../vue/analytics-core.md) · [Nuxt 4](../nuxt/analytics-core.md) · [Next.js](../nextjs/analytics-core.md) · [React Native](../react-native/analytics-core.md) · [Flutter & Dart](../flutter/analytics-core.md)
+- [HTTP API contract](../api/analytics-core.md) · [Filament 5](../filament/analytics-core.md) · [Livewire 4](../livewire/analytics-core.md) · [React + Inertia](../react/analytics-core.md) · [Vue + Inertia](../vue/analytics-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/analytics-core.md) · [Next.js](../nextjs/analytics-core.md) · [React Native](../react-native/analytics-core.md) · [Flutter & Dart](../flutter/analytics-core.md)
 <!-- core-implementation-plan:end -->

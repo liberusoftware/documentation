@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-vr-design.md) · [Filament 5](../filament/real-estate-vr-design.md) · [Livewire 4](../livewire/real-estate-vr-design.md) · [React + Inertia](../react/real-estate-vr-design.md) · [Vue + Inertia](../vue/real-estate-vr-design.md) · [Nuxt 4](../nuxt/real-estate-vr-design.md) · [Next.js](../nextjs/real-estate-vr-design.md) · [React Native](../react-native/real-estate-vr-design.md) · [Flutter & Dart](../flutter/real-estate-vr-design.md)
+- [HTTP API contract](../api/real-estate-vr-design.md) · [Filament 5](../filament/real-estate-vr-design.md) · [Livewire 4](../livewire/real-estate-vr-design.md) · [React + Inertia](../react/real-estate-vr-design.md) · [Vue + Inertia](../vue/real-estate-vr-design.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-vr-design.md) · [Next.js](../nextjs/real-estate-vr-design.md) · [React Native](../react-native/real-estate-vr-design.md) · [Flutter & Dart](../flutter/real-estate-vr-design.md)
 <!-- core-implementation-plan:end -->

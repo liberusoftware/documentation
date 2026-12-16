@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-embeds.md) · [Filament 5](../filament/module-cms-embeds.md) · [Livewire 4](../livewire/module-cms-embeds.md) · [React + Inertia](../react/module-cms-embeds.md) · [Vue + Inertia](../vue/module-cms-embeds.md) · [Nuxt 4](../nuxt/module-cms-embeds.md) · [Next.js](../nextjs/module-cms-embeds.md) · [React Native](../react-native/module-cms-embeds.md) · [Flutter & Dart](../flutter/module-cms-embeds.md)
+- [HTTP API contract](../api/module-cms-embeds.md) · [Filament 5](../filament/module-cms-embeds.md) · [Livewire 4](../livewire/module-cms-embeds.md) · [React + Inertia](../react/module-cms-embeds.md) · [Vue + Inertia](../vue/module-cms-embeds.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-embeds.md) · [Next.js](../nextjs/module-cms-embeds.md) · [React Native](../react-native/module-cms-embeds.md) · [Flutter & Dart](../flutter/module-cms-embeds.md)
 <!-- core-implementation-plan:end -->

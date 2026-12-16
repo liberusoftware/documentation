@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-withholding-tax.md) · [Filament 5](../filament/accounting-withholding-tax.md) · [Livewire 4](../livewire/accounting-withholding-tax.md) · [React + Inertia](../react/accounting-withholding-tax.md) · [Vue + Inertia](../vue/accounting-withholding-tax.md) · [Nuxt 4](../nuxt/accounting-withholding-tax.md) · [Next.js](../nextjs/accounting-withholding-tax.md) · [React Native](../react-native/accounting-withholding-tax.md) · [Flutter & Dart](../flutter/accounting-withholding-tax.md)
+- [HTTP API contract](../api/accounting-withholding-tax.md) · [Filament 5](../filament/accounting-withholding-tax.md) · [Livewire 4](../livewire/accounting-withholding-tax.md) · [React + Inertia](../react/accounting-withholding-tax.md) · [Vue + Inertia](../vue/accounting-withholding-tax.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-withholding-tax.md) · [Next.js](../nextjs/accounting-withholding-tax.md) · [React Native](../react-native/accounting-withholding-tax.md) · [Flutter & Dart](../flutter/accounting-withholding-tax.md)
 <!-- core-implementation-plan:end -->

@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/chat-and-bots.md) · [Filament 5](../filament/chat-and-bots.md) · [Livewire 4](../livewire/chat-and-bots.md) · [React + Inertia](../react/chat-and-bots.md) · [Vue + Inertia](../vue/chat-and-bots.md) · [Nuxt 4](../nuxt/chat-and-bots.md) · [Next.js](../nextjs/chat-and-bots.md) · [React Native](../react-native/chat-and-bots.md) · [Flutter & Dart](../flutter/chat-and-bots.md)
+- [HTTP API contract](../api/chat-and-bots.md) · [Filament 5](../filament/chat-and-bots.md) · [Livewire 4](../livewire/chat-and-bots.md) · [React + Inertia](../react/chat-and-bots.md) · [Vue + Inertia](../vue/chat-and-bots.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/chat-and-bots.md) · [Next.js](../nextjs/chat-and-bots.md) · [React Native](../react-native/chat-and-bots.md) · [Flutter & Dart](../flutter/chat-and-bots.md)
 <!-- core-implementation-plan:end -->

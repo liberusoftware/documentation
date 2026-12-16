@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-bank-reconciliation.md) · [Filament 5](../filament/accounting-bank-reconciliation.md) · [Livewire 4](../livewire/accounting-bank-reconciliation.md) · [React + Inertia](../react/accounting-bank-reconciliation.md) · [Vue + Inertia](../vue/accounting-bank-reconciliation.md) · [Nuxt 4](../nuxt/accounting-bank-reconciliation.md) · [Next.js](../nextjs/accounting-bank-reconciliation.md) · [React Native](../react-native/accounting-bank-reconciliation.md) · [Flutter & Dart](../flutter/accounting-bank-reconciliation.md)
+- [HTTP API contract](../api/accounting-bank-reconciliation.md) · [Filament 5](../filament/accounting-bank-reconciliation.md) · [Livewire 4](../livewire/accounting-bank-reconciliation.md) · [React + Inertia](../react/accounting-bank-reconciliation.md) · [Vue + Inertia](../vue/accounting-bank-reconciliation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-bank-reconciliation.md) · [Next.js](../nextjs/accounting-bank-reconciliation.md) · [React Native](../react-native/accounting-bank-reconciliation.md) · [Flutter & Dart](../flutter/accounting-bank-reconciliation.md)
 <!-- core-implementation-plan:end -->

@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-sales-invoicing.md) · [Filament 5](../filament/accounting-sales-invoicing.md) · [Livewire 4](../livewire/accounting-sales-invoicing.md) · [React + Inertia](../react/accounting-sales-invoicing.md) · [Vue + Inertia](../vue/accounting-sales-invoicing.md) · [Nuxt 4](../nuxt/accounting-sales-invoicing.md) · [Next.js](../nextjs/accounting-sales-invoicing.md) · [React Native](../react-native/accounting-sales-invoicing.md) · [Flutter & Dart](../flutter/accounting-sales-invoicing.md)
+- [HTTP API contract](../api/accounting-sales-invoicing.md) · [Filament 5](../filament/accounting-sales-invoicing.md) · [Livewire 4](../livewire/accounting-sales-invoicing.md) · [React + Inertia](../react/accounting-sales-invoicing.md) · [Vue + Inertia](../vue/accounting-sales-invoicing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-sales-invoicing.md) · [Next.js](../nextjs/accounting-sales-invoicing.md) · [React Native](../react-native/accounting-sales-invoicing.md) · [Flutter & Dart](../flutter/accounting-sales-invoicing.md)
 <!-- core-implementation-plan:end -->

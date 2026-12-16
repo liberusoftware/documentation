@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-kpi-and-goals.md) · [Filament 5](../filament/accounting-kpi-and-goals.md) · [Livewire 4](../livewire/accounting-kpi-and-goals.md) · [React + Inertia](../react/accounting-kpi-and-goals.md) · [Vue + Inertia](../vue/accounting-kpi-and-goals.md) · [Nuxt 4](../nuxt/accounting-kpi-and-goals.md) · [Next.js](../nextjs/accounting-kpi-and-goals.md) · [React Native](../react-native/accounting-kpi-and-goals.md) · [Flutter & Dart](../flutter/accounting-kpi-and-goals.md)
+- [HTTP API contract](../api/accounting-kpi-and-goals.md) · [Filament 5](../filament/accounting-kpi-and-goals.md) · [Livewire 4](../livewire/accounting-kpi-and-goals.md) · [React + Inertia](../react/accounting-kpi-and-goals.md) · [Vue + Inertia](../vue/accounting-kpi-and-goals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-kpi-and-goals.md) · [Next.js](../nextjs/accounting-kpi-and-goals.md) · [React Native](../react-native/accounting-kpi-and-goals.md) · [Flutter & Dart](../flutter/accounting-kpi-and-goals.md)
 <!-- core-implementation-plan:end -->

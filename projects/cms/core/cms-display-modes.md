@@ -68,5 +68,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-display-modes.md) · [Filament 5](../filament/cms-display-modes.md) · [Livewire 4](../livewire/cms-display-modes.md) · [React + Inertia](../react/cms-display-modes.md) · [Vue + Inertia](../vue/cms-display-modes.md) · [Nuxt 4](../nuxt/cms-display-modes.md) · [Next.js](../nextjs/cms-display-modes.md) · [React Native](../react-native/cms-display-modes.md) · [Flutter & Dart](../flutter/cms-display-modes.md)
+- [HTTP API contract](../api/cms-display-modes.md) · [Filament 5](../filament/cms-display-modes.md) · [Livewire 4](../livewire/cms-display-modes.md) · [React + Inertia](../react/cms-display-modes.md) · [Vue + Inertia](../vue/cms-display-modes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-display-modes.md) · [Next.js](../nextjs/cms-display-modes.md) · [React Native](../react-native/cms-display-modes.md) · [Flutter & Dart](../flutter/cms-display-modes.md)
 <!-- core-implementation-plan:end -->

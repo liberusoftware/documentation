@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-security.md) · [Filament 5](../filament/control-panel-security.md) · [Livewire 4](../livewire/control-panel-security.md) · [React + Inertia](../react/control-panel-security.md) · [Vue + Inertia](../vue/control-panel-security.md) · [Nuxt 4](../nuxt/control-panel-security.md) · [Next.js](../nextjs/control-panel-security.md) · [React Native](../react-native/control-panel-security.md) · [Flutter & Dart](../flutter/control-panel-security.md)
+- [HTTP API contract](../api/control-panel-security.md) · [Filament 5](../filament/control-panel-security.md) · [Livewire 4](../livewire/control-panel-security.md) · [React + Inertia](../react/control-panel-security.md) · [Vue + Inertia](../vue/control-panel-security.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-security.md) · [Next.js](../nextjs/control-panel-security.md) · [React Native](../react-native/control-panel-security.md) · [Flutter & Dart](../flutter/control-panel-security.md)
 <!-- core-implementation-plan:end -->

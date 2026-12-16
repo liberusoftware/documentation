@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/three-way-matching.md) · [Filament 5](../filament/three-way-matching.md) · [Livewire 4](../livewire/three-way-matching.md) · [React + Inertia](../react/three-way-matching.md) · [Vue + Inertia](../vue/three-way-matching.md) · [Nuxt 4](../nuxt/three-way-matching.md) · [Next.js](../nextjs/three-way-matching.md) · [React Native](../react-native/three-way-matching.md) · [Flutter & Dart](../flutter/three-way-matching.md)
+- [HTTP API contract](../api/three-way-matching.md) · [Filament 5](../filament/three-way-matching.md) · [Livewire 4](../livewire/three-way-matching.md) · [React + Inertia](../react/three-way-matching.md) · [Vue + Inertia](../vue/three-way-matching.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/three-way-matching.md) · [Next.js](../nextjs/three-way-matching.md) · [React Native](../react-native/three-way-matching.md) · [Flutter & Dart](../flutter/three-way-matching.md)
 <!-- core-implementation-plan:end -->

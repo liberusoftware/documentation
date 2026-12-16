@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/checkout-extensibility.md) · [Filament 5](../filament/checkout-extensibility.md) · [Livewire 4](../livewire/checkout-extensibility.md) · [React + Inertia](../react/checkout-extensibility.md) · [Vue + Inertia](../vue/checkout-extensibility.md) · [Nuxt 4](../nuxt/checkout-extensibility.md) · [Next.js](../nextjs/checkout-extensibility.md) · [React Native](../react-native/checkout-extensibility.md) · [Flutter & Dart](../flutter/checkout-extensibility.md)
+- [HTTP API contract](../api/checkout-extensibility.md) · [Filament 5](../filament/checkout-extensibility.md) · [Livewire 4](../livewire/checkout-extensibility.md) · [React + Inertia](../react/checkout-extensibility.md) · [Vue + Inertia](../vue/checkout-extensibility.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/checkout-extensibility.md) · [Next.js](../nextjs/checkout-extensibility.md) · [React Native](../react-native/checkout-extensibility.md) · [Flutter & Dart](../flutter/checkout-extensibility.md)
 <!-- core-implementation-plan:end -->

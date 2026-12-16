@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/taxonomy.md) · [Filament 5](../filament/taxonomy.md) · [Livewire 4](../livewire/taxonomy.md) · [React + Inertia](../react/taxonomy.md) · [Vue + Inertia](../vue/taxonomy.md) · [Nuxt 4](../nuxt/taxonomy.md) · [Next.js](../nextjs/taxonomy.md) · [React Native](../react-native/taxonomy.md) · [Flutter & Dart](../flutter/taxonomy.md)
+- [HTTP API contract](../api/taxonomy.md) · [Filament 5](../filament/taxonomy.md) · [Livewire 4](../livewire/taxonomy.md) · [React + Inertia](../react/taxonomy.md) · [Vue + Inertia](../vue/taxonomy.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/taxonomy.md) · [Next.js](../nextjs/taxonomy.md) · [React Native](../react-native/taxonomy.md) · [Flutter & Dart](../flutter/taxonomy.md)
 <!-- core-implementation-plan:end -->

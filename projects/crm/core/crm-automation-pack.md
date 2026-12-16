@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-automation-pack.md) · [Filament 5](../filament/crm-automation-pack.md) · [Livewire 4](../livewire/crm-automation-pack.md) · [React + Inertia](../react/crm-automation-pack.md) · [Vue + Inertia](../vue/crm-automation-pack.md) · [Nuxt 4](../nuxt/crm-automation-pack.md) · [Next.js](../nextjs/crm-automation-pack.md) · [React Native](../react-native/crm-automation-pack.md) · [Flutter & Dart](../flutter/crm-automation-pack.md)
+- [HTTP API contract](../api/crm-automation-pack.md) · [Filament 5](../filament/crm-automation-pack.md) · [Livewire 4](../livewire/crm-automation-pack.md) · [React + Inertia](../react/crm-automation-pack.md) · [Vue + Inertia](../vue/crm-automation-pack.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-automation-pack.md) · [Next.js](../nextjs/crm-automation-pack.md) · [React Native](../react-native/crm-automation-pack.md) · [Flutter & Dart](../flutter/crm-automation-pack.md)
 <!-- core-implementation-plan:end -->

@@ -68,5 +68,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/financial-statements.md) · [Filament 5](../filament/financial-statements.md) · [Livewire 4](../livewire/financial-statements.md) · [React + Inertia](../react/financial-statements.md) · [Vue + Inertia](../vue/financial-statements.md) · [Nuxt 4](../nuxt/financial-statements.md) · [Next.js](../nextjs/financial-statements.md) · [React Native](../react-native/financial-statements.md) · [Flutter & Dart](../flutter/financial-statements.md)
+- [HTTP API contract](../api/financial-statements.md) · [Filament 5](../filament/financial-statements.md) · [Livewire 4](../livewire/financial-statements.md) · [React + Inertia](../react/financial-statements.md) · [Vue + Inertia](../vue/financial-statements.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/financial-statements.md) · [Next.js](../nextjs/financial-statements.md) · [React Native](../react-native/financial-statements.md) · [Flutter & Dart](../flutter/financial-statements.md)
 <!-- core-implementation-plan:end -->

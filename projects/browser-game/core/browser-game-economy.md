@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/browser-game-economy.md) · [Filament 5](../filament/browser-game-economy.md) · [Livewire 4](../livewire/browser-game-economy.md) · [React + Inertia](../react/browser-game-economy.md) · [Vue + Inertia](../vue/browser-game-economy.md) · [Nuxt 4](../nuxt/browser-game-economy.md) · [Next.js](../nextjs/browser-game-economy.md) · [React Native](../react-native/browser-game-economy.md) · [Flutter & Dart](../flutter/browser-game-economy.md)
+- [HTTP API contract](../api/browser-game-economy.md) · [Filament 5](../filament/browser-game-economy.md) · [Livewire 4](../livewire/browser-game-economy.md) · [React + Inertia](../react/browser-game-economy.md) · [Vue + Inertia](../vue/browser-game-economy.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/browser-game-economy.md) · [Next.js](../nextjs/browser-game-economy.md) · [React Native](../react-native/browser-game-economy.md) · [Flutter & Dart](../flutter/browser-game-economy.md)
 <!-- core-implementation-plan:end -->

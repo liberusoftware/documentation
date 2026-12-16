@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/rich-text-editor.md) · [Filament 5](../filament/rich-text-editor.md) · [Livewire 4](../livewire/rich-text-editor.md) · [React + Inertia](../react/rich-text-editor.md) · [Vue + Inertia](../vue/rich-text-editor.md) · [Nuxt 4](../nuxt/rich-text-editor.md) · [Next.js](../nextjs/rich-text-editor.md) · [React Native](../react-native/rich-text-editor.md) · [Flutter & Dart](../flutter/rich-text-editor.md)
+- [HTTP API contract](../api/rich-text-editor.md) · [Filament 5](../filament/rich-text-editor.md) · [Livewire 4](../livewire/rich-text-editor.md) · [React + Inertia](../react/rich-text-editor.md) · [Vue + Inertia](../vue/rich-text-editor.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/rich-text-editor.md) · [Next.js](../nextjs/rich-text-editor.md) · [React Native](../react-native/rich-text-editor.md) · [Flutter & Dart](../flutter/rich-text-editor.md)
 <!-- core-implementation-plan:end -->

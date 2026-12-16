@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-coding-suggestions.md) · [Filament 5](../filament/accounting-coding-suggestions.md) · [Livewire 4](../livewire/accounting-coding-suggestions.md) · [React + Inertia](../react/accounting-coding-suggestions.md) · [Vue + Inertia](../vue/accounting-coding-suggestions.md) · [Nuxt 4](../nuxt/accounting-coding-suggestions.md) · [Next.js](../nextjs/accounting-coding-suggestions.md) · [React Native](../react-native/accounting-coding-suggestions.md) · [Flutter & Dart](../flutter/accounting-coding-suggestions.md)
+- [HTTP API contract](../api/accounting-coding-suggestions.md) · [Filament 5](../filament/accounting-coding-suggestions.md) · [Livewire 4](../livewire/accounting-coding-suggestions.md) · [React + Inertia](../react/accounting-coding-suggestions.md) · [Vue + Inertia](../vue/accounting-coding-suggestions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-coding-suggestions.md) · [Next.js](../nextjs/accounting-coding-suggestions.md) · [React Native](../react-native/accounting-coding-suggestions.md) · [Flutter & Dart](../flutter/accounting-coding-suggestions.md)
 <!-- core-implementation-plan:end -->

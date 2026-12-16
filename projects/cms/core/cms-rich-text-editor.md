@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-rich-text-editor.md) · [Filament 5](../filament/cms-rich-text-editor.md) · [Livewire 4](../livewire/cms-rich-text-editor.md) · [React + Inertia](../react/cms-rich-text-editor.md) · [Vue + Inertia](../vue/cms-rich-text-editor.md) · [Nuxt 4](../nuxt/cms-rich-text-editor.md) · [Next.js](../nextjs/cms-rich-text-editor.md) · [React Native](../react-native/cms-rich-text-editor.md) · [Flutter & Dart](../flutter/cms-rich-text-editor.md)
+- [HTTP API contract](../api/cms-rich-text-editor.md) · [Filament 5](../filament/cms-rich-text-editor.md) · [Livewire 4](../livewire/cms-rich-text-editor.md) · [React + Inertia](../react/cms-rich-text-editor.md) · [Vue + Inertia](../vue/cms-rich-text-editor.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-rich-text-editor.md) · [Next.js](../nextjs/cms-rich-text-editor.md) · [React Native](../react-native/cms-rich-text-editor.md) · [Flutter & Dart](../flutter/cms-rich-text-editor.md)
 <!-- core-implementation-plan:end -->

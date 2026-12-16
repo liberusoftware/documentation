@@ -84,5 +84,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/product-and-engineering.md) · [Filament 5](../filament/product-and-engineering.md) · [Livewire 4](../livewire/product-and-engineering.md) · [React + Inertia](../react/product-and-engineering.md) · [Vue + Inertia](../vue/product-and-engineering.md) · [Nuxt 4](../nuxt/product-and-engineering.md) · [Next.js](../nextjs/product-and-engineering.md) · [React Native](../react-native/product-and-engineering.md) · [Flutter & Dart](../flutter/product-and-engineering.md)
+- [HTTP API contract](../api/product-and-engineering.md) · [Filament 5](../filament/product-and-engineering.md) · [Livewire 4](../livewire/product-and-engineering.md) · [React + Inertia](../react/product-and-engineering.md) · [Vue + Inertia](../vue/product-and-engineering.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/product-and-engineering.md) · [Next.js](../nextjs/product-and-engineering.md) · [React Native](../react-native/product-and-engineering.md) · [Flutter & Dart](../flutter/product-and-engineering.md)
 <!-- core-implementation-plan:end -->

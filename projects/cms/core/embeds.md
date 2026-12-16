@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/embeds.md) · [Filament 5](../filament/embeds.md) · [Livewire 4](../livewire/embeds.md) · [React + Inertia](../react/embeds.md) · [Vue + Inertia](../vue/embeds.md) · [Nuxt 4](../nuxt/embeds.md) · [Next.js](../nextjs/embeds.md) · [React Native](../react-native/embeds.md) · [Flutter & Dart](../flutter/embeds.md)
+- [HTTP API contract](../api/embeds.md) · [Filament 5](../filament/embeds.md) · [Livewire 4](../livewire/embeds.md) · [React + Inertia](../react/embeds.md) · [Vue + Inertia](../vue/embeds.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/embeds.md) · [Next.js](../nextjs/embeds.md) · [React Native](../react-native/embeds.md) · [Flutter & Dart](../flutter/embeds.md)
 <!-- core-implementation-plan:end -->

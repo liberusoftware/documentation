@@ -63,5 +63,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/analytics-meta.md) · [Filament 5](../filament/analytics-meta.md) · [Livewire 4](../livewire/analytics-meta.md) · [React + Inertia](../react/analytics-meta.md) · [Vue + Inertia](../vue/analytics-meta.md) · [Nuxt 4](../nuxt/analytics-meta.md) · [Next.js](../nextjs/analytics-meta.md) · [React Native](../react-native/analytics-meta.md) · [Flutter & Dart](../flutter/analytics-meta.md)
+- [HTTP API contract](../api/analytics-meta.md) · [Filament 5](../filament/analytics-meta.md) · [Livewire 4](../livewire/analytics-meta.md) · [React + Inertia](../react/analytics-meta.md) · [Vue + Inertia](../vue/analytics-meta.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/analytics-meta.md) · [Next.js](../nextjs/analytics-meta.md) · [React Native](../react-native/analytics-meta.md) · [Flutter & Dart](../flutter/analytics-meta.md)
 <!-- core-implementation-plan:end -->

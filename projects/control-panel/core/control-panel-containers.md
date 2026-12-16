@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-containers.md) · [Filament 5](../filament/control-panel-containers.md) · [Livewire 4](../livewire/control-panel-containers.md) · [React + Inertia](../react/control-panel-containers.md) · [Vue + Inertia](../vue/control-panel-containers.md) · [Nuxt 4](../nuxt/control-panel-containers.md) · [Next.js](../nextjs/control-panel-containers.md) · [React Native](../react-native/control-panel-containers.md) · [Flutter & Dart](../flutter/control-panel-containers.md)
+- [HTTP API contract](../api/control-panel-containers.md) · [Filament 5](../filament/control-panel-containers.md) · [Livewire 4](../livewire/control-panel-containers.md) · [React + Inertia](../react/control-panel-containers.md) · [Vue + Inertia](../vue/control-panel-containers.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-containers.md) · [Next.js](../nextjs/control-panel-containers.md) · [React Native](../react-native/control-panel-containers.md) · [Flutter & Dart](../flutter/control-panel-containers.md)
 <!-- core-implementation-plan:end -->

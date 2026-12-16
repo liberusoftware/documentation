@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-reporting.md) · [Filament 5](../filament/module-maintenance-reporting.md) · [Livewire 4](../livewire/module-maintenance-reporting.md) · [React + Inertia](../react/module-maintenance-reporting.md) · [Vue + Inertia](../vue/module-maintenance-reporting.md) · [Nuxt 4](../nuxt/module-maintenance-reporting.md) · [Next.js](../nextjs/module-maintenance-reporting.md) · [React Native](../react-native/module-maintenance-reporting.md) · [Flutter & Dart](../flutter/module-maintenance-reporting.md)
+- [HTTP API contract](../api/module-maintenance-reporting.md) · [Filament 5](../filament/module-maintenance-reporting.md) · [Livewire 4](../livewire/module-maintenance-reporting.md) · [React + Inertia](../react/module-maintenance-reporting.md) · [Vue + Inertia](../vue/module-maintenance-reporting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-reporting.md) · [Next.js](../nextjs/module-maintenance-reporting.md) · [React Native](../react-native/module-maintenance-reporting.md) · [Flutter & Dart](../flutter/module-maintenance-reporting.md)
 <!-- core-implementation-plan:end -->

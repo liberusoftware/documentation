@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/content-search.md) · [Filament 5](../filament/content-search.md) · [Livewire 4](../livewire/content-search.md) · [React + Inertia](../react/content-search.md) · [Vue + Inertia](../vue/content-search.md) · [Nuxt 4](../nuxt/content-search.md) · [Next.js](../nextjs/content-search.md) · [React Native](../react-native/content-search.md) · [Flutter & Dart](../flutter/content-search.md)
+- [HTTP API contract](../api/content-search.md) · [Filament 5](../filament/content-search.md) · [Livewire 4](../livewire/content-search.md) · [React + Inertia](../react/content-search.md) · [Vue + Inertia](../vue/content-search.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/content-search.md) · [Next.js](../nextjs/content-search.md) · [React Native](../react-native/content-search.md) · [Flutter & Dart](../flutter/content-search.md)
 <!-- core-implementation-plan:end -->

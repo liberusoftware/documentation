@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/email-productivity.md) · [Filament 5](../filament/email-productivity.md) · [Livewire 4](../livewire/email-productivity.md) · [React + Inertia](../react/email-productivity.md) · [Vue + Inertia](../vue/email-productivity.md) · [Nuxt 4](../nuxt/email-productivity.md) · [Next.js](../nextjs/email-productivity.md) · [React Native](../react-native/email-productivity.md) · [Flutter & Dart](../flutter/email-productivity.md)
+- [HTTP API contract](../api/email-productivity.md) · [Filament 5](../filament/email-productivity.md) · [Livewire 4](../livewire/email-productivity.md) · [React + Inertia](../react/email-productivity.md) · [Vue + Inertia](../vue/email-productivity.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/email-productivity.md) · [Next.js](../nextjs/email-productivity.md) · [React Native](../react-native/email-productivity.md) · [Flutter & Dart](../flutter/email-productivity.md)
 <!-- core-implementation-plan:end -->

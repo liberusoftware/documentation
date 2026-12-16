@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/exchanges.md) · [Filament 5](../filament/exchanges.md) · [Livewire 4](../livewire/exchanges.md) · [React + Inertia](../react/exchanges.md) · [Vue + Inertia](../vue/exchanges.md) · [Nuxt 4](../nuxt/exchanges.md) · [Next.js](../nextjs/exchanges.md) · [React Native](../react-native/exchanges.md) · [Flutter & Dart](../flutter/exchanges.md)
+- [HTTP API contract](../api/exchanges.md) · [Filament 5](../filament/exchanges.md) · [Livewire 4](../livewire/exchanges.md) · [React + Inertia](../react/exchanges.md) · [Vue + Inertia](../vue/exchanges.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/exchanges.md) · [Next.js](../nextjs/exchanges.md) · [React Native](../react-native/exchanges.md) · [Flutter & Dart](../flutter/exchanges.md)
 <!-- core-implementation-plan:end -->

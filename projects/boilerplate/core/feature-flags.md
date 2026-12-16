@@ -44,5 +44,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/feature-flags.md) · [Filament 5](../filament/feature-flags.md) · [Livewire 4](../livewire/feature-flags.md) · [React + Inertia](../react/feature-flags.md) · [Vue + Inertia](../vue/feature-flags.md) · [Nuxt 4](../nuxt/feature-flags.md) · [Next.js](../nextjs/feature-flags.md) · [React Native](../react-native/feature-flags.md) · [Flutter & Dart](../flutter/feature-flags.md)
+- [HTTP API contract](../api/feature-flags.md) · [Filament 5](../filament/feature-flags.md) · [Livewire 4](../livewire/feature-flags.md) · [React + Inertia](../react/feature-flags.md) · [Vue + Inertia](../vue/feature-flags.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/feature-flags.md) · [Next.js](../nextjs/feature-flags.md) · [React Native](../react-native/feature-flags.md) · [Flutter & Dart](../flutter/feature-flags.md)
 <!-- core-implementation-plan:end -->

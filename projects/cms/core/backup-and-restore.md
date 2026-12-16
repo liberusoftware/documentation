@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/backup-and-restore.md) · [Filament 5](../filament/backup-and-restore.md) · [Livewire 4](../livewire/backup-and-restore.md) · [React + Inertia](../react/backup-and-restore.md) · [Vue + Inertia](../vue/backup-and-restore.md) · [Nuxt 4](../nuxt/backup-and-restore.md) · [Next.js](../nextjs/backup-and-restore.md) · [React Native](../react-native/backup-and-restore.md) · [Flutter & Dart](../flutter/backup-and-restore.md)
+- [HTTP API contract](../api/backup-and-restore.md) · [Filament 5](../filament/backup-and-restore.md) · [Livewire 4](../livewire/backup-and-restore.md) · [React + Inertia](../react/backup-and-restore.md) · [Vue + Inertia](../vue/backup-and-restore.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/backup-and-restore.md) · [Next.js](../nextjs/backup-and-restore.md) · [React Native](../react-native/backup-and-restore.md) · [Flutter & Dart](../flutter/backup-and-restore.md)
 <!-- core-implementation-plan:end -->

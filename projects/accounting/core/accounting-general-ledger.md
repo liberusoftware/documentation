@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-general-ledger.md) · [Filament 5](../filament/accounting-general-ledger.md) · [Livewire 4](../livewire/accounting-general-ledger.md) · [React + Inertia](../react/accounting-general-ledger.md) · [Vue + Inertia](../vue/accounting-general-ledger.md) · [Nuxt 4](../nuxt/accounting-general-ledger.md) · [Next.js](../nextjs/accounting-general-ledger.md) · [React Native](../react-native/accounting-general-ledger.md) · [Flutter & Dart](../flutter/accounting-general-ledger.md)
+- [HTTP API contract](../api/accounting-general-ledger.md) · [Filament 5](../filament/accounting-general-ledger.md) · [Livewire 4](../livewire/accounting-general-ledger.md) · [React + Inertia](../react/accounting-general-ledger.md) · [Vue + Inertia](../vue/accounting-general-ledger.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-general-ledger.md) · [Next.js](../nextjs/accounting-general-ledger.md) · [React Native](../react-native/accounting-general-ledger.md) · [Flutter & Dart](../flutter/accounting-general-ledger.md)
 <!-- core-implementation-plan:end -->

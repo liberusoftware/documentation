@@ -4,6 +4,8 @@
 This index preserves **22 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
 <!-- catalogue-status:end -->
 
+Reused verbatim by Laravel PHP (`-laravel-inertia-react`), **Laravel Go** (`-laravel-go`, [standard](../../../standards/LARAVEL-GO.md)), and **Laravel Rust** (`-laravel-rust`, [standard](../../../standards/LARAVEL-RUST.md)) hosts.
+
 **Status: proposed design.** These are requirements and design identifiers, not verified source packages, published artifacts or implemented features.
 
 Laravel-hosted Inertia workspace with client-side timeline components and a local engine bridge.

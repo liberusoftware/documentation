@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/search-and-discovery.md) · [Filament 5](../filament/search-and-discovery.md) · [Livewire 4](../livewire/search-and-discovery.md) · [React + Inertia](../react/search-and-discovery.md) · [Vue + Inertia](../vue/search-and-discovery.md) · [Nuxt 4](../nuxt/search-and-discovery.md) · [Next.js](../nextjs/search-and-discovery.md) · [React Native](../react-native/search-and-discovery.md) · [Flutter & Dart](../flutter/search-and-discovery.md)
+- [HTTP API contract](../api/search-and-discovery.md) · [Filament 5](../filament/search-and-discovery.md) · [Livewire 4](../livewire/search-and-discovery.md) · [React + Inertia](../react/search-and-discovery.md) · [Vue + Inertia](../vue/search-and-discovery.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/search-and-discovery.md) · [Next.js](../nextjs/search-and-discovery.md) · [React Native](../react-native/search-and-discovery.md) · [Flutter & Dart](../flutter/search-and-discovery.md)
 <!-- core-implementation-plan:end -->

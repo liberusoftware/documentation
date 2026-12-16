@@ -65,5 +65,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/migration-framework.md) · [Filament 5](../filament/migration-framework.md) · [Livewire 4](../livewire/migration-framework.md) · [React + Inertia](../react/migration-framework.md) · [Vue + Inertia](../vue/migration-framework.md) · [Nuxt 4](../nuxt/migration-framework.md) · [Next.js](../nextjs/migration-framework.md) · [React Native](../react-native/migration-framework.md) · [Flutter & Dart](../flutter/migration-framework.md)
+- [HTTP API contract](../api/migration-framework.md) · [Filament 5](../filament/migration-framework.md) · [Livewire 4](../livewire/migration-framework.md) · [React + Inertia](../react/migration-framework.md) · [Vue + Inertia](../vue/migration-framework.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/migration-framework.md) · [Next.js](../nextjs/migration-framework.md) · [React Native](../react-native/migration-framework.md) · [Flutter & Dart](../flutter/migration-framework.md)
 <!-- core-implementation-plan:end -->

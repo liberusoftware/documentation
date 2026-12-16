@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-os-adapters.md) · [Filament 5](../filament/control-panel-os-adapters.md) · [Livewire 4](../livewire/control-panel-os-adapters.md) · [React + Inertia](../react/control-panel-os-adapters.md) · [Vue + Inertia](../vue/control-panel-os-adapters.md) · [Nuxt 4](../nuxt/control-panel-os-adapters.md) · [Next.js](../nextjs/control-panel-os-adapters.md) · [React Native](../react-native/control-panel-os-adapters.md) · [Flutter & Dart](../flutter/control-panel-os-adapters.md)
+- [HTTP API contract](../api/control-panel-os-adapters.md) · [Filament 5](../filament/control-panel-os-adapters.md) · [Livewire 4](../livewire/control-panel-os-adapters.md) · [React + Inertia](../react/control-panel-os-adapters.md) · [Vue + Inertia](../vue/control-panel-os-adapters.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-os-adapters.md) · [Next.js](../nextjs/control-panel-os-adapters.md) · [React Native](../react-native/control-panel-os-adapters.md) · [Flutter & Dart](../flutter/control-panel-os-adapters.md)
 <!-- core-implementation-plan:end -->

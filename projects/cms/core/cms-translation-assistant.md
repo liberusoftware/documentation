@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-translation-assistant.md) · [Filament 5](../filament/cms-translation-assistant.md) · [Livewire 4](../livewire/cms-translation-assistant.md) · [React + Inertia](../react/cms-translation-assistant.md) · [Vue + Inertia](../vue/cms-translation-assistant.md) · [Nuxt 4](../nuxt/cms-translation-assistant.md) · [Next.js](../nextjs/cms-translation-assistant.md) · [React Native](../react-native/cms-translation-assistant.md) · [Flutter & Dart](../flutter/cms-translation-assistant.md)
+- [HTTP API contract](../api/cms-translation-assistant.md) · [Filament 5](../filament/cms-translation-assistant.md) · [Livewire 4](../livewire/cms-translation-assistant.md) · [React + Inertia](../react/cms-translation-assistant.md) · [Vue + Inertia](../vue/cms-translation-assistant.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-translation-assistant.md) · [Next.js](../nextjs/cms-translation-assistant.md) · [React Native](../react-native/cms-translation-assistant.md) · [Flutter & Dart](../flutter/cms-translation-assistant.md)
 <!-- core-implementation-plan:end -->

@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/feed.md) · [Filament 5](../filament/feed.md) · [Livewire 4](../livewire/feed.md) · [React + Inertia](../react/feed.md) · [Vue + Inertia](../vue/feed.md) · [Nuxt 4](../nuxt/feed.md) · [Next.js](../nextjs/feed.md) · [React Native](../react-native/feed.md) · [Flutter & Dart](../flutter/feed.md)
+- [HTTP API contract](../api/feed.md) · [Filament 5](../filament/feed.md) · [Livewire 4](../livewire/feed.md) · [React + Inertia](../react/feed.md) · [Vue + Inertia](../vue/feed.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/feed.md) · [Next.js](../nextjs/feed.md) · [React Native](../react-native/feed.md) · [Flutter & Dart](../flutter/feed.md)
 <!-- core-implementation-plan:end -->

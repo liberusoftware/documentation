@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social.md) · [Filament 5](../filament/social.md) · [Livewire 4](../livewire/social.md) · [React + Inertia](../react/social.md) · [Vue + Inertia](../vue/social.md) · [Nuxt 4](../nuxt/social.md) · [Next.js](../nextjs/social.md) · [React Native](../react-native/social.md) · [Flutter & Dart](../flutter/social.md)
+- [HTTP API contract](../api/social.md) · [Filament 5](../filament/social.md) · [Livewire 4](../livewire/social.md) · [React + Inertia](../react/social.md) · [Vue + Inertia](../vue/social.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social.md) · [Next.js](../nextjs/social.md) · [React Native](../react-native/social.md) · [Flutter & Dart](../flutter/social.md)
 <!-- core-implementation-plan:end -->

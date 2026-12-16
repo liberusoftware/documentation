@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/receipt-management.md) · [Filament 5](../filament/receipt-management.md) · [Livewire 4](../livewire/receipt-management.md) · [React + Inertia](../react/receipt-management.md) · [Vue + Inertia](../vue/receipt-management.md) · [Nuxt 4](../nuxt/receipt-management.md) · [Next.js](../nextjs/receipt-management.md) · [React Native](../react-native/receipt-management.md) · [Flutter & Dart](../flutter/receipt-management.md)
+- [HTTP API contract](../api/receipt-management.md) · [Filament 5](../filament/receipt-management.md) · [Livewire 4](../livewire/receipt-management.md) · [React + Inertia](../react/receipt-management.md) · [Vue + Inertia](../vue/receipt-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/receipt-management.md) · [Next.js](../nextjs/receipt-management.md) · [React Native](../react-native/receipt-management.md) · [Flutter & Dart](../flutter/receipt-management.md)
 <!-- core-implementation-plan:end -->

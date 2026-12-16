@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-web-delivery.md) · [Filament 5](../filament/module-cms-web-delivery.md) · [Livewire 4](../livewire/module-cms-web-delivery.md) · [React + Inertia](../react/module-cms-web-delivery.md) · [Vue + Inertia](../vue/module-cms-web-delivery.md) · [Nuxt 4](../nuxt/module-cms-web-delivery.md) · [Next.js](../nextjs/module-cms-web-delivery.md) · [React Native](../react-native/module-cms-web-delivery.md) · [Flutter & Dart](../flutter/module-cms-web-delivery.md)
+- [HTTP API contract](../api/module-cms-web-delivery.md) · [Filament 5](../filament/module-cms-web-delivery.md) · [Livewire 4](../livewire/module-cms-web-delivery.md) · [React + Inertia](../react/module-cms-web-delivery.md) · [Vue + Inertia](../vue/module-cms-web-delivery.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-web-delivery.md) · [Next.js](../nextjs/module-cms-web-delivery.md) · [React Native](../react-native/module-cms-web-delivery.md) · [Flutter & Dart](../flutter/module-cms-web-delivery.md)
 <!-- core-implementation-plan:end -->

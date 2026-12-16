@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-saas-packaging.md) · [Filament 5](../filament/crm-saas-packaging.md) · [Livewire 4](../livewire/crm-saas-packaging.md) · [React + Inertia](../react/crm-saas-packaging.md) · [Vue + Inertia](../vue/crm-saas-packaging.md) · [Nuxt 4](../nuxt/crm-saas-packaging.md) · [Next.js](../nextjs/crm-saas-packaging.md) · [React Native](../react-native/crm-saas-packaging.md) · [Flutter & Dart](../flutter/crm-saas-packaging.md)
+- [HTTP API contract](../api/crm-saas-packaging.md) · [Filament 5](../filament/crm-saas-packaging.md) · [Livewire 4](../livewire/crm-saas-packaging.md) · [React + Inertia](../react/crm-saas-packaging.md) · [Vue + Inertia](../vue/crm-saas-packaging.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-saas-packaging.md) · [Next.js](../nextjs/crm-saas-packaging.md) · [React Native](../react-native/crm-saas-packaging.md) · [Flutter & Dart](../flutter/crm-saas-packaging.md)
 <!-- core-implementation-plan:end -->

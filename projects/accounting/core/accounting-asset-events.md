@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-asset-events.md) · [Filament 5](../filament/accounting-asset-events.md) · [Livewire 4](../livewire/accounting-asset-events.md) · [React + Inertia](../react/accounting-asset-events.md) · [Vue + Inertia](../vue/accounting-asset-events.md) · [Nuxt 4](../nuxt/accounting-asset-events.md) · [Next.js](../nextjs/accounting-asset-events.md) · [React Native](../react-native/accounting-asset-events.md) · [Flutter & Dart](../flutter/accounting-asset-events.md)
+- [HTTP API contract](../api/accounting-asset-events.md) · [Filament 5](../filament/accounting-asset-events.md) · [Livewire 4](../livewire/accounting-asset-events.md) · [React + Inertia](../react/accounting-asset-events.md) · [Vue + Inertia](../vue/accounting-asset-events.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-asset-events.md) · [Next.js](../nextjs/accounting-asset-events.md) · [React Native](../react-native/accounting-asset-events.md) · [Flutter & Dart](../flutter/accounting-asset-events.md)
 <!-- core-implementation-plan:end -->

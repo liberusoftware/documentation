@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-posts.md) · [Filament 5](../filament/cms-posts.md) · [Livewire 4](../livewire/cms-posts.md) · [React + Inertia](../react/cms-posts.md) · [Vue + Inertia](../vue/cms-posts.md) · [Nuxt 4](../nuxt/cms-posts.md) · [Next.js](../nextjs/cms-posts.md) · [React Native](../react-native/cms-posts.md) · [Flutter & Dart](../flutter/cms-posts.md)
+- [HTTP API contract](../api/cms-posts.md) · [Filament 5](../filament/cms-posts.md) · [Livewire 4](../livewire/cms-posts.md) · [React + Inertia](../react/cms-posts.md) · [Vue + Inertia](../vue/cms-posts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-posts.md) · [Next.js](../nextjs/cms-posts.md) · [React Native](../react-native/cms-posts.md) · [Flutter & Dart](../flutter/cms-posts.md)
 <!-- core-implementation-plan:end -->

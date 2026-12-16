@@ -16,7 +16,7 @@ The exact workflow filenames may vary by application, but responsibilities remai
 
 | Workflow             | Responsibility                                                                                                                   |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| `install.yml`        | Verify supported PHP and Node versions, lock files, package installation, and application bootstrap.                             |
+| `install.yml`        | Verify supported runtime versions (PHP/Node, Go toolchain, or Rust toolchain via `rust-toolchain.toml`), lock files (`composer.lock`, `package-lock.json`, `go.sum`, `Cargo.lock`), dependency installation, and application bootstrap. |
 | `tests.yml`          | Run formatting, static analysis, architecture checks, unit and feature tests, API/OpenAPI checks, security checks, and coverage. |
 | `docker.yml`         | Build, scan, and publish immutable container artifacts where applicable.                                                         |
 | `deploy-staging.yml` | Optionally deploy the successful `main` artifact to staging and run smoke checks.                                                |
@@ -28,7 +28,7 @@ Keep workflows small and composable. A reusable workflow should own repeated set
 
 The required checks must cover, as applicable:
 
-- `composer validate`, locked dependency installation, formatting, static analysis, and architecture rules.
+- `composer validate` (PHP), `gofmt`/`go vet`/`govulncheck`/`golangci-lint` (Go, see [LARAVEL-GO.md](LARAVEL-GO.md)), or `cargo fmt --check`/`cargo clippy -- -D warnings`/`cargo audit` (Rust, see [LARAVEL-RUST.md](LARAVEL-RUST.md)), plus locked dependency installation and architecture rules.
 - Unit, feature, integration, API contract, and browser tests defined by [TESTING.md](TESTING.md).
 - OpenAPI validation, generated-contract drift, and breaking-change checks.
 - Frontend installation from the lock file, linting, type checking, tests, and production build.
@@ -45,7 +45,7 @@ Use these triggers as the default:
 
 - `pull_request` to `main`: required validation only; never expose production secrets to untrusted fork code.
 - `push` to `main`: repeat required validation, publish an immutable non-production artifact, and optionally deploy staging.
-- `push` for protected bare SemVer tags matching `[0-9]+.[0-9]+.[0-9]+` or a GitHub Release: run release gates and request production approval.
+- `push` for protected bare SemVer tags using the GitHub Actions glob `[0-9]*.[0-9]*.[0-9]*` (validated strictly against regex `^[0-9]+\.[0-9]+\.[0-9]+$` in the workflow before deploying) or a GitHub Release: run release gates and request production approval. Note that GitHub Actions `tags:` filters use glob matching (`fnmatch`), not regular expressions—never write `[0-9]+` in `tags:`.
 - `workflow_dispatch`: support controlled operations, but do not allow it to bypass required checks or environment protection.
 
 Configure GitHub environments as follows:
@@ -75,7 +75,8 @@ on:
     branches: [main]
   push:
     branches: [main]
-    tags: ["[0-9]+.[0-9]+.[0-9]+"]
+    # GitHub Actions uses glob patterns, not regex; enforce strict SemVer in the release job.
+    tags: ["[0-9]*.[0-9]*.[0-9]*"]
   workflow_dispatch:
 
 permissions:
@@ -97,6 +98,12 @@ jobs:
       group: production
       cancel-in-progress: false
     steps:
+      - name: Verify strict bare SemVer tag
+        run: |
+          if [[ ! "${GITHUB_REF_NAME}" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Invalid release tag: ${GITHUB_REF_NAME}" >&2
+            exit 1
+          fi
       - run: ./scripts/deploy-production "${GITHUB_REF_NAME}"
 ```
 

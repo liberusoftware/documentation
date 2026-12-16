@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/inventory-counting.md) · [Filament 5](../filament/inventory-counting.md) · [Livewire 4](../livewire/inventory-counting.md) · [React + Inertia](../react/inventory-counting.md) · [Vue + Inertia](../vue/inventory-counting.md) · [Nuxt 4](../nuxt/inventory-counting.md) · [Next.js](../nextjs/inventory-counting.md) · [React Native](../react-native/inventory-counting.md) · [Flutter & Dart](../flutter/inventory-counting.md)
+- [HTTP API contract](../api/inventory-counting.md) · [Filament 5](../filament/inventory-counting.md) · [Livewire 4](../livewire/inventory-counting.md) · [React + Inertia](../react/inventory-counting.md) · [Vue + Inertia](../vue/inventory-counting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/inventory-counting.md) · [Next.js](../nextjs/inventory-counting.md) · [React Native](../react-native/inventory-counting.md) · [Flutter & Dart](../flutter/inventory-counting.md)
 <!-- core-implementation-plan:end -->

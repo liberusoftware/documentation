@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-forecasting.md) · [Filament 5](../filament/crm-forecasting.md) · [Livewire 4](../livewire/crm-forecasting.md) · [React + Inertia](../react/crm-forecasting.md) · [Vue + Inertia](../vue/crm-forecasting.md) · [Nuxt 4](../nuxt/crm-forecasting.md) · [Next.js](../nextjs/crm-forecasting.md) · [React Native](../react-native/crm-forecasting.md) · [Flutter & Dart](../flutter/crm-forecasting.md)
+- [HTTP API contract](../api/crm-forecasting.md) · [Filament 5](../filament/crm-forecasting.md) · [Livewire 4](../livewire/crm-forecasting.md) · [React + Inertia](../react/crm-forecasting.md) · [Vue + Inertia](../vue/crm-forecasting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-forecasting.md) · [Next.js](../nextjs/crm-forecasting.md) · [React Native](../react-native/crm-forecasting.md) · [Flutter & Dart](../flutter/crm-forecasting.md)
 <!-- core-implementation-plan:end -->

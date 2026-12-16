@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/hook-and-event-sdk.md) · [Filament 5](../filament/hook-and-event-sdk.md) · [Livewire 4](../livewire/hook-and-event-sdk.md) · [React + Inertia](../react/hook-and-event-sdk.md) · [Vue + Inertia](../vue/hook-and-event-sdk.md) · [Nuxt 4](../nuxt/hook-and-event-sdk.md) · [Next.js](../nextjs/hook-and-event-sdk.md) · [React Native](../react-native/hook-and-event-sdk.md) · [Flutter & Dart](../flutter/hook-and-event-sdk.md)
+- [HTTP API contract](../api/hook-and-event-sdk.md) · [Filament 5](../filament/hook-and-event-sdk.md) · [Livewire 4](../livewire/hook-and-event-sdk.md) · [React + Inertia](../react/hook-and-event-sdk.md) · [Vue + Inertia](../vue/hook-and-event-sdk.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/hook-and-event-sdk.md) · [Next.js](../nextjs/hook-and-event-sdk.md) · [React Native](../react-native/hook-and-event-sdk.md) · [Flutter & Dart](../flutter/hook-and-event-sdk.md)
 <!-- core-implementation-plan:end -->

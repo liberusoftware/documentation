@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/membership-content.md) · [Filament 5](../filament/membership-content.md) · [Livewire 4](../livewire/membership-content.md) · [React + Inertia](../react/membership-content.md) · [Vue + Inertia](../vue/membership-content.md) · [Nuxt 4](../nuxt/membership-content.md) · [Next.js](../nextjs/membership-content.md) · [React Native](../react-native/membership-content.md) · [Flutter & Dart](../flutter/membership-content.md)
+- [HTTP API contract](../api/membership-content.md) · [Filament 5](../filament/membership-content.md) · [Livewire 4](../livewire/membership-content.md) · [React + Inertia](../react/membership-content.md) · [Vue + Inertia](../vue/membership-content.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/membership-content.md) · [Next.js](../nextjs/membership-content.md) · [React Native](../react-native/membership-content.md) · [Flutter & Dart](../flutter/membership-content.md)
 <!-- core-implementation-plan:end -->

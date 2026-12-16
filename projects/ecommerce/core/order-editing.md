@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/order-editing.md) · [Filament 5](../filament/order-editing.md) · [Livewire 4](../livewire/order-editing.md) · [React + Inertia](../react/order-editing.md) · [Vue + Inertia](../vue/order-editing.md) · [Nuxt 4](../nuxt/order-editing.md) · [Next.js](../nextjs/order-editing.md) · [React Native](../react-native/order-editing.md) · [Flutter & Dart](../flutter/order-editing.md)
+- [HTTP API contract](../api/order-editing.md) · [Filament 5](../filament/order-editing.md) · [Livewire 4](../livewire/order-editing.md) · [React + Inertia](../react/order-editing.md) · [Vue + Inertia](../vue/order-editing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/order-editing.md) · [Next.js](../nextjs/order-editing.md) · [React Native](../react-native/order-editing.md) · [Flutter & Dart](../flutter/order-editing.md)
 <!-- core-implementation-plan:end -->

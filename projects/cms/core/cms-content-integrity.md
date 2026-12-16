@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-content-integrity.md) · [Filament 5](../filament/cms-content-integrity.md) · [Livewire 4](../livewire/cms-content-integrity.md) · [React + Inertia](../react/cms-content-integrity.md) · [Vue + Inertia](../vue/cms-content-integrity.md) · [Nuxt 4](../nuxt/cms-content-integrity.md) · [Next.js](../nextjs/cms-content-integrity.md) · [React Native](../react-native/cms-content-integrity.md) · [Flutter & Dart](../flutter/cms-content-integrity.md)
+- [HTTP API contract](../api/cms-content-integrity.md) · [Filament 5](../filament/cms-content-integrity.md) · [Livewire 4](../livewire/cms-content-integrity.md) · [React + Inertia](../react/cms-content-integrity.md) · [Vue + Inertia](../vue/cms-content-integrity.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-content-integrity.md) · [Next.js](../nextjs/cms-content-integrity.md) · [React Native](../react-native/cms-content-integrity.md) · [Flutter & Dart](../flutter/cms-content-integrity.md)
 <!-- core-implementation-plan:end -->

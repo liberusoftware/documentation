@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customer-portal.md) · [Filament 5](../filament/customer-portal.md) · [Livewire 4](../livewire/customer-portal.md) · [React + Inertia](../react/customer-portal.md) · [Vue + Inertia](../vue/customer-portal.md) · [Nuxt 4](../nuxt/customer-portal.md) · [Next.js](../nextjs/customer-portal.md) · [React Native](../react-native/customer-portal.md) · [Flutter & Dart](../flutter/customer-portal.md)
+- [HTTP API contract](../api/customer-portal.md) · [Filament 5](../filament/customer-portal.md) · [Livewire 4](../livewire/customer-portal.md) · [React + Inertia](../react/customer-portal.md) · [Vue + Inertia](../vue/customer-portal.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customer-portal.md) · [Next.js](../nextjs/customer-portal.md) · [React Native](../react-native/customer-portal.md) · [Flutter & Dart](../flutter/customer-portal.md)
 <!-- core-implementation-plan:end -->

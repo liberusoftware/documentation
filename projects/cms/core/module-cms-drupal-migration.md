@@ -66,5 +66,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-drupal-migration.md) · [Filament 5](../filament/module-cms-drupal-migration.md) · [Livewire 4](../livewire/module-cms-drupal-migration.md) · [React + Inertia](../react/module-cms-drupal-migration.md) · [Vue + Inertia](../vue/module-cms-drupal-migration.md) · [Nuxt 4](../nuxt/module-cms-drupal-migration.md) · [Next.js](../nextjs/module-cms-drupal-migration.md) · [React Native](../react-native/module-cms-drupal-migration.md) · [Flutter & Dart](../flutter/module-cms-drupal-migration.md)
+- [HTTP API contract](../api/module-cms-drupal-migration.md) · [Filament 5](../filament/module-cms-drupal-migration.md) · [Livewire 4](../livewire/module-cms-drupal-migration.md) · [React + Inertia](../react/module-cms-drupal-migration.md) · [Vue + Inertia](../vue/module-cms-drupal-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-drupal-migration.md) · [Next.js](../nextjs/module-cms-drupal-migration.md) · [React Native](../react-native/module-cms-drupal-migration.md) · [Flutter & Dart](../flutter/module-cms-drupal-migration.md)
 <!-- core-implementation-plan:end -->

@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-payroll-journals.md) · [Filament 5](../filament/accounting-payroll-journals.md) · [Livewire 4](../livewire/accounting-payroll-journals.md) · [React + Inertia](../react/accounting-payroll-journals.md) · [Vue + Inertia](../vue/accounting-payroll-journals.md) · [Nuxt 4](../nuxt/accounting-payroll-journals.md) · [Next.js](../nextjs/accounting-payroll-journals.md) · [React Native](../react-native/accounting-payroll-journals.md) · [Flutter & Dart](../flutter/accounting-payroll-journals.md)
+- [HTTP API contract](../api/accounting-payroll-journals.md) · [Filament 5](../filament/accounting-payroll-journals.md) · [Livewire 4](../livewire/accounting-payroll-journals.md) · [React + Inertia](../react/accounting-payroll-journals.md) · [Vue + Inertia](../vue/accounting-payroll-journals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-payroll-journals.md) · [Next.js](../nextjs/accounting-payroll-journals.md) · [React Native](../react-native/accounting-payroll-journals.md) · [Flutter & Dart](../flutter/accounting-payroll-journals.md)
 <!-- core-implementation-plan:end -->

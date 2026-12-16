@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-corporate-cards.md) · [Filament 5](../filament/accounting-corporate-cards.md) · [Livewire 4](../livewire/accounting-corporate-cards.md) · [React + Inertia](../react/accounting-corporate-cards.md) · [Vue + Inertia](../vue/accounting-corporate-cards.md) · [Nuxt 4](../nuxt/accounting-corporate-cards.md) · [Next.js](../nextjs/accounting-corporate-cards.md) · [React Native](../react-native/accounting-corporate-cards.md) · [Flutter & Dart](../flutter/accounting-corporate-cards.md)
+- [HTTP API contract](../api/accounting-corporate-cards.md) · [Filament 5](../filament/accounting-corporate-cards.md) · [Livewire 4](../livewire/accounting-corporate-cards.md) · [React + Inertia](../react/accounting-corporate-cards.md) · [Vue + Inertia](../vue/accounting-corporate-cards.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-corporate-cards.md) · [Next.js](../nextjs/accounting-corporate-cards.md) · [React Native](../react-native/accounting-corporate-cards.md) · [Flutter & Dart](../flutter/accounting-corporate-cards.md)
 <!-- core-implementation-plan:end -->

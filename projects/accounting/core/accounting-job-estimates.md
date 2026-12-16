@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-job-estimates.md) · [Filament 5](../filament/accounting-job-estimates.md) · [Livewire 4](../livewire/accounting-job-estimates.md) · [React + Inertia](../react/accounting-job-estimates.md) · [Vue + Inertia](../vue/accounting-job-estimates.md) · [Nuxt 4](../nuxt/accounting-job-estimates.md) · [Next.js](../nextjs/accounting-job-estimates.md) · [React Native](../react-native/accounting-job-estimates.md) · [Flutter & Dart](../flutter/accounting-job-estimates.md)
+- [HTTP API contract](../api/accounting-job-estimates.md) · [Filament 5](../filament/accounting-job-estimates.md) · [Livewire 4](../livewire/accounting-job-estimates.md) · [React + Inertia](../react/accounting-job-estimates.md) · [Vue + Inertia](../vue/accounting-job-estimates.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-job-estimates.md) · [Next.js](../nextjs/accounting-job-estimates.md) · [React Native](../react-native/accounting-job-estimates.md) · [Flutter & Dart](../flutter/accounting-job-estimates.md)
 <!-- core-implementation-plan:end -->

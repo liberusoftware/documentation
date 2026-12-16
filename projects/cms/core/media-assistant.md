@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/media-assistant.md) · [Filament 5](../filament/media-assistant.md) · [Livewire 4](../livewire/media-assistant.md) · [React + Inertia](../react/media-assistant.md) · [Vue + Inertia](../vue/media-assistant.md) · [Nuxt 4](../nuxt/media-assistant.md) · [Next.js](../nextjs/media-assistant.md) · [React Native](../react-native/media-assistant.md) · [Flutter & Dart](../flutter/media-assistant.md)
+- [HTTP API contract](../api/media-assistant.md) · [Filament 5](../filament/media-assistant.md) · [Livewire 4](../livewire/media-assistant.md) · [React + Inertia](../react/media-assistant.md) · [Vue + Inertia](../vue/media-assistant.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/media-assistant.md) · [Next.js](../nextjs/media-assistant.md) · [React Native](../react-native/media-assistant.md) · [Flutter & Dart](../flutter/media-assistant.md)
 <!-- core-implementation-plan:end -->

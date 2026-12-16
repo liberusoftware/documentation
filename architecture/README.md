@@ -1,12 +1,13 @@
 # Architecture decisions and boundaries
 
-This folder records Liberu’s ecosystem architecture: ownership, package boundaries, application composition, APIs, tenancy, repositories, security, and cross-product decisions. Reusable implementation and coding rules live in [standards/](../standards/).
+This folder records Liberu’s ecosystem architecture: ownership, package boundaries, application composition, APIs, tenancy, repositories, security, and cross-product decisions. Reusable implementation and coding rules live in [standards/](../standards/). For solution selection, see [TECHNOLOGIES.md](../TECHNOLOGIES.md) and [GETTING-STARTED.md](../GETTING-STARTED.md).
 
 ## Core architecture
 
 - [Adoption profiles](ADOPTION.md) — progressive deployment and operating choices for personal users, SMEs, and enterprise organizations.
 - [Modules](MODULES.md) — package boundaries, dependencies, lifecycle, and composition.
-- [API](API.md) — public contracts, authentication, tenancy, errors, and versioning.
+- [API](API.md) — full wire-level contracts, OpenAPI 3.1, RFC 9457 Problem Details, authentication, tenancy, idempotency, concurrency, webhooks, and versioning.
+- [Presentation and package boundaries](PRESENTATION.md) — choose a runtime or layer (including Laravel Rust and Laravel Go), share UI/contracts, and preserve transport and domain ownership.
 - [Repositories](REPOSITORIES.md) — repository ownership and README expectations.
 - [Tenancy](TENANCY.md) · [Teams](TEAMS.md) · [Policy](POLICY.md) — context and authorization boundaries.
 - [Settings](SETTINGS.md) · [Jetstream](JETSTREAM.md) · [Socialstream](SOCIALSTREAM.md) · [Passkeys and WebAuthn](PASSKEYS.md) — shared application capabilities.
@@ -15,21 +16,11 @@ This folder records Liberu’s ecosystem architecture: ownership, package bounda
 - [Security](SECURITY.md) · [Installation](../INSTALL.md) — security policy and environment setup.
 - [Mobile](MOBILE.md) — mobile application boundaries, offline behavior, device security, and release architecture.
 
-For language/framework/design standards, start with [standards/README.md](../standards/README.md). For solution selection, see [TECHNOLOGIES.md](../TECHNOLOGIES.md) and [GETTING-STARTED.md](../GETTING-STARTED.md).
+## Source inventory, reuse, and governance
 
 - [Source module inventory](SOURCE-INVENTORY.md) — commit-pinned manifests, project coverage, and repeated package identities.
-
-- [Shared module reuse](SHARED-MODULES.md) and [source comparison](SHARED-MODULE-COMPARISON.md) — ownership, drift evidence, and consolidation procedure.
-
-- [Observed implementation references](../modules/source/README.md) and [design-to-source mappings](source-design-mapping.json) — bridge package manifests and existing module plans.
-
-- [Documentation/source synchronization](../guides/DOCUMENTATION-MAINTENANCE.md) — reproducible discovery, references and review.
-
-- [Presentation and package boundaries](PRESENTATION.md) — choose a layer, share UI/contracts, preserve transport and domain ownership.
-
-- [Shared-package adoption profiles](shared-adoption/README.md) — 44 package-specific schema, contract and consumer transition reviews.
-
-- [Documentation objective audit](DOCUMENTATION-AUDIT.md) — requirement coverage, semantic/source review and reproducible validation.
-
-- [Module repository maintenance](../guides/MODULE-REPOSITORIES.md) and [publishing](../guides/PACKAGE-PUBLISHING.md) — canonical packages, project copies and registry releases.
-- [Security issue handling](../guides/SECURITY-ISSUES.md) and [audit procedures](../guides/SECURITY-AUDITS.md) — response, dependency/source checks and evidence.
+- [Observed implementation references](../modules/source/README.md) and [design-to-source mappings](source-design-mapping.json) — bridge package manifests and module plans.
+- [Shared module reuse](SHARED-MODULES.md), [source comparison](SHARED-MODULE-COMPARISON.md), and [shared-package adoption profiles](shared-adoption/README.md) — ownership, drift evidence, and 44 package-specific transition reviews.
+- [Documentation objective audit](DOCUMENTATION-AUDIT.md) and [documentation work record](DOCUMENTATION-WORK.md) — requirement coverage, semantic/source review, and reproducible validation.
+- [Documentation/source synchronization](../guides/DOCUMENTATION-MAINTENANCE.md), [module repository maintenance](../guides/MODULE-REPOSITORIES.md), and [package publishing](../guides/PACKAGE-PUBLISHING.md).
+- [Security issue handling](../guides/SECURITY-ISSUES.md) and [audit procedures](../guides/SECURITY-AUDITS.md) — response, dependency/source checks, and evidence.

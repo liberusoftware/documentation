@@ -4,18 +4,20 @@
 
 **Scope:** Real Estate modules
 
+**Go & Rust full-stack backends:** `project-real-estate-laravel-go` ([Laravel Go standard](../../standards/LARAVEL-GO.md) · [wayfinder](../wayfinders/laravel-go.md) · [modules](../../modules/laravel-go/README.md)) and `project-real-estate-laravel-rust` ([Laravel Rust standard](../../standards/LARAVEL-RUST.md) · [wayfinder](../wayfinders/laravel-rust.md) · [modules](../../modules/laravel-rust/README.md)) replace Laravel PHP for the backend/API layer (including `/api/v1` parity) while directly reusing this project's Inertia 3 React and Vue frontend modules.
+
 ## Module indexes
 
-- [Core domain modules](core/README.md) — 70 specification documents
-- [API modules](api/README.md) — 70 specification documents
-- [Feature specifications](features/README.md) — 70 specification documents
-- [Filament modules](filament/README.md) — 70 specification documents
-- [Livewire modules](livewire/README.md) — 70 specification documents
-- [React modules](react/README.md) — 70 specification documents
-- [Vue modules](vue/README.md) — 70 specification documents
-- [Nuxt modules](nuxt/README.md) — 70 specification documents
-- [Flutter modules](flutter/README.md) — 70 specification documents
-- [React Native modules](react-native/README.md) — 70 specification documents
+- [Core domain modules](core/README.md) — 65 specification documents
+- [API modules](api/README.md) — 65 specification documents
+- [Feature specifications](features/README.md) — 65 specification documents
+- [Filament modules](filament/README.md) — 65 specification documents
+- [Livewire modules](livewire/README.md) — 65 specification documents
+- [React modules](react/README.md) — 65 specification documents
+- [Vue modules](vue/README.md) — 65 specification documents
+- [Nuxt modules](nuxt/README.md) — 65 specification documents
+- [Flutter modules](flutter/README.md) — 65 specification documents
+- [React Native modules](react-native/README.md) — 65 specification documents
 
 ## Source and additional presentation options
 

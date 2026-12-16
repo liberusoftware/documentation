@@ -50,5 +50,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/identity.md) · [Filament 5](../filament/identity.md) · [Livewire 4](../livewire/identity.md) · [React + Inertia](../react/identity.md) · [Vue + Inertia](../vue/identity.md) · [Nuxt 4](../nuxt/identity.md) · [Next.js](../nextjs/identity.md) · [React Native](../react-native/identity.md) · [Flutter & Dart](../flutter/identity.md)
+- [HTTP API contract](../api/identity.md) · [Filament 5](../filament/identity.md) · [Livewire 4](../livewire/identity.md) · [React + Inertia](../react/identity.md) · [Vue + Inertia](../vue/identity.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/identity.md) · [Next.js](../nextjs/identity.md) · [React Native](../react-native/identity.md) · [Flutter & Dart](../flutter/identity.md)
 <!-- core-implementation-plan:end -->

@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/fraud-intelligence.md) · [Filament 5](../filament/fraud-intelligence.md) · [Livewire 4](../livewire/fraud-intelligence.md) · [React + Inertia](../react/fraud-intelligence.md) · [Vue + Inertia](../vue/fraud-intelligence.md) · [Nuxt 4](../nuxt/fraud-intelligence.md) · [Next.js](../nextjs/fraud-intelligence.md) · [React Native](../react-native/fraud-intelligence.md) · [Flutter & Dart](../flutter/fraud-intelligence.md)
+- [HTTP API contract](../api/fraud-intelligence.md) · [Filament 5](../filament/fraud-intelligence.md) · [Livewire 4](../livewire/fraud-intelligence.md) · [React + Inertia](../react/fraud-intelligence.md) · [Vue + Inertia](../vue/fraud-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/fraud-intelligence.md) · [Next.js](../nextjs/fraud-intelligence.md) · [React Native](../react-native/fraud-intelligence.md) · [Flutter & Dart](../flutter/fraud-intelligence.md)
 <!-- core-implementation-plan:end -->

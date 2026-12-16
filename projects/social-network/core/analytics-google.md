@@ -61,5 +61,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/analytics-google.md) · [Filament 5](../filament/analytics-google.md) · [Livewire 4](../livewire/analytics-google.md) · [React + Inertia](../react/analytics-google.md) · [Vue + Inertia](../vue/analytics-google.md) · [Nuxt 4](../nuxt/analytics-google.md) · [Next.js](../nextjs/analytics-google.md) · [React Native](../react-native/analytics-google.md) · [Flutter & Dart](../flutter/analytics-google.md)
+- [HTTP API contract](../api/analytics-google.md) · [Filament 5](../filament/analytics-google.md) · [Livewire 4](../livewire/analytics-google.md) · [React + Inertia](../react/analytics-google.md) · [Vue + Inertia](../vue/analytics-google.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/analytics-google.md) · [Next.js](../nextjs/analytics-google.md) · [React Native](../react-native/analytics-google.md) · [Flutter & Dart](../flutter/analytics-google.md)
 <!-- core-implementation-plan:end -->

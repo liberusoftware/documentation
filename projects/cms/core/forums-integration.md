@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/forums-integration.md) · [Filament 5](../filament/forums-integration.md) · [Livewire 4](../livewire/forums-integration.md) · [React + Inertia](../react/forums-integration.md) · [Vue + Inertia](../vue/forums-integration.md) · [Nuxt 4](../nuxt/forums-integration.md) · [Next.js](../nextjs/forums-integration.md) · [React Native](../react-native/forums-integration.md) · [Flutter & Dart](../flutter/forums-integration.md)
+- [HTTP API contract](../api/forums-integration.md) · [Filament 5](../filament/forums-integration.md) · [Livewire 4](../livewire/forums-integration.md) · [React + Inertia](../react/forums-integration.md) · [Vue + Inertia](../vue/forums-integration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/forums-integration.md) · [Next.js](../nextjs/forums-integration.md) · [React Native](../react-native/forums-integration.md) · [Flutter & Dart](../flutter/forums-integration.md)
 <!-- core-implementation-plan:end -->

@@ -44,7 +44,7 @@ Installation does not expose every capability automatically. The host applicatio
 
 ### Product API backend and client integration
 
-This module API adapter is composed into [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api), the shared Laravel HTTP backend for independent web, mobile, and desktop clients ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [repository map](../../REPOSITORIES.md#laravel-applications)).
+This module API adapter is composed into [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-boilerplate-laravel-go`) and Rust (`project-boilerplate-laravel-rust`) backends that replace Laravel PHP for the backend/API layer ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md) · [repository map](../../REPOSITORIES.md#laravel-applications)).
 
 | Consuming client surface | Host repository | Module adapter plan | Transport and auth contract |
 | --- | --- | --- | --- |

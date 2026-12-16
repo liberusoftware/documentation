@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/referrals.md) · [Filament 5](../filament/referrals.md) · [Livewire 4](../livewire/referrals.md) · [React + Inertia](../react/referrals.md) · [Vue + Inertia](../vue/referrals.md) · [Nuxt 4](../nuxt/referrals.md) · [Next.js](../nextjs/referrals.md) · [React Native](../react-native/referrals.md) · [Flutter & Dart](../flutter/referrals.md)
+- [HTTP API contract](../api/referrals.md) · [Filament 5](../filament/referrals.md) · [Livewire 4](../livewire/referrals.md) · [React + Inertia](../react/referrals.md) · [Vue + Inertia](../vue/referrals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/referrals.md) · [Next.js](../nextjs/referrals.md) · [React Native](../react-native/referrals.md) · [Flutter & Dart](../flutter/referrals.md)
 <!-- core-implementation-plan:end -->

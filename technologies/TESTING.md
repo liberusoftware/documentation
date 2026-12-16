@@ -5,12 +5,12 @@ Liberu uses layered tests: fast domain tests, Laravel feature/integration tests,
 ## Example
 
 ```php
-it('does not allow a record from another organization', function (): void {
-    $record = Record::factory()->for($otherOrganization)->create();
+it('conceals a record belonging to another team', function (): void {
+    $record = Record::factory()->for($otherTeam)->create();
 
-    actingAs($userFromOrganization)
+    actingAs($userInCurrentTeam)
         ->getJson("/api/v1/records/{$record->id}")
-        ->assertForbidden();
+        ->assertNotFound(); // 404 prevents cross-tenant resource enumeration per TENANCY.md
 });
 ```
 

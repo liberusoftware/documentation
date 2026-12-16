@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-multi-currency.md) · [Filament 5](../filament/accounting-multi-currency.md) · [Livewire 4](../livewire/accounting-multi-currency.md) · [React + Inertia](../react/accounting-multi-currency.md) · [Vue + Inertia](../vue/accounting-multi-currency.md) · [Nuxt 4](../nuxt/accounting-multi-currency.md) · [Next.js](../nextjs/accounting-multi-currency.md) · [React Native](../react-native/accounting-multi-currency.md) · [Flutter & Dart](../flutter/accounting-multi-currency.md)
+- [HTTP API contract](../api/accounting-multi-currency.md) · [Filament 5](../filament/accounting-multi-currency.md) · [Livewire 4](../livewire/accounting-multi-currency.md) · [React + Inertia](../react/accounting-multi-currency.md) · [Vue + Inertia](../vue/accounting-multi-currency.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-multi-currency.md) · [Next.js](../nextjs/accounting-multi-currency.md) · [React Native](../react-native/accounting-multi-currency.md) · [Flutter & Dart](../flutter/accounting-multi-currency.md)
 <!-- core-implementation-plan:end -->

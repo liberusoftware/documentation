@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/routing.md) · [Filament 5](../filament/routing.md) · [Livewire 4](../livewire/routing.md) · [React + Inertia](../react/routing.md) · [Vue + Inertia](../vue/routing.md) · [Nuxt 4](../nuxt/routing.md) · [Next.js](../nextjs/routing.md) · [React Native](../react-native/routing.md) · [Flutter & Dart](../flutter/routing.md)
+- [HTTP API contract](../api/routing.md) · [Filament 5](../filament/routing.md) · [Livewire 4](../livewire/routing.md) · [React + Inertia](../react/routing.md) · [Vue + Inertia](../vue/routing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/routing.md) · [Next.js](../nextjs/routing.md) · [React Native](../react-native/routing.md) · [Flutter & Dart](../flutter/routing.md)
 <!-- core-implementation-plan:end -->

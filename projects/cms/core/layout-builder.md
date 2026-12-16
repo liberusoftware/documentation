@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/layout-builder.md) · [Filament 5](../filament/layout-builder.md) · [Livewire 4](../livewire/layout-builder.md) · [React + Inertia](../react/layout-builder.md) · [Vue + Inertia](../vue/layout-builder.md) · [Nuxt 4](../nuxt/layout-builder.md) · [Next.js](../nextjs/layout-builder.md) · [React Native](../react-native/layout-builder.md) · [Flutter & Dart](../flutter/layout-builder.md)
+- [HTTP API contract](../api/layout-builder.md) · [Filament 5](../filament/layout-builder.md) · [Livewire 4](../livewire/layout-builder.md) · [React + Inertia](../react/layout-builder.md) · [Vue + Inertia](../vue/layout-builder.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/layout-builder.md) · [Next.js](../nextjs/layout-builder.md) · [React Native](../react-native/layout-builder.md) · [Flutter & Dart](../flutter/layout-builder.md)
 <!-- core-implementation-plan:end -->

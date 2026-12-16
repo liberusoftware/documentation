@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/workpapers.md) · [Filament 5](../filament/workpapers.md) · [Livewire 4](../livewire/workpapers.md) · [React + Inertia](../react/workpapers.md) · [Vue + Inertia](../vue/workpapers.md) · [Nuxt 4](../nuxt/workpapers.md) · [Next.js](../nextjs/workpapers.md) · [React Native](../react-native/workpapers.md) · [Flutter & Dart](../flutter/workpapers.md)
+- [HTTP API contract](../api/workpapers.md) · [Filament 5](../filament/workpapers.md) · [Livewire 4](../livewire/workpapers.md) · [React + Inertia](../react/workpapers.md) · [Vue + Inertia](../vue/workpapers.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/workpapers.md) · [Next.js](../nextjs/workpapers.md) · [React Native](../react-native/workpapers.md) · [Flutter & Dart](../flutter/workpapers.md)
 <!-- core-implementation-plan:end -->

@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/revenue-recognition.md) · [Filament 5](../filament/revenue-recognition.md) · [Livewire 4](../livewire/revenue-recognition.md) · [React + Inertia](../react/revenue-recognition.md) · [Vue + Inertia](../vue/revenue-recognition.md) · [Nuxt 4](../nuxt/revenue-recognition.md) · [Next.js](../nextjs/revenue-recognition.md) · [React Native](../react-native/revenue-recognition.md) · [Flutter & Dart](../flutter/revenue-recognition.md)
+- [HTTP API contract](../api/revenue-recognition.md) · [Filament 5](../filament/revenue-recognition.md) · [Livewire 4](../livewire/revenue-recognition.md) · [React + Inertia](../react/revenue-recognition.md) · [Vue + Inertia](../vue/revenue-recognition.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/revenue-recognition.md) · [Next.js](../nextjs/revenue-recognition.md) · [React Native](../react-native/revenue-recognition.md) · [Flutter & Dart](../flutter/revenue-recognition.md)
 <!-- core-implementation-plan:end -->

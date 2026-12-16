@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/translation-management.md) · [Filament 5](../filament/translation-management.md) · [Livewire 4](../livewire/translation-management.md) · [React + Inertia](../react/translation-management.md) · [Vue + Inertia](../vue/translation-management.md) · [Nuxt 4](../nuxt/translation-management.md) · [Next.js](../nextjs/translation-management.md) · [React Native](../react-native/translation-management.md) · [Flutter & Dart](../flutter/translation-management.md)
+- [HTTP API contract](../api/translation-management.md) · [Filament 5](../filament/translation-management.md) · [Livewire 4](../livewire/translation-management.md) · [React + Inertia](../react/translation-management.md) · [Vue + Inertia](../vue/translation-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/translation-management.md) · [Next.js](../nextjs/translation-management.md) · [React Native](../react-native/translation-management.md) · [Flutter & Dart](../flutter/translation-management.md)
 <!-- core-implementation-plan:end -->

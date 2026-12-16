@@ -51,5 +51,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/import-and-export.md) · [Filament 5](../filament/import-and-export.md) · [Livewire 4](../livewire/import-and-export.md) · [React + Inertia](../react/import-and-export.md) · [Vue + Inertia](../vue/import-and-export.md) · [Nuxt 4](../nuxt/import-and-export.md) · [Next.js](../nextjs/import-and-export.md) · [React Native](../react-native/import-and-export.md) · [Flutter & Dart](../flutter/import-and-export.md)
+- [HTTP API contract](../api/import-and-export.md) · [Filament 5](../filament/import-and-export.md) · [Livewire 4](../livewire/import-and-export.md) · [React + Inertia](../react/import-and-export.md) · [Vue + Inertia](../vue/import-and-export.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/import-and-export.md) · [Next.js](../nextjs/import-and-export.md) · [React Native](../react-native/import-and-export.md) · [Flutter & Dart](../flutter/import-and-export.md)
 <!-- core-implementation-plan:end -->

@@ -1,5 +1,9 @@
 # Boilerplate: Affiliate Contracts Core Module
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#affiliate-contracts). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Package contract
 
 **Design package identifier:** `module-affiliate-contracts`
@@ -47,5 +51,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/affiliate-contracts.md) · [Filament 5](../filament/affiliate-contracts.md) · [Livewire 4](../livewire/affiliate-contracts.md) · [React + Inertia](../react/affiliate-contracts.md) · [Vue + Inertia](../vue/affiliate-contracts.md) · [Nuxt 4](../nuxt/affiliate-contracts.md) · [Next.js](../nextjs/affiliate-contracts.md) · [React Native](../react-native/affiliate-contracts.md) · [Flutter & Dart](../flutter/affiliate-contracts.md)
+- [HTTP API contract](../api/affiliate-contracts.md) · [Filament 5](../filament/affiliate-contracts.md) · [Livewire 4](../livewire/affiliate-contracts.md) · [React + Inertia](../react/affiliate-contracts.md) · [Vue + Inertia](../vue/affiliate-contracts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/affiliate-contracts.md) · [Next.js](../nextjs/affiliate-contracts.md) · [React Native](../react-native/affiliate-contracts.md) · [Flutter & Dart](../flutter/affiliate-contracts.md)
 <!-- core-implementation-plan:end -->

@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-discovery.md) · [Filament 5](../filament/genealogy-discovery.md) · [Livewire 4](../livewire/genealogy-discovery.md) · [React + Inertia](../react/genealogy-discovery.md) · [Vue + Inertia](../vue/genealogy-discovery.md) · [Nuxt 4](../nuxt/genealogy-discovery.md) · [Next.js](../nextjs/genealogy-discovery.md) · [React Native](../react-native/genealogy-discovery.md) · [Flutter & Dart](../flutter/genealogy-discovery.md)
+- [HTTP API contract](../api/genealogy-discovery.md) · [Filament 5](../filament/genealogy-discovery.md) · [Livewire 4](../livewire/genealogy-discovery.md) · [React + Inertia](../react/genealogy-discovery.md) · [Vue + Inertia](../vue/genealogy-discovery.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-discovery.md) · [Next.js](../nextjs/genealogy-discovery.md) · [React Native](../react-native/genealogy-discovery.md) · [Flutter & Dart](../flutter/genealogy-discovery.md)
 <!-- core-implementation-plan:end -->

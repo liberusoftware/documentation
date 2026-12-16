@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-layout-builder.md) · [Filament 5](../filament/cms-layout-builder.md) · [Livewire 4](../livewire/cms-layout-builder.md) · [React + Inertia](../react/cms-layout-builder.md) · [Vue + Inertia](../vue/cms-layout-builder.md) · [Nuxt 4](../nuxt/cms-layout-builder.md) · [Next.js](../nextjs/cms-layout-builder.md) · [React Native](../react-native/cms-layout-builder.md) · [Flutter & Dart](../flutter/cms-layout-builder.md)
+- [HTTP API contract](../api/cms-layout-builder.md) · [Filament 5](../filament/cms-layout-builder.md) · [Livewire 4](../livewire/cms-layout-builder.md) · [React + Inertia](../react/cms-layout-builder.md) · [Vue + Inertia](../vue/cms-layout-builder.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-layout-builder.md) · [Next.js](../nextjs/cms-layout-builder.md) · [React Native](../react-native/cms-layout-builder.md) · [Flutter & Dart](../flutter/cms-layout-builder.md)
 <!-- core-implementation-plan:end -->

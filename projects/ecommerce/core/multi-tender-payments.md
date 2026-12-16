@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/multi-tender-payments.md) · [Filament 5](../filament/multi-tender-payments.md) · [Livewire 4](../livewire/multi-tender-payments.md) · [React + Inertia](../react/multi-tender-payments.md) · [Vue + Inertia](../vue/multi-tender-payments.md) · [Nuxt 4](../nuxt/multi-tender-payments.md) · [Next.js](../nextjs/multi-tender-payments.md) · [React Native](../react-native/multi-tender-payments.md) · [Flutter & Dart](../flutter/multi-tender-payments.md)
+- [HTTP API contract](../api/multi-tender-payments.md) · [Filament 5](../filament/multi-tender-payments.md) · [Livewire 4](../livewire/multi-tender-payments.md) · [React + Inertia](../react/multi-tender-payments.md) · [Vue + Inertia](../vue/multi-tender-payments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/multi-tender-payments.md) · [Next.js](../nextjs/multi-tender-payments.md) · [React Native](../react-native/multi-tender-payments.md) · [Flutter & Dart](../flutter/multi-tender-payments.md)
 <!-- core-implementation-plan:end -->

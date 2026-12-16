@@ -8,6 +8,7 @@ Every product has dedicated Laravel 13 + Inertia 3 application skeleton reposito
 - **Reusable module foundations:** [`module-boilerplate-vue-inertia`](https://github.com/liberusoftware/module-boilerplate-vue-inertia) and [`module-boilerplate-react-inertia`](https://github.com/liberusoftware/module-boilerplate-react-inertia).
 - **Capability module skeleton catalogs:** [Vue + Inertia (`laravel-inertia-vue.md`)](../../modules/skeletons/laravel-inertia-vue.md) (`@liberusoftware/module-{capability}-vue-inertia`) and [React + Inertia (`laravel-inertia-react.md`)](../../modules/skeletons/laravel-inertia-react.md) (`@liberusoftware/module-{capability}-react-inertia`).
 - **Wayfinder specifications:** [laravel-inertia-vue.md](../../projects/wayfinders/laravel-inertia-vue.md) and [laravel-inertia-react.md](../../projects/wayfinders/laravel-inertia-react.md).
+- **Reused by Laravel Rust and Laravel Go:** Sections 2–4, 6, and 8 of this runbook (React 19.2 / Vue 3 adapter setup, Vite build, page resolution, reusable npm module consumption, and optional Node SSR) are shared verbatim by full-stack [Laravel Rust](LARAVEL-RUST.md) and [Laravel Go](LARAVEL-GO.md) hosts; only the server-side handler/middleware layer is implemented natively in Rust or Go.
 
 To clone and initialize an existing product Inertia skeleton repository:
 

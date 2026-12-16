@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sla-and-entitlements.md) · [Filament 5](../filament/sla-and-entitlements.md) · [Livewire 4](../livewire/sla-and-entitlements.md) · [React + Inertia](../react/sla-and-entitlements.md) · [Vue + Inertia](../vue/sla-and-entitlements.md) · [Nuxt 4](../nuxt/sla-and-entitlements.md) · [Next.js](../nextjs/sla-and-entitlements.md) · [React Native](../react-native/sla-and-entitlements.md) · [Flutter & Dart](../flutter/sla-and-entitlements.md)
+- [HTTP API contract](../api/sla-and-entitlements.md) · [Filament 5](../filament/sla-and-entitlements.md) · [Livewire 4](../livewire/sla-and-entitlements.md) · [React + Inertia](../react/sla-and-entitlements.md) · [Vue + Inertia](../vue/sla-and-entitlements.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sla-and-entitlements.md) · [Next.js](../nextjs/sla-and-entitlements.md) · [React Native](../react-native/sla-and-entitlements.md) · [Flutter & Dart](../flutter/sla-and-entitlements.md)
 <!-- core-implementation-plan:end -->

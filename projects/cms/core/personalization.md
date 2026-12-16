@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/personalization.md) · [Filament 5](../filament/personalization.md) · [Livewire 4](../livewire/personalization.md) · [React + Inertia](../react/personalization.md) · [Vue + Inertia](../vue/personalization.md) · [Nuxt 4](../nuxt/personalization.md) · [Next.js](../nextjs/personalization.md) · [React Native](../react-native/personalization.md) · [Flutter & Dart](../flutter/personalization.md)
+- [HTTP API contract](../api/personalization.md) · [Filament 5](../filament/personalization.md) · [Livewire 4](../livewire/personalization.md) · [React + Inertia](../react/personalization.md) · [Vue + Inertia](../vue/personalization.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/personalization.md) · [Next.js](../nextjs/personalization.md) · [React Native](../react-native/personalization.md) · [Flutter & Dart](../flutter/personalization.md)
 <!-- core-implementation-plan:end -->

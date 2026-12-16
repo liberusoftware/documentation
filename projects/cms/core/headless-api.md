@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/headless-api.md) · [Filament 5](../filament/headless-api.md) · [Livewire 4](../livewire/headless-api.md) · [React + Inertia](../react/headless-api.md) · [Vue + Inertia](../vue/headless-api.md) · [Nuxt 4](../nuxt/headless-api.md) · [Next.js](../nextjs/headless-api.md) · [React Native](../react-native/headless-api.md) · [Flutter & Dart](../flutter/headless-api.md)
+- [HTTP API contract](../api/headless-api.md) · [Filament 5](../filament/headless-api.md) · [Livewire 4](../livewire/headless-api.md) · [React + Inertia](../react/headless-api.md) · [Vue + Inertia](../vue/headless-api.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/headless-api.md) · [Next.js](../nextjs/headless-api.md) · [React Native](../react-native/headless-api.md) · [Flutter & Dart](../flutter/headless-api.md)
 <!-- core-implementation-plan:end -->

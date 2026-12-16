@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/events-and-webinars.md) · [Filament 5](../filament/events-and-webinars.md) · [Livewire 4](../livewire/events-and-webinars.md) · [React + Inertia](../react/events-and-webinars.md) · [Vue + Inertia](../vue/events-and-webinars.md) · [Nuxt 4](../nuxt/events-and-webinars.md) · [Next.js](../nextjs/events-and-webinars.md) · [React Native](../react-native/events-and-webinars.md) · [Flutter & Dart](../flutter/events-and-webinars.md)
+- [HTTP API contract](../api/events-and-webinars.md) · [Filament 5](../filament/events-and-webinars.md) · [Livewire 4](../livewire/events-and-webinars.md) · [React + Inertia](../react/events-and-webinars.md) · [Vue + Inertia](../vue/events-and-webinars.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/events-and-webinars.md) · [Next.js](../nextjs/events-and-webinars.md) · [React Native](../react-native/events-and-webinars.md) · [Flutter & Dart](../flutter/events-and-webinars.md)
 <!-- core-implementation-plan:end -->

@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/product-and-service-items.md) · [Filament 5](../filament/product-and-service-items.md) · [Livewire 4](../livewire/product-and-service-items.md) · [React + Inertia](../react/product-and-service-items.md) · [Vue + Inertia](../vue/product-and-service-items.md) · [Nuxt 4](../nuxt/product-and-service-items.md) · [Next.js](../nextjs/product-and-service-items.md) · [React Native](../react-native/product-and-service-items.md) · [Flutter & Dart](../flutter/product-and-service-items.md)
+- [HTTP API contract](../api/product-and-service-items.md) · [Filament 5](../filament/product-and-service-items.md) · [Livewire 4](../livewire/product-and-service-items.md) · [React + Inertia](../react/product-and-service-items.md) · [Vue + Inertia](../vue/product-and-service-items.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/product-and-service-items.md) · [Next.js](../nextjs/product-and-service-items.md) · [React Native](../react-native/product-and-service-items.md) · [Flutter & Dart](../flutter/product-and-service-items.md)
 <!-- core-implementation-plan:end -->

@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/revenue-lifecycle.md) · [Filament 5](../filament/revenue-lifecycle.md) · [Livewire 4](../livewire/revenue-lifecycle.md) · [React + Inertia](../react/revenue-lifecycle.md) · [Vue + Inertia](../vue/revenue-lifecycle.md) · [Nuxt 4](../nuxt/revenue-lifecycle.md) · [Next.js](../nextjs/revenue-lifecycle.md) · [React Native](../react-native/revenue-lifecycle.md) · [Flutter & Dart](../flutter/revenue-lifecycle.md)
+- [HTTP API contract](../api/revenue-lifecycle.md) · [Filament 5](../filament/revenue-lifecycle.md) · [Livewire 4](../livewire/revenue-lifecycle.md) · [React + Inertia](../react/revenue-lifecycle.md) · [Vue + Inertia](../vue/revenue-lifecycle.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/revenue-lifecycle.md) · [Next.js](../nextjs/revenue-lifecycle.md) · [React Native](../react-native/revenue-lifecycle.md) · [Flutter & Dart](../flutter/revenue-lifecycle.md)
 <!-- core-implementation-plan:end -->

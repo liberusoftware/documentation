@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-transfers.md) · [Filament 5](../filament/accounting-transfers.md) · [Livewire 4](../livewire/accounting-transfers.md) · [React + Inertia](../react/accounting-transfers.md) · [Vue + Inertia](../vue/accounting-transfers.md) · [Nuxt 4](../nuxt/accounting-transfers.md) · [Next.js](../nextjs/accounting-transfers.md) · [React Native](../react-native/accounting-transfers.md) · [Flutter & Dart](../flutter/accounting-transfers.md)
+- [HTTP API contract](../api/accounting-transfers.md) · [Filament 5](../filament/accounting-transfers.md) · [Livewire 4](../livewire/accounting-transfers.md) · [React + Inertia](../react/accounting-transfers.md) · [Vue + Inertia](../vue/accounting-transfers.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-transfers.md) · [Next.js](../nextjs/accounting-transfers.md) · [React Native](../react-native/accounting-transfers.md) · [Flutter & Dart](../flutter/accounting-transfers.md)
 <!-- core-implementation-plan:end -->

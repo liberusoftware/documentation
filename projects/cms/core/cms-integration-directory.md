@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-integration-directory.md) · [Filament 5](../filament/cms-integration-directory.md) · [Livewire 4](../livewire/cms-integration-directory.md) · [React + Inertia](../react/cms-integration-directory.md) · [Vue + Inertia](../vue/cms-integration-directory.md) · [Nuxt 4](../nuxt/cms-integration-directory.md) · [Next.js](../nextjs/cms-integration-directory.md) · [React Native](../react-native/cms-integration-directory.md) · [Flutter & Dart](../flutter/cms-integration-directory.md)
+- [HTTP API contract](../api/cms-integration-directory.md) · [Filament 5](../filament/cms-integration-directory.md) · [Livewire 4](../livewire/cms-integration-directory.md) · [React + Inertia](../react/cms-integration-directory.md) · [Vue + Inertia](../vue/cms-integration-directory.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-integration-directory.md) · [Next.js](../nextjs/cms-integration-directory.md) · [React Native](../react-native/cms-integration-directory.md) · [Flutter & Dart](../flutter/cms-integration-directory.md)
 <!-- core-implementation-plan:end -->

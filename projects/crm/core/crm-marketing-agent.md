@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-marketing-agent.md) · [Filament 5](../filament/crm-marketing-agent.md) · [Livewire 4](../livewire/crm-marketing-agent.md) · [React + Inertia](../react/crm-marketing-agent.md) · [Vue + Inertia](../vue/crm-marketing-agent.md) · [Nuxt 4](../nuxt/crm-marketing-agent.md) · [Next.js](../nextjs/crm-marketing-agent.md) · [React Native](../react-native/crm-marketing-agent.md) · [Flutter & Dart](../flutter/crm-marketing-agent.md)
+- [HTTP API contract](../api/crm-marketing-agent.md) · [Filament 5](../filament/crm-marketing-agent.md) · [Livewire 4](../livewire/crm-marketing-agent.md) · [React + Inertia](../react/crm-marketing-agent.md) · [Vue + Inertia](../vue/crm-marketing-agent.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-marketing-agent.md) · [Next.js](../nextjs/crm-marketing-agent.md) · [React Native](../react-native/crm-marketing-agent.md) · [Flutter & Dart](../flutter/crm-marketing-agent.md)
 <!-- core-implementation-plan:end -->

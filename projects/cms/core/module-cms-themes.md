@@ -60,5 +60,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-themes.md) · [Filament 5](../filament/module-cms-themes.md) · [Livewire 4](../livewire/module-cms-themes.md) · [React + Inertia](../react/module-cms-themes.md) · [Vue + Inertia](../vue/module-cms-themes.md) · [Nuxt 4](../nuxt/module-cms-themes.md) · [Next.js](../nextjs/module-cms-themes.md) · [React Native](../react-native/module-cms-themes.md) · [Flutter & Dart](../flutter/module-cms-themes.md)
+- [HTTP API contract](../api/module-cms-themes.md) · [Filament 5](../filament/module-cms-themes.md) · [Livewire 4](../livewire/module-cms-themes.md) · [React + Inertia](../react/module-cms-themes.md) · [Vue + Inertia](../vue/module-cms-themes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-themes.md) · [Next.js](../nextjs/module-cms-themes.md) · [React Native](../react-native/module-cms-themes.md) · [Flutter & Dart](../flutter/module-cms-themes.md)
 <!-- core-implementation-plan:end -->

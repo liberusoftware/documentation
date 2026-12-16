@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/offline-pos.md) · [Filament 5](../filament/offline-pos.md) · [Livewire 4](../livewire/offline-pos.md) · [React + Inertia](../react/offline-pos.md) · [Vue + Inertia](../vue/offline-pos.md) · [Nuxt 4](../nuxt/offline-pos.md) · [Next.js](../nextjs/offline-pos.md) · [React Native](../react-native/offline-pos.md) · [Flutter & Dart](../flutter/offline-pos.md)
+- [HTTP API contract](../api/offline-pos.md) · [Filament 5](../filament/offline-pos.md) · [Livewire 4](../livewire/offline-pos.md) · [React + Inertia](../react/offline-pos.md) · [Vue + Inertia](../vue/offline-pos.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/offline-pos.md) · [Next.js](../nextjs/offline-pos.md) · [React Native](../react-native/offline-pos.md) · [Flutter & Dart](../flutter/offline-pos.md)
 <!-- core-implementation-plan:end -->

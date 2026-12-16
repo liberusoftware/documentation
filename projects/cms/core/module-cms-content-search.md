@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-content-search.md) · [Filament 5](../filament/module-cms-content-search.md) · [Livewire 4](../livewire/module-cms-content-search.md) · [React + Inertia](../react/module-cms-content-search.md) · [Vue + Inertia](../vue/module-cms-content-search.md) · [Nuxt 4](../nuxt/module-cms-content-search.md) · [Next.js](../nextjs/module-cms-content-search.md) · [React Native](../react-native/module-cms-content-search.md) · [Flutter & Dart](../flutter/module-cms-content-search.md)
+- [HTTP API contract](../api/module-cms-content-search.md) · [Filament 5](../filament/module-cms-content-search.md) · [Livewire 4](../livewire/module-cms-content-search.md) · [React + Inertia](../react/module-cms-content-search.md) · [Vue + Inertia](../vue/module-cms-content-search.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-content-search.md) · [Next.js](../nextjs/module-cms-content-search.md) · [React Native](../react-native/module-cms-content-search.md) · [Flutter & Dart](../flutter/module-cms-content-search.md)
 <!-- core-implementation-plan:end -->

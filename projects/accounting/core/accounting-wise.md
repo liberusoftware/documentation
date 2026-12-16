@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-wise.md) · [Filament 5](../filament/accounting-wise.md) · [Livewire 4](../livewire/accounting-wise.md) · [React + Inertia](../react/accounting-wise.md) · [Vue + Inertia](../vue/accounting-wise.md) · [Nuxt 4](../nuxt/accounting-wise.md) · [Next.js](../nextjs/accounting-wise.md) · [React Native](../react-native/accounting-wise.md) · [Flutter & Dart](../flutter/accounting-wise.md)
+- [HTTP API contract](../api/accounting-wise.md) · [Filament 5](../filament/accounting-wise.md) · [Livewire 4](../livewire/accounting-wise.md) · [React + Inertia](../react/accounting-wise.md) · [Vue + Inertia](../vue/accounting-wise.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-wise.md) · [Next.js](../nextjs/accounting-wise.md) · [React Native](../react-native/accounting-wise.md) · [Flutter & Dart](../flutter/accounting-wise.md)
 <!-- core-implementation-plan:end -->

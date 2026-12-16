@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cash-coding.md) · [Filament 5](../filament/cash-coding.md) · [Livewire 4](../livewire/cash-coding.md) · [React + Inertia](../react/cash-coding.md) · [Vue + Inertia](../vue/cash-coding.md) · [Nuxt 4](../nuxt/cash-coding.md) · [Next.js](../nextjs/cash-coding.md) · [React Native](../react-native/cash-coding.md) · [Flutter & Dart](../flutter/cash-coding.md)
+- [HTTP API contract](../api/cash-coding.md) · [Filament 5](../filament/cash-coding.md) · [Livewire 4](../livewire/cash-coding.md) · [React + Inertia](../react/cash-coding.md) · [Vue + Inertia](../vue/cash-coding.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cash-coding.md) · [Next.js](../nextjs/cash-coding.md) · [React Native](../react-native/cash-coding.md) · [Flutter & Dart](../flutter/cash-coding.md)
 <!-- core-implementation-plan:end -->

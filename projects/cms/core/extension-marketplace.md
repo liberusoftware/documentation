@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/extension-marketplace.md) · [Filament 5](../filament/extension-marketplace.md) · [Livewire 4](../livewire/extension-marketplace.md) · [React + Inertia](../react/extension-marketplace.md) · [Vue + Inertia](../vue/extension-marketplace.md) · [Nuxt 4](../nuxt/extension-marketplace.md) · [Next.js](../nextjs/extension-marketplace.md) · [React Native](../react-native/extension-marketplace.md) · [Flutter & Dart](../flutter/extension-marketplace.md)
+- [HTTP API contract](../api/extension-marketplace.md) · [Filament 5](../filament/extension-marketplace.md) · [Livewire 4](../livewire/extension-marketplace.md) · [React + Inertia](../react/extension-marketplace.md) · [Vue + Inertia](../vue/extension-marketplace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/extension-marketplace.md) · [Next.js](../nextjs/extension-marketplace.md) · [React Native](../react-native/extension-marketplace.md) · [Flutter & Dart](../flutter/extension-marketplace.md)
 <!-- core-implementation-plan:end -->

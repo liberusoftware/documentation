@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payment-reconciliation.md) · [Filament 5](../filament/payment-reconciliation.md) · [Livewire 4](../livewire/payment-reconciliation.md) · [React + Inertia](../react/payment-reconciliation.md) · [Vue + Inertia](../vue/payment-reconciliation.md) · [Nuxt 4](../nuxt/payment-reconciliation.md) · [Next.js](../nextjs/payment-reconciliation.md) · [React Native](../react-native/payment-reconciliation.md) · [Flutter & Dart](../flutter/payment-reconciliation.md)
+- [HTTP API contract](../api/payment-reconciliation.md) · [Filament 5](../filament/payment-reconciliation.md) · [Livewire 4](../livewire/payment-reconciliation.md) · [React + Inertia](../react/payment-reconciliation.md) · [Vue + Inertia](../vue/payment-reconciliation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payment-reconciliation.md) · [Next.js](../nextjs/payment-reconciliation.md) · [React Native](../react-native/payment-reconciliation.md) · [Flutter & Dart](../flutter/payment-reconciliation.md)
 <!-- core-implementation-plan:end -->

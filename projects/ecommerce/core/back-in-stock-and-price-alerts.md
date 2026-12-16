@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/back-in-stock-and-price-alerts.md) · [Filament 5](../filament/back-in-stock-and-price-alerts.md) · [Livewire 4](../livewire/back-in-stock-and-price-alerts.md) · [React + Inertia](../react/back-in-stock-and-price-alerts.md) · [Vue + Inertia](../vue/back-in-stock-and-price-alerts.md) · [Nuxt 4](../nuxt/back-in-stock-and-price-alerts.md) · [Next.js](../nextjs/back-in-stock-and-price-alerts.md) · [React Native](../react-native/back-in-stock-and-price-alerts.md) · [Flutter & Dart](../flutter/back-in-stock-and-price-alerts.md)
+- [HTTP API contract](../api/back-in-stock-and-price-alerts.md) · [Filament 5](../filament/back-in-stock-and-price-alerts.md) · [Livewire 4](../livewire/back-in-stock-and-price-alerts.md) · [React + Inertia](../react/back-in-stock-and-price-alerts.md) · [Vue + Inertia](../vue/back-in-stock-and-price-alerts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/back-in-stock-and-price-alerts.md) · [Next.js](../nextjs/back-in-stock-and-price-alerts.md) · [React Native](../react-native/back-in-stock-and-price-alerts.md) · [Flutter & Dart](../flutter/back-in-stock-and-price-alerts.md)
 <!-- core-implementation-plan:end -->

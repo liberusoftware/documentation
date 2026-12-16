@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cross-border.md) · [Filament 5](../filament/cross-border.md) · [Livewire 4](../livewire/cross-border.md) · [React + Inertia](../react/cross-border.md) · [Vue + Inertia](../vue/cross-border.md) · [Nuxt 4](../nuxt/cross-border.md) · [Next.js](../nextjs/cross-border.md) · [React Native](../react-native/cross-border.md) · [Flutter & Dart](../flutter/cross-border.md)
+- [HTTP API contract](../api/cross-border.md) · [Filament 5](../filament/cross-border.md) · [Livewire 4](../livewire/cross-border.md) · [React + Inertia](../react/cross-border.md) · [Vue + Inertia](../vue/cross-border.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cross-border.md) · [Next.js](../nextjs/cross-border.md) · [React Native](../react-native/cross-border.md) · [Flutter & Dart](../flutter/cross-border.md)
 <!-- core-implementation-plan:end -->

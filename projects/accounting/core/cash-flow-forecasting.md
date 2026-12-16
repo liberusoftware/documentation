@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cash-flow-forecasting.md) · [Filament 5](../filament/cash-flow-forecasting.md) · [Livewire 4](../livewire/cash-flow-forecasting.md) · [React + Inertia](../react/cash-flow-forecasting.md) · [Vue + Inertia](../vue/cash-flow-forecasting.md) · [Nuxt 4](../nuxt/cash-flow-forecasting.md) · [Next.js](../nextjs/cash-flow-forecasting.md) · [React Native](../react-native/cash-flow-forecasting.md) · [Flutter & Dart](../flutter/cash-flow-forecasting.md)
+- [HTTP API contract](../api/cash-flow-forecasting.md) · [Filament 5](../filament/cash-flow-forecasting.md) · [Livewire 4](../livewire/cash-flow-forecasting.md) · [React + Inertia](../react/cash-flow-forecasting.md) · [Vue + Inertia](../vue/cash-flow-forecasting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cash-flow-forecasting.md) · [Next.js](../nextjs/cash-flow-forecasting.md) · [React Native](../react-native/cash-flow-forecasting.md) · [Flutter & Dart](../flutter/cash-flow-forecasting.md)
 <!-- core-implementation-plan:end -->

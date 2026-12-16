@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-close-management.md) · [Filament 5](../filament/accounting-close-management.md) · [Livewire 4](../livewire/accounting-close-management.md) · [React + Inertia](../react/accounting-close-management.md) · [Vue + Inertia](../vue/accounting-close-management.md) · [Nuxt 4](../nuxt/accounting-close-management.md) · [Next.js](../nextjs/accounting-close-management.md) · [React Native](../react-native/accounting-close-management.md) · [Flutter & Dart](../flutter/accounting-close-management.md)
+- [HTTP API contract](../api/accounting-close-management.md) · [Filament 5](../filament/accounting-close-management.md) · [Livewire 4](../livewire/accounting-close-management.md) · [React + Inertia](../react/accounting-close-management.md) · [Vue + Inertia](../vue/accounting-close-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-close-management.md) · [Next.js](../nextjs/accounting-close-management.md) · [React Native](../react-native/accounting-close-management.md) · [Flutter & Dart](../flutter/accounting-close-management.md)
 <!-- core-implementation-plan:end -->

@@ -45,5 +45,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/midi-sequencing.md) · [Filament 5](../filament/midi-sequencing.md) · [Livewire 4](../livewire/midi-sequencing.md) · [React + Inertia](../react/midi-sequencing.md) · [Vue + Inertia](../vue/midi-sequencing.md) · [Nuxt 4](../nuxt/midi-sequencing.md) · [Next.js](../nextjs/midi-sequencing.md) · [React Native](../react-native/midi-sequencing.md) · [Flutter & Dart](../flutter/midi-sequencing.md)
+- [HTTP API contract](../api/midi-sequencing.md) · [Filament 5](../filament/midi-sequencing.md) · [Livewire 4](../livewire/midi-sequencing.md) · [React + Inertia](../react/midi-sequencing.md) · [Vue + Inertia](../vue/midi-sequencing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/midi-sequencing.md) · [Next.js](../nextjs/midi-sequencing.md) · [React Native](../react-native/midi-sequencing.md) · [Flutter & Dart](../flutter/midi-sequencing.md)
 <!-- core-implementation-plan:end -->

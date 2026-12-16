@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/theme-marketplace.md) · [Filament 5](../filament/theme-marketplace.md) · [Livewire 4](../livewire/theme-marketplace.md) · [React + Inertia](../react/theme-marketplace.md) · [Vue + Inertia](../vue/theme-marketplace.md) · [Nuxt 4](../nuxt/theme-marketplace.md) · [Next.js](../nextjs/theme-marketplace.md) · [React Native](../react-native/theme-marketplace.md) · [Flutter & Dart](../flutter/theme-marketplace.md)
+- [HTTP API contract](../api/theme-marketplace.md) · [Filament 5](../filament/theme-marketplace.md) · [Livewire 4](../livewire/theme-marketplace.md) · [React + Inertia](../react/theme-marketplace.md) · [Vue + Inertia](../vue/theme-marketplace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/theme-marketplace.md) · [Next.js](../nextjs/theme-marketplace.md) · [React Native](../react-native/theme-marketplace.md) · [Flutter & Dart](../flutter/theme-marketplace.md)
 <!-- core-implementation-plan:end -->

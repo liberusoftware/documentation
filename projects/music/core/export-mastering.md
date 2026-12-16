@@ -44,5 +44,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/export-mastering.md) · [Filament 5](../filament/export-mastering.md) · [Livewire 4](../livewire/export-mastering.md) · [React + Inertia](../react/export-mastering.md) · [Vue + Inertia](../vue/export-mastering.md) · [Nuxt 4](../nuxt/export-mastering.md) · [Next.js](../nextjs/export-mastering.md) · [React Native](../react-native/export-mastering.md) · [Flutter & Dart](../flutter/export-mastering.md)
+- [HTTP API contract](../api/export-mastering.md) · [Filament 5](../filament/export-mastering.md) · [Livewire 4](../livewire/export-mastering.md) · [React + Inertia](../react/export-mastering.md) · [Vue + Inertia](../vue/export-mastering.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/export-mastering.md) · [Next.js](../nextjs/export-mastering.md) · [React Native](../react-native/export-mastering.md) · [Flutter & Dart](../flutter/export-mastering.md)
 <!-- core-implementation-plan:end -->

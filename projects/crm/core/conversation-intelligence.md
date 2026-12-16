@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/conversation-intelligence.md) · [Filament 5](../filament/conversation-intelligence.md) · [Livewire 4](../livewire/conversation-intelligence.md) · [React + Inertia](../react/conversation-intelligence.md) · [Vue + Inertia](../vue/conversation-intelligence.md) · [Nuxt 4](../nuxt/conversation-intelligence.md) · [Next.js](../nextjs/conversation-intelligence.md) · [React Native](../react-native/conversation-intelligence.md) · [Flutter & Dart](../flutter/conversation-intelligence.md)
+- [HTTP API contract](../api/conversation-intelligence.md) · [Filament 5](../filament/conversation-intelligence.md) · [Livewire 4](../livewire/conversation-intelligence.md) · [React + Inertia](../react/conversation-intelligence.md) · [Vue + Inertia](../vue/conversation-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/conversation-intelligence.md) · [Next.js](../nextjs/conversation-intelligence.md) · [React Native](../react-native/conversation-intelligence.md) · [Flutter & Dart](../flutter/conversation-intelligence.md)
 <!-- core-implementation-plan:end -->

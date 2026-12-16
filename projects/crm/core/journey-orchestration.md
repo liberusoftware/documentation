@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/journey-orchestration.md) · [Filament 5](../filament/journey-orchestration.md) · [Livewire 4](../livewire/journey-orchestration.md) · [React + Inertia](../react/journey-orchestration.md) · [Vue + Inertia](../vue/journey-orchestration.md) · [Nuxt 4](../nuxt/journey-orchestration.md) · [Next.js](../nextjs/journey-orchestration.md) · [React Native](../react-native/journey-orchestration.md) · [Flutter & Dart](../flutter/journey-orchestration.md)
+- [HTTP API contract](../api/journey-orchestration.md) · [Filament 5](../filament/journey-orchestration.md) · [Livewire 4](../livewire/journey-orchestration.md) · [React + Inertia](../react/journey-orchestration.md) · [Vue + Inertia](../vue/journey-orchestration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/journey-orchestration.md) · [Next.js](../nextjs/journey-orchestration.md) · [React Native](../react-native/journey-orchestration.md) · [Flutter & Dart](../flutter/journey-orchestration.md)
 <!-- core-implementation-plan:end -->

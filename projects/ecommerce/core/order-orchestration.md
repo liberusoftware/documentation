@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/order-orchestration.md) · [Filament 5](../filament/order-orchestration.md) · [Livewire 4](../livewire/order-orchestration.md) · [React + Inertia](../react/order-orchestration.md) · [Vue + Inertia](../vue/order-orchestration.md) · [Nuxt 4](../nuxt/order-orchestration.md) · [Next.js](../nextjs/order-orchestration.md) · [React Native](../react-native/order-orchestration.md) · [Flutter & Dart](../flutter/order-orchestration.md)
+- [HTTP API contract](../api/order-orchestration.md) · [Filament 5](../filament/order-orchestration.md) · [Livewire 4](../livewire/order-orchestration.md) · [React + Inertia](../react/order-orchestration.md) · [Vue + Inertia](../vue/order-orchestration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/order-orchestration.md) · [Next.js](../nextjs/order-orchestration.md) · [React Native](../react-native/order-orchestration.md) · [Flutter & Dart](../flutter/order-orchestration.md)
 <!-- core-implementation-plan:end -->

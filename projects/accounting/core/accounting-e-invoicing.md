@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-e-invoicing.md) · [Filament 5](../filament/accounting-e-invoicing.md) · [Livewire 4](../livewire/accounting-e-invoicing.md) · [React + Inertia](../react/accounting-e-invoicing.md) · [Vue + Inertia](../vue/accounting-e-invoicing.md) · [Nuxt 4](../nuxt/accounting-e-invoicing.md) · [Next.js](../nextjs/accounting-e-invoicing.md) · [React Native](../react-native/accounting-e-invoicing.md) · [Flutter & Dart](../flutter/accounting-e-invoicing.md)
+- [HTTP API contract](../api/accounting-e-invoicing.md) · [Filament 5](../filament/accounting-e-invoicing.md) · [Livewire 4](../livewire/accounting-e-invoicing.md) · [React + Inertia](../react/accounting-e-invoicing.md) · [Vue + Inertia](../vue/accounting-e-invoicing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-e-invoicing.md) · [Next.js](../nextjs/accounting-e-invoicing.md) · [React Native](../react-native/accounting-e-invoicing.md) · [Flutter & Dart](../flutter/accounting-e-invoicing.md)
 <!-- core-implementation-plan:end -->

@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-profiles.md) · [Filament 5](../filament/social-network-profiles.md) · [Livewire 4](../livewire/social-network-profiles.md) · [React + Inertia](../react/social-network-profiles.md) · [Vue + Inertia](../vue/social-network-profiles.md) · [Nuxt 4](../nuxt/social-network-profiles.md) · [Next.js](../nextjs/social-network-profiles.md) · [React Native](../react-native/social-network-profiles.md) · [Flutter & Dart](../flutter/social-network-profiles.md)
+- [HTTP API contract](../api/social-network-profiles.md) · [Filament 5](../filament/social-network-profiles.md) · [Livewire 4](../livewire/social-network-profiles.md) · [React + Inertia](../react/social-network-profiles.md) · [Vue + Inertia](../vue/social-network-profiles.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-profiles.md) · [Next.js](../nextjs/social-network-profiles.md) · [React Native](../react-native/social-network-profiles.md) · [Flutter & Dart](../flutter/social-network-profiles.md)
 <!-- core-implementation-plan:end -->

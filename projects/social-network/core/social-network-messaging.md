@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-messaging.md) · [Filament 5](../filament/social-network-messaging.md) · [Livewire 4](../livewire/social-network-messaging.md) · [React + Inertia](../react/social-network-messaging.md) · [Vue + Inertia](../vue/social-network-messaging.md) · [Nuxt 4](../nuxt/social-network-messaging.md) · [Next.js](../nextjs/social-network-messaging.md) · [React Native](../react-native/social-network-messaging.md) · [Flutter & Dart](../flutter/social-network-messaging.md)
+- [HTTP API contract](../api/social-network-messaging.md) · [Filament 5](../filament/social-network-messaging.md) · [Livewire 4](../livewire/social-network-messaging.md) · [React + Inertia](../react/social-network-messaging.md) · [Vue + Inertia](../vue/social-network-messaging.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-messaging.md) · [Next.js](../nextjs/social-network-messaging.md) · [React Native](../react-native/social-network-messaging.md) · [Flutter & Dart](../flutter/social-network-messaging.md)
 <!-- core-implementation-plan:end -->

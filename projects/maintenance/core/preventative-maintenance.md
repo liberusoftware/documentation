@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/preventative-maintenance.md) · [Filament 5](../filament/preventative-maintenance.md) · [Livewire 4](../livewire/preventative-maintenance.md) · [React + Inertia](../react/preventative-maintenance.md) · [Vue + Inertia](../vue/preventative-maintenance.md) · [Nuxt 4](../nuxt/preventative-maintenance.md) · [Next.js](../nextjs/preventative-maintenance.md) · [React Native](../react-native/preventative-maintenance.md) · [Flutter & Dart](../flutter/preventative-maintenance.md)
+- [HTTP API contract](../api/preventative-maintenance.md) · [Filament 5](../filament/preventative-maintenance.md) · [Livewire 4](../livewire/preventative-maintenance.md) · [React + Inertia](../react/preventative-maintenance.md) · [Vue + Inertia](../vue/preventative-maintenance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/preventative-maintenance.md) · [Next.js](../nextjs/preventative-maintenance.md) · [React Native](../react-native/preventative-maintenance.md) · [Flutter & Dart](../flutter/preventative-maintenance.md)
 <!-- core-implementation-plan:end -->

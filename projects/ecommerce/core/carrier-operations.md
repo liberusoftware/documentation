@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/carrier-operations.md) · [Filament 5](../filament/carrier-operations.md) · [Livewire 4](../livewire/carrier-operations.md) · [React + Inertia](../react/carrier-operations.md) · [Vue + Inertia](../vue/carrier-operations.md) · [Nuxt 4](../nuxt/carrier-operations.md) · [Next.js](../nextjs/carrier-operations.md) · [React Native](../react-native/carrier-operations.md) · [Flutter & Dart](../flutter/carrier-operations.md)
+- [HTTP API contract](../api/carrier-operations.md) · [Filament 5](../filament/carrier-operations.md) · [Livewire 4](../livewire/carrier-operations.md) · [React + Inertia](../react/carrier-operations.md) · [Vue + Inertia](../vue/carrier-operations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/carrier-operations.md) · [Next.js](../nextjs/carrier-operations.md) · [React Native](../react-native/carrier-operations.md) · [Flutter & Dart](../flutter/carrier-operations.md)
 <!-- core-implementation-plan:end -->

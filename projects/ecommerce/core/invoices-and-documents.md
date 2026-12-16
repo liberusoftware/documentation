@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/invoices-and-documents.md) · [Filament 5](../filament/invoices-and-documents.md) · [Livewire 4](../livewire/invoices-and-documents.md) · [React + Inertia](../react/invoices-and-documents.md) · [Vue + Inertia](../vue/invoices-and-documents.md) · [Nuxt 4](../nuxt/invoices-and-documents.md) · [Next.js](../nextjs/invoices-and-documents.md) · [React Native](../react-native/invoices-and-documents.md) · [Flutter & Dart](../flutter/invoices-and-documents.md)
+- [HTTP API contract](../api/invoices-and-documents.md) · [Filament 5](../filament/invoices-and-documents.md) · [Livewire 4](../livewire/invoices-and-documents.md) · [React + Inertia](../react/invoices-and-documents.md) · [Vue + Inertia](../vue/invoices-and-documents.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/invoices-and-documents.md) · [Next.js](../nextjs/invoices-and-documents.md) · [React Native](../react-native/invoices-and-documents.md) · [Flutter & Dart](../flutter/invoices-and-documents.md)
 <!-- core-implementation-plan:end -->

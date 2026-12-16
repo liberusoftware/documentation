@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-usage.md) · [Filament 5](../filament/module-billing-usage.md) · [Livewire 4](../livewire/module-billing-usage.md) · [React + Inertia](../react/module-billing-usage.md) · [Vue + Inertia](../vue/module-billing-usage.md) · [Nuxt 4](../nuxt/module-billing-usage.md) · [Next.js](../nextjs/module-billing-usage.md) · [React Native](../react-native/module-billing-usage.md) · [Flutter & Dart](../flutter/module-billing-usage.md)
+- [HTTP API contract](../api/module-billing-usage.md) · [Filament 5](../filament/module-billing-usage.md) · [Livewire 4](../livewire/module-billing-usage.md) · [React + Inertia](../react/module-billing-usage.md) · [Vue + Inertia](../vue/module-billing-usage.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-usage.md) · [Next.js](../nextjs/module-billing-usage.md) · [React Native](../react-native/module-billing-usage.md) · [Flutter & Dart](../flutter/module-billing-usage.md)
 <!-- core-implementation-plan:end -->

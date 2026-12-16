@@ -65,5 +65,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accessibility-assistant.md) · [Filament 5](../filament/accessibility-assistant.md) · [Livewire 4](../livewire/accessibility-assistant.md) · [React + Inertia](../react/accessibility-assistant.md) · [Vue + Inertia](../vue/accessibility-assistant.md) · [Nuxt 4](../nuxt/accessibility-assistant.md) · [Next.js](../nextjs/accessibility-assistant.md) · [React Native](../react-native/accessibility-assistant.md) · [Flutter & Dart](../flutter/accessibility-assistant.md)
+- [HTTP API contract](../api/accessibility-assistant.md) · [Filament 5](../filament/accessibility-assistant.md) · [Livewire 4](../livewire/accessibility-assistant.md) · [React + Inertia](../react/accessibility-assistant.md) · [Vue + Inertia](../vue/accessibility-assistant.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accessibility-assistant.md) · [Next.js](../nextjs/accessibility-assistant.md) · [React Native](../react-native/accessibility-assistant.md) · [Flutter & Dart](../flutter/accessibility-assistant.md)
 <!-- core-implementation-plan:end -->

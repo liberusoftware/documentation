@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/syndication-and-feeds.md) · [Filament 5](../filament/syndication-and-feeds.md) · [Livewire 4](../livewire/syndication-and-feeds.md) · [React + Inertia](../react/syndication-and-feeds.md) · [Vue + Inertia](../vue/syndication-and-feeds.md) · [Nuxt 4](../nuxt/syndication-and-feeds.md) · [Next.js](../nextjs/syndication-and-feeds.md) · [React Native](../react-native/syndication-and-feeds.md) · [Flutter & Dart](../flutter/syndication-and-feeds.md)
+- [HTTP API contract](../api/syndication-and-feeds.md) · [Filament 5](../filament/syndication-and-feeds.md) · [Livewire 4](../livewire/syndication-and-feeds.md) · [React + Inertia](../react/syndication-and-feeds.md) · [Vue + Inertia](../vue/syndication-and-feeds.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/syndication-and-feeds.md) · [Next.js](../nextjs/syndication-and-feeds.md) · [React Native](../react-native/syndication-and-feeds.md) · [Flutter & Dart](../flutter/syndication-and-feeds.md)
 <!-- core-implementation-plan:end -->

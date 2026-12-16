@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/availability.md) · [Filament 5](../filament/availability.md) · [Livewire 4](../livewire/availability.md) · [React + Inertia](../react/availability.md) · [Vue + Inertia](../vue/availability.md) · [Nuxt 4](../nuxt/availability.md) · [Next.js](../nextjs/availability.md) · [React Native](../react-native/availability.md) · [Flutter & Dart](../flutter/availability.md)
+- [HTTP API contract](../api/availability.md) · [Filament 5](../filament/availability.md) · [Livewire 4](../livewire/availability.md) · [React + Inertia](../react/availability.md) · [Vue + Inertia](../vue/availability.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/availability.md) · [Next.js](../nextjs/availability.md) · [React Native](../react-native/availability.md) · [Flutter & Dart](../flutter/availability.md)
 <!-- core-implementation-plan:end -->

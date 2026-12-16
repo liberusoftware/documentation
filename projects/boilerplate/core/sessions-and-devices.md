@@ -48,5 +48,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sessions-and-devices.md) · [Filament 5](../filament/sessions-and-devices.md) · [Livewire 4](../livewire/sessions-and-devices.md) · [React + Inertia](../react/sessions-and-devices.md) · [Vue + Inertia](../vue/sessions-and-devices.md) · [Nuxt 4](../nuxt/sessions-and-devices.md) · [Next.js](../nextjs/sessions-and-devices.md) · [React Native](../react-native/sessions-and-devices.md) · [Flutter & Dart](../flutter/sessions-and-devices.md)
+- [HTTP API contract](../api/sessions-and-devices.md) · [Filament 5](../filament/sessions-and-devices.md) · [Livewire 4](../livewire/sessions-and-devices.md) · [React + Inertia](../react/sessions-and-devices.md) · [Vue + Inertia](../vue/sessions-and-devices.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sessions-and-devices.md) · [Next.js](../nextjs/sessions-and-devices.md) · [React Native](../react-native/sessions-and-devices.md) · [Flutter & Dart](../flutter/sessions-and-devices.md)
 <!-- core-implementation-plan:end -->

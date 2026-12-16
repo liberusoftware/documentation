@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-communications.md) · [Filament 5](../filament/module-billing-communications.md) · [Livewire 4](../livewire/module-billing-communications.md) · [React + Inertia](../react/module-billing-communications.md) · [Vue + Inertia](../vue/module-billing-communications.md) · [Nuxt 4](../nuxt/module-billing-communications.md) · [Next.js](../nextjs/module-billing-communications.md) · [React Native](../react-native/module-billing-communications.md) · [Flutter & Dart](../flutter/module-billing-communications.md)
+- [HTTP API contract](../api/module-billing-communications.md) · [Filament 5](../filament/module-billing-communications.md) · [Livewire 4](../livewire/module-billing-communications.md) · [React + Inertia](../react/module-billing-communications.md) · [Vue + Inertia](../vue/module-billing-communications.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-communications.md) · [Next.js](../nextjs/module-billing-communications.md) · [React Native](../react-native/module-billing-communications.md) · [Flutter & Dart](../flutter/module-billing-communications.md)
 <!-- core-implementation-plan:end -->

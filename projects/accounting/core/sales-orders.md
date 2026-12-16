@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-orders.md) · [Filament 5](../filament/sales-orders.md) · [Livewire 4](../livewire/sales-orders.md) · [React + Inertia](../react/sales-orders.md) · [Vue + Inertia](../vue/sales-orders.md) · [Nuxt 4](../nuxt/sales-orders.md) · [Next.js](../nextjs/sales-orders.md) · [React Native](../react-native/sales-orders.md) · [Flutter & Dart](../flutter/sales-orders.md)
+- [HTTP API contract](../api/sales-orders.md) · [Filament 5](../filament/sales-orders.md) · [Livewire 4](../livewire/sales-orders.md) · [React + Inertia](../react/sales-orders.md) · [Vue + Inertia](../vue/sales-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-orders.md) · [Next.js](../nextjs/sales-orders.md) · [React Native](../react-native/sales-orders.md) · [Flutter & Dart](../flutter/sales-orders.md)
 <!-- core-implementation-plan:end -->

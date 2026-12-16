@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/post-purchase-experience.md) · [Filament 5](../filament/post-purchase-experience.md) · [Livewire 4](../livewire/post-purchase-experience.md) · [React + Inertia](../react/post-purchase-experience.md) · [Vue + Inertia](../vue/post-purchase-experience.md) · [Nuxt 4](../nuxt/post-purchase-experience.md) · [Next.js](../nextjs/post-purchase-experience.md) · [React Native](../react-native/post-purchase-experience.md) · [Flutter & Dart](../flutter/post-purchase-experience.md)
+- [HTTP API contract](../api/post-purchase-experience.md) · [Filament 5](../filament/post-purchase-experience.md) · [Livewire 4](../livewire/post-purchase-experience.md) · [React + Inertia](../react/post-purchase-experience.md) · [Vue + Inertia](../vue/post-purchase-experience.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/post-purchase-experience.md) · [Next.js](../nextjs/post-purchase-experience.md) · [React Native](../react-native/post-purchase-experience.md) · [Flutter & Dart](../flutter/post-purchase-experience.md)
 <!-- core-implementation-plan:end -->

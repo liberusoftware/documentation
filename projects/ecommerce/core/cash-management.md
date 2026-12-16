@@ -65,5 +65,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cash-management.md) · [Filament 5](../filament/cash-management.md) · [Livewire 4](../livewire/cash-management.md) · [React + Inertia](../react/cash-management.md) · [Vue + Inertia](../vue/cash-management.md) · [Nuxt 4](../nuxt/cash-management.md) · [Next.js](../nextjs/cash-management.md) · [React Native](../react-native/cash-management.md) · [Flutter & Dart](../flutter/cash-management.md)
+- [HTTP API contract](../api/cash-management.md) · [Filament 5](../filament/cash-management.md) · [Livewire 4](../livewire/cash-management.md) · [React + Inertia](../react/cash-management.md) · [Vue + Inertia](../vue/cash-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cash-management.md) · [Next.js](../nextjs/cash-management.md) · [React Native](../react-native/cash-management.md) · [Flutter & Dart](../flutter/cash-management.md)
 <!-- core-implementation-plan:end -->

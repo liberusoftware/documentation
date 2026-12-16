@@ -47,5 +47,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/mixer-routing.md) · [Filament 5](../filament/mixer-routing.md) · [Livewire 4](../livewire/mixer-routing.md) · [React + Inertia](../react/mixer-routing.md) · [Vue + Inertia](../vue/mixer-routing.md) · [Nuxt 4](../nuxt/mixer-routing.md) · [Next.js](../nextjs/mixer-routing.md) · [React Native](../react-native/mixer-routing.md) · [Flutter & Dart](../flutter/mixer-routing.md)
+- [HTTP API contract](../api/mixer-routing.md) · [Filament 5](../filament/mixer-routing.md) · [Livewire 4](../livewire/mixer-routing.md) · [React + Inertia](../react/mixer-routing.md) · [Vue + Inertia](../vue/mixer-routing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/mixer-routing.md) · [Next.js](../nextjs/mixer-routing.md) · [React Native](../react-native/mixer-routing.md) · [Flutter & Dart](../flutter/mixer-routing.md)
 <!-- core-implementation-plan:end -->

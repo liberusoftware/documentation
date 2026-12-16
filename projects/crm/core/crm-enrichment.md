@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-enrichment.md) · [Filament 5](../filament/crm-enrichment.md) · [Livewire 4](../livewire/crm-enrichment.md) · [React + Inertia](../react/crm-enrichment.md) · [Vue + Inertia](../vue/crm-enrichment.md) · [Nuxt 4](../nuxt/crm-enrichment.md) · [Next.js](../nextjs/crm-enrichment.md) · [React Native](../react-native/crm-enrichment.md) · [Flutter & Dart](../flutter/crm-enrichment.md)
+- [HTTP API contract](../api/crm-enrichment.md) · [Filament 5](../filament/crm-enrichment.md) · [Livewire 4](../livewire/crm-enrichment.md) · [React + Inertia](../react/crm-enrichment.md) · [Vue + Inertia](../vue/crm-enrichment.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-enrichment.md) · [Next.js](../nextjs/crm-enrichment.md) · [React Native](../react-native/crm-enrichment.md) · [Flutter & Dart](../flutter/crm-enrichment.md)
 <!-- core-implementation-plan:end -->

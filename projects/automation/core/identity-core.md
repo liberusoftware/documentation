@@ -67,5 +67,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/identity-core.md) · [Filament 5](../filament/identity-core.md) · [Livewire 4](../livewire/identity-core.md) · [React + Inertia](../react/identity-core.md) · [Vue + Inertia](../vue/identity-core.md) · [Nuxt 4](../nuxt/identity-core.md) · [Next.js](../nextjs/identity-core.md) · [React Native](../react-native/identity-core.md) · [Flutter & Dart](../flutter/identity-core.md)
+- [HTTP API contract](../api/identity-core.md) · [Filament 5](../filament/identity-core.md) · [Livewire 4](../livewire/identity-core.md) · [React + Inertia](../react/identity-core.md) · [Vue + Inertia](../vue/identity-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/identity-core.md) · [Next.js](../nextjs/identity-core.md) · [React Native](../react-native/identity-core.md) · [Flutter & Dart](../flutter/identity-core.md)
 <!-- core-implementation-plan:end -->

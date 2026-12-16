@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-content-calendar.md) · [Filament 5](../filament/cms-content-calendar.md) · [Livewire 4](../livewire/cms-content-calendar.md) · [React + Inertia](../react/cms-content-calendar.md) · [Vue + Inertia](../vue/cms-content-calendar.md) · [Nuxt 4](../nuxt/cms-content-calendar.md) · [Next.js](../nextjs/cms-content-calendar.md) · [React Native](../react-native/cms-content-calendar.md) · [Flutter & Dart](../flutter/cms-content-calendar.md)
+- [HTTP API contract](../api/cms-content-calendar.md) · [Filament 5](../filament/cms-content-calendar.md) · [Livewire 4](../livewire/cms-content-calendar.md) · [React + Inertia](../react/cms-content-calendar.md) · [Vue + Inertia](../vue/cms-content-calendar.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-content-calendar.md) · [Next.js](../nextjs/cms-content-calendar.md) · [React Native](../react-native/cms-content-calendar.md) · [Flutter & Dart](../flutter/cms-content-calendar.md)
 <!-- core-implementation-plan:end -->

@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/multi-entity.md) · [Filament 5](../filament/multi-entity.md) · [Livewire 4](../livewire/multi-entity.md) · [React + Inertia](../react/multi-entity.md) · [Vue + Inertia](../vue/multi-entity.md) · [Nuxt 4](../nuxt/multi-entity.md) · [Next.js](../nextjs/multi-entity.md) · [React Native](../react-native/multi-entity.md) · [Flutter & Dart](../flutter/multi-entity.md)
+- [HTTP API contract](../api/multi-entity.md) · [Filament 5](../filament/multi-entity.md) · [Livewire 4](../livewire/multi-entity.md) · [React + Inertia](../react/multi-entity.md) · [Vue + Inertia](../vue/multi-entity.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/multi-entity.md) · [Next.js](../nextjs/multi-entity.md) · [React Native](../react-native/multi-entity.md) · [Flutter & Dart](../flutter/multi-entity.md)
 <!-- core-implementation-plan:end -->

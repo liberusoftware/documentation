@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/branch-and-location-accounting.md) · [Filament 5](../filament/branch-and-location-accounting.md) · [Livewire 4](../livewire/branch-and-location-accounting.md) · [React + Inertia](../react/branch-and-location-accounting.md) · [Vue + Inertia](../vue/branch-and-location-accounting.md) · [Nuxt 4](../nuxt/branch-and-location-accounting.md) · [Next.js](../nextjs/branch-and-location-accounting.md) · [React Native](../react-native/branch-and-location-accounting.md) · [Flutter & Dart](../flutter/branch-and-location-accounting.md)
+- [HTTP API contract](../api/branch-and-location-accounting.md) · [Filament 5](../filament/branch-and-location-accounting.md) · [Livewire 4](../livewire/branch-and-location-accounting.md) · [React + Inertia](../react/branch-and-location-accounting.md) · [Vue + Inertia](../vue/branch-and-location-accounting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/branch-and-location-accounting.md) · [Next.js](../nextjs/branch-and-location-accounting.md) · [React Native](../react-native/branch-and-location-accounting.md) · [Flutter & Dart](../flutter/branch-and-location-accounting.md)
 <!-- core-implementation-plan:end -->

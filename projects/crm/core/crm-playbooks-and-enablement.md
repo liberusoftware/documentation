@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-playbooks-and-enablement.md) · [Filament 5](../filament/crm-playbooks-and-enablement.md) · [Livewire 4](../livewire/crm-playbooks-and-enablement.md) · [React + Inertia](../react/crm-playbooks-and-enablement.md) · [Vue + Inertia](../vue/crm-playbooks-and-enablement.md) · [Nuxt 4](../nuxt/crm-playbooks-and-enablement.md) · [Next.js](../nextjs/crm-playbooks-and-enablement.md) · [React Native](../react-native/crm-playbooks-and-enablement.md) · [Flutter & Dart](../flutter/crm-playbooks-and-enablement.md)
+- [HTTP API contract](../api/crm-playbooks-and-enablement.md) · [Filament 5](../filament/crm-playbooks-and-enablement.md) · [Livewire 4](../livewire/crm-playbooks-and-enablement.md) · [React + Inertia](../react/crm-playbooks-and-enablement.md) · [Vue + Inertia](../vue/crm-playbooks-and-enablement.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-playbooks-and-enablement.md) · [Next.js](../nextjs/crm-playbooks-and-enablement.md) · [React Native](../react-native/crm-playbooks-and-enablement.md) · [Flutter & Dart](../flutter/crm-playbooks-and-enablement.md)
 <!-- core-implementation-plan:end -->

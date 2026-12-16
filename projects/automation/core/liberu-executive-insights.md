@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/liberu-executive-insights.md) · [Filament 5](../filament/liberu-executive-insights.md) · [Livewire 4](../livewire/liberu-executive-insights.md) · [React + Inertia](../react/liberu-executive-insights.md) · [Vue + Inertia](../vue/liberu-executive-insights.md) · [Nuxt 4](../nuxt/liberu-executive-insights.md) · [Next.js](../nextjs/liberu-executive-insights.md) · [React Native](../react-native/liberu-executive-insights.md) · [Flutter & Dart](../flutter/liberu-executive-insights.md)
+- [HTTP API contract](../api/liberu-executive-insights.md) · [Filament 5](../filament/liberu-executive-insights.md) · [Livewire 4](../livewire/liberu-executive-insights.md) · [React + Inertia](../react/liberu-executive-insights.md) · [Vue + Inertia](../vue/liberu-executive-insights.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/liberu-executive-insights.md) · [Next.js](../nextjs/liberu-executive-insights.md) · [React Native](../react-native/liberu-executive-insights.md) · [Flutter & Dart](../flutter/liberu-executive-insights.md)
 <!-- core-implementation-plan:end -->

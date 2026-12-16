@@ -59,5 +59,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-plaid.md) · [Filament 5](../filament/accounting-plaid.md) · [Livewire 4](../livewire/accounting-plaid.md) · [React + Inertia](../react/accounting-plaid.md) · [Vue + Inertia](../vue/accounting-plaid.md) · [Nuxt 4](../nuxt/accounting-plaid.md) · [Next.js](../nextjs/accounting-plaid.md) · [React Native](../react-native/accounting-plaid.md) · [Flutter & Dart](../flutter/accounting-plaid.md)
+- [HTTP API contract](../api/accounting-plaid.md) · [Filament 5](../filament/accounting-plaid.md) · [Livewire 4](../livewire/accounting-plaid.md) · [React + Inertia](../react/accounting-plaid.md) · [Vue + Inertia](../vue/accounting-plaid.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-plaid.md) · [Next.js](../nextjs/accounting-plaid.md) · [React Native](../react-native/accounting-plaid.md) · [Flutter & Dart](../flutter/accounting-plaid.md)
 <!-- core-implementation-plan:end -->

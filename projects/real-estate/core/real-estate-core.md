@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-core.md) · [Filament 5](../filament/real-estate-core.md) · [Livewire 4](../livewire/real-estate-core.md) · [React + Inertia](../react/real-estate-core.md) · [Vue + Inertia](../vue/real-estate-core.md) · [Nuxt 4](../nuxt/real-estate-core.md) · [Next.js](../nextjs/real-estate-core.md) · [React Native](../react-native/real-estate-core.md) · [Flutter & Dart](../flutter/real-estate-core.md)
+- [HTTP API contract](../api/real-estate-core.md) · [Filament 5](../filament/real-estate-core.md) · [Livewire 4](../livewire/real-estate-core.md) · [React + Inertia](../react/real-estate-core.md) · [Vue + Inertia](../vue/real-estate-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-core.md) · [Next.js](../nextjs/real-estate-core.md) · [React Native](../react-native/real-estate-core.md) · [Flutter & Dart](../flutter/real-estate-core.md)
 <!-- core-implementation-plan:end -->

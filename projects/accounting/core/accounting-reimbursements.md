@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-reimbursements.md) · [Filament 5](../filament/accounting-reimbursements.md) · [Livewire 4](../livewire/accounting-reimbursements.md) · [React + Inertia](../react/accounting-reimbursements.md) · [Vue + Inertia](../vue/accounting-reimbursements.md) · [Nuxt 4](../nuxt/accounting-reimbursements.md) · [Next.js](../nextjs/accounting-reimbursements.md) · [React Native](../react-native/accounting-reimbursements.md) · [Flutter & Dart](../flutter/accounting-reimbursements.md)
+- [HTTP API contract](../api/accounting-reimbursements.md) · [Filament 5](../filament/accounting-reimbursements.md) · [Livewire 4](../livewire/accounting-reimbursements.md) · [React + Inertia](../react/accounting-reimbursements.md) · [Vue + Inertia](../vue/accounting-reimbursements.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-reimbursements.md) · [Next.js](../nextjs/accounting-reimbursements.md) · [React Native](../react-native/accounting-reimbursements.md) · [Flutter & Dart](../flutter/accounting-reimbursements.md)
 <!-- core-implementation-plan:end -->

@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/wordpress-migration.md) · [Filament 5](../filament/wordpress-migration.md) · [Livewire 4](../livewire/wordpress-migration.md) · [React + Inertia](../react/wordpress-migration.md) · [Vue + Inertia](../vue/wordpress-migration.md) · [Nuxt 4](../nuxt/wordpress-migration.md) · [Next.js](../nextjs/wordpress-migration.md) · [React Native](../react-native/wordpress-migration.md) · [Flutter & Dart](../flutter/wordpress-migration.md)
+- [HTTP API contract](../api/wordpress-migration.md) · [Filament 5](../filament/wordpress-migration.md) · [Livewire 4](../livewire/wordpress-migration.md) · [React + Inertia](../react/wordpress-migration.md) · [Vue + Inertia](../vue/wordpress-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/wordpress-migration.md) · [Next.js](../nextjs/wordpress-migration.md) · [React Native](../react-native/wordpress-migration.md) · [Flutter & Dart](../flutter/wordpress-migration.md)
 <!-- core-implementation-plan:end -->

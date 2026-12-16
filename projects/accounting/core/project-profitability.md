@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/project-profitability.md) · [Filament 5](../filament/project-profitability.md) · [Livewire 4](../livewire/project-profitability.md) · [React + Inertia](../react/project-profitability.md) · [Vue + Inertia](../vue/project-profitability.md) · [Nuxt 4](../nuxt/project-profitability.md) · [Next.js](../nextjs/project-profitability.md) · [React Native](../react-native/project-profitability.md) · [Flutter & Dart](../flutter/project-profitability.md)
+- [HTTP API contract](../api/project-profitability.md) · [Filament 5](../filament/project-profitability.md) · [Livewire 4](../livewire/project-profitability.md) · [React + Inertia](../react/project-profitability.md) · [Vue + Inertia](../vue/project-profitability.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/project-profitability.md) · [Next.js](../nextjs/project-profitability.md) · [React Native](../react-native/project-profitability.md) · [Flutter & Dart](../flutter/project-profitability.md)
 <!-- core-implementation-plan:end -->

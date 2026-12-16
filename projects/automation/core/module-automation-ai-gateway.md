@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-ai-gateway.md) · [Filament 5](../filament/module-automation-ai-gateway.md) · [Livewire 4](../livewire/module-automation-ai-gateway.md) · [React + Inertia](../react/module-automation-ai-gateway.md) · [Vue + Inertia](../vue/module-automation-ai-gateway.md) · [Nuxt 4](../nuxt/module-automation-ai-gateway.md) · [Next.js](../nextjs/module-automation-ai-gateway.md) · [React Native](../react-native/module-automation-ai-gateway.md) · [Flutter & Dart](../flutter/module-automation-ai-gateway.md)
+- [HTTP API contract](../api/module-automation-ai-gateway.md) · [Filament 5](../filament/module-automation-ai-gateway.md) · [Livewire 4](../livewire/module-automation-ai-gateway.md) · [React + Inertia](../react/module-automation-ai-gateway.md) · [Vue + Inertia](../vue/module-automation-ai-gateway.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-ai-gateway.md) · [Next.js](../nextjs/module-automation-ai-gateway.md) · [React Native](../react-native/module-automation-ai-gateway.md) · [Flutter & Dart](../flutter/module-automation-ai-gateway.md)
 <!-- core-implementation-plan:end -->

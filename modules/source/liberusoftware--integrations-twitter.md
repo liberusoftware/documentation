@@ -4,7 +4,13 @@
 
 Twitter / X integration service.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/integrations-twitter` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Twitter / X integration service.
 | Providers | `[]` |
 | Capabilities | `integrations.twitter` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -25,18 +31,18 @@ Twitter / X integration service.
 
 PSR-4 mappings: `{"Liberu\\Integrations\\Twitter\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
 | `src/IntegrationsTwitterServiceProvider.php` | `public function register(): void` |
 | `src/Services/TwitterService.php` | `public function __construct()`<br>`public function getTimeline(ConnectedAccount $account)`<br>`public function postTweet(ConnectedAccount $account, $message)`<br>`public function getAllConnectedAccounts()`<br>`public function getPrimaryAccount()` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **1**.
 

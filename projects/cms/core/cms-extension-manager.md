@@ -65,5 +65,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-extension-manager.md) · [Filament 5](../filament/cms-extension-manager.md) · [Livewire 4](../livewire/cms-extension-manager.md) · [React + Inertia](../react/cms-extension-manager.md) · [Vue + Inertia](../vue/cms-extension-manager.md) · [Nuxt 4](../nuxt/cms-extension-manager.md) · [Next.js](../nextjs/cms-extension-manager.md) · [React Native](../react-native/cms-extension-manager.md) · [Flutter & Dart](../flutter/cms-extension-manager.md)
+- [HTTP API contract](../api/cms-extension-manager.md) · [Filament 5](../filament/cms-extension-manager.md) · [Livewire 4](../livewire/cms-extension-manager.md) · [React + Inertia](../react/cms-extension-manager.md) · [Vue + Inertia](../vue/cms-extension-manager.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-extension-manager.md) · [Next.js](../nextjs/cms-extension-manager.md) · [React Native](../react-native/cms-extension-manager.md) · [Flutter & Dart](../flutter/cms-extension-manager.md)
 <!-- core-implementation-plan:end -->

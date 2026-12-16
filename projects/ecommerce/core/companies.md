@@ -65,5 +65,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/companies.md) · [Filament 5](../filament/companies.md) · [Livewire 4](../livewire/companies.md) · [React + Inertia](../react/companies.md) · [Vue + Inertia](../vue/companies.md) · [Nuxt 4](../nuxt/companies.md) · [Next.js](../nextjs/companies.md) · [React Native](../react-native/companies.md) · [Flutter & Dart](../flutter/companies.md)
+- [HTTP API contract](../api/companies.md) · [Filament 5](../filament/companies.md) · [Livewire 4](../livewire/companies.md) · [React + Inertia](../react/companies.md) · [Vue + Inertia](../vue/companies.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/companies.md) · [Next.js](../nextjs/companies.md) · [React Native](../react-native/companies.md) · [Flutter & Dart](../flutter/companies.md)
 <!-- core-implementation-plan:end -->

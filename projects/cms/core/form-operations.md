@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/form-operations.md) · [Filament 5](../filament/form-operations.md) · [Livewire 4](../livewire/form-operations.md) · [React + Inertia](../react/form-operations.md) · [Vue + Inertia](../vue/form-operations.md) · [Nuxt 4](../nuxt/form-operations.md) · [Next.js](../nextjs/form-operations.md) · [React Native](../react-native/form-operations.md) · [Flutter & Dart](../flutter/form-operations.md)
+- [HTTP API contract](../api/form-operations.md) · [Filament 5](../filament/form-operations.md) · [Livewire 4](../livewire/form-operations.md) · [React + Inertia](../react/form-operations.md) · [Vue + Inertia](../vue/form-operations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/form-operations.md) · [Next.js](../nextjs/form-operations.md) · [React Native](../react-native/form-operations.md) · [Flutter & Dart](../flutter/form-operations.md)
 <!-- core-implementation-plan:end -->

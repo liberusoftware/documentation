@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/channel-sales.md) · [Filament 5](../filament/channel-sales.md) · [Livewire 4](../livewire/channel-sales.md) · [React + Inertia](../react/channel-sales.md) · [Vue + Inertia](../vue/channel-sales.md) · [Nuxt 4](../nuxt/channel-sales.md) · [Next.js](../nextjs/channel-sales.md) · [React Native](../react-native/channel-sales.md) · [Flutter & Dart](../flutter/channel-sales.md)
+- [HTTP API contract](../api/channel-sales.md) · [Filament 5](../filament/channel-sales.md) · [Livewire 4](../livewire/channel-sales.md) · [React + Inertia](../react/channel-sales.md) · [Vue + Inertia](../vue/channel-sales.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/channel-sales.md) · [Next.js](../nextjs/channel-sales.md) · [React Native](../react-native/channel-sales.md) · [Flutter & Dart](../flutter/channel-sales.md)
 <!-- core-implementation-plan:end -->

@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/markets.md) · [Filament 5](../filament/markets.md) · [Livewire 4](../livewire/markets.md) · [React + Inertia](../react/markets.md) · [Vue + Inertia](../vue/markets.md) · [Nuxt 4](../nuxt/markets.md) · [Next.js](../nextjs/markets.md) · [React Native](../react-native/markets.md) · [Flutter & Dart](../flutter/markets.md)
+- [HTTP API contract](../api/markets.md) · [Filament 5](../filament/markets.md) · [Livewire 4](../livewire/markets.md) · [React + Inertia](../react/markets.md) · [Vue + Inertia](../vue/markets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/markets.md) · [Next.js](../nextjs/markets.md) · [React Native](../react-native/markets.md) · [Flutter & Dart](../flutter/markets.md)
 <!-- core-implementation-plan:end -->

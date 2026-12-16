@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/labor-and-time.md) · [Filament 5](../filament/labor-and-time.md) · [Livewire 4](../livewire/labor-and-time.md) · [React + Inertia](../react/labor-and-time.md) · [Vue + Inertia](../vue/labor-and-time.md) · [Nuxt 4](../nuxt/labor-and-time.md) · [Next.js](../nextjs/labor-and-time.md) · [React Native](../react-native/labor-and-time.md) · [Flutter & Dart](../flutter/labor-and-time.md)
+- [HTTP API contract](../api/labor-and-time.md) · [Filament 5](../filament/labor-and-time.md) · [Livewire 4](../livewire/labor-and-time.md) · [React + Inertia](../react/labor-and-time.md) · [Vue + Inertia](../vue/labor-and-time.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/labor-and-time.md) · [Next.js](../nextjs/labor-and-time.md) · [React Native](../react-native/labor-and-time.md) · [Flutter & Dart](../flutter/labor-and-time.md)
 <!-- core-implementation-plan:end -->

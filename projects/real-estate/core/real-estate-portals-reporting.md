@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-portals-reporting.md) · [Filament 5](../filament/real-estate-portals-reporting.md) · [Livewire 4](../livewire/real-estate-portals-reporting.md) · [React + Inertia](../react/real-estate-portals-reporting.md) · [Vue + Inertia](../vue/real-estate-portals-reporting.md) · [Nuxt 4](../nuxt/real-estate-portals-reporting.md) · [Next.js](../nextjs/real-estate-portals-reporting.md) · [React Native](../react-native/real-estate-portals-reporting.md) · [Flutter & Dart](../flutter/real-estate-portals-reporting.md)
+- [HTTP API contract](../api/real-estate-portals-reporting.md) · [Filament 5](../filament/real-estate-portals-reporting.md) · [Livewire 4](../livewire/real-estate-portals-reporting.md) · [React + Inertia](../react/real-estate-portals-reporting.md) · [Vue + Inertia](../vue/real-estate-portals-reporting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-portals-reporting.md) · [Next.js](../nextjs/real-estate-portals-reporting.md) · [React Native](../react-native/real-estate-portals-reporting.md) · [Flutter & Dart](../flutter/real-estate-portals-reporting.md)
 <!-- core-implementation-plan:end -->

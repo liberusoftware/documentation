@@ -10,14 +10,16 @@ Choose a presentation by its application boundary and audience, then enable only
 | API | Select route groups, audiences, credentials and contract versions | Authorized DTOs/commands over the public owner boundary | Composer for PHP API adapters |
 | Filament | Configure panels, tenancy and plugin composition | Resources, custom actions, pages/widgets and permitted owner queries | Composer; JavaScript assets need npm packaging only if separately published |
 | Livewire | Host routes, sessions, component registration and assets | Components/views, safe presentation state and explicit action calls | Composer; application asset builds use their declared JS toolchain |
-| React + Inertia | Laravel routes/controllers, Inertia props/redirects and Vite/SSR configuration | Reusable React UI and a separate Inertia transport/navigation wrapper | npm for independent JS libraries; Composer where a PHP bridge/package is actually provided |
-| Vue + Inertia | Equivalent Laravel/Inertia host boundary | Vue primitives/composables plus the Inertia wrapper | npm for independent JS libraries; Composer for any PHP bridge |
+| React + Inertia | Laravel routes/controllers, Inertia props/redirects and Vite/SSR configuration | Reusable React UI and a separate Inertia transport/navigation wrapper (reused by Laravel Rust and Laravel Go) | npm for independent JS libraries; Composer where a PHP bridge/package is actually provided |
+| Vue + Inertia | Equivalent Laravel/Inertia host boundary | Vue primitives/composables plus the Inertia wrapper (reused by Laravel Rust and Laravel Go) | npm for independent JS libraries; Composer for any PHP bridge |
+| Laravel Rust (Full-Stack + Inertia) | Rust (Axum/Tokio) full-stack host owning routes, sessions/CSRF, tenancy, policies, migrations, jobs, optional `/api/v1`, and Inertia 3 rendering (`project-{product}-laravel-rust`) | Rust capability crate (`module-{capability}-laravel-rust` / `liberu-{capability}`) + reused React/Vue Inertia npm packages | Cargo (`Cargo.lock`) for Rust backend crates; npm (`package-lock.json`) for reused Inertia frontend |
+| Laravel Go (Full-Stack + Inertia) | Go (`net/http`/Chi) full-stack host owning routes, sessions/CSRF, tenancy, policies, embedded migrations, worker queues, optional `/api/v1`, and Inertia 3 rendering (`project-{product}-laravel-go`) | Go capability module (`module-{capability}-laravel-go`) + reused React/Vue Inertia npm packages | Go modules (`go.mod` / `go.sum`) for Go backend modules; npm (`package-lock.json`) for reused Inertia frontend |
 | Next.js | Application routing, session integration, server/client boundaries and deployment | Components, typed API integration and explicit server/client exports | npm for libraries; keep the application root private |
 | Nuxt | Application routing, session integration, SSR/runtime configuration and deployment | Vue components/composables and deliberate API/server integration | npm for libraries; keep the application root private |
 | React Native | Device navigation, secure session storage, platform permissions and app release (`project-{product}-mobile-react`) | Focused screens, typed API adapters and explicit offline/conflict behavior (`module-{capability}-react-native`) | npm for JS libraries; device app release is separate |
 | Flutter mobile | Device navigation, secure storage, platform configuration and app release (`project-{product}-mobile-flutter`) | Dart DTOs/widgets/services over the reviewed API (`module-{capability}-flutter`) | Dart/pub metadata and its intended distribution; not npm merely because Flutter also targets web |
 | Dart mobile | Dedicated mobile host, bundle IDs, and store release (`project-{product}-dart-mobile`) | Mobile Dart/Flutter widgets and typed API adapters (`module-{capability}-dart-mobile`) | Dart/pub (`module_{capability}_dart_mobile`); signed iOS/Android builds |
-| Dart desktop | Dedicated Linux/macOS/Windows desktop host, windowing, keyboard focus, and print/export (`project-{product}-dart-desktop`) | Desktop Dart/Flutter workspaces, tables,dialogs, and typed API adapters (`module-{capability}-dart-desktop`) | Dart/pub (`module_{capability}_dart_desktop`); native OS installers/bundles |
+| Dart desktop | Dedicated Linux/macOS/Windows desktop host, windowing, keyboard focus, and print/export (`project-{product}-dart-desktop`) | Desktop Dart/Flutter workspaces, tables, dialogs, and typed API adapters (`module-{capability}-dart-desktop`) | Dart/pub (`module_{capability}_dart_desktop`); native OS installers/bundles |
 
 A PHP adapter can contain JS assets without being an npm library. Conversely, a Next.js UI package does not become a Composer package because it consumes Laravel. Use the real `composer.json`, `package.json` or `pubspec.yaml`; repository slugs and design identifiers are not installation evidence.
 
@@ -26,10 +28,10 @@ A PHP adapter can contain JS assets without being an npm library. Conversely, a 
 ```mermaid
 flowchart TD
     F[Filament / Livewire in Laravel] --> P[Public application boundary]
-    I[React or Vue Inertia page] --> C[Laravel Inertia controller]
+    I[React or Vue Inertia page] --> C[Laravel PHP / Laravel Rust / Laravel Go Inertia controller]
     C --> P
-    N[Next.js / Nuxt server integration] --> A[Reviewed Laravel API]
-    M[React Native / Flutter] --> A
+    N[Next.js / Nuxt server integration] --> A[Reviewed /api/v1 HTTP contract]
+    M[React Native / Flutter / Dart] --> A
     A --> P
     P --> D[Canonical domain owner]
     D --> O[Owned records and durable events]
@@ -68,7 +70,7 @@ This is an illustrative UI contract, not a claim about existing API response fie
 
 ## Reuse without competing owners
 
-Reuse one canonical domain owner and an explicit adapter home where compatibility is established. The [Next.js registry](../modules/nextjs/OWNERSHIP.md) maps 1,384 documented spellings to 609 plan groups and preserves source-identity naming collisions for review. Other layers should follow the same ownership principle rather than publishing a new implementation for every alternate design spelling.
+Reuse one canonical domain owner and an explicit adapter home where compatibility is established. The [Next.js registry](../modules/nextjs/OWNERSHIP.md) maps 1,433 documented spellings across 16 scopes to 657 plan groups and preserves source-identity naming collisions for review. Other layers should follow the same ownership principle rather than publishing a new implementation for every alternate design spelling.
 
 An enterprise workspace can compose many existing product adapters. Accounting retains postings, Billing retains recurring commercial records, CRM retains relationship workflows, and physical operational owners retain their records. The workspace owns only its orchestration and authorized read model. See [shared ownership](SHARED-MODULES.md) and the [enterprise composition design](../projects/sap/COMPOSITION.md).
 
@@ -90,4 +92,4 @@ Deploy compatible owner/API changes before dependent clients, retain the documen
 
 ## Implementation runbooks
 
-Follow the [presentation implementation guides](../guides/presentation/README.md) for skeleton creation, Vue/React with Inertia, Nuxt with Vue, Next.js with React, React Native/Expo and Flutter. The guides include package builds, clean-consumer verification, npm/pub publication and platform-specific application delivery.
+Follow the [presentation implementation guides](../guides/presentation/README.md) for skeleton creation, Vue/React with Inertia, [Laravel Rust](../guides/presentation/LARAVEL-RUST.md), [Laravel Go](../guides/presentation/LARAVEL-GO.md), Nuxt with Vue, Next.js with React, React Native/Expo, Flutter, and [Dart mobile/desktop](../guides/presentation/DART.md). The guides include package builds, clean-consumer verification, npm/pub/Cargo/Go release workflows, and platform-specific application delivery.

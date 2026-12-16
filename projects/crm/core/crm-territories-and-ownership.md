@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-territories-and-ownership.md) · [Filament 5](../filament/crm-territories-and-ownership.md) · [Livewire 4](../livewire/crm-territories-and-ownership.md) · [React + Inertia](../react/crm-territories-and-ownership.md) · [Vue + Inertia](../vue/crm-territories-and-ownership.md) · [Nuxt 4](../nuxt/crm-territories-and-ownership.md) · [Next.js](../nextjs/crm-territories-and-ownership.md) · [React Native](../react-native/crm-territories-and-ownership.md) · [Flutter & Dart](../flutter/crm-territories-and-ownership.md)
+- [HTTP API contract](../api/crm-territories-and-ownership.md) · [Filament 5](../filament/crm-territories-and-ownership.md) · [Livewire 4](../livewire/crm-territories-and-ownership.md) · [React + Inertia](../react/crm-territories-and-ownership.md) · [Vue + Inertia](../vue/crm-territories-and-ownership.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-territories-and-ownership.md) · [Next.js](../nextjs/crm-territories-and-ownership.md) · [React Native](../react-native/crm-territories-and-ownership.md) · [Flutter & Dart](../flutter/crm-territories-and-ownership.md)
 <!-- core-implementation-plan:end -->

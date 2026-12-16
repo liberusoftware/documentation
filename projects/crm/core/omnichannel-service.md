@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/omnichannel-service.md) · [Filament 5](../filament/omnichannel-service.md) · [Livewire 4](../livewire/omnichannel-service.md) · [React + Inertia](../react/omnichannel-service.md) · [Vue + Inertia](../vue/omnichannel-service.md) · [Nuxt 4](../nuxt/omnichannel-service.md) · [Next.js](../nextjs/omnichannel-service.md) · [React Native](../react-native/omnichannel-service.md) · [Flutter & Dart](../flutter/omnichannel-service.md)
+- [HTTP API contract](../api/omnichannel-service.md) · [Filament 5](../filament/omnichannel-service.md) · [Livewire 4](../livewire/omnichannel-service.md) · [React + Inertia](../react/omnichannel-service.md) · [Vue + Inertia](../vue/omnichannel-service.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/omnichannel-service.md) · [Next.js](../nextjs/omnichannel-service.md) · [React Native](../react-native/omnichannel-service.md) · [Flutter & Dart](../flutter/omnichannel-service.md)
 <!-- core-implementation-plan:end -->

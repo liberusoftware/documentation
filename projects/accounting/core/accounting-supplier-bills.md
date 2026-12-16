@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-supplier-bills.md) · [Filament 5](../filament/accounting-supplier-bills.md) · [Livewire 4](../livewire/accounting-supplier-bills.md) · [React + Inertia](../react/accounting-supplier-bills.md) · [Vue + Inertia](../vue/accounting-supplier-bills.md) · [Nuxt 4](../nuxt/accounting-supplier-bills.md) · [Next.js](../nextjs/accounting-supplier-bills.md) · [React Native](../react-native/accounting-supplier-bills.md) · [Flutter & Dart](../flutter/accounting-supplier-bills.md)
+- [HTTP API contract](../api/accounting-supplier-bills.md) · [Filament 5](../filament/accounting-supplier-bills.md) · [Livewire 4](../livewire/accounting-supplier-bills.md) · [React + Inertia](../react/accounting-supplier-bills.md) · [Vue + Inertia](../vue/accounting-supplier-bills.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-supplier-bills.md) · [Next.js](../nextjs/accounting-supplier-bills.md) · [React Native](../react-native/accounting-supplier-bills.md) · [Flutter & Dart](../flutter/accounting-supplier-bills.md)
 <!-- core-implementation-plan:end -->

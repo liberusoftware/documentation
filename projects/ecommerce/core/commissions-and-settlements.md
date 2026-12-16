@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/commissions-and-settlements.md) · [Filament 5](../filament/commissions-and-settlements.md) · [Livewire 4](../livewire/commissions-and-settlements.md) · [React + Inertia](../react/commissions-and-settlements.md) · [Vue + Inertia](../vue/commissions-and-settlements.md) · [Nuxt 4](../nuxt/commissions-and-settlements.md) · [Next.js](../nextjs/commissions-and-settlements.md) · [React Native](../react-native/commissions-and-settlements.md) · [Flutter & Dart](../flutter/commissions-and-settlements.md)
+- [HTTP API contract](../api/commissions-and-settlements.md) · [Filament 5](../filament/commissions-and-settlements.md) · [Livewire 4](../livewire/commissions-and-settlements.md) · [React + Inertia](../react/commissions-and-settlements.md) · [Vue + Inertia](../vue/commissions-and-settlements.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/commissions-and-settlements.md) · [Next.js](../nextjs/commissions-and-settlements.md) · [React Native](../react-native/commissions-and-settlements.md) · [Flutter & Dart](../flutter/commissions-and-settlements.md)
 <!-- core-implementation-plan:end -->

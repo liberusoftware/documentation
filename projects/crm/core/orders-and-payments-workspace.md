@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/orders-and-payments-workspace.md) · [Filament 5](../filament/orders-and-payments-workspace.md) · [Livewire 4](../livewire/orders-and-payments-workspace.md) · [React + Inertia](../react/orders-and-payments-workspace.md) · [Vue + Inertia](../vue/orders-and-payments-workspace.md) · [Nuxt 4](../nuxt/orders-and-payments-workspace.md) · [Next.js](../nextjs/orders-and-payments-workspace.md) · [React Native](../react-native/orders-and-payments-workspace.md) · [Flutter & Dart](../flutter/orders-and-payments-workspace.md)
+- [HTTP API contract](../api/orders-and-payments-workspace.md) · [Filament 5](../filament/orders-and-payments-workspace.md) · [Livewire 4](../livewire/orders-and-payments-workspace.md) · [React + Inertia](../react/orders-and-payments-workspace.md) · [Vue + Inertia](../vue/orders-and-payments-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/orders-and-payments-workspace.md) · [Next.js](../nextjs/orders-and-payments-workspace.md) · [React Native](../react-native/orders-and-payments-workspace.md) · [Flutter & Dart](../flutter/orders-and-payments-workspace.md)
 <!-- core-implementation-plan:end -->

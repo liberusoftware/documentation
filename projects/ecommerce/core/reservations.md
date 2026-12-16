@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/reservations.md) · [Filament 5](../filament/reservations.md) · [Livewire 4](../livewire/reservations.md) · [React + Inertia](../react/reservations.md) · [Vue + Inertia](../vue/reservations.md) · [Nuxt 4](../nuxt/reservations.md) · [Next.js](../nextjs/reservations.md) · [React Native](../react-native/reservations.md) · [Flutter & Dart](../flutter/reservations.md)
+- [HTTP API contract](../api/reservations.md) · [Filament 5](../filament/reservations.md) · [Livewire 4](../livewire/reservations.md) · [React + Inertia](../react/reservations.md) · [Vue + Inertia](../vue/reservations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/reservations.md) · [Next.js](../nextjs/reservations.md) · [React Native](../react-native/reservations.md) · [Flutter & Dart](../flutter/reservations.md)
 <!-- core-implementation-plan:end -->

@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/quick-order.md) · [Filament 5](../filament/quick-order.md) · [Livewire 4](../livewire/quick-order.md) · [React + Inertia](../react/quick-order.md) · [Vue + Inertia](../vue/quick-order.md) · [Nuxt 4](../nuxt/quick-order.md) · [Next.js](../nextjs/quick-order.md) · [React Native](../react-native/quick-order.md) · [Flutter & Dart](../flutter/quick-order.md)
+- [HTTP API contract](../api/quick-order.md) · [Filament 5](../filament/quick-order.md) · [Livewire 4](../livewire/quick-order.md) · [React + Inertia](../react/quick-order.md) · [Vue + Inertia](../vue/quick-order.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/quick-order.md) · [Next.js](../nextjs/quick-order.md) · [React Native](../react-native/quick-order.md) · [Flutter & Dart](../flutter/quick-order.md)
 <!-- core-implementation-plan:end -->

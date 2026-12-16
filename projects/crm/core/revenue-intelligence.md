@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/revenue-intelligence.md) · [Filament 5](../filament/revenue-intelligence.md) · [Livewire 4](../livewire/revenue-intelligence.md) · [React + Inertia](../react/revenue-intelligence.md) · [Vue + Inertia](../vue/revenue-intelligence.md) · [Nuxt 4](../nuxt/revenue-intelligence.md) · [Next.js](../nextjs/revenue-intelligence.md) · [React Native](../react-native/revenue-intelligence.md) · [Flutter & Dart](../flutter/revenue-intelligence.md)
+- [HTTP API contract](../api/revenue-intelligence.md) · [Filament 5](../filament/revenue-intelligence.md) · [Livewire 4](../livewire/revenue-intelligence.md) · [React + Inertia](../react/revenue-intelligence.md) · [Vue + Inertia](../vue/revenue-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/revenue-intelligence.md) · [Next.js](../nextjs/revenue-intelligence.md) · [React Native](../react-native/revenue-intelligence.md) · [Flutter & Dart](../flutter/revenue-intelligence.md)
 <!-- core-implementation-plan:end -->

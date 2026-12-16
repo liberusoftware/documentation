@@ -44,5 +44,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/plugin-hosting.md) · [Filament 5](../filament/plugin-hosting.md) · [Livewire 4](../livewire/plugin-hosting.md) · [React + Inertia](../react/plugin-hosting.md) · [Vue + Inertia](../vue/plugin-hosting.md) · [Nuxt 4](../nuxt/plugin-hosting.md) · [Next.js](../nextjs/plugin-hosting.md) · [React Native](../react-native/plugin-hosting.md) · [Flutter & Dart](../flutter/plugin-hosting.md)
+- [HTTP API contract](../api/plugin-hosting.md) · [Filament 5](../filament/plugin-hosting.md) · [Livewire 4](../livewire/plugin-hosting.md) · [React + Inertia](../react/plugin-hosting.md) · [Vue + Inertia](../vue/plugin-hosting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/plugin-hosting.md) · [Next.js](../nextjs/plugin-hosting.md) · [React Native](../react-native/plugin-hosting.md) · [Flutter & Dart](../flutter/plugin-hosting.md)
 <!-- core-implementation-plan:end -->

@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-accounts-payable.md) · [Filament 5](../filament/accounting-accounts-payable.md) · [Livewire 4](../livewire/accounting-accounts-payable.md) · [React + Inertia](../react/accounting-accounts-payable.md) · [Vue + Inertia](../vue/accounting-accounts-payable.md) · [Nuxt 4](../nuxt/accounting-accounts-payable.md) · [Next.js](../nextjs/accounting-accounts-payable.md) · [React Native](../react-native/accounting-accounts-payable.md) · [Flutter & Dart](../flutter/accounting-accounts-payable.md)
+- [HTTP API contract](../api/accounting-accounts-payable.md) · [Filament 5](../filament/accounting-accounts-payable.md) · [Livewire 4](../livewire/accounting-accounts-payable.md) · [React + Inertia](../react/accounting-accounts-payable.md) · [Vue + Inertia](../vue/accounting-accounts-payable.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-accounts-payable.md) · [Next.js](../nextjs/accounting-accounts-payable.md) · [React Native](../react-native/accounting-accounts-payable.md) · [Flutter & Dart](../flutter/accounting-accounts-payable.md)
 <!-- core-implementation-plan:end -->

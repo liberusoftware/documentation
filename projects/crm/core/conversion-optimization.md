@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/conversion-optimization.md) · [Filament 5](../filament/conversion-optimization.md) · [Livewire 4](../livewire/conversion-optimization.md) · [React + Inertia](../react/conversion-optimization.md) · [Vue + Inertia](../vue/conversion-optimization.md) · [Nuxt 4](../nuxt/conversion-optimization.md) · [Next.js](../nextjs/conversion-optimization.md) · [React Native](../react-native/conversion-optimization.md) · [Flutter & Dart](../flutter/conversion-optimization.md)
+- [HTTP API contract](../api/conversion-optimization.md) · [Filament 5](../filament/conversion-optimization.md) · [Livewire 4](../livewire/conversion-optimization.md) · [React + Inertia](../react/conversion-optimization.md) · [Vue + Inertia](../vue/conversion-optimization.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/conversion-optimization.md) · [Next.js](../nextjs/conversion-optimization.md) · [React Native](../react-native/conversion-optimization.md) · [Flutter & Dart](../flutter/conversion-optimization.md)
 <!-- core-implementation-plan:end -->

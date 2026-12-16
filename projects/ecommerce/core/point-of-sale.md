@@ -66,5 +66,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/point-of-sale.md) · [Filament 5](../filament/point-of-sale.md) · [Livewire 4](../livewire/point-of-sale.md) · [React + Inertia](../react/point-of-sale.md) · [Vue + Inertia](../vue/point-of-sale.md) · [Nuxt 4](../nuxt/point-of-sale.md) · [Next.js](../nextjs/point-of-sale.md) · [React Native](../react-native/point-of-sale.md) · [Flutter & Dart](../flutter/point-of-sale.md)
+- [HTTP API contract](../api/point-of-sale.md) · [Filament 5](../filament/point-of-sale.md) · [Livewire 4](../livewire/point-of-sale.md) · [React + Inertia](../react/point-of-sale.md) · [Vue + Inertia](../vue/point-of-sale.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/point-of-sale.md) · [Next.js](../nextjs/point-of-sale.md) · [React Native](../react-native/point-of-sale.md) · [Flutter & Dart](../flutter/point-of-sale.md)
 <!-- core-implementation-plan:end -->

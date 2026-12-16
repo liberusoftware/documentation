@@ -63,5 +63,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/notifications.md) · [Filament 5](../filament/notifications.md) · [Livewire 4](../livewire/notifications.md) · [React + Inertia](../react/notifications.md) · [Vue + Inertia](../vue/notifications.md) · [Nuxt 4](../nuxt/notifications.md) · [Next.js](../nextjs/notifications.md) · [React Native](../react-native/notifications.md) · [Flutter & Dart](../flutter/notifications.md)
+- [HTTP API contract](../api/notifications.md) · [Filament 5](../filament/notifications.md) · [Livewire 4](../livewire/notifications.md) · [React + Inertia](../react/notifications.md) · [Vue + Inertia](../vue/notifications.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/notifications.md) · [Next.js](../nextjs/notifications.md) · [React Native](../react-native/notifications.md) · [Flutter & Dart](../flutter/notifications.md)
 <!-- core-implementation-plan:end -->

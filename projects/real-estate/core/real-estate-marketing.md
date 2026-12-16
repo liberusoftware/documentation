@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/real-estate-marketing.md) · [Filament 5](../filament/real-estate-marketing.md) · [Livewire 4](../livewire/real-estate-marketing.md) · [React + Inertia](../react/real-estate-marketing.md) · [Vue + Inertia](../vue/real-estate-marketing.md) · [Nuxt 4](../nuxt/real-estate-marketing.md) · [Next.js](../nextjs/real-estate-marketing.md) · [React Native](../react-native/real-estate-marketing.md) · [Flutter & Dart](../flutter/real-estate-marketing.md)
+- [HTTP API contract](../api/real-estate-marketing.md) · [Filament 5](../filament/real-estate-marketing.md) · [Livewire 4](../livewire/real-estate-marketing.md) · [React + Inertia](../react/real-estate-marketing.md) · [Vue + Inertia](../vue/real-estate-marketing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/real-estate-marketing.md) · [Next.js](../nextjs/real-estate-marketing.md) · [React Native](../react-native/real-estate-marketing.md) · [Flutter & Dart](../flutter/real-estate-marketing.md)
 <!-- core-implementation-plan:end -->

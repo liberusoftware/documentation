@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-migration-framework.md) · [Filament 5](../filament/accounting-migration-framework.md) · [Livewire 4](../livewire/accounting-migration-framework.md) · [React + Inertia](../react/accounting-migration-framework.md) · [Vue + Inertia](../vue/accounting-migration-framework.md) · [Nuxt 4](../nuxt/accounting-migration-framework.md) · [Next.js](../nextjs/accounting-migration-framework.md) · [React Native](../react-native/accounting-migration-framework.md) · [Flutter & Dart](../flutter/accounting-migration-framework.md)
+- [HTTP API contract](../api/accounting-migration-framework.md) · [Filament 5](../filament/accounting-migration-framework.md) · [Livewire 4](../livewire/accounting-migration-framework.md) · [React + Inertia](../react/accounting-migration-framework.md) · [Vue + Inertia](../vue/accounting-migration-framework.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-migration-framework.md) · [Next.js](../nextjs/accounting-migration-framework.md) · [React Native](../react-native/accounting-migration-framework.md) · [Flutter & Dart](../flutter/accounting-migration-framework.md)
 <!-- core-implementation-plan:end -->

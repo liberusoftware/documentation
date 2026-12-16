@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/scheduling.md) · [Filament 5](../filament/scheduling.md) · [Livewire 4](../livewire/scheduling.md) · [React + Inertia](../react/scheduling.md) · [Vue + Inertia](../vue/scheduling.md) · [Nuxt 4](../nuxt/scheduling.md) · [Next.js](../nextjs/scheduling.md) · [React Native](../react-native/scheduling.md) · [Flutter & Dart](../flutter/scheduling.md)
+- [HTTP API contract](../api/scheduling.md) · [Filament 5](../filament/scheduling.md) · [Livewire 4](../livewire/scheduling.md) · [React + Inertia](../react/scheduling.md) · [Vue + Inertia](../vue/scheduling.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/scheduling.md) · [Next.js](../nextjs/scheduling.md) · [React Native](../react-native/scheduling.md) · [Flutter & Dart](../flutter/scheduling.md)
 <!-- core-implementation-plan:end -->

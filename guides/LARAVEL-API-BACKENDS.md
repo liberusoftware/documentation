@@ -2,18 +2,18 @@
 
 Each product has a `project-{product}-laravel-api` repository: a dedicated Laravel 13 / PHP 8.5 HTTP backend that serves the matching product's independently deployed Next.js, Nuxt, React Native, Flutter, Dart mobile, and Dart desktop applications. One deployed product API backend supports multiple web, mobile, and desktop clients against the same authorized domain modules, persistence, and workflow contracts while each client maintains its own UI, build pipeline, and release lifecycle.
 
-The [repository map](../projects/REPOSITORIES.md#laravel-applications) lists every product's `-laravel-api` repository alongside its Filament, Inertia, web, mobile, and desktop presentation repositories. Provisioning a repository does not establish implemented endpoints or product parity; consult each repository's `README.md`, `composer.json`, committed lockfiles, and OpenAPI specification for verified operations.
+The [repository map](../projects/REPOSITORIES.md#laravel-applications) lists every product's `-laravel-api` repository alongside its Filament, Inertia, Laravel Rust, Laravel Go, web, mobile, and desktop repositories. Follow [standards/API.md](../standards/API.md), [architecture/API.md](../architecture/API.md), and the durable [laravel-api wayfinder specification](../projects/wayfinders/laravel-api.md) when implementing or verifying endpoints. Provisioning a repository does not establish implemented endpoints or product parity; consult each repository's `README.md`, `composer.json`, committed lockfiles, and OpenAPI 3.1 specification for verified operations.
 
 ## 1. Product API backend catalog
 
 | Product | Shared Laravel API backend | Product scope | API module catalog |
 | --- | --- | --- | --- |
-| Boilerplate Foundation | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) | [BOILERPLATE.md](../projects/boilerplate/BOILERPLATE.md) | [43 API plans](../projects/boilerplate/api/README.md) |
+| Boilerplate Foundation | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) | [BOILERPLATE.md](../projects/boilerplate/BOILERPLATE.md) | [68 API plans](../projects/boilerplate/api/README.md) |
 | Accounting ERP | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) | [ACCOUNTING.md](../projects/accounting/ACCOUNTING.md) | [241 API plans](../projects/accounting/api/README.md) |
 | Automation | [`project-automation-laravel-api`](https://github.com/liberusoftware/project-automation-laravel-api) | [AUTOMATION.md](../projects/automation/AUTOMATION.md) | [57 API plans](../projects/automation/api/README.md) |
-| Billing | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) | [BILLING.md](../projects/billing/BILLING.md) | [81 API plans](../projects/billing/api/README.md) |
+| Billing | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) | [BILLING.md](../projects/billing/BILLING.md) | [82 API plans](../projects/billing/api/README.md) |
 | Browser Game | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) | [BROWSER-GAME.md](../projects/browser-game/BROWSER-GAME.md) | [61 API plans](../projects/browser-game/api/README.md) |
-| CMS | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) | [CMS.md](../projects/cms/CMS.md) | [252 API plans](../projects/cms/api/README.md) |
+| CMS | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) | [CMS.md](../projects/cms/CMS.md) | [249 API plans](../projects/cms/api/README.md) |
 | Control Panel | [`project-control-panel-laravel-api`](https://github.com/liberusoftware/project-control-panel-laravel-api) | [CONTROL-PANEL.md](../projects/control-panel/CONTROL-PANEL.md) | [61 API plans](../projects/control-panel/api/README.md) |
 | CRM | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) | [CRM.md](../projects/crm/CRM.md) | [218 API plans](../projects/crm/api/README.md) |
 | Ecommerce | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) | [ECOMMERCE.md](../projects/ecommerce/ECOMMERCE.md) | [108 API plans](../projects/ecommerce/api/README.md) |
@@ -22,7 +22,7 @@ The [repository map](../projects/REPOSITORIES.md#laravel-applications) lists eve
 | Liberu Platform | [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) | [LIBERU.md](../projects/LIBERU.md) | [4 API plans](../projects/liberu/api/README.md) |
 | Maintenance | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) | [MAINTENANCE.md](../projects/maintenance/MAINTENANCE.md) | [60 API plans](../projects/maintenance/api/README.md) |
 | Music DAW | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) | [MUSIC.md](../projects/music/MUSIC.md) | [22 API plans](../projects/music/api/README.md) |
-| Real Estate | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) | [REAL-ESTATE.md](../projects/real-estate/REAL-ESTATE.md) | [70 API plans](../projects/real-estate/api/README.md) |
+| Real Estate | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) | [REAL-ESTATE.md](../projects/real-estate/REAL-ESTATE.md) | [65 API plans](../projects/real-estate/api/README.md) |
 | Social Network | [`project-social-network-laravel-api`](https://github.com/liberusoftware/project-social-network-laravel-api) | [SOCIAL-NETWORK.md](../projects/social-network/SOCIAL-NETWORK.md) | [59 API plans](../projects/social-network/api/README.md) |
 
 ## 2. Backend ownership and module composition
@@ -31,12 +31,12 @@ The `-laravel-api` application is the product's HTTP composition root:
 
 ```text
 project-{product}-laravel-api (Application composition root)
-  ├── Foundation modules (identity-core, organizations-teams, roles-permissions, api-access, audit, webhooks)
-  ├── Product domain modules (module-{capability} — owns domain rules, actions, queries, policies, migrations)
-  └── Matching API adapters (module-{capability}-api — owns Form Requests, Controllers, API Resources, OpenAPI fragment)
+  ├── Foundation modules (identity-core, organizations-teams, roles-permissions, tenancy, users-roles, api-access, audit, webhooks)
+  ├── Product domain modules (repo: module-{capability}, new Composer: liberusoftware/{capability})
+  └── Matching API adapters (repo: module-{capability}-api, new Composer: liberusoftware/{capability}-api)
 ```
 
-1. **One-to-one API adapters:** Every independent domain module that exposes HTTP operations provides a matching `module-{capability}-api` Composer package (installed and tracked under `/modules`). The `-laravel-api` host selects and enables those packages; it never collapses multiple independent domain modules into a monolithic controller layer.
+1. **One-to-one API adapters:** Every independent domain module that exposes HTTP operations provides a matching API adapter repository (`module-{capability}-api`; new Composer package `liberusoftware/{capability}-api`, preserving existing published manifests per [MODULES.md §9](../architecture/MODULES.md#9-naming-conventions)), installed and tracked under `/modules`. The `-laravel-api` host selects and enables those packages; it never collapses multiple independent domain modules into a monolithic controller layer.
 2. **Authoritative domain execution:** Controllers in `module-{capability}-api` validate transport shape, resolve the authenticated actor and active tenant/team/store context from trusted middleware, authorize through the domain policy, and delegate to typed public actions and queries in `module-{capability}`.
 3. **Tracked `/modules` policy:** Just like `-laravel-filament` and `-laravel-inertia-*` hosts, `-laravel-api` hosts keep installed `/modules` (and `/themes` where applicable) committed alongside `composer.lock` in accordance with [MODULES.md §6.2](../architecture/MODULES.md#62-tracked-modules-policy).
 4. **OpenAPI 3.1 aggregation:** Each `module-{capability}-api` package contributes a validated OpenAPI 3.1 fragment (`openapi/v1/{module}.yaml`). The `-laravel-api` host bundles enabled fragments into a single versioned product specification and fails CI on path, operation-ID, schema, or scope collisions. See [API.md §8](../architecture/API.md#8-openapi-and-contract-registry).
@@ -80,4 +80,4 @@ Clients own presentation, navigation, and local interaction state. They submit e
 - Configure each client with the deployed `-laravel-api` base URL and a supported major contract version (`/api/v1`). The frontend repository URL is never an API endpoint.
 - Establish authentication per audience: browser cookie/BFF flows require explicit origin, `SameSite`, and CSRF controls; native mobile and desktop clients use OAuth 2 Authorization Code + PKCE or scoped personal/device tokens in platform-secure storage.
 - Deploy backward-compatible `-laravel-api` changes before releasing dependent web, mobile, or desktop clients, and maintain old contract versions across the mobile/desktop binary support window.
-- Filament (`-laravel-filament`) and Laravel Inertia (`-laravel-inertia-react`, `-laravel-inertia-vue`) hosts remain full Laravel applications with their own server-side composition and session routes. See [API.md](../architecture/API.md), [MODULES.md](../architecture/MODULES.md), and [IMPLEMENTATION-WAYFINDERS.md](../projects/IMPLEMENTATION-WAYFINDERS.md).
+- Filament (`-laravel-filament`), Laravel Inertia (`-laravel-inertia-react`, `-laravel-inertia-vue`), [Laravel Rust](../standards/LARAVEL-RUST.md) (`-laravel-rust`), and [Laravel Go](../standards/LARAVEL-GO.md) (`-laravel-go`) hosts remain self-contained full-stack applications with their own server-side composition and session routes. When `-laravel-rust` or `-laravel-go` exposes `/api/v1` endpoints, it follows the exact same OpenAPI 3.1 and RFC 9457 wire contract as `-laravel-api`. See [API.md](../architecture/API.md), [standards/API.md](../standards/API.md), [MODULES.md](../architecture/MODULES.md), and [IMPLEMENTATION-WAYFINDERS.md](../projects/IMPLEMENTATION-WAYFINDERS.md).

@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-certificates.md) · [Filament 5](../filament/control-panel-certificates.md) · [Livewire 4](../livewire/control-panel-certificates.md) · [React + Inertia](../react/control-panel-certificates.md) · [Vue + Inertia](../vue/control-panel-certificates.md) · [Nuxt 4](../nuxt/control-panel-certificates.md) · [Next.js](../nextjs/control-panel-certificates.md) · [React Native](../react-native/control-panel-certificates.md) · [Flutter & Dart](../flutter/control-panel-certificates.md)
+- [HTTP API contract](../api/control-panel-certificates.md) · [Filament 5](../filament/control-panel-certificates.md) · [Livewire 4](../livewire/control-panel-certificates.md) · [React + Inertia](../react/control-panel-certificates.md) · [Vue + Inertia](../vue/control-panel-certificates.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-certificates.md) · [Next.js](../nextjs/control-panel-certificates.md) · [React Native](../react-native/control-panel-certificates.md) · [Flutter & Dart](../flutter/control-panel-certificates.md)
 <!-- core-implementation-plan:end -->

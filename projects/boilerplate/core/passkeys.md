@@ -1,5 +1,9 @@
 # Boilerplate: Passkeys and WebAuthn Core Module
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#passkeys). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Package contract
 
 **Design package identifier:** `module-passkeys`
@@ -47,5 +51,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/passkeys.md) · [Filament 5](../filament/passkeys.md) · [Livewire 4](../livewire/passkeys.md) · [React + Inertia](../react/passkeys.md) · [Vue + Inertia](../vue/passkeys.md) · [Nuxt 4](../nuxt/passkeys.md) · [Next.js](../nextjs/passkeys.md) · [React Native](../react-native/passkeys.md) · [Flutter & Dart](../flutter/passkeys.md)
+- [HTTP API contract](../api/passkeys.md) · [Filament 5](../filament/passkeys.md) · [Livewire 4](../livewire/passkeys.md) · [React + Inertia](../react/passkeys.md) · [Vue + Inertia](../vue/passkeys.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/passkeys.md) · [Next.js](../nextjs/passkeys.md) · [React Native](../react-native/passkeys.md) · [Flutter & Dart](../flutter/passkeys.md)
 <!-- core-implementation-plan:end -->

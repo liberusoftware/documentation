@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-notifications.md) · [Filament 5](../filament/social-network-notifications.md) · [Livewire 4](../livewire/social-network-notifications.md) · [React + Inertia](../react/social-network-notifications.md) · [Vue + Inertia](../vue/social-network-notifications.md) · [Nuxt 4](../nuxt/social-network-notifications.md) · [Next.js](../nextjs/social-network-notifications.md) · [React Native](../react-native/social-network-notifications.md) · [Flutter & Dart](../flutter/social-network-notifications.md)
+- [HTTP API contract](../api/social-network-notifications.md) · [Filament 5](../filament/social-network-notifications.md) · [Livewire 4](../livewire/social-network-notifications.md) · [React + Inertia](../react/social-network-notifications.md) · [Vue + Inertia](../vue/social-network-notifications.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-notifications.md) · [Next.js](../nextjs/social-network-notifications.md) · [React Native](../react-native/social-network-notifications.md) · [Flutter & Dart](../flutter/social-network-notifications.md)
 <!-- core-implementation-plan:end -->

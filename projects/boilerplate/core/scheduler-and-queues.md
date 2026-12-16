@@ -45,5 +45,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/scheduler-and-queues.md) · [Filament 5](../filament/scheduler-and-queues.md) · [Livewire 4](../livewire/scheduler-and-queues.md) · [React + Inertia](../react/scheduler-and-queues.md) · [Vue + Inertia](../vue/scheduler-and-queues.md) · [Nuxt 4](../nuxt/scheduler-and-queues.md) · [Next.js](../nextjs/scheduler-and-queues.md) · [React Native](../react-native/scheduler-and-queues.md) · [Flutter & Dart](../flutter/scheduler-and-queues.md)
+- [HTTP API contract](../api/scheduler-and-queues.md) · [Filament 5](../filament/scheduler-and-queues.md) · [Livewire 4](../livewire/scheduler-and-queues.md) · [React + Inertia](../react/scheduler-and-queues.md) · [Vue + Inertia](../vue/scheduler-and-queues.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/scheduler-and-queues.md) · [Next.js](../nextjs/scheduler-and-queues.md) · [React Native](../react-native/scheduler-and-queues.md) · [Flutter & Dart](../flutter/scheduler-and-queues.md)
 <!-- core-implementation-plan:end -->

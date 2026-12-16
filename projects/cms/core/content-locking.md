@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/content-locking.md) · [Filament 5](../filament/content-locking.md) · [Livewire 4](../livewire/content-locking.md) · [React + Inertia](../react/content-locking.md) · [Vue + Inertia](../vue/content-locking.md) · [Nuxt 4](../nuxt/content-locking.md) · [Next.js](../nextjs/content-locking.md) · [React Native](../react-native/content-locking.md) · [Flutter & Dart](../flutter/content-locking.md)
+- [HTTP API contract](../api/content-locking.md) · [Filament 5](../filament/content-locking.md) · [Livewire 4](../livewire/content-locking.md) · [React + Inertia](../react/content-locking.md) · [Vue + Inertia](../vue/content-locking.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/content-locking.md) · [Next.js](../nextjs/content-locking.md) · [React Native](../react-native/content-locking.md) · [Flutter & Dart](../flutter/content-locking.md)
 <!-- core-implementation-plan:end -->

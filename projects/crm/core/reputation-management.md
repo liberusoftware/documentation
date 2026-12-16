@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/reputation-management.md) · [Filament 5](../filament/reputation-management.md) · [Livewire 4](../livewire/reputation-management.md) · [React + Inertia](../react/reputation-management.md) · [Vue + Inertia](../vue/reputation-management.md) · [Nuxt 4](../nuxt/reputation-management.md) · [Next.js](../nextjs/reputation-management.md) · [React Native](../react-native/reputation-management.md) · [Flutter & Dart](../flutter/reputation-management.md)
+- [HTTP API contract](../api/reputation-management.md) · [Filament 5](../filament/reputation-management.md) · [Livewire 4](../livewire/reputation-management.md) · [React + Inertia](../react/reputation-management.md) · [Vue + Inertia](../vue/reputation-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/reputation-management.md) · [Next.js](../nextjs/reputation-management.md) · [React Native](../react-native/reputation-management.md) · [Flutter & Dart](../flutter/reputation-management.md)
 <!-- core-implementation-plan:end -->

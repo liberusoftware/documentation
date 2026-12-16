@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/purchase-orders.md) · [Filament 5](../filament/purchase-orders.md) · [Livewire 4](../livewire/purchase-orders.md) · [React + Inertia](../react/purchase-orders.md) · [Vue + Inertia](../vue/purchase-orders.md) · [Nuxt 4](../nuxt/purchase-orders.md) · [Next.js](../nextjs/purchase-orders.md) · [React Native](../react-native/purchase-orders.md) · [Flutter & Dart](../flutter/purchase-orders.md)
+- [HTTP API contract](../api/purchase-orders.md) · [Filament 5](../filament/purchase-orders.md) · [Livewire 4](../livewire/purchase-orders.md) · [React + Inertia](../react/purchase-orders.md) · [Vue + Inertia](../vue/purchase-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/purchase-orders.md) · [Next.js](../nextjs/purchase-orders.md) · [React Native](../react-native/purchase-orders.md) · [Flutter & Dart](../flutter/purchase-orders.md)
 <!-- core-implementation-plan:end -->

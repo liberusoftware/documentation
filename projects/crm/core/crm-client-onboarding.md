@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-client-onboarding.md) · [Filament 5](../filament/crm-client-onboarding.md) · [Livewire 4](../livewire/crm-client-onboarding.md) · [React + Inertia](../react/crm-client-onboarding.md) · [Vue + Inertia](../vue/crm-client-onboarding.md) · [Nuxt 4](../nuxt/crm-client-onboarding.md) · [Next.js](../nextjs/crm-client-onboarding.md) · [React Native](../react-native/crm-client-onboarding.md) · [Flutter & Dart](../flutter/crm-client-onboarding.md)
+- [HTTP API contract](../api/crm-client-onboarding.md) · [Filament 5](../filament/crm-client-onboarding.md) · [Livewire 4](../livewire/crm-client-onboarding.md) · [React + Inertia](../react/crm-client-onboarding.md) · [Vue + Inertia](../vue/crm-client-onboarding.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-client-onboarding.md) · [Next.js](../nextjs/crm-client-onboarding.md) · [React Native](../react-native/crm-client-onboarding.md) · [Flutter & Dart](../flutter/crm-client-onboarding.md)
 <!-- core-implementation-plan:end -->

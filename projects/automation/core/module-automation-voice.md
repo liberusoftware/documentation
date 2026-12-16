@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-automation-voice.md) · [Filament 5](../filament/module-automation-voice.md) · [Livewire 4](../livewire/module-automation-voice.md) · [React + Inertia](../react/module-automation-voice.md) · [Vue + Inertia](../vue/module-automation-voice.md) · [Nuxt 4](../nuxt/module-automation-voice.md) · [Next.js](../nextjs/module-automation-voice.md) · [React Native](../react-native/module-automation-voice.md) · [Flutter & Dart](../flutter/module-automation-voice.md)
+- [HTTP API contract](../api/module-automation-voice.md) · [Filament 5](../filament/module-automation-voice.md) · [Livewire 4](../livewire/module-automation-voice.md) · [React + Inertia](../react/module-automation-voice.md) · [Vue + Inertia](../vue/module-automation-voice.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-automation-voice.md) · [Next.js](../nextjs/module-automation-voice.md) · [React Native](../react-native/module-automation-voice.md) · [Flutter & Dart](../flutter/module-automation-voice.md)
 <!-- core-implementation-plan:end -->

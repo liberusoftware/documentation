@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/structured-collections.md) · [Filament 5](../filament/structured-collections.md) · [Livewire 4](../livewire/structured-collections.md) · [React + Inertia](../react/structured-collections.md) · [Vue + Inertia](../vue/structured-collections.md) · [Nuxt 4](../nuxt/structured-collections.md) · [Next.js](../nextjs/structured-collections.md) · [React Native](../react-native/structured-collections.md) · [Flutter & Dart](../flutter/structured-collections.md)
+- [HTTP API contract](../api/structured-collections.md) · [Filament 5](../filament/structured-collections.md) · [Livewire 4](../livewire/structured-collections.md) · [React + Inertia](../react/structured-collections.md) · [Vue + Inertia](../vue/structured-collections.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/structured-collections.md) · [Next.js](../nextjs/structured-collections.md) · [React Native](../react-native/structured-collections.md) · [Flutter & Dart](../flutter/structured-collections.md)
 <!-- core-implementation-plan:end -->

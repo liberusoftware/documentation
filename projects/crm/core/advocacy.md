@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/advocacy.md) · [Filament 5](../filament/advocacy.md) · [Livewire 4](../livewire/advocacy.md) · [React + Inertia](../react/advocacy.md) · [Vue + Inertia](../vue/advocacy.md) · [Nuxt 4](../nuxt/advocacy.md) · [Next.js](../nextjs/advocacy.md) · [React Native](../react-native/advocacy.md) · [Flutter & Dart](../flutter/advocacy.md)
+- [HTTP API contract](../api/advocacy.md) · [Filament 5](../filament/advocacy.md) · [Livewire 4](../livewire/advocacy.md) · [React + Inertia](../react/advocacy.md) · [Vue + Inertia](../vue/advocacy.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/advocacy.md) · [Next.js](../nextjs/advocacy.md) · [React Native](../react-native/advocacy.md) · [Flutter & Dart](../flutter/advocacy.md)
 <!-- core-implementation-plan:end -->

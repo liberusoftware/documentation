@@ -68,5 +68,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-offline-and-pwa.md) · [Filament 5](../filament/cms-offline-and-pwa.md) · [Livewire 4](../livewire/cms-offline-and-pwa.md) · [React + Inertia](../react/cms-offline-and-pwa.md) · [Vue + Inertia](../vue/cms-offline-and-pwa.md) · [Nuxt 4](../nuxt/cms-offline-and-pwa.md) · [Next.js](../nextjs/cms-offline-and-pwa.md) · [React Native](../react-native/cms-offline-and-pwa.md) · [Flutter & Dart](../flutter/cms-offline-and-pwa.md)
+- [HTTP API contract](../api/cms-offline-and-pwa.md) · [Filament 5](../filament/cms-offline-and-pwa.md) · [Livewire 4](../livewire/cms-offline-and-pwa.md) · [React + Inertia](../react/cms-offline-and-pwa.md) · [Vue + Inertia](../vue/cms-offline-and-pwa.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-offline-and-pwa.md) · [Next.js](../nextjs/cms-offline-and-pwa.md) · [React Native](../react-native/cms-offline-and-pwa.md) · [Flutter & Dart](../flutter/cms-offline-and-pwa.md)
 <!-- core-implementation-plan:end -->

@@ -5,9 +5,11 @@ Nuxt 4 is used for Vue SSR, public sites, and API-consuming applications. It pro
 ## Data example
 
 ```ts
-const { data, error, pending } = await useFetch("/api/v1/records", {
-  query: { page: 1 },
+const { data, error, status } = await useFetch('/api/v1/records', {
+  key: `records:${teamId}:${cursor ?? 'first'}`,
+  query: { 'page[size]': 25, ...(cursor ? { 'page[after]': cursor } : {}) },
 });
+// Loading state in Nuxt 4: status.value === 'pending'
 ```
 
 Keep secrets in private runtime configuration or server routes, validate external responses, configure caching deliberately, handle hydration differences, and apply authorization at the API boundary even when a route is hidden. Choose SSR, static, or client rendering per data sensitivity and freshness requirements.

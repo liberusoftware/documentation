@@ -65,5 +65,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-revisions.md) · [Filament 5](../filament/cms-revisions.md) · [Livewire 4](../livewire/cms-revisions.md) · [React + Inertia](../react/cms-revisions.md) · [Vue + Inertia](../vue/cms-revisions.md) · [Nuxt 4](../nuxt/cms-revisions.md) · [Next.js](../nextjs/cms-revisions.md) · [React Native](../react-native/cms-revisions.md) · [Flutter & Dart](../flutter/cms-revisions.md)
+- [HTTP API contract](../api/cms-revisions.md) · [Filament 5](../filament/cms-revisions.md) · [Livewire 4](../livewire/cms-revisions.md) · [React + Inertia](../react/cms-revisions.md) · [Vue + Inertia](../vue/cms-revisions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-revisions.md) · [Next.js](../nextjs/cms-revisions.md) · [React Native](../react-native/cms-revisions.md) · [Flutter & Dart](../flutter/cms-revisions.md)
 <!-- core-implementation-plan:end -->

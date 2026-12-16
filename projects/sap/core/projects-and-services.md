@@ -85,5 +85,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/projects-and-services.md) · [Filament 5](../filament/projects-and-services.md) · [Livewire 4](../livewire/projects-and-services.md) · [React + Inertia](../react/projects-and-services.md) · [Vue + Inertia](../vue/projects-and-services.md) · [Nuxt 4](../nuxt/projects-and-services.md) · [Next.js](../nextjs/projects-and-services.md) · [React Native](../react-native/projects-and-services.md) · [Flutter & Dart](../flutter/projects-and-services.md)
+- [HTTP API contract](../api/projects-and-services.md) · [Filament 5](../filament/projects-and-services.md) · [Livewire 4](../livewire/projects-and-services.md) · [React + Inertia](../react/projects-and-services.md) · [Vue + Inertia](../vue/projects-and-services.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/projects-and-services.md) · [Next.js](../nextjs/projects-and-services.md) · [React Native](../react-native/projects-and-services.md) · [Flutter & Dart](../flutter/projects-and-services.md)
 <!-- core-implementation-plan:end -->

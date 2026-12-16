@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/job-estimates.md) · [Filament 5](../filament/job-estimates.md) · [Livewire 4](../livewire/job-estimates.md) · [React + Inertia](../react/job-estimates.md) · [Vue + Inertia](../vue/job-estimates.md) · [Nuxt 4](../nuxt/job-estimates.md) · [Next.js](../nextjs/job-estimates.md) · [React Native](../react-native/job-estimates.md) · [Flutter & Dart](../flutter/job-estimates.md)
+- [HTTP API contract](../api/job-estimates.md) · [Filament 5](../filament/job-estimates.md) · [Livewire 4](../livewire/job-estimates.md) · [React + Inertia](../react/job-estimates.md) · [Vue + Inertia](../vue/job-estimates.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/job-estimates.md) · [Next.js](../nextjs/job-estimates.md) · [React Native](../react-native/job-estimates.md) · [Flutter & Dart](../flutter/job-estimates.md)
 <!-- core-implementation-plan:end -->

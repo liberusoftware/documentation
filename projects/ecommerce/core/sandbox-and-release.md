@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sandbox-and-release.md) · [Filament 5](../filament/sandbox-and-release.md) · [Livewire 4](../livewire/sandbox-and-release.md) · [React + Inertia](../react/sandbox-and-release.md) · [Vue + Inertia](../vue/sandbox-and-release.md) · [Nuxt 4](../nuxt/sandbox-and-release.md) · [Next.js](../nextjs/sandbox-and-release.md) · [React Native](../react-native/sandbox-and-release.md) · [Flutter & Dart](../flutter/sandbox-and-release.md)
+- [HTTP API contract](../api/sandbox-and-release.md) · [Filament 5](../filament/sandbox-and-release.md) · [Livewire 4](../livewire/sandbox-and-release.md) · [React + Inertia](../react/sandbox-and-release.md) · [Vue + Inertia](../vue/sandbox-and-release.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sandbox-and-release.md) · [Next.js](../nextjs/sandbox-and-release.md) · [React Native](../react-native/sandbox-and-release.md) · [Flutter & Dart](../flutter/sandbox-and-release.md)
 <!-- core-implementation-plan:end -->

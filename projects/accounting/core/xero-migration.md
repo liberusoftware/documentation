@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/xero-migration.md) · [Filament 5](../filament/xero-migration.md) · [Livewire 4](../livewire/xero-migration.md) · [React + Inertia](../react/xero-migration.md) · [Vue + Inertia](../vue/xero-migration.md) · [Nuxt 4](../nuxt/xero-migration.md) · [Next.js](../nextjs/xero-migration.md) · [React Native](../react-native/xero-migration.md) · [Flutter & Dart](../flutter/xero-migration.md)
+- [HTTP API contract](../api/xero-migration.md) · [Filament 5](../filament/xero-migration.md) · [Livewire 4](../livewire/xero-migration.md) · [React + Inertia](../react/xero-migration.md) · [Vue + Inertia](../vue/xero-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/xero-migration.md) · [Next.js](../nextjs/xero-migration.md) · [React Native](../react-native/xero-migration.md) · [Flutter & Dart](../flutter/xero-migration.md)
 <!-- core-implementation-plan:end -->

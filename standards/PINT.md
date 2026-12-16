@@ -5,7 +5,7 @@ Liberu uses [Laravel Pint](https://laravel.com/docs/13.x/pint) as the canonical 
 ## Policy
 
 - Pin Pint in the repository’s Composer development dependencies and use the lock file as the version authority.
-- Use the strictest supported preset/configuration for the repository, normally `laravel:pint` with all applicable risky rules enabled only when explicitly reviewed and safe.
+- Use the strictest supported preset/configuration for the repository, normally the `laravel` preset (or `per` where a package explicitly targets PHP-FIG PER Coding Style 2.0) in `pint.json`, with reviewed strict rules enabled and documented. Note: `laravel:pint` is not a valid Pint preset name.
 - Format owned PHP source, tests, migrations, seeders, factories, configuration, commands, providers, and package code.
 - Do not format vendor code, generated files, build artifacts, or third-party source. Exclusions must be narrow, documented, and reviewed.
 - Run Pint before committing and in CI. A pull request fails when formatting changes are required.
@@ -32,4 +32,4 @@ Pint does not replace static analysis, architecture checks, security review, tes
 
 - [Laravel Pint documentation](https://laravel.com/docs/13.x/pint)
 - [Laravel Pint GitHub repository](https://github.com/laravel/pint)
-- [PHP-FIG PSR-12](https://www.php-fig.org/psr/psr-12/)
+- [PHP-FIG PER Coding Style 2.0](https://www.php-fig.org/per/coding-style/) (successor to [PSR-12](https://www.php-fig.org/psr/psr-12/))

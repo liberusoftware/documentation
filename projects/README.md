@@ -27,6 +27,10 @@ Use the [repository catalog](REPOSITORIES.md) to choose a project skeleton by pr
 
 - [Core module implementations](../modules/core/README.md)
 - [API module implementations](../modules/api/README.md)
+- [Laravel Go full-stack module implementations](../modules/laravel-go/README.md) · [Wayfinder](wayfinders/laravel-go.md) (replaces Laravel PHP backend/API, reuses Inertia React/Vue frontend modules)
+- [Laravel Rust full-stack module implementations](../modules/laravel-rust/README.md) · [Wayfinder](wayfinders/laravel-rust.md) (replaces Laravel PHP backend/API, reuses Inertia React/Vue frontend modules)
+- [React + Inertia module implementations](../modules/react/README.md)
+- [Vue + Inertia module implementations](../modules/vue/README.md)
 - [Mobile module implementations](../modules/mobile/README.md)
 - [React Native + Expo module implementations](../modules/react-native/README.md)
 - [Flutter + Dart module implementations](../modules/flutter/README.md)

@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/moderation.md) · [Filament 5](../filament/moderation.md) · [Livewire 4](../livewire/moderation.md) · [React + Inertia](../react/moderation.md) · [Vue + Inertia](../vue/moderation.md) · [Nuxt 4](../nuxt/moderation.md) · [Next.js](../nextjs/moderation.md) · [React Native](../react-native/moderation.md) · [Flutter & Dart](../flutter/moderation.md)
+- [HTTP API contract](../api/moderation.md) · [Filament 5](../filament/moderation.md) · [Livewire 4](../livewire/moderation.md) · [React + Inertia](../react/moderation.md) · [Vue + Inertia](../vue/moderation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/moderation.md) · [Next.js](../nextjs/moderation.md) · [React Native](../react-native/moderation.md) · [Flutter & Dart](../flutter/moderation.md)
 <!-- core-implementation-plan:end -->

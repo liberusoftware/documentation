@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/templates-and-snapshots.md) · [Filament 5](../filament/templates-and-snapshots.md) · [Livewire 4](../livewire/templates-and-snapshots.md) · [React + Inertia](../react/templates-and-snapshots.md) · [Vue + Inertia](../vue/templates-and-snapshots.md) · [Nuxt 4](../nuxt/templates-and-snapshots.md) · [Next.js](../nextjs/templates-and-snapshots.md) · [React Native](../react-native/templates-and-snapshots.md) · [Flutter & Dart](../flutter/templates-and-snapshots.md)
+- [HTTP API contract](../api/templates-and-snapshots.md) · [Filament 5](../filament/templates-and-snapshots.md) · [Livewire 4](../livewire/templates-and-snapshots.md) · [React + Inertia](../react/templates-and-snapshots.md) · [Vue + Inertia](../vue/templates-and-snapshots.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/templates-and-snapshots.md) · [Next.js](../nextjs/templates-and-snapshots.md) · [React Native](../react-native/templates-and-snapshots.md) · [Flutter & Dart](../flutter/templates-and-snapshots.md)
 <!-- core-implementation-plan:end -->

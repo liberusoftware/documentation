@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/prompt-registry.md) · [Filament 5](../filament/prompt-registry.md) · [Livewire 4](../livewire/prompt-registry.md) · [React + Inertia](../react/prompt-registry.md) · [Vue + Inertia](../vue/prompt-registry.md) · [Nuxt 4](../nuxt/prompt-registry.md) · [Next.js](../nextjs/prompt-registry.md) · [React Native](../react-native/prompt-registry.md) · [Flutter & Dart](../flutter/prompt-registry.md)
+- [HTTP API contract](../api/prompt-registry.md) · [Filament 5](../filament/prompt-registry.md) · [Livewire 4](../livewire/prompt-registry.md) · [React + Inertia](../react/prompt-registry.md) · [Vue + Inertia](../vue/prompt-registry.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/prompt-registry.md) · [Next.js](../nextjs/prompt-registry.md) · [React Native](../react-native/prompt-registry.md) · [Flutter & Dart](../flutter/prompt-registry.md)
 <!-- core-implementation-plan:end -->

@@ -87,5 +87,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/inventory-accounting.md) · [Filament 5](../filament/inventory-accounting.md) · [Livewire 4](../livewire/inventory-accounting.md) · [React + Inertia](../react/inventory-accounting.md) · [Vue + Inertia](../vue/inventory-accounting.md) · [Nuxt 4](../nuxt/inventory-accounting.md) · [Next.js](../nextjs/inventory-accounting.md) · [React Native](../react-native/inventory-accounting.md) · [Flutter & Dart](../flutter/inventory-accounting.md)
+- [HTTP API contract](../api/inventory-accounting.md) · [Filament 5](../filament/inventory-accounting.md) · [Livewire 4](../livewire/inventory-accounting.md) · [React + Inertia](../react/inventory-accounting.md) · [Vue + Inertia](../vue/inventory-accounting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/inventory-accounting.md) · [Next.js](../nextjs/inventory-accounting.md) · [React Native](../react-native/inventory-accounting.md) · [Flutter & Dart](../flutter/inventory-accounting.md)
 <!-- core-implementation-plan:end -->

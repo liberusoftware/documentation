@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/commercial.md) · [Filament 5](../filament/commercial.md) · [Livewire 4](../livewire/commercial.md) · [React + Inertia](../react/commercial.md) · [Vue + Inertia](../vue/commercial.md) · [Nuxt 4](../nuxt/commercial.md) · [Next.js](../nextjs/commercial.md) · [React Native](../react-native/commercial.md) · [Flutter & Dart](../flutter/commercial.md)
+- [HTTP API contract](../api/commercial.md) · [Filament 5](../filament/commercial.md) · [Livewire 4](../livewire/commercial.md) · [React + Inertia](../react/commercial.md) · [Vue + Inertia](../vue/commercial.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/commercial.md) · [Next.js](../nextjs/commercial.md) · [React Native](../react-native/commercial.md) · [Flutter & Dart](../flutter/commercial.md)
 <!-- core-implementation-plan:end -->

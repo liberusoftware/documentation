@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/engagement.md) · [Filament 5](../filament/engagement.md) · [Livewire 4](../livewire/engagement.md) · [React + Inertia](../react/engagement.md) · [Vue + Inertia](../vue/engagement.md) · [Nuxt 4](../nuxt/engagement.md) · [Next.js](../nextjs/engagement.md) · [React Native](../react-native/engagement.md) · [Flutter & Dart](../flutter/engagement.md)
+- [HTTP API contract](../api/engagement.md) · [Filament 5](../filament/engagement.md) · [Livewire 4](../livewire/engagement.md) · [React + Inertia](../react/engagement.md) · [Vue + Inertia](../vue/engagement.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/engagement.md) · [Next.js](../nextjs/engagement.md) · [React Native](../react-native/engagement.md) · [Flutter & Dart](../flutter/engagement.md)
 <!-- core-implementation-plan:end -->

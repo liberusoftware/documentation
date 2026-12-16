@@ -5,13 +5,17 @@ Filament 5 is the server-driven Laravel UI used for administration, operations, 
 ## Adapter example
 
 ```php
+use Filament\Forms\Components\TextInput;
+use Filament\Resources\Resource;
+use Filament\Schemas\Schema;
+
 final class RecordResource extends Resource
 {
     protected static ?string $model = Record::class;
 
-    public static function form(Form $form): Form
+    public static function form(Schema $schema): Schema
     {
-        return $form->schema([
+        return $schema->components([
             TextInput::make('name')->required()->maxLength(160),
         ]);
     }

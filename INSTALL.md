@@ -24,6 +24,8 @@ Liberu application repositories are published under the [liberusoftware](https:/
 | Real Estate    | [project-real-estate-laravel-filament](https://github.com/liberusoftware/project-real-estate-laravel-filament)       | [Scope](projects/real-estate/REAL-ESTATE.md) · [Features](projects/real-estate/features/README.md) · [API](projects/real-estate/api/README.md)             |
 | Enterprise SAP | [project-enterprise-sap-laravel-filament](https://github.com/liberusoftware/project-enterprise-sap-laravel-filament) | [Scope](projects/sap/SAP.md) · [Current foundation](projects/sap/SOURCE-APPLICATION.md) · [Development](projects/sap/DEVELOPMENT.md) |
 | Social Network | [project-social-network-laravel-filament](https://github.com/liberusoftware/project-social-network-laravel-filament) | [Scope](projects/social-network/SOCIAL-NETWORK.md) · [Features](projects/social-network/features/README.md) · [API](projects/social-network/api/README.md) |
+| Liberu Music DAW | [project-music-daw-laravel-filament](https://github.com/liberusoftware/project-music-daw-laravel-filament) | [Scope](projects/music/MUSIC.md) · [Features](projects/music/features/README.md) · [API](projects/music/api/README.md) |
+| Liberu Platform | [project-liberu-official-laravel-filament](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | [Scope](projects/LIBERU.md) · [Features](projects/liberu/features/README.md) · [API](projects/liberu/api/README.md) |
 
 The organization’s [repositories page](https://github.com/orgs/liberusoftware/repositories) is the current catalogue. The SAP application is a foundation host; its proposed enterprise business domains are distinct from verified implementation. Liberu cross-product orchestration remains a composition/planning scope. The [complete source inventory](architecture/SOURCE-INVENTORY.md) records the 14 observed application repositories.
 
@@ -43,7 +45,10 @@ For each selected feature, identify its actual core package through the project 
 | Server-driven UI        | [Livewire implementations](modules/livewire/README.md)                                      | [Livewire](standards/LIVEWIRE.md)                             |
 | React application UI    | [React + Inertia implementations](modules/react/README.md)                                  | [React](standards/REACT.md) · [Inertia](standards/INERTIA.md) |
 | Vue application UI      | [Vue + Inertia implementations](modules/vue/README.md)                                      | [Vue](standards/VUE.md) · [Inertia](standards/INERTIA.md)     |
+| Full-stack Rust + Inertia | [Laravel Rust implementations](modules/laravel-rust/README.md)                            | [Laravel Rust](standards/LARAVEL-RUST.md) · [Inertia](standards/INERTIA.md) |
+| Full-stack Go + Inertia | [Laravel Go implementations](modules/laravel-go/README.md)                                  | [Laravel Go](standards/LARAVEL-GO.md) · [Inertia](standards/INERTIA.md) |
 | Vue SSR/API application | [Nuxt implementations](modules/nuxt/README.md)                                              | [Nuxt](standards/NUXT.md)                                     |
+| React SSR/API application | [Next.js implementations](modules/nextjs/README.md)                                       | [Next.js](standards/NEXTJS.md)                                |
 
 The same module may have API, Filament, Livewire, React, Vue, Nuxt, React Native, and Flutter adapters. Each adapter presents only its matching module and never duplicates its domain rules or private data. Mobile installations must also follow [mobile architecture](architecture/MOBILE.md), including credential storage, offline policy, device permissions, release signing, and supported OS documentation.
 
@@ -53,7 +58,9 @@ Choose an [adoption profile](architecture/ADOPTION.md) before selecting infrastr
 
 Confirm the selected project README and CI matrix before installing. The current Liberu baseline is:
 
-- PHP 8.5 and Composer 2
+- PHP 8.5 and Composer 2 (for Laravel PHP hosts)
+- Rust stable (Edition 2024, pinned via `rust-toolchain.toml`) and Cargo (for [Laravel Rust](guides/presentation/LARAVEL-RUST.md) hosts)
+- Go 1.24+ (pinned via `go.mod`) (for [Laravel Go](guides/presentation/LARAVEL-GO.md) hosts)
 - Laravel 13
 - Node.js 22+ and the project’s locked package manager
 - Filament 5 and Livewire 4 where selected

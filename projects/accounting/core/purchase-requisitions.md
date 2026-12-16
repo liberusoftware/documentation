@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/purchase-requisitions.md) · [Filament 5](../filament/purchase-requisitions.md) · [Livewire 4](../livewire/purchase-requisitions.md) · [React + Inertia](../react/purchase-requisitions.md) · [Vue + Inertia](../vue/purchase-requisitions.md) · [Nuxt 4](../nuxt/purchase-requisitions.md) · [Next.js](../nextjs/purchase-requisitions.md) · [React Native](../react-native/purchase-requisitions.md) · [Flutter & Dart](../flutter/purchase-requisitions.md)
+- [HTTP API contract](../api/purchase-requisitions.md) · [Filament 5](../filament/purchase-requisitions.md) · [Livewire 4](../livewire/purchase-requisitions.md) · [React + Inertia](../react/purchase-requisitions.md) · [Vue + Inertia](../vue/purchase-requisitions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/purchase-requisitions.md) · [Next.js](../nextjs/purchase-requisitions.md) · [React Native](../react-native/purchase-requisitions.md) · [Flutter & Dart](../flutter/purchase-requisitions.md)
 <!-- core-implementation-plan:end -->

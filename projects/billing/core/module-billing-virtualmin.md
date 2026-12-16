@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-virtualmin.md) · [Filament 5](../filament/module-billing-virtualmin.md) · [Livewire 4](../livewire/module-billing-virtualmin.md) · [React + Inertia](../react/module-billing-virtualmin.md) · [Vue + Inertia](../vue/module-billing-virtualmin.md) · [Nuxt 4](../nuxt/module-billing-virtualmin.md) · [Next.js](../nextjs/module-billing-virtualmin.md) · [React Native](../react-native/module-billing-virtualmin.md) · [Flutter & Dart](../flutter/module-billing-virtualmin.md)
+- [HTTP API contract](../api/module-billing-virtualmin.md) · [Filament 5](../filament/module-billing-virtualmin.md) · [Livewire 4](../livewire/module-billing-virtualmin.md) · [React + Inertia](../react/module-billing-virtualmin.md) · [Vue + Inertia](../vue/module-billing-virtualmin.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-virtualmin.md) · [Next.js](../nextjs/module-billing-virtualmin.md) · [React Native](../react-native/module-billing-virtualmin.md) · [Flutter & Dart](../flutter/module-billing-virtualmin.md)
 <!-- core-implementation-plan:end -->

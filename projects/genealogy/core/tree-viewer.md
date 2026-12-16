@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/tree-viewer.md) · [Filament 5](../filament/tree-viewer.md) · [Livewire 4](../livewire/tree-viewer.md) · [React + Inertia](../react/tree-viewer.md) · [Vue + Inertia](../vue/tree-viewer.md) · [Nuxt 4](../nuxt/tree-viewer.md) · [Next.js](../nextjs/tree-viewer.md) · [React Native](../react-native/tree-viewer.md) · [Flutter & Dart](../flutter/tree-viewer.md)
+- [HTTP API contract](../api/tree-viewer.md) · [Filament 5](../filament/tree-viewer.md) · [Livewire 4](../livewire/tree-viewer.md) · [React + Inertia](../react/tree-viewer.md) · [Vue + Inertia](../vue/tree-viewer.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/tree-viewer.md) · [Next.js](../nextjs/tree-viewer.md) · [React Native](../react-native/tree-viewer.md) · [Flutter & Dart](../flutter/tree-viewer.md)
 <!-- core-implementation-plan:end -->

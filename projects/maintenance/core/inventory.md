@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/inventory.md) · [Filament 5](../filament/inventory.md) · [Livewire 4](../livewire/inventory.md) · [React + Inertia](../react/inventory.md) · [Vue + Inertia](../vue/inventory.md) · [Nuxt 4](../nuxt/inventory.md) · [Next.js](../nextjs/inventory.md) · [React Native](../react-native/inventory.md) · [Flutter & Dart](../flutter/inventory.md)
+- [HTTP API contract](../api/inventory.md) · [Filament 5](../filament/inventory.md) · [Livewire 4](../livewire/inventory.md) · [React + Inertia](../react/inventory.md) · [Vue + Inertia](../vue/inventory.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/inventory.md) · [Next.js](../nextjs/inventory.md) · [React Native](../react-native/inventory.md) · [Flutter & Dart](../flutter/inventory.md)
 <!-- core-implementation-plan:end -->

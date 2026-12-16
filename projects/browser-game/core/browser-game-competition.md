@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/browser-game-competition.md) · [Filament 5](../filament/browser-game-competition.md) · [Livewire 4](../livewire/browser-game-competition.md) · [React + Inertia](../react/browser-game-competition.md) · [Vue + Inertia](../vue/browser-game-competition.md) · [Nuxt 4](../nuxt/browser-game-competition.md) · [Next.js](../nextjs/browser-game-competition.md) · [React Native](../react-native/browser-game-competition.md) · [Flutter & Dart](../flutter/browser-game-competition.md)
+- [HTTP API contract](../api/browser-game-competition.md) · [Filament 5](../filament/browser-game-competition.md) · [Livewire 4](../livewire/browser-game-competition.md) · [React + Inertia](../react/browser-game-competition.md) · [Vue + Inertia](../vue/browser-game-competition.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/browser-game-competition.md) · [Next.js](../nextjs/browser-game-competition.md) · [React Native](../react-native/browser-game-competition.md) · [Flutter & Dart](../flutter/browser-game-competition.md)
 <!-- core-implementation-plan:end -->

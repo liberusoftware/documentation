@@ -44,30 +44,26 @@ An application may expose a smaller curated surface than the sum of installed mo
 
 ## 4. Package and repository design
 
-Domain packages do not depend on Laravel HTTP controllers, OpenAPI tools, or a specific transport. Every independent domain module requiring an HTTP API has one matching API presentation package. The package name starts with `module-`, contains the complete independent domain module name, and ends with `-api`:
+Domain packages do not depend on HTTP controllers, OpenAPI tools, or a specific transport. Every independent domain module requiring an HTTP API has one matching API presentation package.
 
-```text
-module-{independent-module-name}-api
-```
+In accordance with [MODULES.md §9](MODULES.md#9-naming-conventions), **GitHub repository slugs** use the `module-` prefix (`module-{independent-module-name}-api`), while **new Composer/Packagist package names omit `module-`** (`liberusoftware/{independent-module-name}-api`). Existing published manifests that already declare `liberusoftware/module-*-api` remain authoritative for backwards compatibility.
 
-Examples:
-
-| Domain module      | Matching API module           |
-| ------------------ | ----------------------------- |
-| `cms-content`      | `module-cms-content-api`      |
-| `cms-pages`        | `module-cms-pages-api`        |
-| `billing-invoices` | `module-billing-invoices-api` |
-| `payment-core`     | `module-payment-core-api`     |
-
-The rule applies to the GitHub repository, Composer package basename, installer name, manifest identity, and installed directory. For example, `liberusoftware/module-cms-content-api` installs to `/modules/module-cms-content-api`.
+| Domain module | GitHub repository (`liberusoftware/*`) | New Composer / Packagist name | Installed directory |
+| --- | --- | --- | --- |
+| `cms-content` | `module-cms-content-api` | `liberusoftware/cms-content-api` | `/modules/cms-content-api` |
+| `cms-pages` | `module-cms-pages-api` | `liberusoftware/cms-pages-api` | `/modules/cms-pages-api` |
+| `billing-invoices` | `module-billing-invoices-api` | `liberusoftware/billing-invoices-api` | `/modules/billing-invoices-api` |
+| `payment-core` | `module-payment-core-api` | `liberusoftware/payment-core-api` | `/modules/payment-core-api` |
 
 ```text
 liberusoftware/payment-contracts
         ^
 liberusoftware/payment-core
         ^
-liberusoftware/module-payment-core-api  # requests, resources, routes, OpenAPI fragment
+liberusoftware/payment-core-api   # repo: module-payment-core-api (requests, resources, routes, OpenAPI fragment)
 ```
+
+For full-stack [Laravel Rust](../standards/LARAVEL-RUST.md) and [Laravel Go](../standards/LARAVEL-GO.md) hosts that expose `/api/v1` endpoints, the same wire contract, OpenAPI 3.1 schemas, Problem Details, and status codes apply natively within `module-{capability}-laravel-rust` and `module-{capability}-laravel-go`.
 
 API packages are Composer modules installed under `/modules` according to `MODULES.md`. Each API module declares its one matching domain module as a required dependency, invokes only that module's public domain actions/queries and policies, and owns only that module's HTTP contract. It never reimplements business rules, queries another module's private tables, or exposes another independent module's resources for convenience.
 
@@ -140,9 +136,19 @@ Rules:
 
 JSON property names use `snake_case`. Public names remain stable after release.
 
+### 6.1 Operation ID grammar
+
+Every OpenAPI operation declares a globally unique, dot-separated `operationId` using lowercase segments:
+
+```text
+{module}.{resource}.{action}
+```
+
+Examples: `crm.contacts.list`, `crm.contacts.show`, `crm.contacts.create`, `billing.invoices.finalize`, `enterprise.finance.post`, `operations.show`, `operations.cancel`. Standard CRUD action verbs are `list`, `show`, `create`, `update`, `delete`; domain commands use explicit imperative verbs (`finalize`, `approve`, `capture`, `refund`, `cancel`, `rotate`).
+
 ## 7. API versioning and lifecycle
 
-The major version appears in the path (`/api/v1`). Minor compatible additions do not change the path.
+The major version appears in the path (`/api/v1`). Minor compatible additions do not change the path. Every API host exposes unauthenticated liveness (`GET /api/v1/health`) and safe contract metadata (`GET /api/v1/meta`, returning supported major versions and OpenAPI spec version without internal stack/secret disclosure).
 
 ### Compatible changes
 
@@ -158,20 +164,105 @@ Clients must ignore unknown response properties. Servers must not silently reint
 - Change property type, meaning, required status, default, authorization, or ordering contract.
 - Change money, timezone, pagination, identifier, or error semantics.
 
-Breaking changes require a new major API version or an approved migration strategy. Support overlapping versions for a documented period based on project policy.
+Breaking changes require a new major API version or an approved migration strategy. Support overlapping major versions for a documented window (minimum 6 months for external/mobile/desktop binary clients unless an emergency security fix shortens it).
 
-Deprecated responses include standard deprecation/sunset metadata where supported, link to migration guidance, and emit usage telemetry. Changelogs identify affected clients, replacement, dates, and removal version. Security fixes may shorten the normal lifecycle with explicit communication.
+### Deprecation and Sunset headers
+
+Deprecated endpoints and versions must emit standard HTTP lifecycle headers on responses:
+
+```http
+Deprecation: @1782864000
+Sunset: Thu, 01 Jan 2027 00:00:00 GMT
+Link: <https://docs.liberusoftware.com/api/v1/deprecations/contacts-legacy>; rel="deprecation",
+      <https://api.example.com/api/v2/crm/contacts>; rel="successor-version"
+```
+
+- `Deprecation` follows [RFC 9745](https://www.rfc-editor.org/rfc/rfc9745) (HTTP structured integer Unix timestamp `@<seconds>` or boolean `true`).
+- `Sunset` follows [RFC 8594](https://www.rfc-editor.org/rfc/rfc8594) (IMF-fixdate HTTP date when removal occurs).
+- `Link` follows [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288) with `rel="deprecation"` and, when replaced, `rel="successor-version"`.
+- Emit deprecation usage telemetry (credential/app ID, route, version) and record migration guidance in the changelog.
 
 ## 8. OpenAPI and contract registry
 
-REST APIs use OpenAPI 3.1 or the current organization-approved compatible version.
+REST APIs use **OpenAPI 3.1.0** (`jsonSchemaDialect: https://json-schema.org/draft/2020-12/schema`).
 
-- Every API module owns a validated OpenAPI fragment with stable operation IDs and reusable schemas.
-- The application build combines enabled fragments into one canonical specification and rejects path, operation-ID, schema, or security collisions.
-- The generated specification is available as a versioned build artifact and at an authenticated/public documentation endpoint according to exposure policy.
-- Implementation, examples, validation, and OpenAPI schemas must agree; CI detects drift.
-- Breaking-change detection compares the proposed specification with the latest supported release.
-- Public SDKs and typed clients are generated only from released specifications and include their generator/spec version.
+- Every API module owns a validated fragment at `openapi/v1/{module}.yaml` with stable `operationId`s, explicit `additionalProperties: false` on request bodies, and reusable schemas under `components/`.
+- Custom Liberu metadata extensions document ownership and runtime contracts on every operation:
+  - `x-liberu-module`: owning module manifest name (e.g., `crm-contacts`)
+  - `x-liberu-audience`: array of permitted audiences (`public`, `customer`, `partner`, `staff`, `management`, `service`)
+  - `x-liberu-classification`: highest data sensitivity (`public`, `internal`, `personal`, `financial`, `confidential`, `secret`)
+  - `x-liberu-idempotency`: `required`, `optional`, or `not-applicable`
+  - `x-liberu-concurrency`: `etag-required`, `etag-optional`, or `none`
+  - `x-liberu-rate-limit`: rate-limit policy class (`auth`, `read`, `write`, `bulk`, `webhook`)
+- Canonical OpenAPI 3.1 fragment skeleton:
+
+```yaml
+openapi: 3.1.0
+jsonSchemaDialect: https://json-schema.org/draft/2020-12/schema
+info:
+  title: Liberu Billing Invoices API
+  version: 1.0.0
+security:
+  - bearerAuth: []
+paths:
+  /api/v1/billing/invoices/{invoice_id}/finalize:
+    post:
+      operationId: billing.invoices.finalize
+      x-liberu-module: billing-invoices
+      x-liberu-audience: [staff, service]
+      x-liberu-classification: financial
+      x-liberu-idempotency: required
+      x-liberu-concurrency: etag-required
+      x-liberu-rate-limit: write
+      security:
+        - bearerAuth: [billing.invoices.finalize]
+      parameters:
+        - $ref: '#/components/parameters/TeamIdHeader'
+        - $ref: '#/components/parameters/IdempotencyKeyHeader'
+        - $ref: '#/components/parameters/IfMatchHeader'
+        - name: invoice_id
+          in: path
+          required: true
+          schema:
+            $ref: '#/components/schemas/Ulid'
+      responses:
+        '200':
+          description: Invoice finalized.
+          headers:
+            ETag:
+              $ref: '#/components/headers/ETag'
+            X-Request-ID:
+              $ref: '#/components/headers/RequestId'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/InvoiceResponse'
+        '409':
+          $ref: '#/components/responses/ConflictProblem'
+        '412':
+          $ref: '#/components/responses/PreconditionFailedProblem'
+        '422':
+          $ref: '#/components/responses/ValidationProblem'
+        '428':
+          $ref: '#/components/responses/PreconditionRequiredProblem'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: Sanctum / OAuth2
+    oauth2Pkce:
+      type: oauth2
+      flows:
+        authorizationCode:
+          authorizationUrl: https://{host}/oauth/authorize
+          tokenUrl: https://{host}/oauth/token
+          scopes:
+            billing.invoices.finalize: Finalize draft invoices
+```
+
+- **Aggregation & CI gates:** The application host bundles enabled module fragments into one canonical `openapi/v1/bundled.yaml` (e.g., via Redocly CLI), lints with Spectral/Redocly rulesets, fails on path/`operationId`/schema/security collisions, checks breaking changes against the latest released specification (e.g., `oasdiff breaking`), and verifies handler-to-schema parity in feature/contract tests.
+- Public SDKs and typed clients are generated only from released specifications and pin their generator and spec version.
 
 An API catalog records owner, repository, version, audience, data classification, scopes, SLO, dependencies, support status, and documentation URL.
 
@@ -181,92 +272,140 @@ An API catalog records owner, repository, version, audience, data classification
 
 Use as applicable:
 
-| Header             | Purpose                                                             |
-| ------------------ | ------------------------------------------------------------------- |
-| `Authorization`    | Bearer access token or approved service credential                  |
-| `Accept`           | Expected JSON/problem/media representation                          |
-| `Content-Type`     | Request representation, normally `application/json`                 |
-| `Idempotency-Key`  | Deduplicates retryable state-changing requests                      |
-| `If-Match`         | Optimistic concurrency using the current ETag                       |
-| `X-Correlation-ID` | Caller-supplied trace identifier; validated or replaced when unsafe |
-| `X-Request-ID`     | Unique request identifier returned/generated by the platform        |
+| Header             | Direction | Purpose                                                                                       |
+| ------------------ | --------- | --------------------------------------------------------------------------------------------- |
+| `Authorization`    | Request   | `Bearer <token>` (Sanctum personal/device token, OAuth 2 access token, or service credential) |
+| `X-Team-ID`        | Request   | Active workspace/team ULID for multi-team actors; **validated against trusted membership**    |
+| `Accept`           | Request   | `application/json` (errors returned as `application/problem+json`)                            |
+| `Content-Type`     | Request   | `application/json` (or `application/merge-patch+json` for RFC 7396 `PATCH` operations)        |
+| `Idempotency-Key`  | Request   | Client-generated UUIDv4/ULID (1–255 printable ASCII) deduplicating retryable mutations        |
+| `If-Match`         | Request   | Optimistic concurrency precondition matching the resource's current strong `ETag`             |
+| `If-None-Match`    | Request   | Conditional read validation returning `304 Not Modified` when unchanged                       |
+| `X-Correlation-ID` | Both      | Caller-supplied trace identifier (validated ASCII ≤ 128 chars; generated when missing/unsafe) |
+| `X-Request-ID`     | Response  | Unique server-generated ULID request identifier returned on every response and error          |
+| `Idempotency-Replayed` | Response | `true` when returning a stored response from a previously completed `Idempotency-Key`     |
 
-Do not put secrets, access tokens, personal data, tenant IDs, or mutable authorization context in URLs.
+Do not put secrets, access tokens, personal data, or mutable authorization context in URLs. General REST resource URLs omit tenant IDs and rely on validated `X-Team-ID` or token-bound workspace claims (see [TENANCY.md](TENANCY.md#api-contract)); only explicitly documented team-management endpoints (such as `/api/v1/teams/{team_id}`) carry a team resource ID in the path.
 
 ### 9.2 Dates and times
 
-- Timestamps use RFC 3339/ISO 8601 strings with timezone; persisted instants are normally returned in UTC.
+- Timestamps use RFC 3339/ISO 8601 strings with timezone; persisted instants are normally returned in UTC (`2026-08-01T12:00:00Z`).
 - Date-only business values use `YYYY-MM-DD` and must not be coerced to midnight timestamps.
-- Scheduled local time includes both local value and IANA timezone when its meaning depends on locality.
-- Durations use an explicitly documented unit or ISO duration format; never an ambiguous integer.
+- Scheduled local time includes both local value and IANA timezone (`Europe/London`) when its meaning depends on locality.
+- Durations use an explicitly documented unit (`_seconds`, `_ms`, `_days`) or ISO 8601 duration (`P30D`); never an ambiguous bare integer.
 
 ### 9.3 Money and quantities
 
-Money is never a binary floating-point value:
+Money is **never** a binary floating-point number. Domain logic and database columns persist exact **integer minor units** (`int` / `BIGINT` `amount_minor` + ISO-4217 uppercase 3-letter `currency`, per [PAYMENTS.md](PAYMENTS.md) and [PHP.md](../technologies/PHP.md)). On the HTTP JSON wire, serialize canonical `Money` objects with both human-exact decimal string and unambiguous integer minor units (or decimal string where a non-payment read schema explicitly omits `amount_minor`):
 
 ```json
 {
   "amount": "125.50",
+  "amount_minor": 12550,
   "currency": "GBP"
 }
 ```
 
-Financial responses identify authoritative transaction currency and, where relevant, snapshotted rate/conversion. Quantity, rate, percentage, tax, and measurement precision are explicit strings or schemas.
+- Request DTOs accept either canonical `{ "amount": "125.50", "currency": "GBP" }` or `{ "amount_minor": 12550, "currency": "GBP" }` as declared in the endpoint's OpenAPI schema; if both are supplied, the server validates exact equivalence against the currency's ISO-4217 minor-unit scale (0, 2, or 3 decimals) and rejects mismatches with `422`.
+- Financial responses identify authoritative transaction currency and, where relevant, snapshotted exchange rate (`rate` as decimal string) and conversion timestamp. Quantity, rate, percentage, tax, and measurement precision use explicit decimal strings or integer scaled units.
 
 ### 9.4 Null, omitted, and empty
 
 - Omitted means not supplied/not requested.
-- `null` means explicitly no value only where the schema permits it.
+- `null` means explicitly no value only where the schema permits `type: ["...", "null"]`.
 - Empty string/list/object has its normal typed meaning and is not interchangeable with `null`.
-- PATCH-like updates use an explicit documented merge-patch or operation format; omission must not erase data.
+- Partial `PATCH` updates use **JSON Merge Patch (`Content-Type: application/merge-patch+json`, [RFC 7396](https://www.rfc-editor.org/rfc/rfc7396))** by default: omitted fields are untouched, `null` clears nullable fields, and array fields replace in full. Endpoints requiring atomic array edits may explicitly declare JSON Patch (`application/json-patch+json`, RFC 6902).
 
 ## 10. Response conventions
 
-### 10.1 Resource response
+### 10.1 Canonical resource and collection envelopes
+
+Liberu REST endpoints use a **flat resource object under `data`** with top-level `links` and `meta` (do not nest ordinary resource fields inside a second `data.attributes` object unless an explicitly documented façade specifies JSON:API compatibility):
+
+Single resource (`200 OK` / `201 Created`):
 
 ```json
 {
   "data": {
-    "id": "01J...",
+    "id": "01J8Z4K5X9Q2M7N8P3R4S5T6V7",
     "type": "contact",
     "display_name": "Example Contact",
+    "version": 12,
     "created_at": "2026-08-01T12:00:00Z",
     "updated_at": "2026-08-01T12:00:00Z"
   },
+  "links": {
+    "self": "/api/v1/crm/contacts/01J8Z4K5X9Q2M7N8P3R4S5T6V7"
+  },
   "meta": {
-    "request_id": "01J..."
+    "request_id": "01J8Z4K9A1B2C3D4E5F6G7H8J9"
   }
 }
 ```
 
-Collection responses use `data` as a list and include `links`/`meta` for pagination. A `204 No Content` response has no envelope.
+Cursor-paginated collection (`200 OK`):
+
+```json
+{
+  "data": [
+    {
+      "id": "01J8Z4K5X9Q2M7N8P3R4S5T6V7",
+      "type": "contact",
+      "display_name": "Example Contact",
+      "created_at": "2026-08-01T12:00:00Z",
+      "updated_at": "2026-08-01T12:00:00Z"
+    }
+  ],
+  "links": {
+    "self": "/api/v1/crm/contacts?page[size]=25",
+    "first": "/api/v1/crm/contacts?page[size]=25",
+    "next": "/api/v1/crm/contacts?page[size]=25&page[after]=eyJpZCI6IjAxSjh..." ,
+    "prev": null
+  },
+  "meta": {
+    "request_id": "01J8Z4K9A1B2C3D4E5F6G7H8J9",
+    "per_page": 25,
+    "next_cursor": "eyJpZCI6IjAxSjh...",
+    "prev_cursor": null,
+    "has_more": true
+  }
+}
+```
+
+A `204 No Content` response has no body. A `304 Not Modified` response has no body and retains `ETag` and `Cache-Control`.
 
 ### 10.2 Status codes
 
 Use HTTP status semantics consistently:
 
-| Code              | Meaning                                                           |
-| ----------------- | ----------------------------------------------------------------- |
-| `200`             | Successful query or action with a response                        |
-| `201`             | Resource created; include `Location` where meaningful             |
-| `202`             | Accepted for asynchronous processing; return operation location   |
-| `204`             | Successful action with no response body                           |
-| `400`             | Malformed request or unsupported request semantics                |
-| `401`             | Authentication missing/invalid                                    |
-| `403`             | Authenticated but not authorized                                  |
-| `404`             | Resource unavailable, including concealment policy where required |
-| `409`             | State/idempotency/uniqueness conflict                             |
-| `412`             | Conditional request/ETag precondition failed                      |
-| `422`             | Well-formed request failed field/domain validation                |
-| `429`             | Rate or quota limit exceeded                                      |
-| `500`             | Unexpected platform failure                                       |
-| `502`/`503`/`504` | Dependency unavailable, service unavailable, or timeout           |
+| Code              | Meaning                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------- |
+| `200`             | Successful query or synchronous command with a response body                        |
+| `201`             | Resource created; include `Location` header pointing to the created resource        |
+| `202`             | Accepted for asynchronous processing; include `Location` pointing to the operation    |
+| `204`             | Successful action with no response body                                             |
+| `304`             | Conditional `If-None-Match` matched; cached representation remains valid            |
+| `400`             | Malformed JSON, invalid query syntax, or unsupported request semantics              |
+| `401`             | Authentication missing, expired, or invalid (include `WWW-Authenticate: Bearer`)    |
+| `403`             | Authenticated principal lacks required scope, team membership, or domain policy     |
+| `404`             | Resource unavailable, including concealment policy for cross-tenant isolation       |
+| `405`             | HTTP method not allowed for this route (include `Allow` header)                     |
+| `406`             | Requested `Accept` media type cannot be produced                                    |
+| `409`             | Invalid state transition, uniqueness collision, or idempotency key/payload conflict |
+| `412`             | Conditional request `If-Match` ETag precondition failed (stale record version)      |
+| `413`             | Request payload exceeds endpoint maximum byte limit                                 |
+| `415`             | Unsupported `Content-Type` media type                                               |
+| `422`             | Well-formed request failed field or domain validation                               |
+| `428`             | Required concurrency precondition (`If-Match`) or `Idempotency-Key` omitted         |
+| `429`             | Rate or quota limit exceeded (include `Retry-After` and `RateLimit` headers)        |
+| `500`             | Unexpected platform failure                                                         |
+| `502`/`503`/`504` | Upstream dependency error, service unavailable (with `Retry-After`), or timeout     |
 
 Do not return `200` with an embedded error status.
 
 ## 11. Errors and validation
 
-Errors use Problem Details (`application/problem+json`) with a stable Liberu extension for field violations:
+All `4xx` and `5xx` error responses use **Problem Details (`Content-Type: application/problem+json`, [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457))** with stable Liberu extension members:
 
 ```json
 {
@@ -275,7 +414,9 @@ Errors use Problem Details (`application/problem+json`) with a stable Liberu ext
   "status": 422,
   "detail": "One or more fields are invalid.",
   "instance": "/api/v1/crm/contacts",
-  "request_id": "01J...",
+  "request_id": "01J8Z4K9A1B2C3D4E5F6G7H8J9",
+  "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+  "timestamp": "2026-08-01T12:00:00Z",
   "errors": [
     {
       "code": "invalid_email",
@@ -285,6 +426,66 @@ Errors use Problem Details (`application/problem+json`) with a stable Liberu ext
   ]
 }
 ```
+
+### 11.1 Problem Details JSON Schema (2020-12)
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.liberu.dev/api/v1/problem-details.schema.json",
+  "type": "object",
+  "required": ["type", "title", "status", "detail", "request_id"],
+  "properties": {
+    "type": { "type": "string", "format": "uri" },
+    "title": { "type": "string", "minLength": 1 },
+    "status": { "type": "integer", "minimum": 400, "maximum": 599 },
+    "detail": { "type": "string" },
+    "instance": { "type": "string" },
+    "request_id": { "type": "string", "minLength": 1 },
+    "trace_id": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "retry_after": { "type": "integer", "minimum": 0 },
+    "current_etag": { "type": "string" },
+    "required_scopes": { "type": "array", "items": { "type": "string" } },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "message"],
+        "properties": {
+          "code": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "pointer": { "type": "string" },
+          "parameter": { "type": "string" },
+          "header": { "type": "string" },
+          "message": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
+```
+
+- Use RFC 6901 JSON Pointers (`pointer`) for JSON body fields including arrays (e.g., `/lines/0/quantity`), `parameter` for query/path errors, and `header` for header errors.
+
+### 11.2 Canonical Problem `type` URI catalog
+
+| Status | Canonical `type` URI (`https://docs.liberusoftware.com/problems/...`) | Standard extensions & notes |
+| --- | --- | --- |
+| `400` | `.../bad-request` | Malformed syntax or unparseable JSON |
+| `401` | `.../unauthenticated` | Pair with `WWW-Authenticate: Bearer` |
+| `403` | `.../forbidden` | Optional `required_scopes` when safe to disclose |
+| `404` | `.../not-found` | Concealment-safe for unauthorized cross-tenant lookups |
+| `405` | `.../method-not-allowed` | Pair with `Allow` header |
+| `409` | `.../conflict` · `.../idempotency-conflict` · `.../idempotency-in-progress` | State transition, uniqueness, or key reuse mismatch |
+| `412` | `.../precondition-failed` | Include `current_etag` when actor is authorized to read |
+| `413` | `.../payload-too-large` | Payload exceeds documented byte cap |
+| `415` | `.../unsupported-media-type` | Content-Type not supported by endpoint |
+| `422` | `.../validation-failed` | Populates `errors[]` array |
+| `428` | `.../precondition-required` | Missing required `If-Match` or `Idempotency-Key` |
+| `429` | `.../rate-limit-exceeded` | Include `retry_after` and `Retry-After` / `RateLimit` headers |
+| `500` | `.../internal-error` | Safe generic message; full diagnostics logged with `request_id` |
+| `502`/`503`/`504` | `.../upstream-error` · `.../service-unavailable` · `.../gateway-timeout` | Include `retry_after` when transient |
 
 - `type` and `code` are stable machine-readable contracts.
 - `title`, `detail`, and `message` are safe for the intended audience and may be localized.
@@ -299,52 +500,63 @@ Errors use Problem Details (`application/problem+json`) with a stable Liberu ext
 Cursor pagination is the default for changing or large collections:
 
 ```text
-GET /api/v1/crm/contacts?page[size]=50&page[after]=CURSOR
+GET /api/v1/crm/contacts?page[size]=25&page[after]=CURSOR
+GET /api/v1/crm/contacts?page[size]=25&page[before]=CURSOR
 ```
 
-Responses provide opaque next/previous cursors. Offset/page pagination is permitted for stable reporting datasets when total counts are required and performance is bounded.
+- Default `page[size]`: **25**; maximum `page[size]`: **100** (unless a narrower or wider cap is explicitly documented in the endpoint's OpenAPI fragment).
+- Responses provide opaque `next_cursor` / `prev_cursor` tokens and `links.next` / `links.prev`.
+- Offset pagination (`?page[number]=1&page[size]=25`) is permitted only for stable bounded reporting datasets where total counts (`meta.total`, `meta.last_page`) are explicitly required and query cost is bounded.
 
 ### Filtering, sorting, fields, and relationships
 
 ```text
 ?filter[status]=active
 &filter[created_at][gte]=2026-01-01T00:00:00Z
+&filter[tag][in]=vip,enterprise
 &sort=-created_at,display_name
 &fields[contact]=id,display_name,email
 &include=owner,organization
 ```
 
-- Every filter, sort, sparse field, and include is explicitly allowlisted and documented.
+- **Standard filter operators:** `eq` (default when omitted), `ne`, `gt`, `gte`, `lt`, `lte`, `in`, `nin`, `contains` (bounded prefix/indexed search only), `is_null` (`true`/`false`).
+- **Sorting:** comma-separated allowlisted field names; leading `-` means descending (`DESC`), default is ascending (`ASC`). Always include a deterministic tie-breaker (`id`) internally.
+- **Includes:** allowlisted relationship names, maximum depth **2** (`owner`, `invoice.lines`), embedded as nested resource objects under the parent item (or explicit summary DTOs); never expose unbounded graph expansion.
+- **Strict parameter allowlisting:** unknown filter keys, operators, sort fields, sparse fields, or include paths fail with `422 Unprocessable Entity` (`code: unsupported_query_parameter`)—never silently ignore malformed filters that could broaden a result set.
 - Authorization applies to included relationships and individual fields.
-- Default and maximum page sizes are documented per endpoint.
 - Expensive queries have cost/rate controls and predictable limits.
-- Search uses the shared Search capability rather than ad hoc SQL query syntax.
+- Full-text search uses the shared Search capability rather than ad hoc `LIKE '%...%'` SQL scans.
 
 ## 13. Authentication and credentials
 
 | Client                     | Preferred mechanism                                                                          |
 | -------------------------- | -------------------------------------------------------------------------------------------- |
-| First-party browser/mobile | Shared identity session or short-lived scoped token with CSRF/PKCE protections as applicable |
+| First-party Inertia web    | Server session cookie + CSRF token (`SameSite=Lax`, `HttpOnly`, `Secure`); no bearer token in `localStorage` |
+| First-party SPA / BFF (Next.js / Nuxt) | Server-side BFF forwarding verified session/token, or Sanctum stateful SPA (`/sanctum/csrf-cookie` + `X-XSRF-TOKEN` + explicit `SANCTUM_STATEFUL_DOMAINS` + strict CORS origin allowlist) |
+| First-party mobile / desktop | OAuth 2.0 Authorization Code + PKCE (`S256` required; `plain` forbidden) or revocable Sanctum device tokens stored in Keychain/Keystore/OS credential vault |
 | Personal automation        | Revocable personal access token with explicit scopes and expiry policy                       |
-| Marketplace/public app     | OAuth 2 authorization code with PKCE and refresh-token rotation                              |
-| Server-to-server           | OAuth client credentials, workload identity, or short-lived service credential               |
+| Marketplace/public app     | OAuth 2.0 Authorization Code + PKCE (`S256`) with refresh-token rotation and reuse-family revocation |
+| Server-to-server           | OAuth 2.0 Client Credentials, workload identity, or short-lived service credential           |
 | Incoming webhook           | Provider signature verification, timestamp/replay controls, and source policy                |
 | Internal trusted service   | Service identity with mutual trust/short-lived credentials, never a shared user token        |
 
-- Tokens are displayed only when required, stored hashed/encrypted as appropriate, scoped, expiring, rotatable, and revocable.
+- **OAuth 2.0 / PKCE rules:** Enforce [RFC 7636](https://www.rfc-editor.org/rfc/rfc7636) `code_challenge_method=S256` on all public clients (reject `plain`); rotate refresh tokens on every use and revoke the entire token family upon replay detection; expose standard revocation ([RFC 7009](https://www.rfc-editor.org/rfc/rfc7009)) and, where needed, introspection ([RFC 7662](https://www.rfc-editor.org/rfc/rfc7662)).
+- **Bearer challenges:** `401` responses include `WWW-Authenticate: Bearer realm="liberu-api", error="invalid_token"` per [RFC 6750](https://www.rfc-editor.org/rfc/rfc6750).
+- **Sanctum middleware naming:** In Laravel hosts, use Sanctum's `ability:` middleware (any listed ability) or `abilities:` middleware (all listed abilities) intentionally and pair it with domain Policy enforcement—token abilities cap delegation but never replace policies.
+- Tokens are displayed only once at creation, stored hashed (`SHA-256` or stronger), scoped, expiring, rotatable, and revocable.
 - API keys in query strings are prohibited.
 - Long-lived shared secrets are avoided; connector secrets use the shared encrypted credential store.
 - Credential compromise, user/team removal, app uninstall, role loss, or tenant suspension revokes derived access promptly.
-- Sensitive operations may require recent authentication, MFA assurance, approval, or a dedicated high-risk scope.
+- Sensitive operations may require recent authentication, passkey/MFA step-up assurance, approval, or a dedicated high-risk scope.
 
 ## 14. Authorization, scopes, and tenancy
 
 Authentication identifies a principal; it does not grant access by itself.
 
 - OAuth/API scopes define the maximum delegated capability, using names such as `crm.contacts.read` and `billing.invoices.write`.
-- Module policies also evaluate actor/service identity, organization/team, brand/site, division, resource ownership, record state, field sensitivity, consent, and entitlement.
-- Scopes are additive but never override a domain policy.
-- Tenant context comes from trusted credential/membership/application routing and is validated on every request. A caller-supplied tenant header alone cannot grant context.
+- Module policies also evaluate actor/service identity, team membership (`teams.id`), collaboration tier, brand/site, resource ownership, record state, field sensitivity, consent, and entitlement.
+- Scopes are additive caps and never override a domain policy.
+- **Multi-team context resolution:** Resolve workspace context from the token's bound team claim or, for multi-team actors, from the `X-Team-ID` header **validated against the authenticated user's active Jetstream `team_user` membership** (defaulting to `current_team_id` only when the endpoint explicitly allows it). A caller-supplied `X-Team-ID` header alone never grants access; non-member or invalid team IDs fail closed with `403`/`404`.
 - Cross-tenant service operations require a dedicated service identity, explicit scope, allowlisted tenants/purpose, and enhanced audit.
 - List, search, include, export, aggregate, and error paths must not leak inaccessible records or counts.
 - Marketplace app installation grants requested scopes only after an authorized administrator reviews purpose and data access.
@@ -353,17 +565,23 @@ Authentication identifies a principal; it does not grant access by itself.
 
 ### Idempotency
 
-Require `Idempotency-Key` for retryable or high-impact creates/actions such as orders, payments, refunds, provisioning, imports, and bulk communications.
+Require `Idempotency-Key` (aligned with [IETF `draft-ietf-httpapi-idempotency-key-header`](https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/)) for retryable or high-impact `POST` commands such as orders, payments, refunds, provisioning, imports, and bulk communications. Missing required keys return `428 Precondition Required`.
 
-- Scope a key to credential, tenant, operation, and canonical request fingerprint.
-- The same key and equivalent request returns the original status/result while retained.
-- Reusing a key with a different request returns `409 Conflict`.
-- Document retention and behavior while the original request is still processing.
-- Provider idempotency keys derive from or map to the Liberu operation without exposing provider semantics.
+- **Key format:** client-generated UUIDv4 or ULID (1–255 printable ASCII characters).
+- **Storage scope & fingerprint:** key uniqueness is scoped to `(team_id, principal_id, http_method, route_template, idempotency_key)` and stores the canonical `SHA-256` digest of `(method + normalized_path + sorted_query + canonical_json_body)`.
+- **Retention:** minimum **24 hours** (longer for financial/payment/settlement operations as defined by the owning module).
+- **Replay behavior:** repeating the same key with the same fingerprint returns the original status code, headers, and body plus `Idempotency-Replayed: true`. Cache `2xx` and deterministic domain `4xx` outcomes; **never cache** `5xx`, `401`, `403`, or `429` transient failures.
+- **Mismatch conflict:** reusing a key with a different request fingerprint returns `409 Conflict` (`type: .../problems/idempotency-conflict`).
+- **In-flight collision:** if the original request is still executing, return `409 Conflict` (`type: .../problems/idempotency-in-progress`) with a `Retry-After` hint (e.g., `1`–`5` seconds).
+- Provider idempotency keys derive deterministically from the Liberu operation ID without exposing provider semantics.
 
 ### Optimistic concurrency
 
-Mutable resources return ETags/version fields. Updates to concurrency-sensitive records require `If-Match`; stale writes return `412 Precondition Failed` with safe recovery guidance.
+Mutable resources return a strong `ETag` header (RFC 9110 §8.8.3, e.g., `ETag: "v12-01J8Z4K5"`) and a `version` attribute.
+
+- Concurrency-sensitive `PUT`, `PATCH`, `DELETE`, and transition `POST` commands require `If-Match`.
+- Missing required `If-Match` returns `428 Precondition Required` (`type: .../problems/precondition-required`).
+- Stale `If-Match` returns `412 Precondition Failed` (`type: .../problems/precondition-failed`) including `current_etag` (when authorized) so clients can reload and merge safely without silent overwrite.
 
 ### Transactions
 
@@ -371,29 +589,65 @@ One module enforces its local invariants atomically. Cross-module workflows use 
 
 ## 16. Asynchronous and bulk operations
 
-Slow work returns `202 Accepted` and an operation resource:
+Slow, bulk, or provider-dependent work returns `202 Accepted` with `Location: /api/v1/operations/{operation_id}`, an optional polling hint `Retry-After: 2`, and the canonical `Operation` resource:
 
 ```json
 {
   "data": {
-    "id": "01J...",
+    "id": "01J8Z4K5X9Q2M7N8P3R4S5T6V7",
     "type": "operation",
+    "operation_id": "billing.invoices.bulk_finalize",
     "status": "queued",
-    "progress": null,
+    "subject": {
+      "type": "invoice_batch",
+      "id": "01J8Z4J0000000000000000000"
+    },
+    "progress": {
+      "percent": 0,
+      "processed": 0,
+      "total": 40,
+      "stage": "queued"
+    },
+    "cancellable": true,
     "result_url": null,
-    "error": null
+    "error": null,
+    "created_at": "2026-08-01T12:00:00Z",
+    "started_at": null,
+    "completed_at": null,
+    "expires_at": "2026-08-08T12:00:00Z"
+  },
+  "links": {
+    "self": "/api/v1/operations/01J8Z4K5X9Q2M7N8P3R4S5T6V7",
+    "cancel": "/api/v1/operations/01J8Z4K5X9Q2M7N8P3R4S5T6V7/cancel"
+  },
+  "meta": {
+    "request_id": "01J8Z4K9A1B2C3D4E5F6G7H8J9"
   }
 }
 ```
 
-Operations support applicable states such as `queued`, `running`, `awaiting_approval`, `succeeded`, `partially_succeeded`, `failed`, and `cancelled`. They expose safe progress, timestamps, result/error links, expiry, and cancellation policy.
-
-Bulk APIs require bounded batch size, per-item identifiers/results, validation/dry-run when material, partial-failure semantics, idempotency, approval for risky actions, exportable error reports, and resumable processing where appropriate.
+- **Canonical states:** `queued`, `running`, `awaiting_approval`, `succeeded`, `partially_succeeded`, `failed`, `cancelled`. (When `status` is `failed` or `partially_succeeded`, `error` embeds an RFC 9457 Problem Details object or summary.)
+- **Polling & cancellation:** `GET /api/v1/operations/{operation_id}` and `POST /api/v1/operations/{operation_id}/cancel` enforce the same actor/team policy as the initiating command.
+- **Bulk item outcomes:** Bulk operations enforce a documented `max_items` cap (default ≤ 100 per synchronous request, ≤ 1,000 per async batch), accept per-item client correlation IDs, support `dry_run: true` where material, and return per-item results (`[{ "item_id", "status", "resource_id", "error" }]`) for partial-failure recovery.
 
 ## 17. Rate limits, quotas, and abuse protection
 
-- Apply limits by credential, user/service, tenant, app, endpoint/cost class, provider, and network risk as appropriate.
-- Return `429` with a retry interval and standardized limit metadata adopted by the platform.
+- Apply limits by credential, user/service, team/tenant, app, endpoint/cost class, provider, and network risk as appropriate.
+- Emit standardized IETF rate-limit headers ([`draft-ietf-httpapi-ratelimit-headers`](https://datatracker.ietf.org/doc/draft-ietf-httpapi-ratelimit-headers/)) on rate-limited responses, plus `Retry-After` (RFC 9110 §10.2.3, integer seconds) on `429 Too Many Requests`:
+
+```http
+HTTP/1.1 429 Too Many Requests
+Content-Type: application/problem+json
+Retry-After: 42
+RateLimit-Policy: "write";q=60;w=60
+RateLimit: "write";r=0;t=42
+X-RateLimit-Limit: 60
+X-RateLimit-Remaining: 0
+X-RateLimit-Reset: 1785499242
+```
+
+- `X-RateLimit-*` compatibility headers may accompany `RateLimit` / `RateLimit-Policy` for legacy clients; `Retry-After` is mandatory on every `429` and `503`.
+- Standard policy classes: `auth` (strict burst + lockout), `read` (higher sustained), `write` (moderate + idempotency), `bulk` (low concurrency + cost weight), `webhook` (per-source bounded burst).
 - Separate short burst limits from sustained quotas and commercial usage entitlements.
 - Expensive search, export, AI, media, messaging, and bulk endpoints use cost-aware limits.
 - Do not reveal other tenants' usage or capacity.
@@ -497,16 +751,39 @@ Unknown event types are retained safely and reported, not treated as successful 
 
 ## 23. Outgoing Liberu webhooks
 
-- Subscribers choose versioned event types and an HTTPS endpoint allowed by egress/SSRF policy.
-- Generate a unique delivery ID and include event ID, type, version, occurrence time, tenant-safe subject reference, and minimal data.
-- Sign the exact body with a rotatable per-subscription secret and include timestamp/replay protection.
-- Deliver after source transaction commit through an outbox/queue.
-- Retry with bounded exponential backoff and jitter; expose attempts, status, safe response summary, next attempt, replay, pause, and disable controls.
-- Preserve event ordering only where explicitly guaranteed; consumers must otherwise tolerate duplicates and reordering.
-- Support secret rotation overlap and test deliveries.
-- Disable persistently failing or compromised endpoints according to policy and notify owners.
+Outgoing webhooks implement the **[Standard Webhooks](https://www.standardwebhooks.com/) wire protocol**:
 
-Webhook documentation includes signature-verification examples and warns consumers to deduplicate by event/delivery ID.
+- **Required headers:**
+  - `webhook-id`: unique delivery/event ULID (`msg_01J8Z4K5...`)
+  - `webhook-timestamp`: integer Unix epoch seconds when the attempt was signed
+  - `webhook-signature`: space-delimited versioned HMAC-SHA256 signatures (`v1,<base64(HMAC-SHA256(secret, "{webhook-id}.{webhook-timestamp}.{raw_body}"))>`); during secret rotation overlap, include signatures for both active and retiring secrets.
+- **Verification & replay protection:** Consumers verify at least one signature using constant-time comparison and reject timestamps outside a **±300-second (5-minute)** tolerance window.
+- **Canonical outgoing JSON envelope:**
+
+```json
+{
+  "event_id": "evt_01J8Z4K5X9Q2M7N8P3R4S5T6V7",
+  "delivery_id": "msg_01J8Z4K9A1B2C3D4E5F6G7H8J9",
+  "type": "billing.invoice.finalized",
+  "api_version": "v1",
+  "occurred_at": "2026-08-01T12:00:00Z",
+  "team_id": "01J8Z000000000000000000000",
+  "data": {
+    "id": "01J8Z4J0000000000000000000",
+    "type": "invoice"
+  }
+}
+```
+
+- **Delivery & resilience policy:**
+  - Subscribers choose versioned event types and an HTTPS endpoint validated against egress/SSRF rules (blocking loopback, link-local, RFC 1918 private networks, and cloud metadata IPs).
+  - Deliver after source transaction commit through an outbox/queue with a **10-second** request timeout (no automatic redirects to unverified hosts).
+  - Retry transient failures (`5xx`, `408`, `429`, timeouts) with bounded exponential backoff + jitter (e.g., 1m, 5m, 30m, 2h, 6h, 12h, 24h up to 72h max); treat non-408/429 `4xx` responses as permanent delivery errors unless configured otherwise.
+  - Expose attempts, status, safe response summary, next attempt, replay, pause, and disable controls; auto-disable endpoints after consecutive failures over the configured circuit-breaker window (e.g., 7 days / 100% failure) and notify workspace owners.
+  - Preserve event ordering only where explicitly guaranteed; consumers must otherwise deduplicate by `event_id`/`delivery_id` and tolerate reordering.
+  - Support secret rotation overlap and test deliveries.
+
+Webhook documentation includes signature-verification examples (PHP, TypeScript, Rust, Go) and warns consumers to deduplicate by event/delivery ID.
 
 ## 24. Marketplace apps
 
@@ -623,7 +900,7 @@ Examples run in CI or contract tests where practical. Do not publish working sec
 
 An API is ready when:
 
-- it is named `module-{independent-module-name}-api`, depends on exactly its matching domain module for presentation ownership, and contains no other independent module's API logic;
+- its GitHub repository (`module-{independent-module-name}-api`), Composer identity (`liberusoftware/{independent-module-name}-api`, or preserved legacy manifest), and one-to-one ownership match exactly one independent domain module and contain no other independent module's API logic;
 - its audience-to-operation matrix is complete and enforced in CI;
 - its owner, audience, contract, source-of-truth boundary, version, scopes, and exclusions are approved;
 - OpenAPI/event schemas, implementation, examples, SDKs, and documentation agree;

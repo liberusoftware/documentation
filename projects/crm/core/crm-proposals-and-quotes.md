@@ -88,5 +88,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-proposals-and-quotes.md) · [Filament 5](../filament/crm-proposals-and-quotes.md) · [Livewire 4](../livewire/crm-proposals-and-quotes.md) · [React + Inertia](../react/crm-proposals-and-quotes.md) · [Vue + Inertia](../vue/crm-proposals-and-quotes.md) · [Nuxt 4](../nuxt/crm-proposals-and-quotes.md) · [Next.js](../nextjs/crm-proposals-and-quotes.md) · [React Native](../react-native/crm-proposals-and-quotes.md) · [Flutter & Dart](../flutter/crm-proposals-and-quotes.md)
+- [HTTP API contract](../api/crm-proposals-and-quotes.md) · [Filament 5](../filament/crm-proposals-and-quotes.md) · [Livewire 4](../livewire/crm-proposals-and-quotes.md) · [React + Inertia](../react/crm-proposals-and-quotes.md) · [Vue + Inertia](../vue/crm-proposals-and-quotes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-proposals-and-quotes.md) · [Next.js](../nextjs/crm-proposals-and-quotes.md) · [React Native](../react-native/crm-proposals-and-quotes.md) · [Flutter & Dart](../flutter/crm-proposals-and-quotes.md)
 <!-- core-implementation-plan:end -->

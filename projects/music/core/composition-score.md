@@ -43,5 +43,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/composition-score.md) · [Filament 5](../filament/composition-score.md) · [Livewire 4](../livewire/composition-score.md) · [React + Inertia](../react/composition-score.md) · [Vue + Inertia](../vue/composition-score.md) · [Nuxt 4](../nuxt/composition-score.md) · [Next.js](../nextjs/composition-score.md) · [React Native](../react-native/composition-score.md) · [Flutter & Dart](../flutter/composition-score.md)
+- [HTTP API contract](../api/composition-score.md) · [Filament 5](../filament/composition-score.md) · [Livewire 4](../livewire/composition-score.md) · [React + Inertia](../react/composition-score.md) · [Vue + Inertia](../vue/composition-score.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/composition-score.md) · [Next.js](../nextjs/composition-score.md) · [React Native](../react-native/composition-score.md) · [Flutter & Dart](../flutter/composition-score.md)
 <!-- core-implementation-plan:end -->

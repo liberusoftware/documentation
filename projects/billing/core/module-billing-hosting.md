@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-hosting.md) · [Filament 5](../filament/module-billing-hosting.md) · [Livewire 4](../livewire/module-billing-hosting.md) · [React + Inertia](../react/module-billing-hosting.md) · [Vue + Inertia](../vue/module-billing-hosting.md) · [Nuxt 4](../nuxt/module-billing-hosting.md) · [Next.js](../nextjs/module-billing-hosting.md) · [React Native](../react-native/module-billing-hosting.md) · [Flutter & Dart](../flutter/module-billing-hosting.md)
+- [HTTP API contract](../api/module-billing-hosting.md) · [Filament 5](../filament/module-billing-hosting.md) · [Livewire 4](../livewire/module-billing-hosting.md) · [React + Inertia](../react/module-billing-hosting.md) · [Vue + Inertia](../vue/module-billing-hosting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-hosting.md) · [Next.js](../nextjs/module-billing-hosting.md) · [React Native](../react-native/module-billing-hosting.md) · [Flutter & Dart](../flutter/module-billing-hosting.md)
 <!-- core-implementation-plan:end -->

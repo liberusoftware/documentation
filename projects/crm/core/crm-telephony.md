@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-telephony.md) · [Filament 5](../filament/crm-telephony.md) · [Livewire 4](../livewire/crm-telephony.md) · [React + Inertia](../react/crm-telephony.md) · [Vue + Inertia](../vue/crm-telephony.md) · [Nuxt 4](../nuxt/crm-telephony.md) · [Next.js](../nextjs/crm-telephony.md) · [React Native](../react-native/crm-telephony.md) · [Flutter & Dart](../flutter/crm-telephony.md)
+- [HTTP API contract](../api/crm-telephony.md) · [Filament 5](../filament/crm-telephony.md) · [Livewire 4](../livewire/crm-telephony.md) · [React + Inertia](../react/crm-telephony.md) · [Vue + Inertia](../vue/crm-telephony.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-telephony.md) · [Next.js](../nextjs/crm-telephony.md) · [React Native](../react-native/crm-telephony.md) · [Flutter & Dart](../flutter/crm-telephony.md)
 <!-- core-implementation-plan:end -->

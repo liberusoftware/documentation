@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/digital-assets.md) · [Filament 5](../filament/digital-assets.md) · [Livewire 4](../livewire/digital-assets.md) · [React + Inertia](../react/digital-assets.md) · [Vue + Inertia](../vue/digital-assets.md) · [Nuxt 4](../nuxt/digital-assets.md) · [Next.js](../nextjs/digital-assets.md) · [React Native](../react-native/digital-assets.md) · [Flutter & Dart](../flutter/digital-assets.md)
+- [HTTP API contract](../api/digital-assets.md) · [Filament 5](../filament/digital-assets.md) · [Livewire 4](../livewire/digital-assets.md) · [React + Inertia](../react/digital-assets.md) · [Vue + Inertia](../vue/digital-assets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/digital-assets.md) · [Next.js](../nextjs/digital-assets.md) · [React Native](../react-native/digital-assets.md) · [Flutter & Dart](../flutter/digital-assets.md)
 <!-- core-implementation-plan:end -->

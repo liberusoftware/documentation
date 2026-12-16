@@ -66,5 +66,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/inventory-ledger.md) · [Filament 5](../filament/inventory-ledger.md) · [Livewire 4](../livewire/inventory-ledger.md) · [React + Inertia](../react/inventory-ledger.md) · [Vue + Inertia](../vue/inventory-ledger.md) · [Nuxt 4](../nuxt/inventory-ledger.md) · [Next.js](../nextjs/inventory-ledger.md) · [React Native](../react-native/inventory-ledger.md) · [Flutter & Dart](../flutter/inventory-ledger.md)
+- [HTTP API contract](../api/inventory-ledger.md) · [Filament 5](../filament/inventory-ledger.md) · [Livewire 4](../livewire/inventory-ledger.md) · [React + Inertia](../react/inventory-ledger.md) · [Vue + Inertia](../vue/inventory-ledger.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/inventory-ledger.md) · [Next.js](../nextjs/inventory-ledger.md) · [React Native](../react-native/inventory-ledger.md) · [Flutter & Dart](../flutter/inventory-ledger.md)
 <!-- core-implementation-plan:end -->

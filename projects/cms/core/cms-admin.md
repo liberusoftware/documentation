@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-admin.md) · [Filament 5](../filament/cms-admin.md) · [Livewire 4](../livewire/cms-admin.md) · [React + Inertia](../react/cms-admin.md) · [Vue + Inertia](../vue/cms-admin.md) · [Nuxt 4](../nuxt/cms-admin.md) · [Next.js](../nextjs/cms-admin.md) · [React Native](../react-native/cms-admin.md) · [Flutter & Dart](../flutter/cms-admin.md)
+- [HTTP API contract](../api/cms-admin.md) · [Filament 5](../filament/cms-admin.md) · [Livewire 4](../livewire/cms-admin.md) · [React + Inertia](../react/cms-admin.md) · [Vue + Inertia](../vue/cms-admin.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-admin.md) · [Next.js](../nextjs/cms-admin.md) · [React Native](../react-native/cms-admin.md) · [Flutter & Dart](../flutter/cms-admin.md)
 <!-- core-implementation-plan:end -->

@@ -32,7 +32,7 @@ This optional API package presents exactly one new Liberu cross-product module. 
 
 ### Product API backend and client integration
 
-This module API adapter is composed into [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api), the shared Laravel HTTP backend for independent web, mobile, and desktop clients ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [repository map](../../REPOSITORIES.md#laravel-applications)).
+This module API adapter is composed into [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-liberu-official-laravel-go`) and Rust (`project-liberu-official-laravel-rust`) backends that replace Laravel PHP for the backend/API layer ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md) · [repository map](../../REPOSITORIES.md#laravel-applications)).
 
 | Consuming client surface | Host repository | Module adapter plan | Transport and auth contract |
 | --- | --- | --- | --- |

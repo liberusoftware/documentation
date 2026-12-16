@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-inspections.md) · [Filament 5](../filament/module-maintenance-inspections.md) · [Livewire 4](../livewire/module-maintenance-inspections.md) · [React + Inertia](../react/module-maintenance-inspections.md) · [Vue + Inertia](../vue/module-maintenance-inspections.md) · [Nuxt 4](../nuxt/module-maintenance-inspections.md) · [Next.js](../nextjs/module-maintenance-inspections.md) · [React Native](../react-native/module-maintenance-inspections.md) · [Flutter & Dart](../flutter/module-maintenance-inspections.md)
+- [HTTP API contract](../api/module-maintenance-inspections.md) · [Filament 5](../filament/module-maintenance-inspections.md) · [Livewire 4](../livewire/module-maintenance-inspections.md) · [React + Inertia](../react/module-maintenance-inspections.md) · [Vue + Inertia](../vue/module-maintenance-inspections.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-inspections.md) · [Next.js](../nextjs/module-maintenance-inspections.md) · [React Native](../react-native/module-maintenance-inspections.md) · [Flutter & Dart](../flutter/module-maintenance-inspections.md)
 <!-- core-implementation-plan:end -->

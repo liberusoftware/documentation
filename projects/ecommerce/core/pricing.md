@@ -66,5 +66,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/pricing.md) · [Filament 5](../filament/pricing.md) · [Livewire 4](../livewire/pricing.md) · [React + Inertia](../react/pricing.md) · [Vue + Inertia](../vue/pricing.md) · [Nuxt 4](../nuxt/pricing.md) · [Next.js](../nextjs/pricing.md) · [React Native](../react-native/pricing.md) · [Flutter & Dart](../flutter/pricing.md)
+- [HTTP API contract](../api/pricing.md) · [Filament 5](../filament/pricing.md) · [Livewire 4](../livewire/pricing.md) · [React + Inertia](../react/pricing.md) · [Vue + Inertia](../vue/pricing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/pricing.md) · [Next.js](../nextjs/pricing.md) · [React Native](../react-native/pricing.md) · [Flutter & Dart](../flutter/pricing.md)
 <!-- core-implementation-plan:end -->

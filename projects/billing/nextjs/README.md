@@ -41,7 +41,7 @@ Each documented spelling below has a module plan. Multiple spellings or applicat
 | [Module Billing Catalog](../features/module-billing-catalog.md) | [Next.js plan](module-billing-catalog.md) | [Shared plan](catalog.md) |
 | [Module Billing Collections](../features/module-billing-collections.md) | [Next.js plan](module-billing-collections.md) | [Shared plan](collections.md) |
 | [Module Billing Communications](../features/module-billing-communications.md) | [Next.js plan](module-billing-communications.md) | [Shared plan](communications.md) |
-| [Module Billing Core](../features/module-billing-core.md) | [Next.js plan](module-billing-core.md) | [This module](module-billing-core.md) |
+| [Module Billing Core](../features/module-billing-core.md) | [Next.js plan](module-billing-core.md) | [Shared plan](billing-core.md) |
 | [Module Billing Cpanel](../features/module-billing-cpanel.md) | [Next.js plan](module-billing-cpanel.md) | [This module](module-billing-cpanel.md) |
 | [Module Billing Customer Portal](../features/module-billing-customer-portal.md) | [Next.js plan](module-billing-customer-portal.md) | [Shared plan](customer-portal.md) |
 | [Module Billing Directadmin](../features/module-billing-directadmin.md) | [Next.js plan](module-billing-directadmin.md) | [This module](module-billing-directadmin.md) |

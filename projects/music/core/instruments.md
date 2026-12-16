@@ -44,5 +44,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/instruments.md) · [Filament 5](../filament/instruments.md) · [Livewire 4](../livewire/instruments.md) · [React + Inertia](../react/instruments.md) · [Vue + Inertia](../vue/instruments.md) · [Nuxt 4](../nuxt/instruments.md) · [Next.js](../nextjs/instruments.md) · [React Native](../react-native/instruments.md) · [Flutter & Dart](../flutter/instruments.md)
+- [HTTP API contract](../api/instruments.md) · [Filament 5](../filament/instruments.md) · [Livewire 4](../livewire/instruments.md) · [React + Inertia](../react/instruments.md) · [Vue + Inertia](../vue/instruments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/instruments.md) · [Next.js](../nextjs/instruments.md) · [React Native](../react-native/instruments.md) · [Flutter & Dart](../flutter/instruments.md)
 <!-- core-implementation-plan:end -->

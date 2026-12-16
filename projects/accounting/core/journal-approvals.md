@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/journal-approvals.md) · [Filament 5](../filament/journal-approvals.md) · [Livewire 4](../livewire/journal-approvals.md) · [React + Inertia](../react/journal-approvals.md) · [Vue + Inertia](../vue/journal-approvals.md) · [Nuxt 4](../nuxt/journal-approvals.md) · [Next.js](../nextjs/journal-approvals.md) · [React Native](../react-native/journal-approvals.md) · [Flutter & Dart](../flutter/journal-approvals.md)
+- [HTTP API contract](../api/journal-approvals.md) · [Filament 5](../filament/journal-approvals.md) · [Livewire 4](../livewire/journal-approvals.md) · [React + Inertia](../react/journal-approvals.md) · [Vue + Inertia](../vue/journal-approvals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/journal-approvals.md) · [Next.js](../nextjs/journal-approvals.md) · [React Native](../react-native/journal-approvals.md) · [Flutter & Dart](../flutter/journal-approvals.md)
 <!-- core-implementation-plan:end -->

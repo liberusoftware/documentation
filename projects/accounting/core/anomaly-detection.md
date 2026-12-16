@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/anomaly-detection.md) · [Filament 5](../filament/anomaly-detection.md) · [Livewire 4](../livewire/anomaly-detection.md) · [React + Inertia](../react/anomaly-detection.md) · [Vue + Inertia](../vue/anomaly-detection.md) · [Nuxt 4](../nuxt/anomaly-detection.md) · [Next.js](../nextjs/anomaly-detection.md) · [React Native](../react-native/anomaly-detection.md) · [Flutter & Dart](../flutter/anomaly-detection.md)
+- [HTTP API contract](../api/anomaly-detection.md) · [Filament 5](../filament/anomaly-detection.md) · [Livewire 4](../livewire/anomaly-detection.md) · [React + Inertia](../react/anomaly-detection.md) · [Vue + Inertia](../vue/anomaly-detection.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/anomaly-detection.md) · [Next.js](../nextjs/anomaly-detection.md) · [React Native](../react-native/anomaly-detection.md) · [Flutter & Dart](../flutter/anomaly-detection.md)
 <!-- core-implementation-plan:end -->

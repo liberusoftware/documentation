@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-three-way-matching.md) · [Filament 5](../filament/accounting-three-way-matching.md) · [Livewire 4](../livewire/accounting-three-way-matching.md) · [React + Inertia](../react/accounting-three-way-matching.md) · [Vue + Inertia](../vue/accounting-three-way-matching.md) · [Nuxt 4](../nuxt/accounting-three-way-matching.md) · [Next.js](../nextjs/accounting-three-way-matching.md) · [React Native](../react-native/accounting-three-way-matching.md) · [Flutter & Dart](../flutter/accounting-three-way-matching.md)
+- [HTTP API contract](../api/accounting-three-way-matching.md) · [Filament 5](../filament/accounting-three-way-matching.md) · [Livewire 4](../livewire/accounting-three-way-matching.md) · [React + Inertia](../react/accounting-three-way-matching.md) · [Vue + Inertia](../vue/accounting-three-way-matching.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-three-way-matching.md) · [Next.js](../nextjs/accounting-three-way-matching.md) · [React Native](../react-native/accounting-three-way-matching.md) · [Flutter & Dart](../flutter/accounting-three-way-matching.md)
 <!-- core-implementation-plan:end -->

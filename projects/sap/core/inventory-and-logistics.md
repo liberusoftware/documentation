@@ -83,5 +83,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/inventory-and-logistics.md) · [Filament 5](../filament/inventory-and-logistics.md) · [Livewire 4](../livewire/inventory-and-logistics.md) · [React + Inertia](../react/inventory-and-logistics.md) · [Vue + Inertia](../vue/inventory-and-logistics.md) · [Nuxt 4](../nuxt/inventory-and-logistics.md) · [Next.js](../nextjs/inventory-and-logistics.md) · [React Native](../react-native/inventory-and-logistics.md) · [Flutter & Dart](../flutter/inventory-and-logistics.md)
+- [HTTP API contract](../api/inventory-and-logistics.md) · [Filament 5](../filament/inventory-and-logistics.md) · [Livewire 4](../livewire/inventory-and-logistics.md) · [React + Inertia](../react/inventory-and-logistics.md) · [Vue + Inertia](../vue/inventory-and-logistics.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/inventory-and-logistics.md) · [Next.js](../nextjs/inventory-and-logistics.md) · [React Native](../react-native/inventory-and-logistics.md) · [Flutter & Dart](../flutter/inventory-and-logistics.md)
 <!-- core-implementation-plan:end -->

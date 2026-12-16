@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/tax-returns.md) · [Filament 5](../filament/tax-returns.md) · [Livewire 4](../livewire/tax-returns.md) · [React + Inertia](../react/tax-returns.md) · [Vue + Inertia](../vue/tax-returns.md) · [Nuxt 4](../nuxt/tax-returns.md) · [Next.js](../nextjs/tax-returns.md) · [React Native](../react-native/tax-returns.md) · [Flutter & Dart](../flutter/tax-returns.md)
+- [HTTP API contract](../api/tax-returns.md) · [Filament 5](../filament/tax-returns.md) · [Livewire 4](../livewire/tax-returns.md) · [React + Inertia](../react/tax-returns.md) · [Vue + Inertia](../vue/tax-returns.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/tax-returns.md) · [Next.js](../nextjs/tax-returns.md) · [React Native](../react-native/tax-returns.md) · [Flutter & Dart](../flutter/tax-returns.md)
 <!-- core-implementation-plan:end -->

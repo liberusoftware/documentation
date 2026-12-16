@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/agency-workspace.md) · [Filament 5](../filament/agency-workspace.md) · [Livewire 4](../livewire/agency-workspace.md) · [React + Inertia](../react/agency-workspace.md) · [Vue + Inertia](../vue/agency-workspace.md) · [Nuxt 4](../nuxt/agency-workspace.md) · [Next.js](../nextjs/agency-workspace.md) · [React Native](../react-native/agency-workspace.md) · [Flutter & Dart](../flutter/agency-workspace.md)
+- [HTTP API contract](../api/agency-workspace.md) · [Filament 5](../filament/agency-workspace.md) · [Livewire 4](../livewire/agency-workspace.md) · [React + Inertia](../react/agency-workspace.md) · [Vue + Inertia](../vue/agency-workspace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/agency-workspace.md) · [Next.js](../nextjs/agency-workspace.md) · [React Native](../react-native/agency-workspace.md) · [Flutter & Dart](../flutter/agency-workspace.md)
 <!-- core-implementation-plan:end -->

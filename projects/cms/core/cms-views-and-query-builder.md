@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-views-and-query-builder.md) · [Filament 5](../filament/cms-views-and-query-builder.md) · [Livewire 4](../livewire/cms-views-and-query-builder.md) · [React + Inertia](../react/cms-views-and-query-builder.md) · [Vue + Inertia](../vue/cms-views-and-query-builder.md) · [Nuxt 4](../nuxt/cms-views-and-query-builder.md) · [Next.js](../nextjs/cms-views-and-query-builder.md) · [React Native](../react-native/cms-views-and-query-builder.md) · [Flutter & Dart](../flutter/cms-views-and-query-builder.md)
+- [HTTP API contract](../api/cms-views-and-query-builder.md) · [Filament 5](../filament/cms-views-and-query-builder.md) · [Livewire 4](../livewire/cms-views-and-query-builder.md) · [React + Inertia](../react/cms-views-and-query-builder.md) · [Vue + Inertia](../vue/cms-views-and-query-builder.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-views-and-query-builder.md) · [Next.js](../nextjs/cms-views-and-query-builder.md) · [React Native](../react-native/cms-views-and-query-builder.md) · [Flutter & Dart](../flutter/cms-views-and-query-builder.md)
 <!-- core-implementation-plan:end -->

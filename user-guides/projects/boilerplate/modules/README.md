@@ -26,6 +26,17 @@ End-user guides for each Boilerplate module.
 | [Identity](identity.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#identity) |
 | [Import AND Export](import-and-export.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#import-and-export) |
 | [Boilerplate Import Export](import-export.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#import-export) |
+| [Integrations Google](integrations-google.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-google) |
+| [Integrations IMAP/POP3](integrations-imap-pop3.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-imap-pop3) |
+| [Integrations LinkedIn](integrations-linkedin.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-linkedin) |
+| [Integrations MailChimp](integrations-mailchimp.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-mailchimp) |
+| [Integrations Meta](integrations-meta.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-meta) |
+| [Integrations Microsoft](integrations-microsoft.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-microsoft) |
+| [Integrations SSO](integrations-sso.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-sso) |
+| [Integrations Stripe](integrations-stripe.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-stripe) |
+| [Integrations Twilio](integrations-twilio.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-twilio) |
+| [Integrations Twitter](integrations-twitter.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-twitter) |
+| [Integrations Zernio](integrations-zernio.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations-zernio) |
 | [Integrations](integrations.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#integrations) |
 | [Jetstream Bridge](jetstream-bridge.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#jetstream-bridge) |
 | [Boilerplate Localization Core](localization-core.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#localization-core) |
@@ -56,6 +67,8 @@ End-user guides for each Boilerplate module.
 | [Sessions AND Devices](sessions-and-devices.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#sessions-and-devices) |
 | [Boilerplate Sessions Devices](sessions-devices.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#sessions-devices) |
 | [Settings](settings.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#settings) |
+| [Tenancy](tenancy.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#tenancy) |
 | [Boilerplate Theme Support](theme-support.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#theme-support) |
 | [TWO Factor Authentication](two-factor-authentication.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#two-factor-authentication) |
+| [Users and Roles](users-roles.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#users-roles) |
 | [Webhooks](webhooks.md) | [Context](../../../../projects/boilerplate/SOURCE-MAPPING.md#webhooks) |

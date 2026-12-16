@@ -52,9 +52,9 @@ Route::get('/trees', TreeIndexController::class)
 Example request:
 
 ```bash
-curl --fail-with-body \\
-  -H 'Accept: application/json' \\
-  -H 'Authorization: Bearer YOUR_SANCTUM_TOKEN' \\
+curl --fail-with-body \
+  -H 'Accept: application/json' \
+  -H 'Authorization: Bearer YOUR_SANCTUM_TOKEN' \
   https://api.example.test/api/v1/trees
 ```
 
@@ -70,17 +70,18 @@ For a first-party SPA, use `/sanctum/csrf-cookie`, session login, and `auth:sanc
 | --- | ---: | --- |
 | [Accounting](../../projects/accounting/api/README.md) | 241 | [API](../../architecture/API.md) |
 | [Automation](../../projects/automation/api/README.md) | 57 | [API](../../architecture/API.md) |
-| [Billing](../../projects/billing/api/README.md) | 81 | [API](../../architecture/API.md) |
-| [Boilerplate](../../projects/boilerplate/api/README.md) | 43 | [API](../../architecture/API.md) |
+| [Billing](../../projects/billing/api/README.md) | 82 | [API](../../architecture/API.md) |
+| [Boilerplate](../../projects/boilerplate/api/README.md) | 68 | [API](../../architecture/API.md) |
 | [Browser Game](../../projects/browser-game/api/README.md) | 61 | [API](../../architecture/API.md) |
-| [CMS](../../projects/cms/api/README.md) | 252 | [API](../../architecture/API.md) |
+| [CMS](../../projects/cms/api/README.md) | 249 | [API](../../architecture/API.md) |
 | [Control Panel](../../projects/control-panel/api/README.md) | 61 | [API](../../architecture/API.md) |
 | [CRM](../../projects/crm/api/README.md) | 218 | [API](../../architecture/API.md) |
 | [Ecommerce](../../projects/ecommerce/api/README.md) | 108 | [API](../../architecture/API.md) |
 | [Genealogy](../../projects/genealogy/api/README.md) | 62 | [API](../../architecture/API.md) |
 | [Liberu platform](../../projects/liberu/api/README.md) | 4 | [API](../../architecture/API.md) |
 | [Maintenance](../../projects/maintenance/api/README.md) | 60 | [API](../../architecture/API.md) |
-| [Real Estate](../../projects/real-estate/api/README.md) | 70 | [API](../../architecture/API.md) |
+| [Liberu Music DAW](../../projects/music/api/README.md) | 22 | [API](../../architecture/API.md) |
+| [Real Estate](../../projects/real-estate/api/README.md) | 65 | [API](../../architecture/API.md) |
 | [SAP enterprise suite](../../projects/sap/api/README.md) | 16 | [API](../../architecture/API.md) |
 | [Social Network](../../projects/social-network/api/README.md) | 59 | [API](../../architecture/API.md) |
 

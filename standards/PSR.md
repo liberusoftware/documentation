@@ -2,7 +2,7 @@
 
 ## Liberu PSR policy
 
-Liberu follows accepted PHP-FIG standards at interoperability boundaries and uses PSR-12 as the PHP coding baseline. Framework-specific Laravel conventions remain required where they add behavior, but they must not break a published PSR contract. The authoritative status list is the [PHP-FIG PSR index](https://www.php-fig.org/psr/).
+Liberu follows accepted PHP-FIG standards at interoperability boundaries and uses **PER Coding Style 2.0** (the PHP-FIG successor to PSR-12) enforced via [Laravel Pint](PINT.md) (`laravel` or `per` preset as configured by the repository) as the PHP coding baseline. Framework-specific Laravel conventions remain required where they add behavior, but they must not break a published PSR contract. The authoritative status list is the [PHP-FIG PSR index](https://www.php-fig.org/psr/).
 
 “Follow” means that owned PHP code and public package boundaries satisfy the applicable standard. A PSR interface is not added merely for decoration: use it when the corresponding boundary is genuinely replaceable or interoperable. Draft, abandoned, and deprecated documents are not normative dependencies.
 
@@ -16,7 +16,7 @@ Liberu follows accepted PHP-FIG standards at interoperability boundaries and use
 | [PSR-6](https://www.php-fig.org/psr/psr-6/)   | Caching Interface           | Cache-pool integrations where a PSR-6 library boundary is used; cache keys remain scope-qualified and values must not leak secrets                                                   |
 | [PSR-7](https://www.php-fig.org/psr/psr-7/)   | HTTP Message Interface      | HTTP middleware, adapters, and integrations that exchange PSR HTTP messages                                                                                                          |
 | [PSR-11](https://www.php-fig.org/psr/psr-11/) | Container Interface         | Libraries consume a PSR container only when they need container interoperability; application services use Laravel's composition root                                                |
-| [PSR-12](https://www.php-fig.org/psr/psr-12/) | Extended Coding Style Guide | PHP formatting, file endings, imports, indentation, braces, declarations, visibility, and line whitespace; enforced by the repository formatter                                      |
+| [PER Coding Style 2.0](https://www.php-fig.org/per/coding-style/) / [PSR-12](https://www.php-fig.org/psr/psr-12/) | Evolving Coding Style Guide | PHP formatting, file endings, imports, indentation, braces, declarations, visibility, and line whitespace; enforced by [Laravel Pint](PINT.md) |
 | [PSR-13](https://www.php-fig.org/psr/psr-13/) | Hypermedia Links            | Hypermedia link objects when a package exposes link-rich HTTP representations; ordinary Laravel URLs need not invent links                                                           |
 | [PSR-14](https://www.php-fig.org/psr/psr-14/) | Event Dispatcher            | Event package boundaries use `Psr\\EventDispatcher\\EventDispatcherInterface` where decoupling is needed; Laravel events remain the application adapter                              |
 | [PSR-15](https://www.php-fig.org/psr/psr-15/) | HTTP Handlers               | Middleware/handler packages that expose PSR-15 pipelines; Laravel middleware remains the host integration                                                                            |
@@ -29,7 +29,7 @@ These standards complement, rather than replace, Laravel contracts. For example,
 
 ## Coding rules
 
-PSR-12 is mandatory for PHP source, tests, migrations, configuration classes, and package examples:
+PER Coding Style 2.0 (building on PSR-12) and the repository's committed `pint.json` are mandatory for PHP source, tests, migrations, configuration classes, and package examples:
 
 - use Unix LF endings, UTF-8 without a BOM, and one final newline;
 - omit the closing PHP tag in PHP-only files;
@@ -79,7 +79,8 @@ CI should run the repository formatter, static analysis, Composer autoload valid
 
 - [PHP-FIG](https://www.php-fig.org/)
 - [PHP-FIG PSR index and statuses](https://www.php-fig.org/psr/)
-- [PSR-12 full specification](https://www.php-fig.org/psr/psr-12/)
+- [PHP-FIG PER Coding Style 2.0](https://www.php-fig.org/per/coding-style/)
+- [PSR-12 specification (superseded by PER Coding Style 2.0)](https://www.php-fig.org/psr/psr-12/)
 - [PSR naming conventions](https://www.php-fig.org/bylaws/psr-naming-conventions/)
 - [Composer PSR-4 autoloading](https://getcomposer.org/doc/04-schema.md#psr-4)
 - [Laravel service container](https://laravel.com/docs/13.x/container)

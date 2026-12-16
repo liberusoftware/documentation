@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/localization.md) · [Filament 5](../filament/localization.md) · [Livewire 4](../livewire/localization.md) · [React + Inertia](../react/localization.md) · [Vue + Inertia](../vue/localization.md) · [Nuxt 4](../nuxt/localization.md) · [Next.js](../nextjs/localization.md) · [React Native](../react-native/localization.md) · [Flutter & Dart](../flutter/localization.md)
+- [HTTP API contract](../api/localization.md) · [Filament 5](../filament/localization.md) · [Livewire 4](../livewire/localization.md) · [React + Inertia](../react/localization.md) · [Vue + Inertia](../vue/localization.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/localization.md) · [Next.js](../nextjs/localization.md) · [React Native](../react-native/localization.md) · [Flutter & Dart](../flutter/localization.md)
 <!-- core-implementation-plan:end -->

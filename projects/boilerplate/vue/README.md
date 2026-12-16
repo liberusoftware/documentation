@@ -1,8 +1,10 @@
 # Boilerplate Vue + Inertia Implementations
 
 <!-- catalogue-status:start -->
-This index preserves **55 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
+This index preserves **68 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
 <!-- catalogue-status:end -->
+
+Reused verbatim by Laravel PHP (`-laravel-inertia-vue`), **Laravel Go** (`-laravel-go`, [standard](../../../standards/LARAVEL-GO.md)), and **Laravel Rust** (`-laravel-rust`, [standard](../../../standards/LARAVEL-RUST.md)) hosts.
 
 Each file defines the optional Vue 3 + Inertia 3 presentation package for exactly one matching API module.
 
@@ -30,6 +32,17 @@ Each file defines the optional Vue 3 + Inertia 3 presentation package for exactl
 | [Identity Vue presentation packages](identity.md) | [Target/source map](../SOURCE-MAPPING.md#identity) | [core](../core/identity.md) · [api](../api/identity.md) · [nextjs](../nextjs/identity.md) |
 | [Import and Export Vue presentation packages](import-and-export.md) | [Target/source map](../SOURCE-MAPPING.md#import-and-export) | [core](../core/import-and-export.md) · [api](../api/import-and-export.md) · [nextjs](../nextjs/import-and-export.md) |
 | [Import Export Vue + Inertia](import-export.md) | [Target/source map](../SOURCE-MAPPING.md#import-export) | [core](../core/import-export.md) · [api](../api/import-export.md) · [nextjs](../nextjs/import-export.md) |
+| [Integrations Google Vue presentation packages](integrations-google.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-google) | [core](../core/integrations-google.md) · [api](../api/integrations-google.md) · [nextjs](../nextjs/integrations-google.md) |
+| [Integrations IMAP/POP3 Vue presentation packages](integrations-imap-pop3.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-imap-pop3) | [core](../core/integrations-imap-pop3.md) · [api](../api/integrations-imap-pop3.md) · [nextjs](../nextjs/integrations-imap-pop3.md) |
+| [Integrations LinkedIn Vue presentation packages](integrations-linkedin.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-linkedin) | [core](../core/integrations-linkedin.md) · [api](../api/integrations-linkedin.md) · [nextjs](../nextjs/integrations-linkedin.md) |
+| [Integrations MailChimp Vue presentation packages](integrations-mailchimp.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-mailchimp) | [core](../core/integrations-mailchimp.md) · [api](../api/integrations-mailchimp.md) · [nextjs](../nextjs/integrations-mailchimp.md) |
+| [Integrations Meta Vue presentation packages](integrations-meta.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-meta) | [core](../core/integrations-meta.md) · [api](../api/integrations-meta.md) · [nextjs](../nextjs/integrations-meta.md) |
+| [Integrations Microsoft Vue presentation packages](integrations-microsoft.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-microsoft) | [core](../core/integrations-microsoft.md) · [api](../api/integrations-microsoft.md) · [nextjs](../nextjs/integrations-microsoft.md) |
+| [Integrations SSO Vue presentation packages](integrations-sso.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-sso) | [core](../core/integrations-sso.md) · [api](../api/integrations-sso.md) · [nextjs](../nextjs/integrations-sso.md) |
+| [Integrations Stripe Vue presentation packages](integrations-stripe.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-stripe) | [core](../core/integrations-stripe.md) · [api](../api/integrations-stripe.md) · [nextjs](../nextjs/integrations-stripe.md) |
+| [Integrations Twilio Vue presentation packages](integrations-twilio.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-twilio) | [core](../core/integrations-twilio.md) · [api](../api/integrations-twilio.md) · [nextjs](../nextjs/integrations-twilio.md) |
+| [Integrations Twitter Vue presentation packages](integrations-twitter.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-twitter) | [core](../core/integrations-twitter.md) · [api](../api/integrations-twitter.md) · [nextjs](../nextjs/integrations-twitter.md) |
+| [Integrations Zernio Vue presentation packages](integrations-zernio.md) | [Target/source map](../SOURCE-MAPPING.md#integrations-zernio) | [core](../core/integrations-zernio.md) · [api](../api/integrations-zernio.md) · [nextjs](../nextjs/integrations-zernio.md) |
 | [Integrations Vue presentation packages](integrations.md) | [Target/source map](../SOURCE-MAPPING.md#integrations) | [core](../core/integrations.md) · [api](../api/integrations.md) · [nextjs](../nextjs/integrations.md) |
 | [Jetstream Bridge Vue presentation packages](jetstream-bridge.md) | [Target/source map](../SOURCE-MAPPING.md#jetstream-bridge) | [core](../core/jetstream-bridge.md) · [api](../api/jetstream-bridge.md) · [nextjs](../nextjs/jetstream-bridge.md) |
 | [Localization Core Vue + Inertia](localization-core.md) | [Target/source map](../SOURCE-MAPPING.md#localization-core) | [core](../core/localization-core.md) · [api](../api/localization-core.md) · [nextjs](../nextjs/localization-core.md) |
@@ -60,6 +73,8 @@ Each file defines the optional Vue 3 + Inertia 3 presentation package for exactl
 | [Sessions and Devices Vue presentation packages](sessions-and-devices.md) | [Target/source map](../SOURCE-MAPPING.md#sessions-and-devices) | [core](../core/sessions-and-devices.md) · [api](../api/sessions-and-devices.md) · [nextjs](../nextjs/sessions-and-devices.md) |
 | [Sessions Devices Vue + Inertia](sessions-devices.md) | [Target/source map](../SOURCE-MAPPING.md#sessions-devices) | [core](../core/sessions-devices.md) · [api](../api/sessions-devices.md) · [nextjs](../nextjs/sessions-devices.md) |
 | [Settings Vue presentation packages](settings.md) | [Target/source map](../SOURCE-MAPPING.md#settings) | [core](../core/settings.md) · [api](../api/settings.md) · [nextjs](../nextjs/settings.md) |
+| [Tenancy Vue presentation packages](tenancy.md) | [Target/source map](../SOURCE-MAPPING.md#tenancy) | [core](../core/tenancy.md) · [api](../api/tenancy.md) · [nextjs](../nextjs/tenancy.md) |
 | [Theme Support Vue + Inertia](theme-support.md) | [Target/source map](../SOURCE-MAPPING.md#theme-support) | [core](../core/theme-support.md) · [api](../api/theme-support.md) · [nextjs](../nextjs/theme-support.md) |
 | [Two-Factor Authentication Vue presentation packages](two-factor-authentication.md) | [Target/source map](../SOURCE-MAPPING.md#two-factor-authentication) | [core](../core/two-factor-authentication.md) · [api](../api/two-factor-authentication.md) · [nextjs](../nextjs/two-factor-authentication.md) |
+| [Users and Roles Vue presentation packages](users-roles.md) | [Target/source map](../SOURCE-MAPPING.md#users-roles) | [core](../core/users-roles.md) · [api](../api/users-roles.md) · [nextjs](../nextjs/users-roles.md) |
 | [Webhooks Vue presentation packages](webhooks.md) | [Target/source map](../SOURCE-MAPPING.md#webhooks) | [core](../core/webhooks.md) · [api](../api/webhooks.md) · [nextjs](../nextjs/webhooks.md) |

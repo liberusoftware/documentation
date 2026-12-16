@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-migration-framework.md) · [Filament 5](../filament/cms-migration-framework.md) · [Livewire 4](../livewire/cms-migration-framework.md) · [React + Inertia](../react/cms-migration-framework.md) · [Vue + Inertia](../vue/cms-migration-framework.md) · [Nuxt 4](../nuxt/cms-migration-framework.md) · [Next.js](../nextjs/cms-migration-framework.md) · [React Native](../react-native/cms-migration-framework.md) · [Flutter & Dart](../flutter/cms-migration-framework.md)
+- [HTTP API contract](../api/cms-migration-framework.md) · [Filament 5](../filament/cms-migration-framework.md) · [Livewire 4](../livewire/cms-migration-framework.md) · [React + Inertia](../react/cms-migration-framework.md) · [Vue + Inertia](../vue/cms-migration-framework.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-migration-framework.md) · [Next.js](../nextjs/cms-migration-framework.md) · [React Native](../react-native/cms-migration-framework.md) · [Flutter & Dart](../flutter/cms-migration-framework.md)
 <!-- core-implementation-plan:end -->

@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-multi-entity.md) · [Filament 5](../filament/accounting-multi-entity.md) · [Livewire 4](../livewire/accounting-multi-entity.md) · [React + Inertia](../react/accounting-multi-entity.md) · [Vue + Inertia](../vue/accounting-multi-entity.md) · [Nuxt 4](../nuxt/accounting-multi-entity.md) · [Next.js](../nextjs/accounting-multi-entity.md) · [React Native](../react-native/accounting-multi-entity.md) · [Flutter & Dart](../flutter/accounting-multi-entity.md)
+- [HTTP API contract](../api/accounting-multi-entity.md) · [Filament 5](../filament/accounting-multi-entity.md) · [Livewire 4](../livewire/accounting-multi-entity.md) · [React + Inertia](../react/accounting-multi-entity.md) · [Vue + Inertia](../vue/accounting-multi-entity.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-multi-entity.md) · [Next.js](../nextjs/accounting-multi-entity.md) · [React Native](../react-native/accounting-multi-entity.md) · [Flutter & Dart](../flutter/accounting-multi-entity.md)
 <!-- core-implementation-plan:end -->

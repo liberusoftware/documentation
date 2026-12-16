@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-memberships.md) · [Filament 5](../filament/crm-memberships.md) · [Livewire 4](../livewire/crm-memberships.md) · [React + Inertia](../react/crm-memberships.md) · [Vue + Inertia](../vue/crm-memberships.md) · [Nuxt 4](../nuxt/crm-memberships.md) · [Next.js](../nextjs/crm-memberships.md) · [React Native](../react-native/crm-memberships.md) · [Flutter & Dart](../flutter/crm-memberships.md)
+- [HTTP API contract](../api/crm-memberships.md) · [Filament 5](../filament/crm-memberships.md) · [Livewire 4](../livewire/crm-memberships.md) · [React + Inertia](../react/crm-memberships.md) · [Vue + Inertia](../vue/crm-memberships.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-memberships.md) · [Next.js](../nextjs/crm-memberships.md) · [React Native](../react-native/crm-memberships.md) · [Flutter & Dart](../flutter/crm-memberships.md)
 <!-- core-implementation-plan:end -->

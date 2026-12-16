@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-customer-payments.md) · [Filament 5](../filament/accounting-customer-payments.md) · [Livewire 4](../livewire/accounting-customer-payments.md) · [React + Inertia](../react/accounting-customer-payments.md) · [Vue + Inertia](../vue/accounting-customer-payments.md) · [Nuxt 4](../nuxt/accounting-customer-payments.md) · [Next.js](../nextjs/accounting-customer-payments.md) · [React Native](../react-native/accounting-customer-payments.md) · [Flutter & Dart](../flutter/accounting-customer-payments.md)
+- [HTTP API contract](../api/accounting-customer-payments.md) · [Filament 5](../filament/accounting-customer-payments.md) · [Livewire 4](../livewire/accounting-customer-payments.md) · [React + Inertia](../react/accounting-customer-payments.md) · [Vue + Inertia](../vue/accounting-customer-payments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-customer-payments.md) · [Next.js](../nextjs/accounting-customer-payments.md) · [React Native](../react-native/accounting-customer-payments.md) · [Flutter & Dart](../flutter/accounting-customer-payments.md)
 <!-- core-implementation-plan:end -->

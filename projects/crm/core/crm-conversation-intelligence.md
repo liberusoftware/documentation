@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-conversation-intelligence.md) · [Filament 5](../filament/crm-conversation-intelligence.md) · [Livewire 4](../livewire/crm-conversation-intelligence.md) · [React + Inertia](../react/crm-conversation-intelligence.md) · [Vue + Inertia](../vue/crm-conversation-intelligence.md) · [Nuxt 4](../nuxt/crm-conversation-intelligence.md) · [Next.js](../nextjs/crm-conversation-intelligence.md) · [React Native](../react-native/crm-conversation-intelligence.md) · [Flutter & Dart](../flutter/crm-conversation-intelligence.md)
+- [HTTP API contract](../api/crm-conversation-intelligence.md) · [Filament 5](../filament/crm-conversation-intelligence.md) · [Livewire 4](../livewire/crm-conversation-intelligence.md) · [React + Inertia](../react/crm-conversation-intelligence.md) · [Vue + Inertia](../vue/crm-conversation-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-conversation-intelligence.md) · [Next.js](../nextjs/crm-conversation-intelligence.md) · [React Native](../react-native/crm-conversation-intelligence.md) · [Flutter & Dart](../flutter/crm-conversation-intelligence.md)
 <!-- core-implementation-plan:end -->

@@ -14,17 +14,18 @@ Use strict TypeScript contracts, CSRF/authentication, explicit error and validat
 | --- | ---: | --- |
 | [Accounting](../../projects/accounting/vue/README.md) | 241 | [VUE](../../standards/VUE.md) |
 | [Automation](../../projects/automation/vue/README.md) | 57 | [VUE](../../standards/VUE.md) |
-| [Billing](../../projects/billing/vue/README.md) | 81 | [VUE](../../standards/VUE.md) |
-| [Boilerplate](../../projects/boilerplate/vue/README.md) | 43 | [VUE](../../standards/VUE.md) |
+| [Billing](../../projects/billing/vue/README.md) | 82 | [VUE](../../standards/VUE.md) |
+| [Boilerplate](../../projects/boilerplate/vue/README.md) | 68 | [VUE](../../standards/VUE.md) |
 | [Browser Game](../../projects/browser-game/vue/README.md) | 61 | [VUE](../../standards/VUE.md) |
-| [CMS](../../projects/cms/vue/README.md) | 252 | [VUE](../../standards/VUE.md) |
+| [CMS](../../projects/cms/vue/README.md) | 249 | [VUE](../../standards/VUE.md) |
 | [Control Panel](../../projects/control-panel/vue/README.md) | 61 | [VUE](../../standards/VUE.md) |
 | [CRM](../../projects/crm/vue/README.md) | 218 | [VUE](../../standards/VUE.md) |
 | [Ecommerce](../../projects/ecommerce/vue/README.md) | 108 | [VUE](../../standards/VUE.md) |
 | [Genealogy](../../projects/genealogy/vue/README.md) | 62 | [VUE](../../standards/VUE.md) |
 | [Liberu platform](../../projects/liberu/vue/README.md) | 4 | [VUE](../../standards/VUE.md) |
 | [Maintenance](../../projects/maintenance/vue/README.md) | 60 | [VUE](../../standards/VUE.md) |
-| [Real Estate](../../projects/real-estate/vue/README.md) | 70 | [VUE](../../standards/VUE.md) |
+| [Liberu Music DAW](../../projects/music/vue/README.md) | 22 | [VUE](../../standards/VUE.md) |
+| [Real Estate](../../projects/real-estate/vue/README.md) | 65 | [VUE](../../standards/VUE.md) |
 | [SAP enterprise suite](../../projects/sap/vue/README.md) | 16 | [VUE](../../standards/VUE.md) |
 | [Social Network](../../projects/social-network/vue/README.md) | 59 | [VUE](../../standards/VUE.md) |
 

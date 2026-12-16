@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-deal-registration.md) · [Filament 5](../filament/crm-deal-registration.md) · [Livewire 4](../livewire/crm-deal-registration.md) · [React + Inertia](../react/crm-deal-registration.md) · [Vue + Inertia](../vue/crm-deal-registration.md) · [Nuxt 4](../nuxt/crm-deal-registration.md) · [Next.js](../nextjs/crm-deal-registration.md) · [React Native](../react-native/crm-deal-registration.md) · [Flutter & Dart](../flutter/crm-deal-registration.md)
+- [HTTP API contract](../api/crm-deal-registration.md) · [Filament 5](../filament/crm-deal-registration.md) · [Livewire 4](../livewire/crm-deal-registration.md) · [React + Inertia](../react/crm-deal-registration.md) · [Vue + Inertia](../vue/crm-deal-registration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-deal-registration.md) · [Next.js](../nextjs/crm-deal-registration.md) · [React Native](../react-native/crm-deal-registration.md) · [Flutter & Dart](../flutter/crm-deal-registration.md)
 <!-- core-implementation-plan:end -->

@@ -1,5 +1,9 @@
 # Boilerplate: Payment Core Core Module
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#payment-core). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Package contract
 
 **Design package identifier:** `module-payment-core`
@@ -47,5 +51,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payment-core.md) · [Filament 5](../filament/payment-core.md) · [Livewire 4](../livewire/payment-core.md) · [React + Inertia](../react/payment-core.md) · [Vue + Inertia](../vue/payment-core.md) · [Nuxt 4](../nuxt/payment-core.md) · [Next.js](../nextjs/payment-core.md) · [React Native](../react-native/payment-core.md) · [Flutter & Dart](../flutter/payment-core.md)
+- [HTTP API contract](../api/payment-core.md) · [Filament 5](../filament/payment-core.md) · [Livewire 4](../livewire/payment-core.md) · [React + Inertia](../react/payment-core.md) · [Vue + Inertia](../vue/payment-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payment-core.md) · [Next.js](../nextjs/payment-core.md) · [React Native](../react-native/payment-core.md) · [Flutter & Dart](../flutter/payment-core.md)
 <!-- core-implementation-plan:end -->

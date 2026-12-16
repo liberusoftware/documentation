@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-comments-and-discussion.md) · [Filament 5](../filament/cms-comments-and-discussion.md) · [Livewire 4](../livewire/cms-comments-and-discussion.md) · [React + Inertia](../react/cms-comments-and-discussion.md) · [Vue + Inertia](../vue/cms-comments-and-discussion.md) · [Nuxt 4](../nuxt/cms-comments-and-discussion.md) · [Next.js](../nextjs/cms-comments-and-discussion.md) · [React Native](../react-native/cms-comments-and-discussion.md) · [Flutter & Dart](../flutter/cms-comments-and-discussion.md)
+- [HTTP API contract](../api/cms-comments-and-discussion.md) · [Filament 5](../filament/cms-comments-and-discussion.md) · [Livewire 4](../livewire/cms-comments-and-discussion.md) · [React + Inertia](../react/cms-comments-and-discussion.md) · [Vue + Inertia](../vue/cms-comments-and-discussion.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-comments-and-discussion.md) · [Next.js](../nextjs/cms-comments-and-discussion.md) · [React Native](../react-native/cms-comments-and-discussion.md) · [Flutter & Dart](../flutter/cms-comments-and-discussion.md)
 <!-- core-implementation-plan:end -->

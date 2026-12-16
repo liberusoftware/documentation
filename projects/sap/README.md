@@ -22,3 +22,5 @@ Read the [16 detailed enterprise domain designs](design/README.md) for records, 
 - [Project clone development guide](DEVELOPMENT.md) — requirements, actual scripts, setup, module selection, verification and updates.
 
 - [Current SAP source and foundation](SOURCE-APPLICATION.md) — observed host composition, resolver behavior, verification sources and the boundary with proposed business-domain contracts.
+
+**Go & Rust full-stack backends:** `project-enterprise-sap-laravel-go` ([Laravel Go standard](../../standards/LARAVEL-GO.md) · [wayfinder](../wayfinders/laravel-go.md) · [modules](../../modules/laravel-go/README.md)) and `project-enterprise-sap-laravel-rust` ([Laravel Rust standard](../../standards/LARAVEL-RUST.md) · [wayfinder](../wayfinders/laravel-rust.md) · [modules](../../modules/laravel-rust/README.md)) replace Laravel PHP for the backend/API layer (including `/api/v1` parity) while directly reusing this project's Inertia 3 React and Vue frontend modules.

@@ -11,16 +11,16 @@
 
 Liberu uses the Jetstream `Team` model as the customer/workspace tenant. A user's membership, selected team, and authorization in that team are separate concerns:
 
-| Concern                          | Authority                                                   | Meaning                                                       |
-| -------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------- |
-| Identity and authentication      | Jetstream/Fortify/Sanctum                                   | Who is acting and how the request is authenticated            |
-| Tenant identity                  | `App\Models\Team`                                           | Which workspace owns the data                                 |
-| Membership                       | Jetstream `team_user`                                       | Whether the actor can enter the workspace                     |
-| Collaboration tier               | Jetstream membership `role`                                 | What a member may do to that team's records                   |
-| Application/global authorization | Laravel policies, gates, Spatie Permission, Filament Shield | Global administration, panel access, and explicit permissions |
-| Record isolation                 | `team_id` plus policies/scopes                              | Which rows, files, jobs, and events belong to the workspace   |
+| Concern                          | Authority                                                                                  | Meaning                                                       |
+| -------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------- |
+| Identity and authentication      | Jetstream/Fortify/Sanctum (or equivalent session/OAuth boundary in Laravel Rust / Go)     | Who is acting and how the request is authenticated            |
+| Tenant identity                  | `teams.id` (host `App\Models\Team`; modules consume `liberusoftware/organizations-teams` contracts) | Which workspace owns the data                                 |
+| Membership                       | Jetstream `team_user`                                                                      | Whether the actor can enter the workspace                     |
+| Collaboration tier               | Jetstream membership `role`                                                                | What a member may do to that team's records                   |
+| Application/global authorization | Laravel policies, gates, Spatie Permission v8 (team-scoped via `team_id`), Filament Shield | Global administration, panel access, and explicit permissions |
+| Record isolation                 | `team_id` plus policies/scopes                                                             | Which rows, files, jobs, and events belong to the workspace   |
 
-“Tenant”, “workspace”, and “team” may be used as presentation synonyms, but the persisted and public contract is `teams.id`. Do not introduce a second organization, tenant, or role system for a module.
+“Tenant”, “workspace”, and “team” may be used as presentation synonyms, but the persisted and public contract is `teams.id`. Do not introduce a second organization, tenant, or role system for a module. Reusable modules must never import or type-hint the host class `App\Models\Team`; they depend on the foundation contracts exposed by `liberusoftware/organizations-teams` and `liberusoftware/tenancy` (see [MODULES.md](MODULES.md#4-mandatory-architecture-rules)).
 
 ## Observed genealogy implementation
 
@@ -104,7 +104,7 @@ Never put secrets or sensitive personal data in a team identifier, URL, log, cac
 
 ## API contract
 
-Authenticated API requests use Sanctum as described in [API.md](API.md) and must resolve membership before returning team data. The reference application exposes team CRUD under its authenticated API routes, but new module APIs should follow the versioned API and OpenAPI rules:
+Authenticated API requests use Sanctum or approved OAuth 2 / service credentials as described in [API.md](API.md) and must resolve membership before returning team data. For multi-team actors on `/api/v1` endpoints, select the active workspace via the validated `X-Team-ID` header (or token-bound team claim) rather than embedding tenant IDs in general REST resource URLs; Filament panels may retain URL tenant parameters when `canAccessTenant()` validates membership on every request. The reference application exposes team CRUD under its authenticated API routes, and all new module APIs follow the versioned API and OpenAPI 3.1 rules:
 
 - list only teams the actor owns or belongs to;
 - authorize `show`, `update`, member management, and deletion with the Team policy;
@@ -113,7 +113,7 @@ Authenticated API requests use Sanctum as described in [API.md](API.md) and must
 - return concealment-safe `404` responses where team enumeration is sensitive;
 - include team context in operation IDs, audit events, idempotency, concurrency, and rate-limit decisions.
 
-Presentation layers consume the matching API contract. Filament resolves the URL tenant, Livewire/React/Inertia/Nuxt preserve server-selected context, and no client-side state can elevate membership or permissions.
+Presentation layers preserve server-selected context: Filament resolves the URL tenant, Livewire and Inertia (PHP Laravel, Laravel Rust, and Laravel Go) resolve trusted server session/route context, and independent API clients (Next.js, Nuxt, React Native, Flutter, Dart) pass validated `X-Team-ID` or token-bound workspace context over `/api/v1`. No client-side state can elevate membership or permissions.
 
 ## Provisioning and migrations
 
@@ -161,5 +161,5 @@ Tenancy is complete when the owning module has one authoritative team context, e
 - [API authentication and tenancy](API.md#14-authorization-scopes-and-tenancy)
 - [Laravel Jetstream teams](https://jetstream.laravel.com/features/teams.html)
 - [Filament tenancy](https://filamentphp.com/docs/5.x/panels/tenancy)
-- [Spatie Permission teams](https://spatie.be/docs/laravel-permission/v7/basic-usage/teams-permissions)
+- [Spatie Permission teams](https://spatie.be/docs/laravel-permission/v8/basic-usage/teams-permissions)
 - [Laravel authorization](https://laravel.com/docs/13.x/authorization)

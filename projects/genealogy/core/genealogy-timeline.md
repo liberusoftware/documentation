@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-timeline.md) · [Filament 5](../filament/genealogy-timeline.md) · [Livewire 4](../livewire/genealogy-timeline.md) · [React + Inertia](../react/genealogy-timeline.md) · [Vue + Inertia](../vue/genealogy-timeline.md) · [Nuxt 4](../nuxt/genealogy-timeline.md) · [Next.js](../nextjs/genealogy-timeline.md) · [React Native](../react-native/genealogy-timeline.md) · [Flutter & Dart](../flutter/genealogy-timeline.md)
+- [HTTP API contract](../api/genealogy-timeline.md) · [Filament 5](../filament/genealogy-timeline.md) · [Livewire 4](../livewire/genealogy-timeline.md) · [React + Inertia](../react/genealogy-timeline.md) · [Vue + Inertia](../vue/genealogy-timeline.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-timeline.md) · [Next.js](../nextjs/genealogy-timeline.md) · [React Native](../react-native/genealogy-timeline.md) · [Flutter & Dart](../flutter/genealogy-timeline.md)
 <!-- core-implementation-plan:end -->

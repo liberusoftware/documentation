@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-employee-expenses.md) · [Filament 5](../filament/accounting-employee-expenses.md) · [Livewire 4](../livewire/accounting-employee-expenses.md) · [React + Inertia](../react/accounting-employee-expenses.md) · [Vue + Inertia](../vue/accounting-employee-expenses.md) · [Nuxt 4](../nuxt/accounting-employee-expenses.md) · [Next.js](../nextjs/accounting-employee-expenses.md) · [React Native](../react-native/accounting-employee-expenses.md) · [Flutter & Dart](../flutter/accounting-employee-expenses.md)
+- [HTTP API contract](../api/accounting-employee-expenses.md) · [Filament 5](../filament/accounting-employee-expenses.md) · [Livewire 4](../livewire/accounting-employee-expenses.md) · [React + Inertia](../react/accounting-employee-expenses.md) · [Vue + Inertia](../vue/accounting-employee-expenses.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-employee-expenses.md) · [Next.js](../nextjs/accounting-employee-expenses.md) · [React Native](../react-native/accounting-employee-expenses.md) · [Flutter & Dart](../flutter/accounting-employee-expenses.md)
 <!-- core-implementation-plan:end -->

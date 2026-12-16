@@ -4,6 +4,8 @@
 This index preserves **4 module documents/spellings**. Counts are specifications, not released packages or deployed features. Exact source identities and aliases are in the [source map](../SOURCE-MAPPING.md); [shared ownership](../../../architecture/SHARED-MODULES.md) and [Next.js adapter homes](../../../modules/nextjs/OWNERSHIP.md) prevent alternate spellings from becoming competing implementations.
 <!-- catalogue-status:end -->
 
+Reused verbatim by Laravel PHP (`-laravel-inertia-react`), **Laravel Go** (`-laravel-go`, [standard](../../../standards/LARAVEL-GO.md)), and **Laravel Rust** (`-laravel-rust`, [standard](../../../standards/LARAVEL-RUST.md)) hosts.
+
 These packages present only the new Liberu cross-product modules using React 19.2 and Inertia 3.
 
 | Module document | Source/target reference | Related plans |

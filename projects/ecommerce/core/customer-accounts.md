@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customer-accounts.md) · [Filament 5](../filament/customer-accounts.md) · [Livewire 4](../livewire/customer-accounts.md) · [React + Inertia](../react/customer-accounts.md) · [Vue + Inertia](../vue/customer-accounts.md) · [Nuxt 4](../nuxt/customer-accounts.md) · [Next.js](../nextjs/customer-accounts.md) · [React Native](../react-native/customer-accounts.md) · [Flutter & Dart](../flutter/customer-accounts.md)
+- [HTTP API contract](../api/customer-accounts.md) · [Filament 5](../filament/customer-accounts.md) · [Livewire 4](../livewire/customer-accounts.md) · [React + Inertia](../react/customer-accounts.md) · [Vue + Inertia](../vue/customer-accounts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customer-accounts.md) · [Next.js](../nextjs/customer-accounts.md) · [React Native](../react-native/customer-accounts.md) · [Flutter & Dart](../flutter/customer-accounts.md)
 <!-- core-implementation-plan:end -->

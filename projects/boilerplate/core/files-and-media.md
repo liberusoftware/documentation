@@ -52,5 +52,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/files-and-media.md) · [Filament 5](../filament/files-and-media.md) · [Livewire 4](../livewire/files-and-media.md) · [React + Inertia](../react/files-and-media.md) · [Vue + Inertia](../vue/files-and-media.md) · [Nuxt 4](../nuxt/files-and-media.md) · [Next.js](../nextjs/files-and-media.md) · [React Native](../react-native/files-and-media.md) · [Flutter & Dart](../flutter/files-and-media.md)
+- [HTTP API contract](../api/files-and-media.md) · [Filament 5](../filament/files-and-media.md) · [Livewire 4](../livewire/files-and-media.md) · [React + Inertia](../react/files-and-media.md) · [Vue + Inertia](../vue/files-and-media.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/files-and-media.md) · [Next.js](../nextjs/files-and-media.md) · [React Native](../react-native/files-and-media.md) · [Flutter & Dart](../flutter/files-and-media.md)
 <!-- core-implementation-plan:end -->

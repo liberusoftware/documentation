@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/deal-registration.md) · [Filament 5](../filament/deal-registration.md) · [Livewire 4](../livewire/deal-registration.md) · [React + Inertia](../react/deal-registration.md) · [Vue + Inertia](../vue/deal-registration.md) · [Nuxt 4](../nuxt/deal-registration.md) · [Next.js](../nextjs/deal-registration.md) · [React Native](../react-native/deal-registration.md) · [Flutter & Dart](../flutter/deal-registration.md)
+- [HTTP API contract](../api/deal-registration.md) · [Filament 5](../filament/deal-registration.md) · [Livewire 4](../livewire/deal-registration.md) · [React + Inertia](../react/deal-registration.md) · [Vue + Inertia](../vue/deal-registration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/deal-registration.md) · [Next.js](../nextjs/deal-registration.md) · [React Native](../react-native/deal-registration.md) · [Flutter & Dart](../flutter/deal-registration.md)
 <!-- core-implementation-plan:end -->

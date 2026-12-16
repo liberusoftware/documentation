@@ -3328,6 +3328,11 @@
           "project": "billing",
           "design": "module-billing-billing-core",
           "document": "projects/billing/nextjs/module-billing-billing-core.md"
+        },
+        {
+          "project": "billing",
+          "design": "module-billing-core",
+          "document": "projects/billing/nextjs/module-billing-core.md"
         }
       ]
     },
@@ -9335,18 +9340,6 @@
         }
       ]
     },
-    "planned:billing:module-billing-core": {
-      "home": "projects/billing/nextjs/module-billing-core.md",
-      "proposed_name": "module-billing-module-billing-core-nextjs",
-      "source_identity_review_required": false,
-      "consumers": [
-        {
-          "project": "billing",
-          "design": "module-billing-core",
-          "document": "projects/billing/nextjs/module-billing-core.md"
-        }
-      ]
-    },
     "planned:billing:referrals": {
       "home": "projects/billing/nextjs/referrals.md",
       "proposed_name": "module-billing-referrals-nextjs",
@@ -9361,7 +9354,7 @@
     },
     "planned:boilerplate:affiliate-contracts": {
       "home": "projects/boilerplate/nextjs/affiliate-contracts.md",
-      "proposed_name": "module-boilerplate-affiliate-contracts-nextjs",
+      "proposed_name": "module-affiliate-contracts-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9373,7 +9366,7 @@
     },
     "planned:boilerplate:affiliates": {
       "home": "projects/boilerplate/nextjs/affiliates.md",
-      "proposed_name": "module-boilerplate-affiliates-nextjs",
+      "proposed_name": "module-affiliates-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9383,9 +9376,141 @@
         }
       ]
     },
+    "planned:boilerplate:integrations-google": {
+      "home": "projects/boilerplate/nextjs/integrations-google.md",
+      "proposed_name": "module-integrations-google-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-google",
+          "document": "projects/boilerplate/nextjs/integrations-google.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-imap-pop3": {
+      "home": "projects/boilerplate/nextjs/integrations-imap-pop3.md",
+      "proposed_name": "module-integrations-imap-pop3-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-imap-pop3",
+          "document": "projects/boilerplate/nextjs/integrations-imap-pop3.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-linkedin": {
+      "home": "projects/boilerplate/nextjs/integrations-linkedin.md",
+      "proposed_name": "module-integrations-linkedin-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-linkedin",
+          "document": "projects/boilerplate/nextjs/integrations-linkedin.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-mailchimp": {
+      "home": "projects/boilerplate/nextjs/integrations-mailchimp.md",
+      "proposed_name": "module-integrations-mailchimp-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-mailchimp",
+          "document": "projects/boilerplate/nextjs/integrations-mailchimp.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-meta": {
+      "home": "projects/boilerplate/nextjs/integrations-meta.md",
+      "proposed_name": "module-integrations-meta-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-meta",
+          "document": "projects/boilerplate/nextjs/integrations-meta.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-microsoft": {
+      "home": "projects/boilerplate/nextjs/integrations-microsoft.md",
+      "proposed_name": "module-integrations-microsoft-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-microsoft",
+          "document": "projects/boilerplate/nextjs/integrations-microsoft.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-sso": {
+      "home": "projects/boilerplate/nextjs/integrations-sso.md",
+      "proposed_name": "module-integrations-sso-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-sso",
+          "document": "projects/boilerplate/nextjs/integrations-sso.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-stripe": {
+      "home": "projects/boilerplate/nextjs/integrations-stripe.md",
+      "proposed_name": "module-integrations-stripe-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-stripe",
+          "document": "projects/boilerplate/nextjs/integrations-stripe.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-twilio": {
+      "home": "projects/boilerplate/nextjs/integrations-twilio.md",
+      "proposed_name": "module-integrations-twilio-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-twilio",
+          "document": "projects/boilerplate/nextjs/integrations-twilio.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-twitter": {
+      "home": "projects/boilerplate/nextjs/integrations-twitter.md",
+      "proposed_name": "module-integrations-twitter-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-twitter",
+          "document": "projects/boilerplate/nextjs/integrations-twitter.md"
+        }
+      ]
+    },
+    "planned:boilerplate:integrations-zernio": {
+      "home": "projects/boilerplate/nextjs/integrations-zernio.md",
+      "proposed_name": "module-integrations-zernio-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "integrations-zernio",
+          "document": "projects/boilerplate/nextjs/integrations-zernio.md"
+        }
+      ]
+    },
     "planned:boilerplate:passkeys": {
       "home": "projects/boilerplate/nextjs/passkeys.md",
-      "proposed_name": "module-boilerplate-passkeys-nextjs",
+      "proposed_name": "module-passkeys-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9397,7 +9522,7 @@
     },
     "planned:boilerplate:payment-adyen": {
       "home": "projects/boilerplate/nextjs/payment-adyen.md",
-      "proposed_name": "module-boilerplate-payment-adyen-nextjs",
+      "proposed_name": "module-payment-adyen-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9409,7 +9534,7 @@
     },
     "planned:boilerplate:payment-contracts": {
       "home": "projects/boilerplate/nextjs/payment-contracts.md",
-      "proposed_name": "module-boilerplate-payment-contracts-nextjs",
+      "proposed_name": "module-payment-contracts-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9421,7 +9546,7 @@
     },
     "planned:boilerplate:payment-core": {
       "home": "projects/boilerplate/nextjs/payment-core.md",
-      "proposed_name": "module-boilerplate-payment-core-nextjs",
+      "proposed_name": "module-payment-core-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9433,7 +9558,7 @@
     },
     "planned:boilerplate:payment-gocardless": {
       "home": "projects/boilerplate/nextjs/payment-gocardless.md",
-      "proposed_name": "module-boilerplate-payment-gocardless-nextjs",
+      "proposed_name": "module-payment-gocardless-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9445,7 +9570,7 @@
     },
     "planned:boilerplate:payment-mollie": {
       "home": "projects/boilerplate/nextjs/payment-mollie.md",
-      "proposed_name": "module-boilerplate-payment-mollie-nextjs",
+      "proposed_name": "module-payment-mollie-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9457,7 +9582,7 @@
     },
     "planned:boilerplate:payment-paddle": {
       "home": "projects/boilerplate/nextjs/payment-paddle.md",
-      "proposed_name": "module-boilerplate-payment-paddle-nextjs",
+      "proposed_name": "module-payment-paddle-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9469,7 +9594,7 @@
     },
     "planned:boilerplate:payment-paypal": {
       "home": "projects/boilerplate/nextjs/payment-paypal.md",
-      "proposed_name": "module-boilerplate-payment-paypal-nextjs",
+      "proposed_name": "module-payment-paypal-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9481,7 +9606,7 @@
     },
     "planned:boilerplate:payment-square": {
       "home": "projects/boilerplate/nextjs/payment-square.md",
-      "proposed_name": "module-boilerplate-payment-square-nextjs",
+      "proposed_name": "module-payment-square-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9493,13 +9618,37 @@
     },
     "planned:boilerplate:payment-stripe": {
       "home": "projects/boilerplate/nextjs/payment-stripe.md",
-      "proposed_name": "module-boilerplate-payment-stripe-nextjs",
+      "proposed_name": "module-payment-stripe-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
           "project": "boilerplate",
           "design": "payment-stripe",
           "document": "projects/boilerplate/nextjs/payment-stripe.md"
+        }
+      ]
+    },
+    "planned:boilerplate:tenancy": {
+      "home": "projects/boilerplate/nextjs/tenancy.md",
+      "proposed_name": "module-tenancy-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "tenancy",
+          "document": "projects/boilerplate/nextjs/tenancy.md"
+        }
+      ]
+    },
+    "planned:boilerplate:users-roles": {
+      "home": "projects/boilerplate/nextjs/users-roles.md",
+      "proposed_name": "module-users-roles-nextjs",
+      "source_identity_review_required": false,
+      "consumers": [
+        {
+          "project": "boilerplate",
+          "design": "users-roles",
+          "document": "projects/boilerplate/nextjs/users-roles.md"
         }
       ]
     },
@@ -9781,7 +9930,7 @@
     },
     "planned:crm:crm-sandbox-release": {
       "home": "projects/crm/nextjs/crm-sandbox-release.md",
-      "proposed_name": "module-crm-crm-sandbox-release-nextjs",
+      "proposed_name": "module-crm-sandbox-release-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {
@@ -9793,7 +9942,7 @@
     },
     "planned:crm:crm-template-snapshots": {
       "home": "projects/crm/nextjs/crm-template-snapshots.md",
-      "proposed_name": "module-crm-crm-template-snapshots-nextjs",
+      "proposed_name": "module-crm-template-snapshots-nextjs",
       "source_identity_review_required": false,
       "consumers": [
         {

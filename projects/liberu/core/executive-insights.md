@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/executive-insights.md) · [Filament 5](../filament/executive-insights.md) · [Livewire 4](../livewire/executive-insights.md) · [React + Inertia](../react/executive-insights.md) · [Vue + Inertia](../vue/executive-insights.md) · [Nuxt 4](../nuxt/executive-insights.md) · [Next.js](../nextjs/executive-insights.md) · [React Native](../react-native/executive-insights.md) · [Flutter & Dart](../flutter/executive-insights.md)
+- [HTTP API contract](../api/executive-insights.md) · [Filament 5](../filament/executive-insights.md) · [Livewire 4](../livewire/executive-insights.md) · [React + Inertia](../react/executive-insights.md) · [Vue + Inertia](../vue/executive-insights.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/executive-insights.md) · [Next.js](../nextjs/executive-insights.md) · [React Native](../react-native/executive-insights.md) · [Flutter & Dart](../flutter/executive-insights.md)
 <!-- core-implementation-plan:end -->

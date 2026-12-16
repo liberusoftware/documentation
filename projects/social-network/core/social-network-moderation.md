@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-moderation.md) · [Filament 5](../filament/social-network-moderation.md) · [Livewire 4](../livewire/social-network-moderation.md) · [React + Inertia](../react/social-network-moderation.md) · [Vue + Inertia](../vue/social-network-moderation.md) · [Nuxt 4](../nuxt/social-network-moderation.md) · [Next.js](../nextjs/social-network-moderation.md) · [React Native](../react-native/social-network-moderation.md) · [Flutter & Dart](../flutter/social-network-moderation.md)
+- [HTTP API contract](../api/social-network-moderation.md) · [Filament 5](../filament/social-network-moderation.md) · [Livewire 4](../livewire/social-network-moderation.md) · [React + Inertia](../react/social-network-moderation.md) · [Vue + Inertia](../vue/social-network-moderation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-moderation.md) · [Next.js](../nextjs/social-network-moderation.md) · [React Native](../react-native/social-network-moderation.md) · [Flutter & Dart](../flutter/social-network-moderation.md)
 <!-- core-implementation-plan:end -->

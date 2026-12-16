@@ -19,28 +19,15 @@ The governing rule is:
 
 ## 2. Mandatory naming rule
 
-All reusable Filament 5 logic is modular and its package/repository installer name must:
+All reusable Filament 5 logic is modular. In accordance with [MODULES.md §9](../architecture/MODULES.md#9-naming-conventions) and [THEMES.md](THEMES.md), GitHub repository slugs use the `module-` or `theme-` prefix, while **new module Composer packages omit `module-`** and **theme Composer packages retain `theme-`** (existing published manifests remain authoritative for backwards compatibility):
 
-1. start with `module-` when it exposes module or domain functionality, or `theme-` when it exposes theme presentation;
-2. end with `-filament`;
-3. use lowercase kebab-case between the prefix and suffix.
+| Concern | GitHub repository (`liberusoftware/*`) | New Composer / Packagist name | Installed directory | Invalid umbrella / malformed names |
+| --- | --- | --- | --- | --- |
+| CMS content administration | `module-cms-content-filament` | `liberusoftware/cms-content-filament` | `modules/cms-content-filament/` | `module-cms-filament`, `cms-admin` |
+| Billing invoice administration | `module-billing-invoices-filament` | `liberusoftware/billing-invoices-filament` | `modules/billing-invoices-filament/` | `module-billing-filament`, `billing-admin` |
+| Corporate admin styling | `theme-corporate-filament` | `liberusoftware/theme-corporate-filament` | `themes/corporate-filament/` | `corporate-filament`, `theme-corporate` |
 
-The canonical pattern is:
-
-```text
-module-{independent-module-name}-filament
-theme-{theme-name}-filament
-```
-
-Examples:
-
-| Aim                            | Valid name                         | Invalid names                                 |
-| ------------------------------ | ---------------------------------- | --------------------------------------------- |
-| CMS content administration     | `module-cms-content-filament`      | `module-cms-filament`, `cms-content-filament` |
-| Billing invoice administration | `module-billing-invoices-filament` | `module-billing-filament`, `billing-admin`    |
-| Corporate admin styling        | `theme-corporate-filament`         | `corporate-filament`, `theme-corporate`       |
-
-This rule applies to the independent GitHub repository name, Composer package basename, Liberu installer name, and installed directory. Composer examples are `liberusoftware/module-cms-content-filament` and `liberusoftware/theme-corporate-filament`.
+Repository slugs and design identifiers use `module-{independent-module-name}-filament` and `theme-{theme-name}-filament` (lowercase kebab-case). Existing published packages that already declare `liberusoftware/module-*-filament` in `composer.json` retain their published identity and install under their declared installer name.
 
 PHP symbols use StudlyCase equivalents:
 
@@ -116,8 +103,8 @@ Every reusable Filament integration is developed and released from an independen
 Example installation results:
 
 ```text
-modules/module-cms-content-filament/
-themes/theme-corporate-filament/
+modules/cms-content-filament/     # (or legacy manifest basename for existing packages)
+themes/corporate-filament/
 ```
 
 Installing a package, enabling its runtime module, attaching its plugin to a panel, authorizing a user, and granting commercial entitlement are separate decisions. No package may attach itself silently to every panel.
@@ -426,7 +413,7 @@ Every `module-*-filament` package includes, where relevant:
 
 Every `theme-*-filament` package additionally follows `THEMES.md` and `TESTING.md` for render, accessibility, visual-regression, asset-build, CSP, localization/RTL, graceful-degradation, security and performance evidence. Browser tests are reserved for a small set of critical interactions that cannot be proved reliably below the browser layer. Tests prove that visual customization does not alter authorization or functional behavior.
 
-Meaningful PHP and Livewire behavior produces line coverage and branch/path coverage where the supported toolchain provides it reliably. Static CSS, imagery and templates use render, accessibility, visual, build and performance evidence instead of artificial line-coverage tests. Thresholds are risk-based; changed critical code must be thoroughly tested even when the repository-wide threshold passes. Machine-readable and HTML coverage reports are retained as protected CI artifacts or approved release assets and are not normally committed.
+Meaningful PHP and Livewire behavior produces line coverage and branch/path coverage where the supported toolchain provides it reliably, enforcing the canonical [coverage policy](TESTING.md#13-coverage-policy) (100% line coverage for greenfield packages; approved 80% upward-ratcheting floor for host extractions). Static CSS, imagery and templates use render, accessibility, visual, build and performance evidence instead of artificial line-coverage tests. Machine-readable and HTML coverage reports are retained as protected CI artifacts or approved release assets and are not normally committed.
 
 Each repository exposes stable Composer commands such as `composer test`, `composer test:feature`, `composer test:coverage` and `composer test:parallel`, limited to the suites it actually provides. The documented commands, required databases, coverage driver, browser tooling and asset prerequisites are exercised in CI. Tests never contact production services, use live credentials or include production/personal data.
 
@@ -460,7 +447,7 @@ Each repository README documents:
 
 A Filament 5 integration is ready when:
 
-- its name has the correct `module-` or `theme-` prefix and `-filament` suffix;
+- its GitHub repository (`module-{capability}-filament` / `theme-{name}-filament`), Composer identity (`liberusoftware/{capability}-filament` / `liberusoftware/theme-{name}-filament`, or preserved legacy manifest), and installer path conform to §2 and [MODULES.md §9](../architecture/MODULES.md#9-naming-conventions);
 - it is independently packaged, versioned, documented and installed in the correct `/modules` or `/themes` location;
 - domain logic remains outside Filament and dependency direction is enforced;
 - the application explicitly owns panels and selects plugins;

@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/portals-and-reporting.md) · [Filament 5](../filament/portals-and-reporting.md) · [Livewire 4](../livewire/portals-and-reporting.md) · [React + Inertia](../react/portals-and-reporting.md) · [Vue + Inertia](../vue/portals-and-reporting.md) · [Nuxt 4](../nuxt/portals-and-reporting.md) · [Next.js](../nextjs/portals-and-reporting.md) · [React Native](../react-native/portals-and-reporting.md) · [Flutter & Dart](../flutter/portals-and-reporting.md)
+- [HTTP API contract](../api/portals-and-reporting.md) · [Filament 5](../filament/portals-and-reporting.md) · [Livewire 4](../livewire/portals-and-reporting.md) · [React + Inertia](../react/portals-and-reporting.md) · [Vue + Inertia](../vue/portals-and-reporting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/portals-and-reporting.md) · [Next.js](../nextjs/portals-and-reporting.md) · [React Native](../react-native/portals-and-reporting.md) · [Flutter & Dart](../flutter/portals-and-reporting.md)
 <!-- core-implementation-plan:end -->

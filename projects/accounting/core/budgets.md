@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/budgets.md) · [Filament 5](../filament/budgets.md) · [Livewire 4](../livewire/budgets.md) · [React + Inertia](../react/budgets.md) · [Vue + Inertia](../vue/budgets.md) · [Nuxt 4](../nuxt/budgets.md) · [Next.js](../nextjs/budgets.md) · [React Native](../react-native/budgets.md) · [Flutter & Dart](../flutter/budgets.md)
+- [HTTP API contract](../api/budgets.md) · [Filament 5](../filament/budgets.md) · [Livewire 4](../livewire/budgets.md) · [React + Inertia](../react/budgets.md) · [Vue + Inertia](../vue/budgets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/budgets.md) · [Next.js](../nextjs/budgets.md) · [React Native](../react-native/budgets.md) · [Flutter & Dart](../flutter/budgets.md)
 <!-- core-implementation-plan:end -->

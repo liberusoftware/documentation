@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-business-insights.md) · [Filament 5](../filament/accounting-business-insights.md) · [Livewire 4](../livewire/accounting-business-insights.md) · [React + Inertia](../react/accounting-business-insights.md) · [Vue + Inertia](../vue/accounting-business-insights.md) · [Nuxt 4](../nuxt/accounting-business-insights.md) · [Next.js](../nextjs/accounting-business-insights.md) · [React Native](../react-native/accounting-business-insights.md) · [Flutter & Dart](../flutter/accounting-business-insights.md)
+- [HTTP API contract](../api/accounting-business-insights.md) · [Filament 5](../filament/accounting-business-insights.md) · [Livewire 4](../livewire/accounting-business-insights.md) · [React + Inertia](../react/accounting-business-insights.md) · [Vue + Inertia](../vue/accounting-business-insights.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-business-insights.md) · [Next.js](../nextjs/accounting-business-insights.md) · [React Native](../react-native/accounting-business-insights.md) · [Flutter & Dart](../flutter/accounting-business-insights.md)
 <!-- core-implementation-plan:end -->

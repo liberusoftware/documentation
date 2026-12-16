@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/timeline.md) · [Filament 5](../filament/timeline.md) · [Livewire 4](../livewire/timeline.md) · [React + Inertia](../react/timeline.md) · [Vue + Inertia](../vue/timeline.md) · [Nuxt 4](../nuxt/timeline.md) · [Next.js](../nextjs/timeline.md) · [React Native](../react-native/timeline.md) · [Flutter & Dart](../flutter/timeline.md)
+- [HTTP API contract](../api/timeline.md) · [Filament 5](../filament/timeline.md) · [Livewire 4](../livewire/timeline.md) · [React + Inertia](../react/timeline.md) · [Vue + Inertia](../vue/timeline.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/timeline.md) · [Next.js](../nextjs/timeline.md) · [React Native](../react-native/timeline.md) · [Flutter & Dart](../flutter/timeline.md)
 <!-- core-implementation-plan:end -->

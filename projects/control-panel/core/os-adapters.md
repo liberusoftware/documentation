@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/os-adapters.md) · [Filament 5](../filament/os-adapters.md) · [Livewire 4](../livewire/os-adapters.md) · [React + Inertia](../react/os-adapters.md) · [Vue + Inertia](../vue/os-adapters.md) · [Nuxt 4](../nuxt/os-adapters.md) · [Next.js](../nextjs/os-adapters.md) · [React Native](../react-native/os-adapters.md) · [Flutter & Dart](../flutter/os-adapters.md)
+- [HTTP API contract](../api/os-adapters.md) · [Filament 5](../filament/os-adapters.md) · [Livewire 4](../livewire/os-adapters.md) · [React + Inertia](../react/os-adapters.md) · [Vue + Inertia](../vue/os-adapters.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/os-adapters.md) · [Next.js](../nextjs/os-adapters.md) · [React Native](../react-native/os-adapters.md) · [Flutter & Dart](../flutter/os-adapters.md)
 <!-- core-implementation-plan:end -->

@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-directadmin.md) · [Filament 5](../filament/module-billing-directadmin.md) · [Livewire 4](../livewire/module-billing-directadmin.md) · [React + Inertia](../react/module-billing-directadmin.md) · [Vue + Inertia](../vue/module-billing-directadmin.md) · [Nuxt 4](../nuxt/module-billing-directadmin.md) · [Next.js](../nextjs/module-billing-directadmin.md) · [React Native](../react-native/module-billing-directadmin.md) · [Flutter & Dart](../flutter/module-billing-directadmin.md)
+- [HTTP API contract](../api/module-billing-directadmin.md) · [Filament 5](../filament/module-billing-directadmin.md) · [Livewire 4](../livewire/module-billing-directadmin.md) · [React + Inertia](../react/module-billing-directadmin.md) · [Vue + Inertia](../vue/module-billing-directadmin.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-directadmin.md) · [Next.js](../nextjs/module-billing-directadmin.md) · [React Native](../react-native/module-billing-directadmin.md) · [Flutter & Dart](../flutter/module-billing-directadmin.md)
 <!-- core-implementation-plan:end -->

@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-sales-orders.md) · [Filament 5](../filament/accounting-sales-orders.md) · [Livewire 4](../livewire/accounting-sales-orders.md) · [React + Inertia](../react/accounting-sales-orders.md) · [Vue + Inertia](../vue/accounting-sales-orders.md) · [Nuxt 4](../nuxt/accounting-sales-orders.md) · [Next.js](../nextjs/accounting-sales-orders.md) · [React Native](../react-native/accounting-sales-orders.md) · [Flutter & Dart](../flutter/accounting-sales-orders.md)
+- [HTTP API contract](../api/accounting-sales-orders.md) · [Filament 5](../filament/accounting-sales-orders.md) · [Livewire 4](../livewire/accounting-sales-orders.md) · [React + Inertia](../react/accounting-sales-orders.md) · [Vue + Inertia](../vue/accounting-sales-orders.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-sales-orders.md) · [Next.js](../nextjs/accounting-sales-orders.md) · [React Native](../react-native/accounting-sales-orders.md) · [Flutter & Dart](../flutter/accounting-sales-orders.md)
 <!-- core-implementation-plan:end -->

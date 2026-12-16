@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-dns.md) · [Filament 5](../filament/control-panel-dns.md) · [Livewire 4](../livewire/control-panel-dns.md) · [React + Inertia](../react/control-panel-dns.md) · [Vue + Inertia](../vue/control-panel-dns.md) · [Nuxt 4](../nuxt/control-panel-dns.md) · [Next.js](../nextjs/control-panel-dns.md) · [React Native](../react-native/control-panel-dns.md) · [Flutter & Dart](../flutter/control-panel-dns.md)
+- [HTTP API contract](../api/control-panel-dns.md) · [Filament 5](../filament/control-panel-dns.md) · [Livewire 4](../livewire/control-panel-dns.md) · [React + Inertia](../react/control-panel-dns.md) · [Vue + Inertia](../vue/control-panel-dns.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-dns.md) · [Next.js](../nextjs/control-panel-dns.md) · [React Native](../react-native/control-panel-dns.md) · [Flutter & Dart](../flutter/control-panel-dns.md)
 <!-- core-implementation-plan:end -->

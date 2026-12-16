@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/bank-reconciliation.md) · [Filament 5](../filament/bank-reconciliation.md) · [Livewire 4](../livewire/bank-reconciliation.md) · [React + Inertia](../react/bank-reconciliation.md) · [Vue + Inertia](../vue/bank-reconciliation.md) · [Nuxt 4](../nuxt/bank-reconciliation.md) · [Next.js](../nextjs/bank-reconciliation.md) · [React Native](../react-native/bank-reconciliation.md) · [Flutter & Dart](../flutter/bank-reconciliation.md)
+- [HTTP API contract](../api/bank-reconciliation.md) · [Filament 5](../filament/bank-reconciliation.md) · [Livewire 4](../livewire/bank-reconciliation.md) · [React + Inertia](../react/bank-reconciliation.md) · [Vue + Inertia](../vue/bank-reconciliation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/bank-reconciliation.md) · [Next.js](../nextjs/bank-reconciliation.md) · [React Native](../react-native/bank-reconciliation.md) · [Flutter & Dart](../flutter/bank-reconciliation.md)
 <!-- core-implementation-plan:end -->

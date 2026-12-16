@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/shared-catalogs.md) · [Filament 5](../filament/shared-catalogs.md) · [Livewire 4](../livewire/shared-catalogs.md) · [React + Inertia](../react/shared-catalogs.md) · [Vue + Inertia](../vue/shared-catalogs.md) · [Nuxt 4](../nuxt/shared-catalogs.md) · [Next.js](../nextjs/shared-catalogs.md) · [React Native](../react-native/shared-catalogs.md) · [Flutter & Dart](../flutter/shared-catalogs.md)
+- [HTTP API contract](../api/shared-catalogs.md) · [Filament 5](../filament/shared-catalogs.md) · [Livewire 4](../livewire/shared-catalogs.md) · [React + Inertia](../react/shared-catalogs.md) · [Vue + Inertia](../vue/shared-catalogs.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/shared-catalogs.md) · [Next.js](../nextjs/shared-catalogs.md) · [React Native](../react-native/shared-catalogs.md) · [Flutter & Dart](../flutter/shared-catalogs.md)
 <!-- core-implementation-plan:end -->

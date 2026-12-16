@@ -14,17 +14,18 @@ Design for public, authenticated, and tenant-scoped users separately; apply auth
 | --- | ---: | --- |
 | [Accounting](../../projects/accounting/nuxt/README.md) | 241 | [NUXT](../../standards/NUXT.md) |
 | [Automation](../../projects/automation/nuxt/README.md) | 57 | [NUXT](../../standards/NUXT.md) |
-| [Billing](../../projects/billing/nuxt/README.md) | 81 | [NUXT](../../standards/NUXT.md) |
-| [Boilerplate](../../projects/boilerplate/nuxt/README.md) | 43 | [NUXT](../../standards/NUXT.md) |
+| [Billing](../../projects/billing/nuxt/README.md) | 82 | [NUXT](../../standards/NUXT.md) |
+| [Boilerplate](../../projects/boilerplate/nuxt/README.md) | 68 | [NUXT](../../standards/NUXT.md) |
 | [Browser Game](../../projects/browser-game/nuxt/README.md) | 61 | [NUXT](../../standards/NUXT.md) |
-| [CMS](../../projects/cms/nuxt/README.md) | 252 | [NUXT](../../standards/NUXT.md) |
+| [CMS](../../projects/cms/nuxt/README.md) | 249 | [NUXT](../../standards/NUXT.md) |
 | [Control Panel](../../projects/control-panel/nuxt/README.md) | 61 | [NUXT](../../standards/NUXT.md) |
 | [CRM](../../projects/crm/nuxt/README.md) | 218 | [NUXT](../../standards/NUXT.md) |
 | [Ecommerce](../../projects/ecommerce/nuxt/README.md) | 108 | [NUXT](../../standards/NUXT.md) |
 | [Genealogy](../../projects/genealogy/nuxt/README.md) | 62 | [NUXT](../../standards/NUXT.md) |
 | [Liberu platform](../../projects/liberu/nuxt/README.md) | 4 | [NUXT](../../standards/NUXT.md) |
 | [Maintenance](../../projects/maintenance/nuxt/README.md) | 60 | [NUXT](../../standards/NUXT.md) |
-| [Real Estate](../../projects/real-estate/nuxt/README.md) | 70 | [NUXT](../../standards/NUXT.md) |
+| [Liberu Music DAW](../../projects/music/nuxt/README.md) | 22 | [NUXT](../../standards/NUXT.md) |
+| [Real Estate](../../projects/real-estate/nuxt/README.md) | 65 | [NUXT](../../standards/NUXT.md) |
 | [SAP enterprise suite](../../projects/sap/nuxt/README.md) | 16 | [NUXT](../../standards/NUXT.md) |
 | [Social Network](../../projects/social-network/nuxt/README.md) | 59 | [NUXT](../../standards/NUXT.md) |
 

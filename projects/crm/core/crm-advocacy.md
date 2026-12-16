@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-advocacy.md) · [Filament 5](../filament/crm-advocacy.md) · [Livewire 4](../livewire/crm-advocacy.md) · [React + Inertia](../react/crm-advocacy.md) · [Vue + Inertia](../vue/crm-advocacy.md) · [Nuxt 4](../nuxt/crm-advocacy.md) · [Next.js](../nextjs/crm-advocacy.md) · [React Native](../react-native/crm-advocacy.md) · [Flutter & Dart](../flutter/crm-advocacy.md)
+- [HTTP API contract](../api/crm-advocacy.md) · [Filament 5](../filament/crm-advocacy.md) · [Livewire 4](../livewire/crm-advocacy.md) · [React + Inertia](../react/crm-advocacy.md) · [Vue + Inertia](../vue/crm-advocacy.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-advocacy.md) · [Next.js](../nextjs/crm-advocacy.md) · [React Native](../react-native/crm-advocacy.md) · [Flutter & Dart](../flutter/crm-advocacy.md)
 <!-- core-implementation-plan:end -->

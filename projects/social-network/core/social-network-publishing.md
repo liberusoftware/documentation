@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/social-network-publishing.md) · [Filament 5](../filament/social-network-publishing.md) · [Livewire 4](../livewire/social-network-publishing.md) · [React + Inertia](../react/social-network-publishing.md) · [Vue + Inertia](../vue/social-network-publishing.md) · [Nuxt 4](../nuxt/social-network-publishing.md) · [Next.js](../nextjs/social-network-publishing.md) · [React Native](../react-native/social-network-publishing.md) · [Flutter & Dart](../flutter/social-network-publishing.md)
+- [HTTP API contract](../api/social-network-publishing.md) · [Filament 5](../filament/social-network-publishing.md) · [Livewire 4](../livewire/social-network-publishing.md) · [React + Inertia](../react/social-network-publishing.md) · [Vue + Inertia](../vue/social-network-publishing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/social-network-publishing.md) · [Next.js](../nextjs/social-network-publishing.md) · [React Native](../react-native/social-network-publishing.md) · [Flutter & Dart](../flutter/social-network-publishing.md)
 <!-- core-implementation-plan:end -->

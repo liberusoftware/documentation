@@ -1,5 +1,9 @@
 # Boilerplate: Payment Paddle Adapter Core Module
 
+<!-- source-reconciliation:start -->
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#payment-paddle). No dedicated package name match was found for this layer in the scanned module manifests. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+<!-- source-reconciliation:end -->
+
 ## Package contract
 
 **Design package identifier:** `module-payment-paddle`
@@ -46,5 +50,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payment-paddle.md) · [Filament 5](../filament/payment-paddle.md) · [Livewire 4](../livewire/payment-paddle.md) · [React + Inertia](../react/payment-paddle.md) · [Vue + Inertia](../vue/payment-paddle.md) · [Nuxt 4](../nuxt/payment-paddle.md) · [Next.js](../nextjs/payment-paddle.md) · [React Native](../react-native/payment-paddle.md) · [Flutter & Dart](../flutter/payment-paddle.md)
+- [HTTP API contract](../api/payment-paddle.md) · [Filament 5](../filament/payment-paddle.md) · [Livewire 4](../livewire/payment-paddle.md) · [React + Inertia](../react/payment-paddle.md) · [Vue + Inertia](../vue/payment-paddle.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payment-paddle.md) · [Next.js](../nextjs/payment-paddle.md) · [React Native](../react-native/payment-paddle.md) · [Flutter & Dart](../flutter/payment-paddle.md)
 <!-- core-implementation-plan:end -->

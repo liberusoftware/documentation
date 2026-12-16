@@ -45,5 +45,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/recording.md) · [Filament 5](../filament/recording.md) · [Livewire 4](../livewire/recording.md) · [React + Inertia](../react/recording.md) · [Vue + Inertia](../vue/recording.md) · [Nuxt 4](../nuxt/recording.md) · [Next.js](../nextjs/recording.md) · [React Native](../react-native/recording.md) · [Flutter & Dart](../flutter/recording.md)
+- [HTTP API contract](../api/recording.md) · [Filament 5](../filament/recording.md) · [Livewire 4](../livewire/recording.md) · [React + Inertia](../react/recording.md) · [Vue + Inertia](../vue/recording.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/recording.md) · [Next.js](../nextjs/recording.md) · [React Native](../react-native/recording.md) · [Flutter & Dart](../flutter/recording.md)
 <!-- core-implementation-plan:end -->

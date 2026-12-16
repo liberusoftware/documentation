@@ -84,5 +84,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/people.md) · [Filament 5](../filament/people.md) · [Livewire 4](../livewire/people.md) · [React + Inertia](../react/people.md) · [Vue + Inertia](../vue/people.md) · [Nuxt 4](../nuxt/people.md) · [Next.js](../nextjs/people.md) · [React Native](../react-native/people.md) · [Flutter & Dart](../flutter/people.md)
+- [HTTP API contract](../api/people.md) · [Filament 5](../filament/people.md) · [Livewire 4](../livewire/people.md) · [React + Inertia](../react/people.md) · [Vue + Inertia](../vue/people.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/people.md) · [Next.js](../nextjs/people.md) · [React Native](../react-native/people.md) · [Flutter & Dart](../flutter/people.md)
 <!-- core-implementation-plan:end -->

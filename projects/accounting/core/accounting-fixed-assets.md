@@ -90,5 +90,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-fixed-assets.md) · [Filament 5](../filament/accounting-fixed-assets.md) · [Livewire 4](../livewire/accounting-fixed-assets.md) · [React + Inertia](../react/accounting-fixed-assets.md) · [Vue + Inertia](../vue/accounting-fixed-assets.md) · [Nuxt 4](../nuxt/accounting-fixed-assets.md) · [Next.js](../nextjs/accounting-fixed-assets.md) · [React Native](../react-native/accounting-fixed-assets.md) · [Flutter & Dart](../flutter/accounting-fixed-assets.md)
+- [HTTP API contract](../api/accounting-fixed-assets.md) · [Filament 5](../filament/accounting-fixed-assets.md) · [Livewire 4](../livewire/accounting-fixed-assets.md) · [React + Inertia](../react/accounting-fixed-assets.md) · [Vue + Inertia](../vue/accounting-fixed-assets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-fixed-assets.md) · [Next.js](../nextjs/accounting-fixed-assets.md) · [React Native](../react-native/accounting-fixed-assets.md) · [Flutter & Dart](../flutter/accounting-fixed-assets.md)
 <!-- core-implementation-plan:end -->

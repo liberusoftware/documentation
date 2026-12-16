@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customer-data-platform.md) · [Filament 5](../filament/customer-data-platform.md) · [Livewire 4](../livewire/customer-data-platform.md) · [React + Inertia](../react/customer-data-platform.md) · [Vue + Inertia](../vue/customer-data-platform.md) · [Nuxt 4](../nuxt/customer-data-platform.md) · [Next.js](../nextjs/customer-data-platform.md) · [React Native](../react-native/customer-data-platform.md) · [Flutter & Dart](../flutter/customer-data-platform.md)
+- [HTTP API contract](../api/customer-data-platform.md) · [Filament 5](../filament/customer-data-platform.md) · [Livewire 4](../livewire/customer-data-platform.md) · [React + Inertia](../react/customer-data-platform.md) · [Vue + Inertia](../vue/customer-data-platform.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customer-data-platform.md) · [Next.js](../nextjs/customer-data-platform.md) · [React Native](../react-native/customer-data-platform.md) · [Flutter & Dart](../flutter/customer-data-platform.md)
 <!-- core-implementation-plan:end -->

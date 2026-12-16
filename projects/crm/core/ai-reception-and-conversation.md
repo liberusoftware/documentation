@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/ai-reception-and-conversation.md) · [Filament 5](../filament/ai-reception-and-conversation.md) · [Livewire 4](../livewire/ai-reception-and-conversation.md) · [React + Inertia](../react/ai-reception-and-conversation.md) · [Vue + Inertia](../vue/ai-reception-and-conversation.md) · [Nuxt 4](../nuxt/ai-reception-and-conversation.md) · [Next.js](../nextjs/ai-reception-and-conversation.md) · [React Native](../react-native/ai-reception-and-conversation.md) · [Flutter & Dart](../flutter/ai-reception-and-conversation.md)
+- [HTTP API contract](../api/ai-reception-and-conversation.md) · [Filament 5](../filament/ai-reception-and-conversation.md) · [Livewire 4](../livewire/ai-reception-and-conversation.md) · [React + Inertia](../react/ai-reception-and-conversation.md) · [Vue + Inertia](../vue/ai-reception-and-conversation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/ai-reception-and-conversation.md) · [Next.js](../nextjs/ai-reception-and-conversation.md) · [React Native](../react-native/ai-reception-and-conversation.md) · [Flutter & Dart](../flutter/ai-reception-and-conversation.md)
 <!-- core-implementation-plan:end -->

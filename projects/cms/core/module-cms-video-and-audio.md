@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-video-and-audio.md) · [Filament 5](../filament/module-cms-video-and-audio.md) · [Livewire 4](../livewire/module-cms-video-and-audio.md) · [React + Inertia](../react/module-cms-video-and-audio.md) · [Vue + Inertia](../vue/module-cms-video-and-audio.md) · [Nuxt 4](../nuxt/module-cms-video-and-audio.md) · [Next.js](../nextjs/module-cms-video-and-audio.md) · [React Native](../react-native/module-cms-video-and-audio.md) · [Flutter & Dart](../flutter/module-cms-video-and-audio.md)
+- [HTTP API contract](../api/module-cms-video-and-audio.md) · [Filament 5](../filament/module-cms-video-and-audio.md) · [Livewire 4](../livewire/module-cms-video-and-audio.md) · [React + Inertia](../react/module-cms-video-and-audio.md) · [Vue + Inertia](../vue/module-cms-video-and-audio.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-video-and-audio.md) · [Next.js](../nextjs/module-cms-video-and-audio.md) · [React Native](../react-native/module-cms-video-and-audio.md) · [Flutter & Dart](../flutter/module-cms-video-and-audio.md)
 <!-- core-implementation-plan:end -->

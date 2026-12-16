@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-contracts.md) · [Filament 5](../filament/cms-contracts.md) · [Livewire 4](../livewire/cms-contracts.md) · [React + Inertia](../react/cms-contracts.md) · [Vue + Inertia](../vue/cms-contracts.md) · [Nuxt 4](../nuxt/cms-contracts.md) · [Next.js](../nextjs/cms-contracts.md) · [React Native](../react-native/cms-contracts.md) · [Flutter & Dart](../flutter/cms-contracts.md)
+- [HTTP API contract](../api/cms-contracts.md) · [Filament 5](../filament/cms-contracts.md) · [Livewire 4](../livewire/cms-contracts.md) · [React + Inertia](../react/cms-contracts.md) · [Vue + Inertia](../vue/cms-contracts.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-contracts.md) · [Next.js](../nextjs/cms-contracts.md) · [React Native](../react-native/cms-contracts.md) · [Flutter & Dart](../flutter/cms-contracts.md)
 <!-- core-implementation-plan:end -->

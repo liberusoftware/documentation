@@ -94,5 +94,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/control-panel-web-hosting.md) · [Filament 5](../filament/control-panel-web-hosting.md) · [Livewire 4](../livewire/control-panel-web-hosting.md) · [React + Inertia](../react/control-panel-web-hosting.md) · [Vue + Inertia](../vue/control-panel-web-hosting.md) · [Nuxt 4](../nuxt/control-panel-web-hosting.md) · [Next.js](../nextjs/control-panel-web-hosting.md) · [React Native](../react-native/control-panel-web-hosting.md) · [Flutter & Dart](../flutter/control-panel-web-hosting.md)
+- [HTTP API contract](../api/control-panel-web-hosting.md) · [Filament 5](../filament/control-panel-web-hosting.md) · [Livewire 4](../livewire/control-panel-web-hosting.md) · [React + Inertia](../react/control-panel-web-hosting.md) · [Vue + Inertia](../vue/control-panel-web-hosting.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/control-panel-web-hosting.md) · [Next.js](../nextjs/control-panel-web-hosting.md) · [React Native](../react-native/control-panel-web-hosting.md) · [Flutter & Dart](../flutter/control-panel-web-hosting.md)
 <!-- core-implementation-plan:end -->

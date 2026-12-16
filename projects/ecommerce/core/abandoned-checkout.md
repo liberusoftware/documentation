@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/abandoned-checkout.md) · [Filament 5](../filament/abandoned-checkout.md) · [Livewire 4](../livewire/abandoned-checkout.md) · [React + Inertia](../react/abandoned-checkout.md) · [Vue + Inertia](../vue/abandoned-checkout.md) · [Nuxt 4](../nuxt/abandoned-checkout.md) · [Next.js](../nextjs/abandoned-checkout.md) · [React Native](../react-native/abandoned-checkout.md) · [Flutter & Dart](../flutter/abandoned-checkout.md)
+- [HTTP API contract](../api/abandoned-checkout.md) · [Filament 5](../filament/abandoned-checkout.md) · [Livewire 4](../livewire/abandoned-checkout.md) · [React + Inertia](../react/abandoned-checkout.md) · [Vue + Inertia](../vue/abandoned-checkout.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/abandoned-checkout.md) · [Next.js](../nextjs/abandoned-checkout.md) · [React Native](../react-native/abandoned-checkout.md) · [Flutter & Dart](../flutter/abandoned-checkout.md)
 <!-- core-implementation-plan:end -->

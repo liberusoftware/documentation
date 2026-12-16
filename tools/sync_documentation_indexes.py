@@ -60,7 +60,7 @@ def main():
             original=index.read_text()
             def update_count(match):
                 target=index.parent/match.group(2)
-                count=len([p for p in target.parent.glob('*.md') if p.name!='README.md'])
+                count=len([p for p in target.parent.glob('*.md') if p.name!='README.md' and '<!-- documentation-kind: source-index -->' not in p.read_text()])
                 return f'[{match.group(1)}]({match.group(2)}) — {count} specification documents'
             updated=re.sub(r'\[([^\]]+)\]\(([^)]+/README.md)\)\s*[—–-]\s*\d+ (?:modules|specification documents)',update_count,original)
             if updated!=original:index.write_text(updated);changed+=1

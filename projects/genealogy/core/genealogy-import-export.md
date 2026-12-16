@@ -73,5 +73,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-import-export.md) · [Filament 5](../filament/genealogy-import-export.md) · [Livewire 4](../livewire/genealogy-import-export.md) · [React + Inertia](../react/genealogy-import-export.md) · [Vue + Inertia](../vue/genealogy-import-export.md) · [Nuxt 4](../nuxt/genealogy-import-export.md) · [Next.js](../nextjs/genealogy-import-export.md) · [React Native](../react-native/genealogy-import-export.md) · [Flutter & Dart](../flutter/genealogy-import-export.md)
+- [HTTP API contract](../api/genealogy-import-export.md) · [Filament 5](../filament/genealogy-import-export.md) · [Livewire 4](../livewire/genealogy-import-export.md) · [React + Inertia](../react/genealogy-import-export.md) · [Vue + Inertia](../vue/genealogy-import-export.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-import-export.md) · [Next.js](../nextjs/genealogy-import-export.md) · [React Native](../react-native/genealogy-import-export.md) · [Flutter & Dart](../flutter/genealogy-import-export.md)
 <!-- core-implementation-plan:end -->

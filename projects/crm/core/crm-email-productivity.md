@@ -84,5 +84,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-email-productivity.md) · [Filament 5](../filament/crm-email-productivity.md) · [Livewire 4](../livewire/crm-email-productivity.md) · [React + Inertia](../react/crm-email-productivity.md) · [Vue + Inertia](../vue/crm-email-productivity.md) · [Nuxt 4](../nuxt/crm-email-productivity.md) · [Next.js](../nextjs/crm-email-productivity.md) · [React Native](../react-native/crm-email-productivity.md) · [Flutter & Dart](../flutter/crm-email-productivity.md)
+- [HTTP API contract](../api/crm-email-productivity.md) · [Filament 5](../filament/crm-email-productivity.md) · [Livewire 4](../livewire/crm-email-productivity.md) · [React + Inertia](../react/crm-email-productivity.md) · [Vue + Inertia](../vue/crm-email-productivity.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-email-productivity.md) · [Next.js](../nextjs/crm-email-productivity.md) · [React Native](../react-native/crm-email-productivity.md) · [Flutter & Dart](../flutter/crm-email-productivity.md)
 <!-- core-implementation-plan:end -->

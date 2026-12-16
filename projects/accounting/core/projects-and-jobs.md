@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/projects-and-jobs.md) · [Filament 5](../filament/projects-and-jobs.md) · [Livewire 4](../livewire/projects-and-jobs.md) · [React + Inertia](../react/projects-and-jobs.md) · [Vue + Inertia](../vue/projects-and-jobs.md) · [Nuxt 4](../nuxt/projects-and-jobs.md) · [Next.js](../nextjs/projects-and-jobs.md) · [React Native](../react-native/projects-and-jobs.md) · [Flutter & Dart](../flutter/projects-and-jobs.md)
+- [HTTP API contract](../api/projects-and-jobs.md) · [Filament 5](../filament/projects-and-jobs.md) · [Livewire 4](../livewire/projects-and-jobs.md) · [React + Inertia](../react/projects-and-jobs.md) · [Vue + Inertia](../vue/projects-and-jobs.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/projects-and-jobs.md) · [Next.js](../nextjs/projects-and-jobs.md) · [React Native](../react-native/projects-and-jobs.md) · [Flutter & Dart](../flutter/projects-and-jobs.md)
 <!-- core-implementation-plan:end -->

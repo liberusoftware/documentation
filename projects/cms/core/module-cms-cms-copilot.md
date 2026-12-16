@@ -71,5 +71,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-cms-copilot.md) · [Filament 5](../filament/module-cms-cms-copilot.md) · [Livewire 4](../livewire/module-cms-cms-copilot.md) · [React + Inertia](../react/module-cms-cms-copilot.md) · [Vue + Inertia](../vue/module-cms-cms-copilot.md) · [Nuxt 4](../nuxt/module-cms-cms-copilot.md) · [Next.js](../nextjs/module-cms-cms-copilot.md) · [React Native](../react-native/module-cms-cms-copilot.md) · [Flutter & Dart](../flutter/module-cms-cms-copilot.md)
+- [HTTP API contract](../api/module-cms-cms-copilot.md) · [Filament 5](../filament/module-cms-cms-copilot.md) · [Livewire 4](../livewire/module-cms-cms-copilot.md) · [React + Inertia](../react/module-cms-cms-copilot.md) · [Vue + Inertia](../vue/module-cms-cms-copilot.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-cms-copilot.md) · [Next.js](../nextjs/module-cms-cms-copilot.md) · [React Native](../react-native/module-cms-cms-copilot.md) · [Flutter & Dart](../flutter/module-cms-cms-copilot.md)
 <!-- core-implementation-plan:end -->

@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-regions-and-widgets.md) · [Filament 5](../filament/module-cms-regions-and-widgets.md) · [Livewire 4](../livewire/module-cms-regions-and-widgets.md) · [React + Inertia](../react/module-cms-regions-and-widgets.md) · [Vue + Inertia](../vue/module-cms-regions-and-widgets.md) · [Nuxt 4](../nuxt/module-cms-regions-and-widgets.md) · [Next.js](../nextjs/module-cms-regions-and-widgets.md) · [React Native](../react-native/module-cms-regions-and-widgets.md) · [Flutter & Dart](../flutter/module-cms-regions-and-widgets.md)
+- [HTTP API contract](../api/module-cms-regions-and-widgets.md) · [Filament 5](../filament/module-cms-regions-and-widgets.md) · [Livewire 4](../livewire/module-cms-regions-and-widgets.md) · [React + Inertia](../react/module-cms-regions-and-widgets.md) · [Vue + Inertia](../vue/module-cms-regions-and-widgets.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-regions-and-widgets.md) · [Next.js](../nextjs/module-cms-regions-and-widgets.md) · [React Native](../react-native/module-cms-regions-and-widgets.md) · [Flutter & Dart](../flutter/module-cms-regions-and-widgets.md)
 <!-- core-implementation-plan:end -->

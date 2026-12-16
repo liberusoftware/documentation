@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/warehouse-operations.md) · [Filament 5](../filament/warehouse-operations.md) · [Livewire 4](../livewire/warehouse-operations.md) · [React + Inertia](../react/warehouse-operations.md) · [Vue + Inertia](../vue/warehouse-operations.md) · [Nuxt 4](../nuxt/warehouse-operations.md) · [Next.js](../nextjs/warehouse-operations.md) · [React Native](../react-native/warehouse-operations.md) · [Flutter & Dart](../flutter/warehouse-operations.md)
+- [HTTP API contract](../api/warehouse-operations.md) · [Filament 5](../filament/warehouse-operations.md) · [Livewire 4](../livewire/warehouse-operations.md) · [React + Inertia](../react/warehouse-operations.md) · [Vue + Inertia](../vue/warehouse-operations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/warehouse-operations.md) · [Next.js](../nextjs/warehouse-operations.md) · [React Native](../react-native/warehouse-operations.md) · [Flutter & Dart](../flutter/warehouse-operations.md)
 <!-- core-implementation-plan:end -->

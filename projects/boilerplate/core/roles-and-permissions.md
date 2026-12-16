@@ -58,5 +58,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/roles-and-permissions.md) · [Filament 5](../filament/roles-and-permissions.md) · [Livewire 4](../livewire/roles-and-permissions.md) · [React + Inertia](../react/roles-and-permissions.md) · [Vue + Inertia](../vue/roles-and-permissions.md) · [Nuxt 4](../nuxt/roles-and-permissions.md) · [Next.js](../nextjs/roles-and-permissions.md) · [React Native](../react-native/roles-and-permissions.md) · [Flutter & Dart](../flutter/roles-and-permissions.md)
+- [HTTP API contract](../api/roles-and-permissions.md) · [Filament 5](../filament/roles-and-permissions.md) · [Livewire 4](../livewire/roles-and-permissions.md) · [React + Inertia](../react/roles-and-permissions.md) · [Vue + Inertia](../vue/roles-and-permissions.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/roles-and-permissions.md) · [Next.js](../nextjs/roles-and-permissions.md) · [React Native](../react-native/roles-and-permissions.md) · [Flutter & Dart](../flutter/roles-and-permissions.md)
 <!-- core-implementation-plan:end -->

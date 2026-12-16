@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/kpi-and-goals.md) · [Filament 5](../filament/kpi-and-goals.md) · [Livewire 4](../livewire/kpi-and-goals.md) · [React + Inertia](../react/kpi-and-goals.md) · [Vue + Inertia](../vue/kpi-and-goals.md) · [Nuxt 4](../nuxt/kpi-and-goals.md) · [Next.js](../nextjs/kpi-and-goals.md) · [React Native](../react-native/kpi-and-goals.md) · [Flutter & Dart](../flutter/kpi-and-goals.md)
+- [HTTP API contract](../api/kpi-and-goals.md) · [Filament 5](../filament/kpi-and-goals.md) · [Livewire 4](../livewire/kpi-and-goals.md) · [React + Inertia](../react/kpi-and-goals.md) · [Vue + Inertia](../vue/kpi-and-goals.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/kpi-and-goals.md) · [Next.js](../nextjs/kpi-and-goals.md) · [React Native](../react-native/kpi-and-goals.md) · [Flutter & Dart](../flutter/kpi-and-goals.md)
 <!-- core-implementation-plan:end -->

@@ -62,5 +62,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/categories-and-navigation.md) · [Filament 5](../filament/categories-and-navigation.md) · [Livewire 4](../livewire/categories-and-navigation.md) · [React + Inertia](../react/categories-and-navigation.md) · [Vue + Inertia](../vue/categories-and-navigation.md) · [Nuxt 4](../nuxt/categories-and-navigation.md) · [Next.js](../nextjs/categories-and-navigation.md) · [React Native](../react-native/categories-and-navigation.md) · [Flutter & Dart](../flutter/categories-and-navigation.md)
+- [HTTP API contract](../api/categories-and-navigation.md) · [Filament 5](../filament/categories-and-navigation.md) · [Livewire 4](../livewire/categories-and-navigation.md) · [React + Inertia](../react/categories-and-navigation.md) · [Vue + Inertia](../vue/categories-and-navigation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/categories-and-navigation.md) · [Next.js](../nextjs/categories-and-navigation.md) · [React Native](../react-native/categories-and-navigation.md) · [Flutter & Dart](../flutter/categories-and-navigation.md)
 <!-- core-implementation-plan:end -->

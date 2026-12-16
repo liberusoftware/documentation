@@ -42,5 +42,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/clip-launcher.md) · [Filament 5](../filament/clip-launcher.md) · [Livewire 4](../livewire/clip-launcher.md) · [React + Inertia](../react/clip-launcher.md) · [Vue + Inertia](../vue/clip-launcher.md) · [Nuxt 4](../nuxt/clip-launcher.md) · [Next.js](../nextjs/clip-launcher.md) · [React Native](../react-native/clip-launcher.md) · [Flutter & Dart](../flutter/clip-launcher.md)
+- [HTTP API contract](../api/clip-launcher.md) · [Filament 5](../filament/clip-launcher.md) · [Livewire 4](../livewire/clip-launcher.md) · [React + Inertia](../react/clip-launcher.md) · [Vue + Inertia](../vue/clip-launcher.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/clip-launcher.md) · [Next.js](../nextjs/clip-launcher.md) · [React Native](../react-native/clip-launcher.md) · [Flutter & Dart](../flutter/clip-launcher.md)
 <!-- core-implementation-plan:end -->

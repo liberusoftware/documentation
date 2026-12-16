@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/integration-directory.md) · [Filament 5](../filament/integration-directory.md) · [Livewire 4](../livewire/integration-directory.md) · [React + Inertia](../react/integration-directory.md) · [Vue + Inertia](../vue/integration-directory.md) · [Nuxt 4](../nuxt/integration-directory.md) · [Next.js](../nextjs/integration-directory.md) · [React Native](../react-native/integration-directory.md) · [Flutter & Dart](../flutter/integration-directory.md)
+- [HTTP API contract](../api/integration-directory.md) · [Filament 5](../filament/integration-directory.md) · [Livewire 4](../livewire/integration-directory.md) · [React + Inertia](../react/integration-directory.md) · [Vue + Inertia](../vue/integration-directory.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/integration-directory.md) · [Next.js](../nextjs/integration-directory.md) · [React Native](../react-native/integration-directory.md) · [Flutter & Dart](../flutter/integration-directory.md)
 <!-- core-implementation-plan:end -->

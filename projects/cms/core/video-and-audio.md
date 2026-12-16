@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/video-and-audio.md) · [Filament 5](../filament/video-and-audio.md) · [Livewire 4](../livewire/video-and-audio.md) · [React + Inertia](../react/video-and-audio.md) · [Vue + Inertia](../vue/video-and-audio.md) · [Nuxt 4](../nuxt/video-and-audio.md) · [Next.js](../nextjs/video-and-audio.md) · [React Native](../react-native/video-and-audio.md) · [Flutter & Dart](../flutter/video-and-audio.md)
+- [HTTP API contract](../api/video-and-audio.md) · [Filament 5](../filament/video-and-audio.md) · [Livewire 4](../livewire/video-and-audio.md) · [React + Inertia](../react/video-and-audio.md) · [Vue + Inertia](../vue/video-and-audio.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/video-and-audio.md) · [Next.js](../nextjs/video-and-audio.md) · [React Native](../react-native/video-and-audio.md) · [Flutter & Dart](../flutter/video-and-audio.md)
 <!-- core-implementation-plan:end -->

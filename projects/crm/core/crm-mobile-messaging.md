@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-mobile-messaging.md) · [Filament 5](../filament/crm-mobile-messaging.md) · [Livewire 4](../livewire/crm-mobile-messaging.md) · [React + Inertia](../react/crm-mobile-messaging.md) · [Vue + Inertia](../vue/crm-mobile-messaging.md) · [Nuxt 4](../nuxt/crm-mobile-messaging.md) · [Next.js](../nextjs/crm-mobile-messaging.md) · [React Native](../react-native/crm-mobile-messaging.md) · [Flutter & Dart](../flutter/crm-mobile-messaging.md)
+- [HTTP API contract](../api/crm-mobile-messaging.md) · [Filament 5](../filament/crm-mobile-messaging.md) · [Livewire 4](../livewire/crm-mobile-messaging.md) · [React + Inertia](../react/crm-mobile-messaging.md) · [Vue + Inertia](../vue/crm-mobile-messaging.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-mobile-messaging.md) · [Next.js](../nextjs/crm-mobile-messaging.md) · [React Native](../react-native/crm-mobile-messaging.md) · [Flutter & Dart](../flutter/crm-mobile-messaging.md)
 <!-- core-implementation-plan:end -->

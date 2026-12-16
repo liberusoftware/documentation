@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/content-governance.md) · [Filament 5](../filament/content-governance.md) · [Livewire 4](../livewire/content-governance.md) · [React + Inertia](../react/content-governance.md) · [Vue + Inertia](../vue/content-governance.md) · [Nuxt 4](../nuxt/content-governance.md) · [Next.js](../nextjs/content-governance.md) · [React Native](../react-native/content-governance.md) · [Flutter & Dart](../flutter/content-governance.md)
+- [HTTP API contract](../api/content-governance.md) · [Filament 5](../filament/content-governance.md) · [Livewire 4](../livewire/content-governance.md) · [React + Inertia](../react/content-governance.md) · [Vue + Inertia](../vue/content-governance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/content-governance.md) · [Next.js](../nextjs/content-governance.md) · [React Native](../react-native/content-governance.md) · [Flutter & Dart](../flutter/content-governance.md)
 <!-- core-implementation-plan:end -->

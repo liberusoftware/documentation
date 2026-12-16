@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-operational-reports.md) · [Filament 5](../filament/accounting-operational-reports.md) · [Livewire 4](../livewire/accounting-operational-reports.md) · [React + Inertia](../react/accounting-operational-reports.md) · [Vue + Inertia](../vue/accounting-operational-reports.md) · [Nuxt 4](../nuxt/accounting-operational-reports.md) · [Next.js](../nextjs/accounting-operational-reports.md) · [React Native](../react-native/accounting-operational-reports.md) · [Flutter & Dart](../flutter/accounting-operational-reports.md)
+- [HTTP API contract](../api/accounting-operational-reports.md) · [Filament 5](../filament/accounting-operational-reports.md) · [Livewire 4](../livewire/accounting-operational-reports.md) · [React + Inertia](../react/accounting-operational-reports.md) · [Vue + Inertia](../vue/accounting-operational-reports.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-operational-reports.md) · [Next.js](../nextjs/accounting-operational-reports.md) · [React Native](../react-native/accounting-operational-reports.md) · [Flutter & Dart](../flutter/accounting-operational-reports.md)
 <!-- core-implementation-plan:end -->

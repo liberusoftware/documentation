@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-collaboration.md) · [Filament 5](../filament/genealogy-collaboration.md) · [Livewire 4](../livewire/genealogy-collaboration.md) · [React + Inertia](../react/genealogy-collaboration.md) · [Vue + Inertia](../vue/genealogy-collaboration.md) · [Nuxt 4](../nuxt/genealogy-collaboration.md) · [Next.js](../nextjs/genealogy-collaboration.md) · [React Native](../react-native/genealogy-collaboration.md) · [Flutter & Dart](../flutter/genealogy-collaboration.md)
+- [HTTP API contract](../api/genealogy-collaboration.md) · [Filament 5](../filament/genealogy-collaboration.md) · [Livewire 4](../livewire/genealogy-collaboration.md) · [React + Inertia](../react/genealogy-collaboration.md) · [Vue + Inertia](../vue/genealogy-collaboration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-collaboration.md) · [Next.js](../nextjs/genealogy-collaboration.md) · [React Native](../react-native/genealogy-collaboration.md) · [Flutter & Dart](../flutter/genealogy-collaboration.md)
 <!-- core-implementation-plan:end -->

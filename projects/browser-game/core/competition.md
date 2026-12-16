@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/competition.md) · [Filament 5](../filament/competition.md) · [Livewire 4](../livewire/competition.md) · [React + Inertia](../react/competition.md) · [Vue + Inertia](../vue/competition.md) · [Nuxt 4](../nuxt/competition.md) · [Next.js](../nextjs/competition.md) · [React Native](../react-native/competition.md) · [Flutter & Dart](../flutter/competition.md)
+- [HTTP API contract](../api/competition.md) · [Filament 5](../filament/competition.md) · [Livewire 4](../livewire/competition.md) · [React + Inertia](../react/competition.md) · [Vue + Inertia](../vue/competition.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/competition.md) · [Next.js](../nextjs/competition.md) · [React Native](../react-native/competition.md) · [Flutter & Dart](../flutter/competition.md)
 <!-- core-implementation-plan:end -->

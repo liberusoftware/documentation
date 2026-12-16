@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/field-service-coordination.md) · [Filament 5](../filament/field-service-coordination.md) · [Livewire 4](../livewire/field-service-coordination.md) · [React + Inertia](../react/field-service-coordination.md) · [Vue + Inertia](../vue/field-service-coordination.md) · [Nuxt 4](../nuxt/field-service-coordination.md) · [Next.js](../nextjs/field-service-coordination.md) · [React Native](../react-native/field-service-coordination.md) · [Flutter & Dart](../flutter/field-service-coordination.md)
+- [HTTP API contract](../api/field-service-coordination.md) · [Filament 5](../filament/field-service-coordination.md) · [Livewire 4](../livewire/field-service-coordination.md) · [React + Inertia](../react/field-service-coordination.md) · [Vue + Inertia](../vue/field-service-coordination.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/field-service-coordination.md) · [Next.js](../nextjs/field-service-coordination.md) · [React Native](../react-native/field-service-coordination.md) · [Flutter & Dart](../flutter/field-service-coordination.md)
 <!-- core-implementation-plan:end -->

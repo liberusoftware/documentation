@@ -39,6 +39,8 @@ def main():
             if absent:failures.append(f'{project}/{layer}: {len(absent)} documents absent from index')
             counts[project][layer]=len(actual)
             for stem in actual:
+                if stem not in info['designs']:
+                    continue
                 page=folder/(stem+'.md');text=page.read_text();expected=normal(info['designs'][stem].get('design_alias') or stem,project)
                 for label,value in re.findall(r'\*\*(Matching domain module|Domain module):\*\* `([^`]+)`',text):
                     metadata_checked+=1

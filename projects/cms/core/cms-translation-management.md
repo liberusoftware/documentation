@@ -83,5 +83,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cms-translation-management.md) · [Filament 5](../filament/cms-translation-management.md) · [Livewire 4](../livewire/cms-translation-management.md) · [React + Inertia](../react/cms-translation-management.md) · [Vue + Inertia](../vue/cms-translation-management.md) · [Nuxt 4](../nuxt/cms-translation-management.md) · [Next.js](../nextjs/cms-translation-management.md) · [React Native](../react-native/cms-translation-management.md) · [Flutter & Dart](../flutter/cms-translation-management.md)
+- [HTTP API contract](../api/cms-translation-management.md) · [Filament 5](../filament/cms-translation-management.md) · [Livewire 4](../livewire/cms-translation-management.md) · [React + Inertia](../react/cms-translation-management.md) · [Vue + Inertia](../vue/cms-translation-management.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cms-translation-management.md) · [Next.js](../nextjs/cms-translation-management.md) · [React Native](../react-native/cms-translation-management.md) · [Flutter & Dart](../flutter/cms-translation-management.md)
 <!-- core-implementation-plan:end -->

@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/organizations-teams.md) · [Filament 5](../filament/organizations-teams.md) · [Livewire 4](../livewire/organizations-teams.md) · [React + Inertia](../react/organizations-teams.md) · [Vue + Inertia](../vue/organizations-teams.md) · [Nuxt 4](../nuxt/organizations-teams.md) · [Next.js](../nextjs/organizations-teams.md) · [React Native](../react-native/organizations-teams.md) · [Flutter & Dart](../flutter/organizations-teams.md)
+- [HTTP API contract](../api/organizations-teams.md) · [Filament 5](../filament/organizations-teams.md) · [Livewire 4](../livewire/organizations-teams.md) · [React + Inertia](../react/organizations-teams.md) · [Vue + Inertia](../vue/organizations-teams.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/organizations-teams.md) · [Next.js](../nextjs/organizations-teams.md) · [React Native](../react-native/organizations-teams.md) · [Flutter & Dart](../flutter/organizations-teams.md)
 <!-- core-implementation-plan:end -->

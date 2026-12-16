@@ -62,5 +62,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/organizations-and-teams.md) · [Filament 5](../filament/organizations-and-teams.md) · [Livewire 4](../livewire/organizations-and-teams.md) · [React + Inertia](../react/organizations-and-teams.md) · [Vue + Inertia](../vue/organizations-and-teams.md) · [Nuxt 4](../nuxt/organizations-and-teams.md) · [Next.js](../nextjs/organizations-and-teams.md) · [React Native](../react-native/organizations-and-teams.md) · [Flutter & Dart](../flutter/organizations-and-teams.md)
+- [HTTP API contract](../api/organizations-and-teams.md) · [Filament 5](../filament/organizations-and-teams.md) · [Livewire 4](../livewire/organizations-and-teams.md) · [React + Inertia](../react/organizations-and-teams.md) · [Vue + Inertia](../vue/organizations-and-teams.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/organizations-and-teams.md) · [Next.js](../nextjs/organizations-and-teams.md) · [React Native](../react-native/organizations-and-teams.md) · [Flutter & Dart](../flutter/organizations-and-teams.md)
 <!-- core-implementation-plan:end -->

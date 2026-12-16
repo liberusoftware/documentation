@@ -64,5 +64,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/tax.md) · [Filament 5](../filament/tax.md) · [Livewire 4](../livewire/tax.md) · [React + Inertia](../react/tax.md) · [Vue + Inertia](../vue/tax.md) · [Nuxt 4](../nuxt/tax.md) · [Next.js](../nextjs/tax.md) · [React Native](../react-native/tax.md) · [Flutter & Dart](../flutter/tax.md)
+- [HTTP API contract](../api/tax.md) · [Filament 5](../filament/tax.md) · [Livewire 4](../livewire/tax.md) · [React + Inertia](../react/tax.md) · [Vue + Inertia](../vue/tax.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/tax.md) · [Next.js](../nextjs/tax.md) · [React Native](../react-native/tax.md) · [Flutter & Dart](../flutter/tax.md)
 <!-- core-implementation-plan:end -->

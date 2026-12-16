@@ -46,5 +46,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/arrangement.md) · [Filament 5](../filament/arrangement.md) · [Livewire 4](../livewire/arrangement.md) · [React + Inertia](../react/arrangement.md) · [Vue + Inertia](../vue/arrangement.md) · [Nuxt 4](../nuxt/arrangement.md) · [Next.js](../nextjs/arrangement.md) · [React Native](../react-native/arrangement.md) · [Flutter & Dart](../flutter/arrangement.md)
+- [HTTP API contract](../api/arrangement.md) · [Filament 5](../filament/arrangement.md) · [Livewire 4](../livewire/arrangement.md) · [React + Inertia](../react/arrangement.md) · [Vue + Inertia](../vue/arrangement.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/arrangement.md) · [Next.js](../nextjs/arrangement.md) · [React Native](../react-native/arrangement.md) · [Flutter & Dart](../flutter/arrangement.md)
 <!-- core-implementation-plan:end -->

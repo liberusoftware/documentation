@@ -60,5 +60,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/payments.md) · [Filament 5](../filament/payments.md) · [Livewire 4](../livewire/payments.md) · [React + Inertia](../react/payments.md) · [Vue + Inertia](../vue/payments.md) · [Nuxt 4](../nuxt/payments.md) · [Next.js](../nextjs/payments.md) · [React Native](../react-native/payments.md) · [Flutter & Dart](../flutter/payments.md)
+- [HTTP API contract](../api/payments.md) · [Filament 5](../filament/payments.md) · [Livewire 4](../livewire/payments.md) · [React + Inertia](../react/payments.md) · [Vue + Inertia](../vue/payments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/payments.md) · [Next.js](../nextjs/payments.md) · [React Native](../react-native/payments.md) · [Flutter & Dart](../flutter/payments.md)
 <!-- core-implementation-plan:end -->

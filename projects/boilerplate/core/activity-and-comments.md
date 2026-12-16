@@ -48,5 +48,5 @@ API, Filament, Livewire, React, Vue, and Nuxt consumers use only this package's 
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/activity-and-comments.md) · [Filament 5](../filament/activity-and-comments.md) · [Livewire 4](../livewire/activity-and-comments.md) · [React + Inertia](../react/activity-and-comments.md) · [Vue + Inertia](../vue/activity-and-comments.md) · [Nuxt 4](../nuxt/activity-and-comments.md) · [Next.js](../nextjs/activity-and-comments.md) · [React Native](../react-native/activity-and-comments.md) · [Flutter & Dart](../flutter/activity-and-comments.md)
+- [HTTP API contract](../api/activity-and-comments.md) · [Filament 5](../filament/activity-and-comments.md) · [Livewire 4](../livewire/activity-and-comments.md) · [React + Inertia](../react/activity-and-comments.md) · [Vue + Inertia](../vue/activity-and-comments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/activity-and-comments.md) · [Next.js](../nextjs/activity-and-comments.md) · [React Native](../react-native/activity-and-comments.md) · [Flutter & Dart](../flutter/activity-and-comments.md)
 <!-- core-implementation-plan:end -->

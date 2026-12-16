@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-metadata.md) · [Filament 5](../filament/module-cms-metadata.md) · [Livewire 4](../livewire/module-cms-metadata.md) · [React + Inertia](../react/module-cms-metadata.md) · [Vue + Inertia](../vue/module-cms-metadata.md) · [Nuxt 4](../nuxt/module-cms-metadata.md) · [Next.js](../nextjs/module-cms-metadata.md) · [React Native](../react-native/module-cms-metadata.md) · [Flutter & Dart](../flutter/module-cms-metadata.md)
+- [HTTP API contract](../api/module-cms-metadata.md) · [Filament 5](../filament/module-cms-metadata.md) · [Livewire 4](../livewire/module-cms-metadata.md) · [React + Inertia](../react/module-cms-metadata.md) · [Vue + Inertia](../vue/module-cms-metadata.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-metadata.md) · [Next.js](../nextjs/module-cms-metadata.md) · [React Native](../react-native/module-cms-metadata.md) · [Flutter & Dart](../flutter/module-cms-metadata.md)
 <!-- core-implementation-plan:end -->

@@ -44,17 +44,18 @@ Testing covers pure domain rules, actions, policies, validation, persistence, te
 | --- | ---: | --- |
 | [Accounting](../../projects/accounting/core/README.md) | 241 | [MODULES](../../architecture/MODULES.md) |
 | [Automation](../../projects/automation/core/README.md) | 57 | [MODULES](../../architecture/MODULES.md) |
-| [Billing](../../projects/billing/core/README.md) | 81 | [MODULES](../../architecture/MODULES.md) |
-| [Boilerplate](../../projects/boilerplate/core/README.md) | 43 | [MODULES](../../architecture/MODULES.md) |
+| [Billing](../../projects/billing/core/README.md) | 82 | [MODULES](../../architecture/MODULES.md) |
+| [Boilerplate](../../projects/boilerplate/core/README.md) | 68 | [MODULES](../../architecture/MODULES.md) |
 | [Browser Game](../../projects/browser-game/core/README.md) | 61 | [MODULES](../../architecture/MODULES.md) |
-| [CMS](../../projects/cms/core/README.md) | 252 | [MODULES](../../architecture/MODULES.md) |
+| [CMS](../../projects/cms/core/README.md) | 249 | [MODULES](../../architecture/MODULES.md) |
 | [Control Panel](../../projects/control-panel/core/README.md) | 61 | [MODULES](../../architecture/MODULES.md) |
 | [CRM](../../projects/crm/core/README.md) | 218 | [MODULES](../../architecture/MODULES.md) |
 | [Ecommerce](../../projects/ecommerce/core/README.md) | 108 | [MODULES](../../architecture/MODULES.md) |
 | [Genealogy](../../projects/genealogy/core/README.md) | 62 | [MODULES](../../architecture/MODULES.md) |
 | [Liberu platform](../../projects/liberu/core/README.md) | 4 | [MODULES](../../architecture/MODULES.md) |
 | [Maintenance](../../projects/maintenance/core/README.md) | 60 | [MODULES](../../architecture/MODULES.md) |
-| [Real Estate](../../projects/real-estate/core/README.md) | 70 | [MODULES](../../architecture/MODULES.md) |
+| [Liberu Music DAW](../../projects/music/core/README.md) | 22 | [MODULES](../../architecture/MODULES.md) |
+| [Real Estate](../../projects/real-estate/core/README.md) | 65 | [MODULES](../../architecture/MODULES.md) |
 | [SAP enterprise suite](../../projects/sap/core/README.md) | 16 | [MODULES](../../architecture/MODULES.md) |
 | [Social Network](../../projects/social-network/core/README.md) | 59 | [MODULES](../../architecture/MODULES.md) |
 

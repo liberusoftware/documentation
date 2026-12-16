@@ -61,5 +61,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/multi-source-inventory.md) · [Filament 5](../filament/multi-source-inventory.md) · [Livewire 4](../livewire/multi-source-inventory.md) · [React + Inertia](../react/multi-source-inventory.md) · [Vue + Inertia](../vue/multi-source-inventory.md) · [Nuxt 4](../nuxt/multi-source-inventory.md) · [Next.js](../nextjs/multi-source-inventory.md) · [React Native](../react-native/multi-source-inventory.md) · [Flutter & Dart](../flutter/multi-source-inventory.md)
+- [HTTP API contract](../api/multi-source-inventory.md) · [Filament 5](../filament/multi-source-inventory.md) · [Livewire 4](../livewire/multi-source-inventory.md) · [React + Inertia](../react/multi-source-inventory.md) · [Vue + Inertia](../vue/multi-source-inventory.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/multi-source-inventory.md) · [Next.js](../nextjs/multi-source-inventory.md) · [React Native](../react-native/multi-source-inventory.md) · [Flutter & Dart](../flutter/multi-source-inventory.md)
 <!-- core-implementation-plan:end -->

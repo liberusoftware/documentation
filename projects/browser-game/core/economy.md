@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/economy.md) · [Filament 5](../filament/economy.md) · [Livewire 4](../livewire/economy.md) · [React + Inertia](../react/economy.md) · [Vue + Inertia](../vue/economy.md) · [Nuxt 4](../nuxt/economy.md) · [Next.js](../nextjs/economy.md) · [React Native](../react-native/economy.md) · [Flutter & Dart](../flutter/economy.md)
+- [HTTP API contract](../api/economy.md) · [Filament 5](../filament/economy.md) · [Livewire 4](../livewire/economy.md) · [React + Inertia](../react/economy.md) · [Vue + Inertia](../vue/economy.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/economy.md) · [Next.js](../nextjs/economy.md) · [React Native](../react-native/economy.md) · [Flutter & Dart](../flutter/economy.md)
 <!-- core-implementation-plan:end -->

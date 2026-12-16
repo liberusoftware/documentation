@@ -69,5 +69,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/liberu-platform-orchestration.md) · [Filament 5](../filament/liberu-platform-orchestration.md) · [Livewire 4](../livewire/liberu-platform-orchestration.md) · [React + Inertia](../react/liberu-platform-orchestration.md) · [Vue + Inertia](../vue/liberu-platform-orchestration.md) · [Nuxt 4](../nuxt/liberu-platform-orchestration.md) · [Next.js](../nextjs/liberu-platform-orchestration.md) · [React Native](../react-native/liberu-platform-orchestration.md) · [Flutter & Dart](../flutter/liberu-platform-orchestration.md)
+- [HTTP API contract](../api/liberu-platform-orchestration.md) · [Filament 5](../filament/liberu-platform-orchestration.md) · [Livewire 4](../livewire/liberu-platform-orchestration.md) · [React + Inertia](../react/liberu-platform-orchestration.md) · [Vue + Inertia](../vue/liberu-platform-orchestration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/liberu-platform-orchestration.md) · [Next.js](../nextjs/liberu-platform-orchestration.md) · [React Native](../react-native/liberu-platform-orchestration.md) · [Flutter & Dart](../flutter/liberu-platform-orchestration.md)
 <!-- core-implementation-plan:end -->

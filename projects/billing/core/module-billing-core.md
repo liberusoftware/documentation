@@ -1,7 +1,7 @@
 # Billing: Module Billing Core Core Module
 
 <!-- source-reconciliation:start -->
-**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#module-billing-core). Observed identity: [`liberusoftware/module-billing-billing-core`](../../../modules/source/liberusoftware--module-billing-billing-core.md) · [`liberusoftware/module-billing-billing-core`](../../../modules/source/liberusoftware--module-billing-billing-core.md). Multiple source candidates require ownership review. Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
+**Source reconciliation:** [design-to-source map](../SOURCE-MAPPING.md#module-billing-core). Observed identity: [`liberusoftware/module-billing-billing-core`](../../../modules/source/liberusoftware--module-billing-billing-core.md). Requirements and examples below describe the target design; the linked source reference records observed metadata and code, and does not certify release availability or implemented parity.
 <!-- source-reconciliation:end -->
 
 ## Package contract
@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-core.md) · [Filament 5](../filament/module-billing-core.md) · [Livewire 4](../livewire/module-billing-core.md) · [React + Inertia](../react/module-billing-core.md) · [Vue + Inertia](../vue/module-billing-core.md) · [Nuxt 4](../nuxt/module-billing-core.md) · [Next.js](../nextjs/module-billing-core.md) · [React Native](../react-native/module-billing-core.md) · [Flutter & Dart](../flutter/module-billing-core.md)
+- [HTTP API contract](../api/module-billing-core.md) · [Filament 5](../filament/module-billing-core.md) · [Livewire 4](../livewire/module-billing-core.md) · [React + Inertia](../react/module-billing-core.md) · [Vue + Inertia](../vue/module-billing-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-core.md) · [Next.js](../nextjs/module-billing-core.md) · [React Native](../react-native/module-billing-core.md) · [Flutter & Dart](../flutter/module-billing-core.md)
 <!-- core-implementation-plan:end -->

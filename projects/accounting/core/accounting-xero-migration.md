@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-xero-migration.md) · [Filament 5](../filament/accounting-xero-migration.md) · [Livewire 4](../livewire/accounting-xero-migration.md) · [React + Inertia](../react/accounting-xero-migration.md) · [Vue + Inertia](../vue/accounting-xero-migration.md) · [Nuxt 4](../nuxt/accounting-xero-migration.md) · [Next.js](../nextjs/accounting-xero-migration.md) · [React Native](../react-native/accounting-xero-migration.md) · [Flutter & Dart](../flutter/accounting-xero-migration.md)
+- [HTTP API contract](../api/accounting-xero-migration.md) · [Filament 5](../filament/accounting-xero-migration.md) · [Livewire 4](../livewire/accounting-xero-migration.md) · [React + Inertia](../react/accounting-xero-migration.md) · [Vue + Inertia](../vue/accounting-xero-migration.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-xero-migration.md) · [Next.js](../nextjs/accounting-xero-migration.md) · [React Native](../react-native/accounting-xero-migration.md) · [Flutter & Dart](../flutter/accounting-xero-migration.md)
 <!-- core-implementation-plan:end -->

@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-consent-and-preferences.md) · [Filament 5](../filament/crm-consent-and-preferences.md) · [Livewire 4](../livewire/crm-consent-and-preferences.md) · [React + Inertia](../react/crm-consent-and-preferences.md) · [Vue + Inertia](../vue/crm-consent-and-preferences.md) · [Nuxt 4](../nuxt/crm-consent-and-preferences.md) · [Next.js](../nextjs/crm-consent-and-preferences.md) · [React Native](../react-native/crm-consent-and-preferences.md) · [Flutter & Dart](../flutter/crm-consent-and-preferences.md)
+- [HTTP API contract](../api/crm-consent-and-preferences.md) · [Filament 5](../filament/crm-consent-and-preferences.md) · [Livewire 4](../livewire/crm-consent-and-preferences.md) · [React + Inertia](../react/crm-consent-and-preferences.md) · [Vue + Inertia](../vue/crm-consent-and-preferences.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-consent-and-preferences.md) · [Next.js](../nextjs/crm-consent-and-preferences.md) · [React Native](../react-native/crm-consent-and-preferences.md) · [Flutter & Dart](../flutter/crm-consent-and-preferences.md)
 <!-- core-implementation-plan:end -->

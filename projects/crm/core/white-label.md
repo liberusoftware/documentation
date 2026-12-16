@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/white-label.md) · [Filament 5](../filament/white-label.md) · [Livewire 4](../livewire/white-label.md) · [React + Inertia](../react/white-label.md) · [Vue + Inertia](../vue/white-label.md) · [Nuxt 4](../nuxt/white-label.md) · [Next.js](../nextjs/white-label.md) · [React Native](../react-native/white-label.md) · [Flutter & Dart](../flutter/white-label.md)
+- [HTTP API contract](../api/white-label.md) · [Filament 5](../filament/white-label.md) · [Livewire 4](../livewire/white-label.md) · [React + Inertia](../react/white-label.md) · [Vue + Inertia](../vue/white-label.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/white-label.md) · [Next.js](../nextjs/white-label.md) · [React Native](../react-native/white-label.md) · [Flutter & Dart](../flutter/white-label.md)
 <!-- core-implementation-plan:end -->

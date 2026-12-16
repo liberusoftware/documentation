@@ -1,6 +1,6 @@
 # Next.js presentation module plans
 
-Optional API-consuming React adapters cover **1420 documented module spellings** in **16 scopes**. The [ownership registry](OWNERSHIP.md) consolidates them into **645 plan groups** using observed core identities where established. These are target plans, not published packages.
+Optional API-consuming React adapters cover **1433 documented module spellings** in **16 scopes**. The [ownership registry](OWNERSHIP.md) consolidates them into **657 plan groups** using observed core identities where established. These are target plans, not published packages.
 
 Use the [Next.js standard](../../standards/NEXTJS.md) for server/client boundaries, sessions, authorization, caching and deployment, and the [npm lifecycle guide](../../guides/NPM.md) for development and release. Framework-independent React UI can be shared with Inertia; routing, forms and transport require distinct adapters.
 
@@ -9,7 +9,7 @@ Use the [Next.js standard](../../standards/NEXTJS.md) for server/client boundari
 | [accounting](../../projects/accounting/nextjs/README.md) | 241 |
 | [automation](../../projects/automation/nextjs/README.md) | 57 |
 | [billing](../../projects/billing/nextjs/README.md) | 82 |
-| [boilerplate](../../projects/boilerplate/nextjs/README.md) | 55 |
+| [boilerplate](../../projects/boilerplate/nextjs/README.md) | 68 |
 | [browser-game](../../projects/browser-game/nextjs/README.md) | 61 |
 | [cms](../../projects/cms/nextjs/README.md) | 249 |
 | [control-panel](../../projects/control-panel/nextjs/README.md) | 61 |

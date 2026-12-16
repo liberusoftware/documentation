@@ -78,5 +78,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customers-and-sites.md) · [Filament 5](../filament/customers-and-sites.md) · [Livewire 4](../livewire/customers-and-sites.md) · [React + Inertia](../react/customers-and-sites.md) · [Vue + Inertia](../vue/customers-and-sites.md) · [Nuxt 4](../nuxt/customers-and-sites.md) · [Next.js](../nextjs/customers-and-sites.md) · [React Native](../react-native/customers-and-sites.md) · [Flutter & Dart](../flutter/customers-and-sites.md)
+- [HTTP API contract](../api/customers-and-sites.md) · [Filament 5](../filament/customers-and-sites.md) · [Livewire 4](../livewire/customers-and-sites.md) · [React + Inertia](../react/customers-and-sites.md) · [Vue + Inertia](../vue/customers-and-sites.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customers-and-sites.md) · [Next.js](../nextjs/customers-and-sites.md) · [React Native](../react-native/customers-and-sites.md) · [Flutter & Dart](../flutter/customers-and-sites.md)
 <!-- core-implementation-plan:end -->

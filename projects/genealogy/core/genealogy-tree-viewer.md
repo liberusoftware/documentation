@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-tree-viewer.md) · [Filament 5](../filament/genealogy-tree-viewer.md) · [Livewire 4](../livewire/genealogy-tree-viewer.md) · [React + Inertia](../react/genealogy-tree-viewer.md) · [Vue + Inertia](../vue/genealogy-tree-viewer.md) · [Nuxt 4](../nuxt/genealogy-tree-viewer.md) · [Next.js](../nextjs/genealogy-tree-viewer.md) · [React Native](../react-native/genealogy-tree-viewer.md) · [Flutter & Dart](../flutter/genealogy-tree-viewer.md)
+- [HTTP API contract](../api/genealogy-tree-viewer.md) · [Filament 5](../filament/genealogy-tree-viewer.md) · [Livewire 4](../livewire/genealogy-tree-viewer.md) · [React + Inertia](../react/genealogy-tree-viewer.md) · [Vue + Inertia](../vue/genealogy-tree-viewer.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-tree-viewer.md) · [Next.js](../nextjs/genealogy-tree-viewer.md) · [React Native](../react-native/genealogy-tree-viewer.md) · [Flutter & Dart](../flutter/genealogy-tree-viewer.md)
 <!-- core-implementation-plan:end -->

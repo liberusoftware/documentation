@@ -85,5 +85,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/customer-success.md) · [Filament 5](../filament/customer-success.md) · [Livewire 4](../livewire/customer-success.md) · [React + Inertia](../react/customer-success.md) · [Vue + Inertia](../vue/customer-success.md) · [Nuxt 4](../nuxt/customer-success.md) · [Next.js](../nextjs/customer-success.md) · [React Native](../react-native/customer-success.md) · [Flutter & Dart](../flutter/customer-success.md)
+- [HTTP API contract](../api/customer-success.md) · [Filament 5](../filament/customer-success.md) · [Livewire 4](../livewire/customer-success.md) · [React + Inertia](../react/customer-success.md) · [Vue + Inertia](../vue/customer-success.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/customer-success.md) · [Next.js](../nextjs/customer-success.md) · [React Native](../react-native/customer-success.md) · [Flutter & Dart](../flutter/customer-success.md)
 <!-- core-implementation-plan:end -->

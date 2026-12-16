@@ -84,5 +84,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/revenue-operations.md) · [Filament 5](../filament/revenue-operations.md) · [Livewire 4](../livewire/revenue-operations.md) · [React + Inertia](../react/revenue-operations.md) · [Vue + Inertia](../vue/revenue-operations.md) · [Nuxt 4](../nuxt/revenue-operations.md) · [Next.js](../nextjs/revenue-operations.md) · [React Native](../react-native/revenue-operations.md) · [Flutter & Dart](../flutter/revenue-operations.md)
+- [HTTP API contract](../api/revenue-operations.md) · [Filament 5](../filament/revenue-operations.md) · [Livewire 4](../livewire/revenue-operations.md) · [React + Inertia](../react/revenue-operations.md) · [Vue + Inertia](../vue/revenue-operations.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/revenue-operations.md) · [Next.js](../nextjs/revenue-operations.md) · [React Native](../react-native/revenue-operations.md) · [Flutter & Dart](../flutter/revenue-operations.md)
 <!-- core-implementation-plan:end -->

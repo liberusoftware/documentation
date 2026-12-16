@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-maintenance-commercial.md) · [Filament 5](../filament/module-maintenance-commercial.md) · [Livewire 4](../livewire/module-maintenance-commercial.md) · [React + Inertia](../react/module-maintenance-commercial.md) · [Vue + Inertia](../vue/module-maintenance-commercial.md) · [Nuxt 4](../nuxt/module-maintenance-commercial.md) · [Next.js](../nextjs/module-maintenance-commercial.md) · [React Native](../react-native/module-maintenance-commercial.md) · [Flutter & Dart](../flutter/module-maintenance-commercial.md)
+- [HTTP API contract](../api/module-maintenance-commercial.md) · [Filament 5](../filament/module-maintenance-commercial.md) · [Livewire 4](../livewire/module-maintenance-commercial.md) · [React + Inertia](../react/module-maintenance-commercial.md) · [Vue + Inertia](../vue/module-maintenance-commercial.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-maintenance-commercial.md) · [Next.js](../nextjs/module-maintenance-commercial.md) · [React Native](../react-native/module-maintenance-commercial.md) · [Flutter & Dart](../flutter/module-maintenance-commercial.md)
 <!-- core-implementation-plan:end -->

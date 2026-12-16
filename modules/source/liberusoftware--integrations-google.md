@@ -4,7 +4,13 @@
 
 Google Ads, Google Calendar, Gmail, and YouTube integration services.
 
-## Manifest and registration
+## Source locations
+
+| Repository | Directory | Notes |
+| --- | --- | --- |
+| `liberusoftware/project-boilerplate-laravel-filament` | `modules/integrations-google` | Extracted Boilerplate module reference (added after the earlier pinned snapshot; verify commit/manifest before adoption) |
+
+### Manifest and registration
 
 | Property | Observed value |
 | --- | --- |
@@ -15,7 +21,7 @@ Google Ads, Google Calendar, Gmail, and YouTube integration services.
 | Providers | `[]` |
 | Capabilities | `integrations.google` |
 
-## Dependencies and namespace mapping
+### Dependencies and namespace mapping
 
 | Dependency | Constraint |
 | --- | --- |
@@ -25,7 +31,7 @@ Google Ads, Google Calendar, Gmail, and YouTube integration services.
 
 PSR-4 mappings: `{"Liberu\\Integrations\\Google\\": "src/"}`.
 
-## Source entry points
+### Source entry points
 
 | Source file | Public method signatures observed |
 | --- | --- |
@@ -36,11 +42,11 @@ PSR-4 mappings: `{"Liberu\\Integrations\\Google\\": "src/"}`.
 | `src/Services/GoogleCalendarService.php` | `public function __construct()`<br>`public function createEvent(Task $task): void`<br>`public function updateEvent(Task $task): void`<br>`public function deleteEvent(Task $task): void`<br>`public function fetchEvents(array $params = []): array`<br>`public function syncEvents(array $events): void` |
 | `src/Services/YouTubeService.php` | `public function uploadVideo(ConnectedAccount $account, string $videoPath, string $title, string $description): array`<br>`public function getAllConnectedAccounts()`<br>`public function getPrimaryAccount()` |
 
-## Persistence and lifecycle
+### Persistence and lifecycle evidence
 
 - None (stateless adapter or reuses parent module persistence).
 
-## Verification
+### Verification and consumer use
 
 Tracked files under `tests/`: **1**.
 

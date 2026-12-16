@@ -72,5 +72,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/marketing.md) · [Filament 5](../filament/marketing.md) · [Livewire 4](../livewire/marketing.md) · [React + Inertia](../react/marketing.md) · [Vue + Inertia](../vue/marketing.md) · [Nuxt 4](../nuxt/marketing.md) · [Next.js](../nextjs/marketing.md) · [React Native](../react-native/marketing.md) · [Flutter & Dart](../flutter/marketing.md)
+- [HTTP API contract](../api/marketing.md) · [Filament 5](../filament/marketing.md) · [Livewire 4](../livewire/marketing.md) · [React + Inertia](../react/marketing.md) · [Vue + Inertia](../vue/marketing.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/marketing.md) · [Next.js](../nextjs/marketing.md) · [React Native](../react-native/marketing.md) · [Flutter & Dart](../flutter/marketing.md)
 <!-- core-implementation-plan:end -->

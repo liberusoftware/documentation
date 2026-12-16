@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-time-tracking.md) · [Filament 5](../filament/accounting-time-tracking.md) · [Livewire 4](../livewire/accounting-time-tracking.md) · [React + Inertia](../react/accounting-time-tracking.md) · [Vue + Inertia](../vue/accounting-time-tracking.md) · [Nuxt 4](../nuxt/accounting-time-tracking.md) · [Next.js](../nextjs/accounting-time-tracking.md) · [React Native](../react-native/accounting-time-tracking.md) · [Flutter & Dart](../flutter/accounting-time-tracking.md)
+- [HTTP API contract](../api/accounting-time-tracking.md) · [Filament 5](../filament/accounting-time-tracking.md) · [Livewire 4](../livewire/accounting-time-tracking.md) · [React + Inertia](../react/accounting-time-tracking.md) · [Vue + Inertia](../vue/accounting-time-tracking.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-time-tracking.md) · [Next.js](../nextjs/accounting-time-tracking.md) · [React Native](../react-native/accounting-time-tracking.md) · [Flutter & Dart](../flutter/accounting-time-tracking.md)
 <!-- core-implementation-plan:end -->

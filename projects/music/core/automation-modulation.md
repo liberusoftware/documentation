@@ -43,5 +43,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/automation-modulation.md) · [Filament 5](../filament/automation-modulation.md) · [Livewire 4](../livewire/automation-modulation.md) · [React + Inertia](../react/automation-modulation.md) · [Vue + Inertia](../vue/automation-modulation.md) · [Nuxt 4](../nuxt/automation-modulation.md) · [Next.js](../nextjs/automation-modulation.md) · [React Native](../react-native/automation-modulation.md) · [Flutter & Dart](../flutter/automation-modulation.md)
+- [HTTP API contract](../api/automation-modulation.md) · [Filament 5](../filament/automation-modulation.md) · [Livewire 4](../livewire/automation-modulation.md) · [React + Inertia](../react/automation-modulation.md) · [Vue + Inertia](../vue/automation-modulation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/automation-modulation.md) · [Next.js](../nextjs/automation-modulation.md) · [React Native](../react-native/automation-modulation.md) · [Flutter & Dart](../flutter/automation-modulation.md)
 <!-- core-implementation-plan:end -->

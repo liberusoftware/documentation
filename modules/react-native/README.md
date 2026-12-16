@@ -23,17 +23,17 @@ These counts describe documents, not released packages. Consult the [source inve
 | --- | ---: |
 | [accounting](../../projects/accounting/react-native/README.md) | 241 |
 | [automation](../../projects/automation/react-native/README.md) | 57 |
-| [billing](../../projects/billing/react-native/README.md) | 81 |
-| [boilerplate](../../projects/boilerplate/react-native/README.md) | 43 |
+| [billing](../../projects/billing/react-native/README.md) | 82 |
+| [boilerplate](../../projects/boilerplate/react-native/README.md) | 68 |
 | [browser-game](../../projects/browser-game/react-native/README.md) | 61 |
-| [cms](../../projects/cms/react-native/README.md) | 252 |
+| [cms](../../projects/cms/react-native/README.md) | 249 |
 | [control-panel](../../projects/control-panel/react-native/README.md) | 61 |
 | [crm](../../projects/crm/react-native/README.md) | 218 |
 | [ecommerce](../../projects/ecommerce/react-native/README.md) | 108 |
 | [genealogy](../../projects/genealogy/react-native/README.md) | 62 |
 | [liberu](../../projects/liberu/react-native/README.md) | 4 |
 | [maintenance](../../projects/maintenance/react-native/README.md) | 60 |
-| [real-estate](../../projects/real-estate/react-native/README.md) | 70 |
+| [real-estate](../../projects/real-estate/react-native/README.md) | 65 |
 | [sap](../../projects/sap/react-native/README.md) | 16 |
 | [social-network](../../projects/social-network/react-native/README.md) | 59 |
 

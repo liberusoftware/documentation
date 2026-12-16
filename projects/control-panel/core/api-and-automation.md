@@ -91,5 +91,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/api-and-automation.md) · [Filament 5](../filament/api-and-automation.md) · [Livewire 4](../livewire/api-and-automation.md) · [React + Inertia](../react/api-and-automation.md) · [Vue + Inertia](../vue/api-and-automation.md) · [Nuxt 4](../nuxt/api-and-automation.md) · [Next.js](../nextjs/api-and-automation.md) · [React Native](../react-native/api-and-automation.md) · [Flutter & Dart](../flutter/api-and-automation.md)
+- [HTTP API contract](../api/api-and-automation.md) · [Filament 5](../filament/api-and-automation.md) · [Livewire 4](../livewire/api-and-automation.md) · [React + Inertia](../react/api-and-automation.md) · [Vue + Inertia](../vue/api-and-automation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/api-and-automation.md) · [Next.js](../nextjs/api-and-automation.md) · [React Native](../react-native/api-and-automation.md) · [Flutter & Dart](../flutter/api-and-automation.md)
 <!-- core-implementation-plan:end -->

@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-redirects.md) · [Filament 5](../filament/module-cms-redirects.md) · [Livewire 4](../livewire/module-cms-redirects.md) · [React + Inertia](../react/module-cms-redirects.md) · [Vue + Inertia](../vue/module-cms-redirects.md) · [Nuxt 4](../nuxt/module-cms-redirects.md) · [Next.js](../nextjs/module-cms-redirects.md) · [React Native](../react-native/module-cms-redirects.md) · [Flutter & Dart](../flutter/module-cms-redirects.md)
+- [HTTP API contract](../api/module-cms-redirects.md) · [Filament 5](../filament/module-cms-redirects.md) · [Livewire 4](../livewire/module-cms-redirects.md) · [React + Inertia](../react/module-cms-redirects.md) · [Vue + Inertia](../vue/module-cms-redirects.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-redirects.md) · [Next.js](../nextjs/module-cms-redirects.md) · [React Native](../react-native/module-cms-redirects.md) · [Flutter & Dart](../flutter/module-cms-redirects.md)
 <!-- core-implementation-plan:end -->

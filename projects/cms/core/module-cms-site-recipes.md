@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-site-recipes.md) · [Filament 5](../filament/module-cms-site-recipes.md) · [Livewire 4](../livewire/module-cms-site-recipes.md) · [React + Inertia](../react/module-cms-site-recipes.md) · [Vue + Inertia](../vue/module-cms-site-recipes.md) · [Nuxt 4](../nuxt/module-cms-site-recipes.md) · [Next.js](../nextjs/module-cms-site-recipes.md) · [React Native](../react-native/module-cms-site-recipes.md) · [Flutter & Dart](../flutter/module-cms-site-recipes.md)
+- [HTTP API contract](../api/module-cms-site-recipes.md) · [Filament 5](../filament/module-cms-site-recipes.md) · [Livewire 4](../livewire/module-cms-site-recipes.md) · [React + Inertia](../react/module-cms-site-recipes.md) · [Vue + Inertia](../vue/module-cms-site-recipes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-site-recipes.md) · [Next.js](../nextjs/module-cms-site-recipes.md) · [React Native](../react-native/module-cms-site-recipes.md) · [Flutter & Dart](../flutter/module-cms-site-recipes.md)
 <!-- core-implementation-plan:end -->

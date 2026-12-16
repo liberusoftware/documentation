@@ -74,5 +74,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-payroll-liabilities.md) · [Filament 5](../filament/accounting-payroll-liabilities.md) · [Livewire 4](../livewire/accounting-payroll-liabilities.md) · [React + Inertia](../react/accounting-payroll-liabilities.md) · [Vue + Inertia](../vue/accounting-payroll-liabilities.md) · [Nuxt 4](../nuxt/accounting-payroll-liabilities.md) · [Next.js](../nextjs/accounting-payroll-liabilities.md) · [React Native](../react-native/accounting-payroll-liabilities.md) · [Flutter & Dart](../flutter/accounting-payroll-liabilities.md)
+- [HTTP API contract](../api/accounting-payroll-liabilities.md) · [Filament 5](../filament/accounting-payroll-liabilities.md) · [Livewire 4](../livewire/accounting-payroll-liabilities.md) · [React + Inertia](../react/accounting-payroll-liabilities.md) · [Vue + Inertia](../vue/accounting-payroll-liabilities.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-payroll-liabilities.md) · [Next.js](../nextjs/accounting-payroll-liabilities.md) · [React Native](../react-native/accounting-payroll-liabilities.md) · [Flutter & Dart](../flutter/accounting-payroll-liabilities.md)
 <!-- core-implementation-plan:end -->

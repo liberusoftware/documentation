@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/editorial-workflow.md) · [Filament 5](../filament/editorial-workflow.md) · [Livewire 4](../livewire/editorial-workflow.md) · [React + Inertia](../react/editorial-workflow.md) · [Vue + Inertia](../vue/editorial-workflow.md) · [Nuxt 4](../nuxt/editorial-workflow.md) · [Next.js](../nextjs/editorial-workflow.md) · [React Native](../react-native/editorial-workflow.md) · [Flutter & Dart](../flutter/editorial-workflow.md)
+- [HTTP API contract](../api/editorial-workflow.md) · [Filament 5](../filament/editorial-workflow.md) · [Livewire 4](../livewire/editorial-workflow.md) · [React + Inertia](../react/editorial-workflow.md) · [Vue + Inertia](../vue/editorial-workflow.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/editorial-workflow.md) · [Next.js](../nextjs/editorial-workflow.md) · [React Native](../react-native/editorial-workflow.md) · [Flutter & Dart](../flutter/editorial-workflow.md)
 <!-- core-implementation-plan:end -->

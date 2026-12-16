@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/cache-and-performance.md) · [Filament 5](../filament/cache-and-performance.md) · [Livewire 4](../livewire/cache-and-performance.md) · [React + Inertia](../react/cache-and-performance.md) · [Vue + Inertia](../vue/cache-and-performance.md) · [Nuxt 4](../nuxt/cache-and-performance.md) · [Next.js](../nextjs/cache-and-performance.md) · [React Native](../react-native/cache-and-performance.md) · [Flutter & Dart](../flutter/cache-and-performance.md)
+- [HTTP API contract](../api/cache-and-performance.md) · [Filament 5](../filament/cache-and-performance.md) · [Livewire 4](../livewire/cache-and-performance.md) · [React + Inertia](../react/cache-and-performance.md) · [Vue + Inertia](../vue/cache-and-performance.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/cache-and-performance.md) · [Next.js](../nextjs/cache-and-performance.md) · [React Native](../react-native/cache-and-performance.md) · [Flutter & Dart](../flutter/cache-and-performance.md)
 <!-- core-implementation-plan:end -->

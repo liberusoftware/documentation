@@ -75,5 +75,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-cms-content-types.md) · [Filament 5](../filament/module-cms-content-types.md) · [Livewire 4](../livewire/module-cms-content-types.md) · [React + Inertia](../react/module-cms-content-types.md) · [Vue + Inertia](../vue/module-cms-content-types.md) · [Nuxt 4](../nuxt/module-cms-content-types.md) · [Next.js](../nextjs/module-cms-content-types.md) · [React Native](../react-native/module-cms-content-types.md) · [Flutter & Dart](../flutter/module-cms-content-types.md)
+- [HTTP API contract](../api/module-cms-content-types.md) · [Filament 5](../filament/module-cms-content-types.md) · [Livewire 4](../livewire/module-cms-content-types.md) · [React + Inertia](../react/module-cms-content-types.md) · [Vue + Inertia](../vue/module-cms-content-types.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-cms-content-types.md) · [Next.js](../nextjs/module-cms-content-types.md) · [React Native](../react-native/module-cms-content-types.md) · [Flutter & Dart](../flutter/module-cms-content-types.md)
 <!-- core-implementation-plan:end -->

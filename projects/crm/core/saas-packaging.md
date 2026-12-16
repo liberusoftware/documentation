@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/saas-packaging.md) · [Filament 5](../filament/saas-packaging.md) · [Livewire 4](../livewire/saas-packaging.md) · [React + Inertia](../react/saas-packaging.md) · [Vue + Inertia](../vue/saas-packaging.md) · [Nuxt 4](../nuxt/saas-packaging.md) · [Next.js](../nextjs/saas-packaging.md) · [React Native](../react-native/saas-packaging.md) · [Flutter & Dart](../flutter/saas-packaging.md)
+- [HTTP API contract](../api/saas-packaging.md) · [Filament 5](../filament/saas-packaging.md) · [Livewire 4](../livewire/saas-packaging.md) · [React + Inertia](../react/saas-packaging.md) · [Vue + Inertia](../vue/saas-packaging.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/saas-packaging.md) · [Next.js](../nextjs/saas-packaging.md) · [React Native](../react-native/saas-packaging.md) · [Flutter & Dart](../flutter/saas-packaging.md)
 <!-- core-implementation-plan:end -->

@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-revenue-intelligence.md) · [Filament 5](../filament/crm-revenue-intelligence.md) · [Livewire 4](../livewire/crm-revenue-intelligence.md) · [React + Inertia](../react/crm-revenue-intelligence.md) · [Vue + Inertia](../vue/crm-revenue-intelligence.md) · [Nuxt 4](../nuxt/crm-revenue-intelligence.md) · [Next.js](../nextjs/crm-revenue-intelligence.md) · [React Native](../react-native/crm-revenue-intelligence.md) · [Flutter & Dart](../flutter/crm-revenue-intelligence.md)
+- [HTTP API contract](../api/crm-revenue-intelligence.md) · [Filament 5](../filament/crm-revenue-intelligence.md) · [Livewire 4](../livewire/crm-revenue-intelligence.md) · [React + Inertia](../react/crm-revenue-intelligence.md) · [Vue + Inertia](../vue/crm-revenue-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-revenue-intelligence.md) · [Next.js](../nextjs/crm-revenue-intelligence.md) · [React Native](../react-native/crm-revenue-intelligence.md) · [Flutter & Dart](../flutter/crm-revenue-intelligence.md)
 <!-- core-implementation-plan:end -->

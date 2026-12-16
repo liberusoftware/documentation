@@ -59,5 +59,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/module-billing-resellerclub.md) · [Filament 5](../filament/module-billing-resellerclub.md) · [Livewire 4](../livewire/module-billing-resellerclub.md) · [React + Inertia](../react/module-billing-resellerclub.md) · [Vue + Inertia](../vue/module-billing-resellerclub.md) · [Nuxt 4](../nuxt/module-billing-resellerclub.md) · [Next.js](../nextjs/module-billing-resellerclub.md) · [React Native](../react-native/module-billing-resellerclub.md) · [Flutter & Dart](../flutter/module-billing-resellerclub.md)
+- [HTTP API contract](../api/module-billing-resellerclub.md) · [Filament 5](../filament/module-billing-resellerclub.md) · [Livewire 4](../livewire/module-billing-resellerclub.md) · [React + Inertia](../react/module-billing-resellerclub.md) · [Vue + Inertia](../vue/module-billing-resellerclub.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/module-billing-resellerclub.md) · [Next.js](../nextjs/module-billing-resellerclub.md) · [React Native](../react-native/module-billing-resellerclub.md) · [Flutter & Dart](../flutter/module-billing-resellerclub.md)
 <!-- core-implementation-plan:end -->

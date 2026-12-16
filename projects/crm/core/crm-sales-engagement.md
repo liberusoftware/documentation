@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-sales-engagement.md) · [Filament 5](../filament/crm-sales-engagement.md) · [Livewire 4](../livewire/crm-sales-engagement.md) · [React + Inertia](../react/crm-sales-engagement.md) · [Vue + Inertia](../vue/crm-sales-engagement.md) · [Nuxt 4](../nuxt/crm-sales-engagement.md) · [Next.js](../nextjs/crm-sales-engagement.md) · [React Native](../react-native/crm-sales-engagement.md) · [Flutter & Dart](../flutter/crm-sales-engagement.md)
+- [HTTP API contract](../api/crm-sales-engagement.md) · [Filament 5](../filament/crm-sales-engagement.md) · [Livewire 4](../livewire/crm-sales-engagement.md) · [React + Inertia](../react/crm-sales-engagement.md) · [Vue + Inertia](../vue/crm-sales-engagement.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-sales-engagement.md) · [Next.js](../nextjs/crm-sales-engagement.md) · [React Native](../react-native/crm-sales-engagement.md) · [Flutter & Dart](../flutter/crm-sales-engagement.md)
 <!-- core-implementation-plan:end -->

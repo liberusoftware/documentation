@@ -65,5 +65,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/two-factor-authentication.md) · [Filament 5](../filament/two-factor-authentication.md) · [Livewire 4](../livewire/two-factor-authentication.md) · [React + Inertia](../react/two-factor-authentication.md) · [Vue + Inertia](../vue/two-factor-authentication.md) · [Nuxt 4](../nuxt/two-factor-authentication.md) · [Next.js](../nextjs/two-factor-authentication.md) · [React Native](../react-native/two-factor-authentication.md) · [Flutter & Dart](../flutter/two-factor-authentication.md)
+- [HTTP API contract](../api/two-factor-authentication.md) · [Filament 5](../filament/two-factor-authentication.md) · [Livewire 4](../livewire/two-factor-authentication.md) · [React + Inertia](../react/two-factor-authentication.md) · [Vue + Inertia](../vue/two-factor-authentication.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/two-factor-authentication.md) · [Next.js](../nextjs/two-factor-authentication.md) · [React Native](../react-native/two-factor-authentication.md) · [Flutter & Dart](../flutter/two-factor-authentication.md)
 <!-- core-implementation-plan:end -->

@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/territories-and-ownership.md) · [Filament 5](../filament/territories-and-ownership.md) · [Livewire 4](../livewire/territories-and-ownership.md) · [React + Inertia](../react/territories-and-ownership.md) · [Vue + Inertia](../vue/territories-and-ownership.md) · [Nuxt 4](../nuxt/territories-and-ownership.md) · [Next.js](../nextjs/territories-and-ownership.md) · [React Native](../react-native/territories-and-ownership.md) · [Flutter & Dart](../flutter/territories-and-ownership.md)
+- [HTTP API contract](../api/territories-and-ownership.md) · [Filament 5](../filament/territories-and-ownership.md) · [Livewire 4](../livewire/territories-and-ownership.md) · [React + Inertia](../react/territories-and-ownership.md) · [Vue + Inertia](../vue/territories-and-ownership.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/territories-and-ownership.md) · [Next.js](../nextjs/territories-and-ownership.md) · [React Native](../react-native/territories-and-ownership.md) · [Flutter & Dart](../flutter/territories-and-ownership.md)
 <!-- core-implementation-plan:end -->

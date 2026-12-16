@@ -70,5 +70,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/sales-progression.md) · [Filament 5](../filament/sales-progression.md) · [Livewire 4](../livewire/sales-progression.md) · [React + Inertia](../react/sales-progression.md) · [Vue + Inertia](../vue/sales-progression.md) · [Nuxt 4](../nuxt/sales-progression.md) · [Next.js](../nextjs/sales-progression.md) · [React Native](../react-native/sales-progression.md) · [Flutter & Dart](../flutter/sales-progression.md)
+- [HTTP API contract](../api/sales-progression.md) · [Filament 5](../filament/sales-progression.md) · [Livewire 4](../livewire/sales-progression.md) · [React + Inertia](../react/sales-progression.md) · [Vue + Inertia](../vue/sales-progression.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/sales-progression.md) · [Next.js](../nextjs/sales-progression.md) · [React Native](../react-native/sales-progression.md) · [Flutter & Dart](../flutter/sales-progression.md)
 <!-- core-implementation-plan:end -->

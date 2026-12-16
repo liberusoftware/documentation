@@ -82,5 +82,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/maintenance-core.md) · [Filament 5](../filament/maintenance-core.md) · [Livewire 4](../livewire/maintenance-core.md) · [React + Inertia](../react/maintenance-core.md) · [Vue + Inertia](../vue/maintenance-core.md) · [Nuxt 4](../nuxt/maintenance-core.md) · [Next.js](../nextjs/maintenance-core.md) · [React Native](../react-native/maintenance-core.md) · [Flutter & Dart](../flutter/maintenance-core.md)
+- [HTTP API contract](../api/maintenance-core.md) · [Filament 5](../filament/maintenance-core.md) · [Livewire 4](../livewire/maintenance-core.md) · [React + Inertia](../react/maintenance-core.md) · [Vue + Inertia](../vue/maintenance-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/maintenance-core.md) · [Next.js](../nextjs/maintenance-core.md) · [React Native](../react-native/maintenance-core.md) · [Flutter & Dart](../flutter/maintenance-core.md)
 <!-- core-implementation-plan:end -->

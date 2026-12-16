@@ -92,5 +92,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-accounts-receivable.md) · [Filament 5](../filament/accounting-accounts-receivable.md) · [Livewire 4](../livewire/accounting-accounts-receivable.md) · [React + Inertia](../react/accounting-accounts-receivable.md) · [Vue + Inertia](../vue/accounting-accounts-receivable.md) · [Nuxt 4](../nuxt/accounting-accounts-receivable.md) · [Next.js](../nextjs/accounting-accounts-receivable.md) · [React Native](../react-native/accounting-accounts-receivable.md) · [Flutter & Dart](../flutter/accounting-accounts-receivable.md)
+- [HTTP API contract](../api/accounting-accounts-receivable.md) · [Filament 5](../filament/accounting-accounts-receivable.md) · [Livewire 4](../livewire/accounting-accounts-receivable.md) · [React + Inertia](../react/accounting-accounts-receivable.md) · [Vue + Inertia](../vue/accounting-accounts-receivable.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-accounts-receivable.md) · [Next.js](../nextjs/accounting-accounts-receivable.md) · [React Native](../react-native/accounting-accounts-receivable.md) · [Flutter & Dart](../flutter/accounting-accounts-receivable.md)
 <!-- core-implementation-plan:end -->

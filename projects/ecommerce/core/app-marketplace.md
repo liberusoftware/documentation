@@ -65,5 +65,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/app-marketplace.md) · [Filament 5](../filament/app-marketplace.md) · [Livewire 4](../livewire/app-marketplace.md) · [React + Inertia](../react/app-marketplace.md) · [Vue + Inertia](../vue/app-marketplace.md) · [Nuxt 4](../nuxt/app-marketplace.md) · [Next.js](../nextjs/app-marketplace.md) · [React Native](../react-native/app-marketplace.md) · [Flutter & Dart](../flutter/app-marketplace.md)
+- [HTTP API contract](../api/app-marketplace.md) · [Filament 5](../filament/app-marketplace.md) · [Livewire 4](../livewire/app-marketplace.md) · [React + Inertia](../react/app-marketplace.md) · [Vue + Inertia](../vue/app-marketplace.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/app-marketplace.md) · [Next.js](../nextjs/app-marketplace.md) · [React Native](../react-native/app-marketplace.md) · [Flutter & Dart](../flutter/app-marketplace.md)
 <!-- core-implementation-plan:end -->

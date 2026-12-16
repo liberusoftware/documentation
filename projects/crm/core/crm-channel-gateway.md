@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/crm-channel-gateway.md) · [Filament 5](../filament/crm-channel-gateway.md) · [Livewire 4](../livewire/crm-channel-gateway.md) · [React + Inertia](../react/crm-channel-gateway.md) · [Vue + Inertia](../vue/crm-channel-gateway.md) · [Nuxt 4](../nuxt/crm-channel-gateway.md) · [Next.js](../nextjs/crm-channel-gateway.md) · [React Native](../react-native/crm-channel-gateway.md) · [Flutter & Dart](../flutter/crm-channel-gateway.md)
+- [HTTP API contract](../api/crm-channel-gateway.md) · [Filament 5](../filament/crm-channel-gateway.md) · [Livewire 4](../livewire/crm-channel-gateway.md) · [React + Inertia](../react/crm-channel-gateway.md) · [Vue + Inertia](../vue/crm-channel-gateway.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/crm-channel-gateway.md) · [Next.js](../nextjs/crm-channel-gateway.md) · [React Native](../react-native/crm-channel-gateway.md) · [Flutter & Dart](../flutter/crm-channel-gateway.md)
 <!-- core-implementation-plan:end -->

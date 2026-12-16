@@ -81,5 +81,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/genealogy-core.md) · [Filament 5](../filament/genealogy-core.md) · [Livewire 4](../livewire/genealogy-core.md) · [React + Inertia](../react/genealogy-core.md) · [Vue + Inertia](../vue/genealogy-core.md) · [Nuxt 4](../nuxt/genealogy-core.md) · [Next.js](../nextjs/genealogy-core.md) · [React Native](../react-native/genealogy-core.md) · [Flutter & Dart](../flutter/genealogy-core.md)
+- [HTTP API contract](../api/genealogy-core.md) · [Filament 5](../filament/genealogy-core.md) · [Livewire 4](../livewire/genealogy-core.md) · [React + Inertia](../react/genealogy-core.md) · [Vue + Inertia](../vue/genealogy-core.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/genealogy-core.md) · [Next.js](../nextjs/genealogy-core.md) · [React Native](../react-native/genealogy-core.md) · [Flutter & Dart](../flutter/genealogy-core.md)
 <!-- core-implementation-plan:end -->

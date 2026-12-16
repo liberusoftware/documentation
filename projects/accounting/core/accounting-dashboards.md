@@ -79,5 +79,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/accounting-dashboards.md) · [Filament 5](../filament/accounting-dashboards.md) · [Livewire 4](../livewire/accounting-dashboards.md) · [React + Inertia](../react/accounting-dashboards.md) · [Vue + Inertia](../vue/accounting-dashboards.md) · [Nuxt 4](../nuxt/accounting-dashboards.md) · [Next.js](../nextjs/accounting-dashboards.md) · [React Native](../react-native/accounting-dashboards.md) · [Flutter & Dart](../flutter/accounting-dashboards.md)
+- [HTTP API contract](../api/accounting-dashboards.md) · [Filament 5](../filament/accounting-dashboards.md) · [Livewire 4](../livewire/accounting-dashboards.md) · [React + Inertia](../react/accounting-dashboards.md) · [Vue + Inertia](../vue/accounting-dashboards.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/accounting-dashboards.md) · [Next.js](../nextjs/accounting-dashboards.md) · [React Native](../react-native/accounting-dashboards.md) · [Flutter & Dart](../flutter/accounting-dashboards.md)
 <!-- core-implementation-plan:end -->

@@ -61,7 +61,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Delivery boundary | Repository / specification | Responsibility |
 | --- | --- | --- |
 | Product Filament host | [`project-billing-laravel-filament`](https://github.com/liberusoftware/project-billing-laravel-filament) | Panel registration, tenant/workspace context, navigation, and tracked `/modules` + `/themes` |
-| Capability Filament package | [`module-billing-module-billing-core-filament`](https://github.com/liberusoftware/module-billing-module-billing-core-filament) (`liberusoftware/billing-module-billing-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
+| Capability Filament package | [`module-billing-billing-core-filament`](https://github.com/liberusoftware/module-billing-billing-core-filament) (`liberusoftware/billing-billing-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-core.md) · [API plan](../api/module-billing-core.md) | Domain actions, queries, policies, and persistence |
 
 ### Filament 5 feature and surface matrix

@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/credit-notes-and-adjustments.md) · [Filament 5](../filament/credit-notes-and-adjustments.md) · [Livewire 4](../livewire/credit-notes-and-adjustments.md) · [React + Inertia](../react/credit-notes-and-adjustments.md) · [Vue + Inertia](../vue/credit-notes-and-adjustments.md) · [Nuxt 4](../nuxt/credit-notes-and-adjustments.md) · [Next.js](../nextjs/credit-notes-and-adjustments.md) · [React Native](../react-native/credit-notes-and-adjustments.md) · [Flutter & Dart](../flutter/credit-notes-and-adjustments.md)
+- [HTTP API contract](../api/credit-notes-and-adjustments.md) · [Filament 5](../filament/credit-notes-and-adjustments.md) · [Livewire 4](../livewire/credit-notes-and-adjustments.md) · [React + Inertia](../react/credit-notes-and-adjustments.md) · [Vue + Inertia](../vue/credit-notes-and-adjustments.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/credit-notes-and-adjustments.md) · [Next.js](../nextjs/credit-notes-and-adjustments.md) · [React Native](../react-native/credit-notes-and-adjustments.md) · [Flutter & Dart](../flutter/credit-notes-and-adjustments.md)
 <!-- core-implementation-plan:end -->

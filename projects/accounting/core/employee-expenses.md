@@ -86,5 +86,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/employee-expenses.md) · [Filament 5](../filament/employee-expenses.md) · [Livewire 4](../livewire/employee-expenses.md) · [React + Inertia](../react/employee-expenses.md) · [Vue + Inertia](../vue/employee-expenses.md) · [Nuxt 4](../nuxt/employee-expenses.md) · [Next.js](../nextjs/employee-expenses.md) · [React Native](../react-native/employee-expenses.md) · [Flutter & Dart](../flutter/employee-expenses.md)
+- [HTTP API contract](../api/employee-expenses.md) · [Filament 5](../filament/employee-expenses.md) · [Livewire 4](../livewire/employee-expenses.md) · [React + Inertia](../react/employee-expenses.md) · [Vue + Inertia](../vue/employee-expenses.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/employee-expenses.md) · [Next.js](../nextjs/employee-expenses.md) · [React Native](../react-native/employee-expenses.md) · [Flutter & Dart](../flutter/employee-expenses.md)
 <!-- core-implementation-plan:end -->

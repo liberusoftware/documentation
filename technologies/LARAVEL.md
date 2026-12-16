@@ -22,4 +22,6 @@ Route::get('/api/v1/records/{record}', ShowRecordController::class)
     ->can('view', 'record');
 ```
 
-Official references: [Laravel 13 documentation](https://laravel.com/docs/13.x), [installation](https://laravel.com/docs/13.x/installation), [request lifecycle](https://laravel.com/docs/13.x/lifecycle), [testing](https://laravel.com/docs/13.x/testing), and [Laravel GitHub](https://github.com/laravel/laravel). Related local guides: [Laravel standard](../standards/LARAVEL.md), [modules](../architecture/MODULES.md), and [security](../architecture/SECURITY.md).
+Official references: [Laravel 13 documentation](https://laravel.com/docs/13.x), [installation](https://laravel.com/docs/13.x/installation), [request lifecycle](https://laravel.com/docs/13.x/lifecycle), [testing](https://laravel.com/docs/13.x/testing), and [Laravel GitHub](https://github.com/laravel/laravel). Related local guides: [Laravel standard](../standards/LARAVEL.md), [Laravel Go](LARAVEL-GO.md), [Laravel Rust](LARAVEL-RUST.md), [modules](../architecture/MODULES.md), and [security](../architecture/SECURITY.md).
+
+> **Compiled Go & Rust backend alternatives:** For workloads that replace Laravel PHP in the backend/API layer while directly reusing Liberu's Inertia 3 React/Vue frontend modules, see [Laravel Go](LARAVEL-GO.md) and [Laravel Rust](LARAVEL-RUST.md).

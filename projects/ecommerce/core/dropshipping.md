@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/dropshipping.md) · [Filament 5](../filament/dropshipping.md) · [Livewire 4](../livewire/dropshipping.md) · [React + Inertia](../react/dropshipping.md) · [Vue + Inertia](../vue/dropshipping.md) · [Nuxt 4](../nuxt/dropshipping.md) · [Next.js](../nextjs/dropshipping.md) · [React Native](../react-native/dropshipping.md) · [Flutter & Dart](../flutter/dropshipping.md)
+- [HTTP API contract](../api/dropshipping.md) · [Filament 5](../filament/dropshipping.md) · [Livewire 4](../livewire/dropshipping.md) · [React + Inertia](../react/dropshipping.md) · [Vue + Inertia](../vue/dropshipping.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/dropshipping.md) · [Next.js](../nextjs/dropshipping.md) · [React Native](../react-native/dropshipping.md) · [Flutter & Dart](../flutter/dropshipping.md)
 <!-- core-implementation-plan:end -->

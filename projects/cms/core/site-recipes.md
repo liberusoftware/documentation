@@ -76,5 +76,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/site-recipes.md) · [Filament 5](../filament/site-recipes.md) · [Livewire 4](../livewire/site-recipes.md) · [React + Inertia](../react/site-recipes.md) · [Vue + Inertia](../vue/site-recipes.md) · [Nuxt 4](../nuxt/site-recipes.md) · [Next.js](../nextjs/site-recipes.md) · [React Native](../react-native/site-recipes.md) · [Flutter & Dart](../flutter/site-recipes.md)
+- [HTTP API contract](../api/site-recipes.md) · [Filament 5](../filament/site-recipes.md) · [Livewire 4](../livewire/site-recipes.md) · [React + Inertia](../react/site-recipes.md) · [Vue + Inertia](../vue/site-recipes.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/site-recipes.md) · [Next.js](../nextjs/site-recipes.md) · [React Native](../react-native/site-recipes.md) · [Flutter & Dart](../flutter/site-recipes.md)
 <!-- core-implementation-plan:end -->

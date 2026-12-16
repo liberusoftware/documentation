@@ -80,5 +80,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/depreciation.md) · [Filament 5](../filament/depreciation.md) · [Livewire 4](../livewire/depreciation.md) · [React + Inertia](../react/depreciation.md) · [Vue + Inertia](../vue/depreciation.md) · [Nuxt 4](../nuxt/depreciation.md) · [Next.js](../nextjs/depreciation.md) · [React Native](../react-native/depreciation.md) · [Flutter & Dart](../flutter/depreciation.md)
+- [HTTP API contract](../api/depreciation.md) · [Filament 5](../filament/depreciation.md) · [Livewire 4](../livewire/depreciation.md) · [React + Inertia](../react/depreciation.md) · [Vue + Inertia](../vue/depreciation.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/depreciation.md) · [Next.js](../nextjs/depreciation.md) · [React Native](../react-native/depreciation.md) · [Flutter & Dart](../flutter/depreciation.md)
 <!-- core-implementation-plan:end -->

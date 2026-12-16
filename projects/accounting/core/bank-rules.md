@@ -77,5 +77,5 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/bank-rules.md) · [Filament 5](../filament/bank-rules.md) · [Livewire 4](../livewire/bank-rules.md) · [React + Inertia](../react/bank-rules.md) · [Vue + Inertia](../vue/bank-rules.md) · [Nuxt 4](../nuxt/bank-rules.md) · [Next.js](../nextjs/bank-rules.md) · [React Native](../react-native/bank-rules.md) · [Flutter & Dart](../flutter/bank-rules.md)
+- [HTTP API contract](../api/bank-rules.md) · [Filament 5](../filament/bank-rules.md) · [Livewire 4](../livewire/bank-rules.md) · [React + Inertia](../react/bank-rules.md) · [Vue + Inertia](../vue/bank-rules.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/bank-rules.md) · [Next.js](../nextjs/bank-rules.md) · [React Native](../react-native/bank-rules.md) · [Flutter & Dart](../flutter/bank-rules.md)
 <!-- core-implementation-plan:end -->

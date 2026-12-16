@@ -63,5 +63,5 @@ No dedicated source files were matched in the pinned module roots for this spell
 
 ### Consuming adapter specifications
 
-- [HTTP API contract](../api/merchandising-intelligence.md) · [Filament 5](../filament/merchandising-intelligence.md) · [Livewire 4](../livewire/merchandising-intelligence.md) · [React + Inertia](../react/merchandising-intelligence.md) · [Vue + Inertia](../vue/merchandising-intelligence.md) · [Nuxt 4](../nuxt/merchandising-intelligence.md) · [Next.js](../nextjs/merchandising-intelligence.md) · [React Native](../react-native/merchandising-intelligence.md) · [Flutter & Dart](../flutter/merchandising-intelligence.md)
+- [HTTP API contract](../api/merchandising-intelligence.md) · [Filament 5](../filament/merchandising-intelligence.md) · [Livewire 4](../livewire/merchandising-intelligence.md) · [React + Inertia](../react/merchandising-intelligence.md) · [Vue + Inertia](../vue/merchandising-intelligence.md) · [Laravel Rust](../../wayfinders/laravel-rust.md) · [Laravel Go](../../wayfinders/laravel-go.md) · [Nuxt 4](../nuxt/merchandising-intelligence.md) · [Next.js](../nextjs/merchandising-intelligence.md) · [React Native](../react-native/merchandising-intelligence.md) · [Flutter & Dart](../flutter/merchandising-intelligence.md)
 <!-- core-implementation-plan:end -->

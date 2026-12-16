@@ -5,7 +5,7 @@ This is the technology-specific implementation specification for `mobile-react` 
 - Boilerplate template: https://github.com/liberusoftware/project-boilerplate-mobile-react
 - Reusable module foundation: https://github.com/liberusoftware/module-boilerplate-react-native
 - Capability skeleton catalog: [`modules/skeletons/mobile-react.md`](../../modules/skeletons/mobile-react.md)
-- Presentation layer directory in product docs: `react-native/`
+- Specification layer directories in product docs: `react-native/`
 - Adapter identity pattern: `module-{capability}-react-native`
 - Consumes product `-laravel-api`: yes
 
