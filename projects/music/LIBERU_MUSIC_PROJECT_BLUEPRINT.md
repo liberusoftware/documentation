@@ -331,3 +331,53 @@ Recommended delivery phases:
 - Phase 6: Provider integrations, marketing, ecommerce, analytics and SaaS operations.
 
 No repository creation, package publishing, schema changes or code generation is implied by this blueprint. Those are separate implementation decisions after discovery approval.
+
+
+## 15. Source audit observations and integration caveats
+
+The following findings were verified against current public source files in the Liberu repositories. They are findings for integration planning, not a complete independent security certification.
+
+### 15.1 CRM domain modules are real but limited in current source footprint
+
+The reviewed CRM modules include source actions, models, migrations and tests:
+
+- Contracts: create and transition actions, contract and event models, migration and one lifecycle feature test.
+- Documents: create, version, link and engagement actions; document models, policy, migration and one feature test.
+- Campaigns: create and event-recording actions, campaign model, migration and one feature test that exercises spend/revenue and ROI.
+- Communities: create-space, join and publish actions, membership/content models, migration and one feature test.
+- Collaboration: work assignment and handoff actions with models and migration.
+- Learning and Courses: course creation, enrolment and progress actions, models, migration and one feature test.
+
+These are useful starting points. The inspected test footprint is small and primarily exercises successful flows. It is not sufficient evidence for production-ready contract execution, full permission enforcement, advanced moderation, learning entitlements, or enterprise-grade workflow completeness. Each must undergo additional behaviour, negative-path, concurrency and tenant-isolation testing before adoption.
+
+### 15.2 Module lifecycle metadata needs normalisation before optional reuse
+
+The reviewed CRM capability manifests include category, default_enabled, capabilities and features, but omit module_type. The current Module Manager considers a manifest without module_type set to feature to be infrastructure. Its administration surface only switches modules explicitly classified as feature modules.
+
+Consequently, these CRM capabilities must not be assumed to be switchable optional features in their current manifest form. Before composing them into Liberu Music, validate and, where appropriate, update their metadata to classify optional capabilities as feature, while keeping mandatory infrastructure as infrastructure. Confirm dependency resolution and module validation in the consuming host.
+
+### 15.3 Package dependencies are not consistently declared
+
+Some inspected CRM capability Composer manifests have no direct require section and their module manifest declares an empty package dependency map, despite source imports from shared packages such as Organizations & Teams. For example, CRM contract and community models use the Organizations tenant model trait, and CRM Documents uses the Organizations Team model.
+
+The CRM host may happen to install those dependencies already, but that does not provide a correct independently reusable package contract. Before reuse, add the accurate Composer constraints and matching module manifest package requirements, then test installation in a minimal host that contains only the declared dependency graph.
+
+### 15.4 Provider auto-discovery and the Module Manager must be reconciled
+
+The Module Manager README and implementation state that module providers must not bypass the manager through Laravel package auto-discovery. Packages exposing providers through extra.laravel.providers should be listed in the host's extra.laravel.dont-discover configuration, and strict validation should be used.
+
+Some inspected CRM capability packages still declare extra.laravel.providers. The CRM application Composer manifest inspected during this audit had an empty extra.laravel.dont-discover list. This is a composition concern to reconcile before relying on runtime disablement: auto-discovered providers may register independently of the manager's enabled-module graph.
+
+### 15.5 Tenancy is not fail-closed by the shared model trait alone
+
+The Organizations & Teams IsTenantModel trait delegates to the shared Tenancy IsTenantModel. Its global scope adds a team_id predicate only when TenantContext::currentId() returns a value; without context, it adds no predicate. Its belongsToTeam(null) helper also returns true, and scopeByTeam(null) adds no filter.
+
+This may be intentional for some host contexts, but it is not a sufficient sole isolation boundary for a product handling confidential artist, rights, contract and royalty data. Liberu Music must require validated label context for protected operations and enforce authorization in application/domain actions and queries, with fail-closed behaviour on missing context. Add tenant isolation tests for HTTP, Filament, API, exports, media, scheduled tasks and queues. Also review all explicit unscoped queries and privileged cross-label operations.
+
+### 15.6 Accounting ERP integration must be an adapter boundary
+
+The legacy integrated ERP package owns its existing schema, services, models, migrations and compatibility mappings, and has a Filament presentation companion. Use an adapter or application service boundary for royalty posting, payment and reconciliation. Do not directly couple music packages to ERP tables or models unless a documented supported public contract exists. Verify balanced posting, idempotency, reversals, period locks, tenant context, currency rounding and reconciliation with integration tests.
+
+### 15.7 Audit scope and limits
+
+This review inspected canonical repository metadata, Composer manifests, module manifests, selected documentation, source tree inventories, key actions/models/middleware and selected feature tests. It did not run Composer resolution, PHPUnit/Pest suites, static analysis, migrations, CI workflows or a live multi-tenant security test. Package source and test coverage should be inspected comprehensively before release. No third-party music distributor API has been certified by this source audit.
