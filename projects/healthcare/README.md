@@ -1,0 +1,38 @@
+# Liberu Health
+
+Liberu Health is Liberu Software's modular healthcare and pharmaceutical enterprise platform. It uses a shared healthcare foundation with independently deployable product experiences, beginning with **Liberu Clinical**.
+
+## Product family
+- **Liberu Clinical** — patient records, consultations, appointments, diagnoses, observations, allergies, medication history, prescriptions, investigations, referrals, care plans and clinical documents.
+- **Liberu Hospital** — admissions, patient administration, wards, beds, transfers, theatres, emergency care, nursing workflows, discharge and hospital operations.
+- **Liberu Pharmacy** — prescriptions, clinical/legal checks, dispensing, stock, procurement, controlled-drug governance, reconciliation and patient counselling.
+- **Liberu Pharma** — medicinal product data, formulations, manufacturing, batch genealogy, quality, regulatory affairs, pharmacovigilance, distribution and cold chain.
+- **Liberu Laboratory** — orders, specimens, accessioning, workflows, quality controls, results, authorisation and reporting.
+- **Liberu Patient** — patient-facing records, appointments, communications, consent, care plans and approved self-service.
+- **Liberu Doctor** — clinician workspace, consultations, task queues, prescribing workflows, results and referrals.
+- **Liberu Health ERP** — finance, procurement, workforce, assets, inventory, contracts, reporting and governance.
+
+## Start here
+1. [Product and functional scope](HEALTHCARE.md)
+2. [Platform architecture and domain boundaries](ARCHITECTURE.md)
+3. [Technology implementation specifications](TECHNOLOGY-IMPLEMENTATION.md)
+4. [Clinical safety, security and UK regulatory approach](SAFETY-AND-REGULATORY.md)
+5. [Implementation roadmap and release gates](IMPLEMENTATION-PLAN.md)
+6. [Repository and technology-host plan](REPOSITORIES.md)
+
+## Delivery decisions
+| Decision | Baseline |
+| --- | --- |
+| Product strategy | Shared healthcare platform, independently deployable products |
+| First product | Liberu Clinical |
+| Initial market | UK-first, international-ready architecture |
+| Deployment | SaaS, dedicated cloud, private cloud and customer-controlled/on-premises |
+| Initial architecture | Modular monolith with strict package and service boundaries |
+| Backend options | Laravel/PHP, Rust and Go |
+| Web experiences | Filament, Livewire, React/Inertia, Vue/Inertia, Next.js and Nuxt |
+| Mobile and desktop | React Native/Expo, Flutter and Dart |
+| Interoperability | FHIR R4 with applicable UK Core profiles, HL7 v2 and DICOM boundaries |
+| Data store | PostgreSQL as preferred transactional database |
+
+## Status
+This is an implementation blueprint, not evidence that the platform is implemented, clinically safe for deployment, certified or compliant. Intended purpose, clinical workflows, medical-device status, integrations and deployment require their own assurance.
