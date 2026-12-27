@@ -1,6 +1,6 @@
 # Liberu Health Laravel + Filament 5: Laboratory Analytics, QC & Result Escalation
 
-- **Host repository:** [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament)
+- **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/laboratory-analytics-results.md) · [Core](../core/laboratory-analytics-results.md) · [API](../api/laboratory-analytics-results.md)
 
 ## Presentation & Boundary Contract

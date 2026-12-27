@@ -1,6 +1,6 @@
 # Liberu Health Laravel + Filament 5: Tenancy, Organisations & Locations
 
-- **Host repository:** [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament)
+- **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/tenancy-organisations.md) · [Core](../core/tenancy-organisations.md) · [API](../api/tenancy-organisations.md)
 
 ## Presentation & Boundary Contract

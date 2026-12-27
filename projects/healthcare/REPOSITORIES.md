@@ -8,7 +8,7 @@ Use healthcare as the initial platform slug. The first application is Liberu Cli
 ## Provisioned application hosts
 | Host | Repository | Purpose |
 | --- | --- | --- |
-| Laravel Filament | [project-healthcare-laravel-filament](https://github.com/liberusoftware/project-healthcare-laravel-filament) | Initial Liberu Clinical operations host |
+| Laravel Filament | [project-healthcare-laravel-php-filament](https://github.com/liberusoftware/project-healthcare-laravel-php-filament) | Initial Liberu Clinical operations host |
 | Laravel API | [project-healthcare-laravel-api](https://github.com/liberusoftware/project-healthcare-laravel-api) | Shared backend for independent clients |
 | Laravel Inertia React | [project-healthcare-laravel-inertia-react](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) | React clinician/operations workspace |
 | Laravel Inertia Vue | [project-healthcare-laravel-inertia-vue](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) | Vue clinician/operations workspace |

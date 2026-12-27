@@ -1,6 +1,6 @@
 # Liberu Health Laravel + Filament 5: Pharma Product Master & Batch Genealogy
 
-- **Host repository:** [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament)
+- **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/pharma-manufacturing-batch.md) · [Core](../core/pharma-manufacturing-batch.md) · [API](../api/pharma-manufacturing-batch.md)
 
 ## Presentation & Boundary Contract

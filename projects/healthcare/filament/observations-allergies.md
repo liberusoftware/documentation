@@ -1,6 +1,6 @@
 # Liberu Health Laravel + Filament 5: Observations, Vitals, Allergies & Procedures
 
-- **Host repository:** [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament)
+- **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/observations-allergies.md) · [Core](../core/observations-allergies.md) · [API](../api/observations-allergies.md)
 
 ## Presentation & Boundary Contract

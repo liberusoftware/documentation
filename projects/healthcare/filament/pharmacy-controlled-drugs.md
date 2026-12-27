@@ -1,6 +1,6 @@
 # Liberu Health Laravel + Filament 5: Pharmacy Stock, Batches & Controlled Drugs
 
-- **Host repository:** [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament)
+- **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/pharmacy-controlled-drugs.md) · [Core](../core/pharmacy-controlled-drugs.md) · [API](../api/pharmacy-controlled-drugs.md)
 
 ## Presentation & Boundary Contract

@@ -32,7 +32,7 @@ Laravel API repositories are shared backends for independent clients. Laravel Ru
 | Control Panel | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-api) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-filament) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-rust) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-go) |
 | CRM | [Repository](https://github.com/liberusoftware/project-crm-laravel-api) | [Repository](https://github.com/liberusoftware/project-crm-laravel-filament) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-crm-laravel-rust) | [Repository](https://github.com/liberusoftware/project-crm-laravel-go) |
 | Ecommerce | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-api) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-rust) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-go) |
-| Healthcare | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-api) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-filament) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-rust) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-go) |
+| Healthcare | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-api) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-php-filament) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-rust) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-go) |
 
 ## Liberu Health — provisioned application hosts
 
@@ -40,7 +40,7 @@ The product scope and stack specifications are in [projects/healthcare](healthca
 
 | Stack | Repository |
 | --- | --- |
-| Laravel Filament / Livewire | [project-healthcare-laravel-filament](https://github.com/liberusoftware/project-healthcare-laravel-filament) |
+| Laravel Filament / Livewire | [project-healthcare-laravel-php-filament](https://github.com/liberusoftware/project-healthcare-laravel-php-filament) |
 | Laravel API | [project-healthcare-laravel-api](https://github.com/liberusoftware/project-healthcare-laravel-api) |
 | Laravel Inertia React | [project-healthcare-laravel-inertia-react](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) |
 | Laravel Inertia Vue | [project-healthcare-laravel-inertia-vue](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) |
