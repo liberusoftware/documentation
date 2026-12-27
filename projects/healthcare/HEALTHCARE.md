@@ -62,3 +62,10 @@ Security threat modelling, least privilege, tenant isolation, encryption, manage
 
 ## First-MVP exclusions
 No autonomous diagnosis, autonomous prescribing, silent clinical decision support, automated triage/emergency disposition, unvalidated AI-generated notes, unsupervised medication changes or claims of a complete hospital EPR. Any later decision-support or AI feature needs intended-purpose definition, human oversight, hazard analysis, evaluation and regulatory assessment.
+
+## Patient Wellness, Heart Rate & Prescription Prompting
+Liberu Patient and mobile/wearable clients support general health tracking alongside clinical care:
+- **Heart rate tracking:** Daytime resting/active heart rate, structured exercise-session HR zones, and post-exercise recovery heart rate (`1-min`/`2-min`/`5-min` cooldown) via Apple HealthKit, Android Health Connect, BLE monitors, or manual entry.
+- **Results & home vitals logging:** Home blood pressure, blood glucose, SpO2, weight, peak flow, symptoms, and plain-language views of clinician-released lab/diagnostic results.
+- **Prescription & adherence prompting:** Scheduled medication reminders, repeat-prescription/refill lead-time prompts, missed-dose guidance, and adherence logs—strictly informational, with zero autonomous prescribing or dose changes and zero PHI in lock-screen push payloads.
+- **Provenance separation:** Every patient-logged or wearable measurement carries explicit `patient_manual` or `wearable_*` provenance so clinicians never confuse consumer sensor readings with verified clinical observations.

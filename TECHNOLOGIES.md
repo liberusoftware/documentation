@@ -25,6 +25,7 @@ These are documented application solutions and target scopes. Source availabilit
 | Liberu Music DAW | Recording, composition, sound design, mixing, mastering and native audio | [Music DAW](https://github.com/liberusoftware/project-music-daw-laravel-filament) | [Music DAW](projects/music/MUSIC.md) |
 | Liberu Platform | Cross-product orchestration, executive insights, workflow reconciliation and care | [Liberu Platform](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | [Liberu Platform](projects/LIBERU.md) |
 | **Liberu Health** | Shared healthcare and pharmaceutical platform for clinical, hospital, pharmacy, laboratory, pharma, patient, doctor and health ERP workflows | [Healthcare Filament](https://github.com/liberusoftware/project-healthcare-laravel-php-filament) | [Liberu Health](projects/healthcare/README.md) |
+| **Liberu Music Label** | Independent record label, A&R, catalog/ISRC/UPC, rights/splits, DDEX distribution, sync publishing, and royalty management (complements Music DAW via explicit contracts) | [Music Label Filament](https://github.com/liberusoftware/project-music-label-laravel-php-filament) | [Liberu Music Label](projects/music-label/README.md) |
 
 ## Shared API backends
 
