@@ -117,6 +117,16 @@ Every Laravel Rust host and capability crate runs these required CI gates:
 5. **Security & supply chain:** `cargo audit` and `cargo deny check`, plus `npm ci && npm run typecheck && npm run build` for the shared Inertia frontend.
 6. **Release discipline:** Bare SemVer tags (`1.2.3`) with pinned GitHub Actions SHAs per [CI.md](CI.md).
 
-## 7. Implementation guide
+## 7. Official Laravel Rust & Filament Rust Integration
+
+Liberu's `project-boilerplate-laravel-rust` and `project-{product}-laravel-rust` hosts are built on the official **Laravel Rust** (`laravel/rust` / `laravel-rust` crate) skeleton combined with **Filament for Laravel Rust** (`filamentphp/filament` `5.x/laravel-rust` + `@filament-hq/ui` React/Inertia UI):
+
+- **Application skeleton (`laravel/rust`):** Provides `laravel::Application::configure()`, `laravel::db::migrations!`, `laravel::db::schema!`, session/auth (`auth.session::<model::Users<User>>()`), routing (`routing.web(...)`, `routing.health("/up")`), queues (`queue:work`), and `Inertia` 3 protocol support (`@inertiajs/react` + `@inertiajs/vite` + `vite-plus`).
+- **Filament Rust (`filament-laravel` + `@filament-hq/ui`):** Panels (`Panel::new("admin")`), Resources, Schemas, Forms, Infolists, Tables, Actions, Notifications, History tracking, Realtime (`reverb()`), and panel tenancy are defined in Rust under `src/filament/` and rendered via `@filament-hq/ui`'s `createPageResolver` in `resources/js/app.tsx` with `resources/css/filament/admin/theme.css` (`@import '@filament-hq/ui/theme.css';`) and `@filament-hq/ui-vite-plugin`.
+- **Module & plugin composition:** Reusable Liberu capability crates (`module-{capability}-laravel-rust` / `liberu-{capability}`) register service providers, migrations, policies, Inertia handlers, optional `/api/v1` routes, and Filament panel plugins/resources in `src/app.rs` without coupling back to the host crate.
+
+## 8. Implementation guide
+
+See [guides/presentation/LARAVEL-RUST.md](../guides/presentation/LARAVEL-RUST.md) and [projects/wayfinders/laravel-rust.md](../projects/wayfinders/laravel-rust.md).
 
 Follow the step-by-step runbook in [guides/presentation/LARAVEL-RUST.md](../guides/presentation/LARAVEL-RUST.md), the durable wayfinder specification in [projects/wayfinders/laravel-rust.md](../projects/wayfinders/laravel-rust.md), and the shared frontend runbook in [guides/presentation/INERTIA.md](../guides/presentation/INERTIA.md).

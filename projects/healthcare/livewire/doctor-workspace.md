@@ -1,0 +1,10 @@
+# Liberu Health Livewire 4: Liberu Doctor Clinician Workspace
+
+- **Host repository:** [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament)
+- **Authoritative specs:** [Feature](../features/doctor-workspace.md) · [Core](../core/doctor-workspace.md) · [API](../api/doctor-workspace.md)
+
+## Presentation & Boundary Contract
+- **Scope:** Clinician task queues, consultation cockpit, prescribing & investigation shortcuts, results inbox, and referral tracking.
+- **Entities / API:** Consumes `/api/v1/doctor-workspace` (FHIR: `Task, Communication, DiagnosticReport`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
+- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+- **Safety:** Persistent active-patient context guard; track acknowledgement of abnormal/critical results.

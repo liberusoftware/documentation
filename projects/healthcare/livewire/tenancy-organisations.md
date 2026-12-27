@@ -1,0 +1,10 @@
+# Liberu Health Livewire 4: Tenancy, Organisations & Locations
+
+- **Host repository:** [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament)
+- **Authoritative specs:** [Feature](../features/tenancy-organisations.md) · [Core](../core/tenancy-organisations.md) · [API](../api/tenancy-organisations.md)
+
+## Presentation & Boundary Contract
+- **Scope:** Platform tenants, provider organisations, legal entities, hospital sites, clinics, departments, wards, rooms, beds, and care teams.
+- **Entities / API:** Consumes `/api/v1/healthcare/organisations` (FHIR: `Organization, Location, CareTeam`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
+- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+- **Safety:** Fail-closed server-side tenant/site context resolution; PostgreSQL RLS defense-in-depth; cross-tenant lookups return 404.

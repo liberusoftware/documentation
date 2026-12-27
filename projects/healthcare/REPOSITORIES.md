@@ -5,21 +5,21 @@ Follow [Liberu repository architecture](../../architecture/REPOSITORIES.md) and 
 
 Use healthcare as the initial platform slug. The first application is Liberu Clinical; further independently deployable products can receive separate project slugs after the first clinical boundary and shared contracts are stable.
 
-## Planned application hosts
-| Host | Planned repository | Purpose |
+## Provisioned application hosts
+| Host | Repository | Purpose |
 | --- | --- | --- |
-| Laravel Filament | project-healthcare-laravel-filament | Initial Liberu Clinical operations host |
-| Laravel API | project-healthcare-laravel-api | Shared backend for independent clients |
-| Laravel Inertia React | project-healthcare-laravel-inertia-react | React clinician/operations workspace |
-| Laravel Inertia Vue | project-healthcare-laravel-inertia-vue | Vue clinician/operations workspace |
-| Laravel Rust | project-healthcare-laravel-rust | Axum/Tokio/SQLx host with Inertia 3 frontend reuse |
-| Laravel Go | project-healthcare-laravel-go | net/http/Chi/pgx host with Inertia 3 frontend reuse |
-| Next.js React | project-healthcare-next-react | Independent React web application |
-| Nuxt Vue | project-healthcare-nuxt-vue | Independent Vue SSR application |
-| React Native Expo | project-healthcare-mobile-react | iOS/Android React Native client |
-| Flutter mobile | project-healthcare-mobile-flutter | iOS/Android Flutter client |
-| Dart mobile | project-healthcare-dart-mobile | Separately versioned Dart mobile host |
-| Dart desktop | project-healthcare-dart-desktop | Desktop operations/workstation host |
+| Laravel Filament | [project-healthcare-laravel-filament](https://github.com/liberusoftware/project-healthcare-laravel-filament) | Initial Liberu Clinical operations host |
+| Laravel API | [project-healthcare-laravel-api](https://github.com/liberusoftware/project-healthcare-laravel-api) | Shared backend for independent clients |
+| Laravel Inertia React | [project-healthcare-laravel-inertia-react](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) | React clinician/operations workspace |
+| Laravel Inertia Vue | [project-healthcare-laravel-inertia-vue](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) | Vue clinician/operations workspace |
+| Laravel Rust | [project-healthcare-laravel-rust](https://github.com/liberusoftware/project-healthcare-laravel-rust) | Axum/Tokio/SQLx host with Filament Rust + Inertia 3 frontend reuse |
+| Laravel Go | [project-healthcare-laravel-go](https://github.com/liberusoftware/project-healthcare-laravel-go) | net/http/Chi/pgx host with Filament Go + Inertia 3 frontend reuse |
+| Next.js React | [project-healthcare-next-react](https://github.com/liberusoftware/project-healthcare-next-react) | Independent React web application |
+| Nuxt Vue | [project-healthcare-nuxt-vue](https://github.com/liberusoftware/project-healthcare-nuxt-vue) | Independent Vue SSR application |
+| React Native Expo | [project-healthcare-mobile-react](https://github.com/liberusoftware/project-healthcare-mobile-react) | iOS/Android React Native client |
+| Flutter mobile | [project-healthcare-mobile-flutter](https://github.com/liberusoftware/project-healthcare-mobile-flutter) | iOS/Android Flutter client |
+| Dart mobile | [project-healthcare-dart-mobile](https://github.com/liberusoftware/project-healthcare-dart-mobile) | Separately versioned Dart mobile host |
+| Dart desktop | [project-healthcare-dart-desktop](https://github.com/liberusoftware/project-healthcare-dart-desktop) | Desktop operations/workstation host |
 
 Livewire is a presentation technology within the Laravel/Filament host unless a future decision establishes a separately deployable application. It is not an additional product repository by default.
 

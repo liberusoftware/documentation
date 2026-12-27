@@ -32,24 +32,25 @@ Laravel API repositories are shared backends for independent clients. Laravel Ru
 | Control Panel | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-api) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-filament) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-rust) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-go) |
 | CRM | [Repository](https://github.com/liberusoftware/project-crm-laravel-api) | [Repository](https://github.com/liberusoftware/project-crm-laravel-filament) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-crm-laravel-rust) | [Repository](https://github.com/liberusoftware/project-crm-laravel-go) |
 | Ecommerce | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-api) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-rust) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-go) |
+| Healthcare | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-api) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-filament) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-rust) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-go) |
 
-## Liberu Health — planned application hosts
+## Liberu Health — provisioned application hosts
 
-The product scope and stack specifications are in [projects/healthcare](healthcare/README.md). These are planned names, not provisioned repositories. Create only after the host owner and release need are approved.
+The product scope and stack specifications are in [projects/healthcare](healthcare/README.md).
 
-| Stack | Planned repository |
+| Stack | Repository |
 | --- | --- |
-| Laravel Filament / Livewire | project-healthcare-laravel-filament |
-| Laravel API | project-healthcare-laravel-api |
-| Laravel Inertia React | project-healthcare-laravel-inertia-react |
-| Laravel Inertia Vue | project-healthcare-laravel-inertia-vue |
-| Laravel Rust | project-healthcare-laravel-rust |
-| Laravel Go | project-healthcare-laravel-go |
-| Next.js React | project-healthcare-next-react |
-| Nuxt Vue | project-healthcare-nuxt-vue |
-| React Native Expo | project-healthcare-mobile-react |
-| Flutter mobile | project-healthcare-mobile-flutter |
-| Dart mobile | project-healthcare-dart-mobile |
-| Dart desktop | project-healthcare-dart-desktop |
+| Laravel Filament / Livewire | [project-healthcare-laravel-filament](https://github.com/liberusoftware/project-healthcare-laravel-filament) |
+| Laravel API | [project-healthcare-laravel-api](https://github.com/liberusoftware/project-healthcare-laravel-api) |
+| Laravel Inertia React | [project-healthcare-laravel-inertia-react](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) |
+| Laravel Inertia Vue | [project-healthcare-laravel-inertia-vue](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) |
+| Laravel Rust | [project-healthcare-laravel-rust](https://github.com/liberusoftware/project-healthcare-laravel-rust) |
+| Laravel Go | [project-healthcare-laravel-go](https://github.com/liberusoftware/project-healthcare-laravel-go) |
+| Next.js React | [project-healthcare-next-react](https://github.com/liberusoftware/project-healthcare-next-react) |
+| Nuxt Vue | [project-healthcare-nuxt-vue](https://github.com/liberusoftware/project-healthcare-nuxt-vue) |
+| React Native Expo | [project-healthcare-mobile-react](https://github.com/liberusoftware/project-healthcare-mobile-react) |
+| Flutter mobile | [project-healthcare-mobile-flutter](https://github.com/liberusoftware/project-healthcare-mobile-flutter) |
+| Dart mobile | [project-healthcare-dart-mobile](https://github.com/liberusoftware/project-healthcare-dart-mobile) |
+| Dart desktop | [project-healthcare-dart-desktop](https://github.com/liberusoftware/project-healthcare-dart-desktop) |
 
 Independent domain modules and framework-specific module adapters are intentionally out of scope for this provisioning phase.
