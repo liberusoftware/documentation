@@ -3,6 +3,8 @@
 - **Host repository:** [`project-banking-laravel-php-filament`](https://github.com/liberusoftware/project-banking-laravel-php-filament)
 - **Specs:** [Feature](../features/payments-transfers.md) · [Core](../core/payments-transfers.md) · [API](../api/payments-transfers.md)
 
-## Presentation & Boundary Contract
-- **Scope:** FPS/ACH/SEPA Instant/SWIFT rail adapters, instant P2P transfers by @handle/phone/QR, standing orders, payment links, bill splitting, and beneficiary books.
-- **Contract:** Consumes `/api/v1/banking/payments` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Filament 5 Resources, Pages & Actions
+- **Resources & RelationManagers:** Scoped to active `team_id` tenant; tables use server-side cursor/indexed queries with masked PII/PAN fields and explicit reveal-with-audit actions.
+- **Workflows & Modals:** Operational state transitions (`pending -> compliance_hold -> authorized -> dispatched -> settled | reversed | failed`) execute via Filament Actions with confirmation modals, reason-for-action inputs, and core `Action` delegation.
+- **Widgets & Exports:** Real-time operational metrics and authorization-gated CSV/PDF exports (no unmasked sensitive tokens in exports).
+- **Authorization:** Filament Shield + Laravel Policies (`viewAny`, `create`, `update`, `delete`); cross-tenant records return `404`.

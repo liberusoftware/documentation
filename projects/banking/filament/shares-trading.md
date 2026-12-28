@@ -3,6 +3,8 @@
 - **Host repository:** [`project-banking-laravel-php-filament`](https://github.com/liberusoftware/project-banking-laravel-php-filament)
 - **Specs:** [Feature](../features/shares-trading.md) · [Core](../core/shares-trading.md) · [API](../api/shares-trading.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Brokerage cash & custody sub-accounts, fractional & whole-share market/limit orders, ETFs & commodities (gold/silver), dividends/corporate actions, and portfolio P&L.
-- **Contract:** Consumes `/api/v1/banking/trading` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Filament 5 Resources, Pages & Actions
+- **Resources & RelationManagers:** Scoped to active `team_id` tenant; tables use server-side cursor/indexed queries with masked PII/PAN fields and explicit reveal-with-audit actions.
+- **Workflows & Modals:** Operational state transitions (`pending -> buying_power_reserved -> routed -> filled | cancelled | rejected`) execute via Filament Actions with confirmation modals, reason-for-action inputs, and core `Action` delegation.
+- **Widgets & Exports:** Real-time operational metrics and authorization-gated CSV/PDF exports (no unmasked sensitive tokens in exports).
+- **Authorization:** Filament Shield + Laravel Policies (`viewAny`, `create`, `update`, `delete`); cross-tenant records return `404`.

@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/identity-access.md) · [Core](../core/identity-access.md) · [API](../api/identity-access.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Workforce & patient authentication, MFA, OIDC/OAuth2, RBAC+ABAC policy evaluation, step-up auth, and time-limited break-glass access.
-- **Entities / API:** Consumes `/api/v1/healthcare/identity` (FHIR: `N/A (OIDC/OAuth2 + SMART on FHIR scopes)`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Filament 5 Resources, Actions & Safety UX
+- **Resources & Tables:** Tenant-scoped Filament Resources and RelationManagers for `users, sessions, mfa_factors, abac_policies, break_glass_events, access_reviews` with server-side pagination, masked PHI/confidentiality indicators, and persistent patient/context banners.
+- **Actions & Modals:** Clinical/operational mutations execute via Filament Actions delegating to `module-healthcare-identity-access` core actions with confirmation modals and mandatory reason prompts for high-risk or break-glass actions.
+- **Authorization & Exports:** Filament Shield + Laravel Policies (`viewAny`, `create`, `update`, `delete`); exports enforce consent/confidentiality filters and audit logging.
 - **Safety:** Mandatory MFA for workforce; break-glass requires explicit reason, bounded duration, immediate alert, and retrospective CSO/IG review.

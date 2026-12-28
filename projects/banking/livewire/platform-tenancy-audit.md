@@ -3,6 +3,7 @@
 - **Host repository:** [`project-banking-laravel-php-filament`](https://github.com/liberusoftware/project-banking-laravel-php-filament)
 - **Specs:** [Feature](../features/platform-tenancy-audit.md) · [Core](../core/platform-tenancy-audit.md) · [API](../api/platform-tenancy-audit.md)
 
-## Presentation & Boundary Contract
-- **Scope:** White-label/multi-brand fintech tenancy, jurisdiction feature-flag matrix, configurable regulatory & licensing disclaimers, and hash-chained immutable audit logs.
-- **Contract:** Consumes `/api/v1/banking/governance` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Livewire 4 Component Contract
+- **State & Locking:** Server-authoritative state with `#[Locked]` on IDs/tenant keys and `#[Computed]` for derived read projections; zero sensitive PII/PAN in public snapshot properties.
+- **Actions & Validation:** Livewire Form Objects delegating directly to `module-banking-platform-tenancy-audit` core actions; every public action calls `$this->authorize(...)`.
+- **Real-Time & UX:** Laravel Reverb listeners for live status updates (`immutable_audit_logs: append-only hash chain; jurisdiction_configs: versioned`), `wire:loading` skeletons, `wire:confirm` on destructive/financial actions, and WCAG 2.2 AA markup.

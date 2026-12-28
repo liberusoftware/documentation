@@ -3,8 +3,7 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/identity-access.md) · [Core](../core/identity-access.md) · [API](../api/identity-access.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Workforce & patient authentication, MFA, OIDC/OAuth2, RBAC+ABAC policy evaluation, step-up auth, and time-limited break-glass access.
-- **Entities / API:** Consumes `/api/v1/healthcare/identity` (FHIR: `N/A (OIDC/OAuth2 + SMART on FHIR scopes)`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
-- **Safety:** Mandatory MFA for workforce; break-glass requires explicit reason, bounded duration, immediate alert, and retrospective CSO/IG review.
+## Livewire 4 Component Contract
+- **State & Security:** Use `#[Locked]` on record/tenant IDs and `#[Computed]` for derived projections; never store unmasked PHI in public Livewire snapshot payloads.
+- **Actions & Validation:** Livewire Form Objects delegate 100% of business rules to `module-healthcare-identity-access`; every public method calls `$this->authorize(...)`.
+- **UX & Accessibility:** `wire:loading` skeletons, `wire:confirm` on high-risk clinical actions, WCAG 2.2 AA compliance, and `Mandatory MFA for workforce; break-glass requires explicit reason, bounded duration, immediate alert, and retrospective CSO/IG review.`

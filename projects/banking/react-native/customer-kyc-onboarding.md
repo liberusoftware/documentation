@@ -3,6 +3,7 @@
 - **Host repository:** [`project-banking-mobile-react`](https://github.com/liberusoftware/project-banking-mobile-react)
 - **Specs:** [Feature](../features/customer-kyc-onboarding.md) · [Core](../core/customer-kyc-onboarding.md) · [API](../api/customer-kyc-onboarding.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Personal & business customer profiles, tiered KYC/KYB verification workflows, document & liveness provider hooks, sanctions/PEP screening adapters, and jurisdiction eligibility flags.
-- **Contract:** Consumes `/api/v1/banking/onboarding` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## React Native + Expo Mobile Specification
+- **Screens & Navigation:** Expo Router screens consuming `/api/v1/banking/onboarding` with pull-to-refresh, cursor-paginated `FlatList`, and deep-link support.
+- **Security & Biometrics:** Auth tokens stored in `expo-secure-store`; sensitive financial mutations require `expo-local-authentication` biometric SCA step-up and `Idempotency-Key`.
+- **Reliability & Privacy:** Graceful offline/retry banners, `409`/`412` conflict refresh, native accessibility labels, and PII/PAN scrubbing from crash/analytics SDKs.

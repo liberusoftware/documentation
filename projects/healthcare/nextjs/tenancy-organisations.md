@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-next-react`](https://github.com/liberusoftware/project-healthcare-next-react)
 - **Authoritative specs:** [Feature](../features/tenancy-organisations.md) · [Core](../core/tenancy-organisations.md) · [API](../api/tenancy-organisations.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Platform tenants, provider organisations, legal entities, hospital sites, clinics, departments, wards, rooms, beds, and care teams.
-- **Entities / API:** Consumes `/api/v1/healthcare/organisations` (FHIR: `Organization, Location, CareTeam`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Next.js App Router & BFF Specification
+- **BFF & Rendering:** Server Components fetch initial views via BFF proxy against `/api/v1/healthcare/organisations` (`Organization, Location, CareTeam`); Client Components handle interactive forms with `Idempotency-Key` and `If-Match`.
+- **Session & PHI Protection:** `HttpOnly`, `Secure`, `SameSite=Lax` BFF cookies (never store tokens or PHI in `localStorage`/URLs); strict CSP and PHI-scrubbed error boundaries.
+- **UX States:** Loading Suspense fallbacks, empty, `403`, `409`/`412`, `422`, and WCAG 2.2 AA accessibility.
 - **Safety:** Fail-closed server-side tenant/site context resolution; PostgreSQL RLS defense-in-depth; cross-tenant lookups return 404.

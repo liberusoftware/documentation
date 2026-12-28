@@ -1,10 +1,10 @@
-# Liberu Health Laravel + Inertia 3 + Vue 3: Hospital ADT, Wards & Bed Management
+# Liberu Health Laravel Inertia 3 + Vue 3: Hospital ADT, Wards & Bed Management
 
 - **Host repository:** [`project-healthcare-laravel-inertia-vue`](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue)
 - **Authoritative specs:** [Feature](../features/hospital-adt.md) · [Core](../core/hospital-adt.md) · [API](../api/hospital-adt.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Inpatient admissions, discharges, inter-ward transfers, ward capacity, bed allocation, and discharge planning.
-- **Entities / API:** Consumes `/api/v1/hospital/adt` (FHIR: `Encounter (inpatient), Location (ward/bed)`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Inertia 3 + Vue 3 Specification
+- **SFCs & Composables:** `<script setup lang="ts">` pages and typed composables consuming server-allowlisted props for `admissions, transfers, discharges, wards, beds, bed_allocations`.
+- **Forms & Concurrency:** Inertia `useForm` with `Idempotency-Key`, `422` field error binding, and `409`/`412` conflict resolution prompts.
+- **Accessibility & PHI Guard:** Loading/empty/`403` states, WCAG 2.2 AA focus management, and zero PHI in URLs, analytics, or `localStorage`.
 - **Safety:** Atomic bed allocation/transfer transactions; prevent orphaned active admissions or conflicting bed assignments.

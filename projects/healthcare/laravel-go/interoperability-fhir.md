@@ -1,11 +1,10 @@
-# Liberu Health Laravel Go: Interoperability (FHIR R4, HL7 v2, DICOM)
+# Liberu Health Full-Stack Laravel Go: Interoperability (FHIR R4, HL7 v2, DICOM)
 
-- **Go Module:** `github.com/liberusoftware/module-healthcare-interoperability-fhir-laravel-go`
-- **Host:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
-- **Authoritative specs:** [Core](../core/interoperability-fhir.md) · [API](../api/interoperability-fhir.md) · [Inertia React](../react/interoperability-fhir.md) · [LARAVEL-GO.md](../../../standards/LARAVEL-GO.md)
+- **Host repository:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
+- **Authoritative specs:** [Feature](../features/interoperability-fhir.md) · [Core](../core/interoperability-fhir.md) · [API](../api/interoperability-fhir.md)
 
-## Go Implementation Specification
-- **Domain & pgx:** Implement embedded SQL migrations for `fhir_mappings, hl7_messages, hl7_acks, dicom_studies, integration_dead_letters`, context-aware transactional actions + outbox events, and policy interfaces enforcing `TeamContext` + ABAC.
-- **Chi + Filament Go + Inertia 3:** Expose `http.Handler` Inertia controllers and `filament-laravel-go` panel resources/actions paired with `@liberusoftware/module-healthcare-interoperability-fhir-react-inertia`, plus optional `/fhir/R4 & /api/v1/healthcare/interoperability` parity.
-- **Verification:** `gofmt`, `go vet ./...`, `golangci-lint`, `go test -race ./...`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Go (net/http / Chi / pgx) Specification
+- **Router & Middleware:** Chi subrouter at `/fhir/R4` with OIDC/ABAC auth, `tenant_id` context injection, `Idempotency-Key`, and `X-Correlation-ID`.
+- **Persistence (pgx/v5):** Parameterized `pgx.Tx` transactions over `fhir_mappings, hl7_messages, hl7_acks, dicom_studies, integration_dead_letters` with optimistic `version` checks and post-commit outbox writes (zero PHI on general buses).
+- **API/FHIR & Inertia Parity:** `encoding/json` `snake_case` DTOs matching OpenAPI 3.1 (`Bundle, CapabilityStatement, ImagingStudy`), RFC 9457 errors, and `go test -race ./...` verification.
 - **Safety:** Pin UK Core profiles; store imaging binaries in PACS/VNA; idempotent message ingestion with dead-letter reconciliation.

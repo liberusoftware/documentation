@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-nuxt-vue`](https://github.com/liberusoftware/project-healthcare-nuxt-vue)
 - **Authoritative specs:** [Feature](../features/hospital-nursing-mar.md) · [Core](../core/hospital-nursing-mar.md) · [API](../api/hospital-nursing-mar.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Inpatient nursing observations (NEWS2), care rounding, and electronic Medication Administration Record (eMAR).
-- **Entities / API:** Consumes `/api/v1/hospital/nursing` (FHIR: `Observation, MedicationAdministration`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Nuxt 4 SSR & BFF Specification
+- **Pages & Server Routes:** Nuxt 4 `server/api/` BFF routes proxy `/api/v1/hospital/nursing` (`Observation, MedicationAdministration`) with `HttpOnly` session cookies and forward `Idempotency-Key` / `If-Match`.
+- **Composables & State:** Typed `useFetch`/`$fetch` composables; zero client-side clinical rule evaluation or PHI in URLs/analytics/storage.
+- **UX States:** Loading, empty, `403`, `409`/`412`, `422`, and WCAG 2.2 AA compliance.
 - **Safety:** Closed-loop patient + medication barcode/dual-ID verification; explicit witness/co-signature for high-risk administrations.

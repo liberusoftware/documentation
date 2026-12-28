@@ -3,8 +3,7 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/terminology-services.md) · [Core](../core/terminology-services.md) · [API](../api/terminology-services.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Versioned clinical terminologies (SNOMED CT, dm+d, ICD-10, OPCS-4, LOINC, UCUM), value sets, and concept mappings.
-- **Entities / API:** Consumes `/api/v1/healthcare/terminology` (FHIR: `CodeSystem, ValueSet, ConceptMap`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
-- **Safety:** Pin terminology release versions per record; preserve original code, system version, and display text.
+## Livewire 4 Component Contract
+- **State & Security:** Use `#[Locked]` on record/tenant IDs and `#[Computed]` for derived projections; never store unmasked PHI in public Livewire snapshot payloads.
+- **Actions & Validation:** Livewire Form Objects delegate 100% of business rules to `module-healthcare-terminology-services`; every public method calls `$this->authorize(...)`.
+- **UX & Accessibility:** `wire:loading` skeletons, `wire:confirm` on high-risk clinical actions, WCAG 2.2 AA compliance, and `Pin terminology release versions per record; preserve original code, system version, and display text.`

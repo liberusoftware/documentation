@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-nuxt-vue`](https://github.com/liberusoftware/project-healthcare-nuxt-vue)
 - **Authoritative specs:** [Feature](../features/pharma-pharmacovigilance-distribution.md) · [Core](../core/pharma-pharmacovigilance-distribution.md) · [API](../api/pharma-pharmacovigilance-distribution.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Safety signals, adverse-event case processing, product recalls, serialisation, GDP distribution, and cold-chain monitoring.
-- **Entities / API:** Consumes `/api/v1/pharma/pharmacovigilance` (FHIR: `AdverseEvent, SupplyDelivery`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Nuxt 4 SSR & BFF Specification
+- **Pages & Server Routes:** Nuxt 4 `server/api/` BFF routes proxy `/api/v1/pharma/pharmacovigilance` (`AdverseEvent, SupplyDelivery`) with `HttpOnly` session cookies and forward `Idempotency-Key` / `If-Match`.
+- **Composables & State:** Typed `useFetch`/`$fetch` composables; zero client-side clinical rule evaluation or PHI in URLs/analytics/storage.
+- **UX States:** Loading, empty, `403`, `409`/`412`, `422`, and WCAG 2.2 AA compliance.
 - **Safety:** Rapid batch recall propagation to pharmacy/hospital stock; tamper-evident excursion logging.

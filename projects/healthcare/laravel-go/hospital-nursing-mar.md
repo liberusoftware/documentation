@@ -1,11 +1,10 @@
-# Liberu Health Laravel Go: Nursing Observations & eMAR
+# Liberu Health Full-Stack Laravel Go: Nursing Observations & eMAR
 
-- **Go Module:** `github.com/liberusoftware/module-healthcare-hospital-nursing-mar-laravel-go`
-- **Host:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
-- **Authoritative specs:** [Core](../core/hospital-nursing-mar.md) · [API](../api/hospital-nursing-mar.md) · [Inertia React](../react/hospital-nursing-mar.md) · [LARAVEL-GO.md](../../../standards/LARAVEL-GO.md)
+- **Host repository:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
+- **Authoritative specs:** [Feature](../features/hospital-nursing-mar.md) · [Core](../core/hospital-nursing-mar.md) · [API](../api/hospital-nursing-mar.md)
 
-## Go Implementation Specification
-- **Domain & pgx:** Implement embedded SQL migrations for `nursing_observations, early_warning_scores, medication_administrations, mar_schedules`, context-aware transactional actions + outbox events, and policy interfaces enforcing `TeamContext` + ABAC.
-- **Chi + Filament Go + Inertia 3:** Expose `http.Handler` Inertia controllers and `filament-laravel-go` panel resources/actions paired with `@liberusoftware/module-healthcare-hospital-nursing-mar-react-inertia`, plus optional `/api/v1/hospital/nursing` parity.
-- **Verification:** `gofmt`, `go vet ./...`, `golangci-lint`, `go test -race ./...`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Go (net/http / Chi / pgx) Specification
+- **Router & Middleware:** Chi subrouter at `/api/v1/hospital/nursing` with OIDC/ABAC auth, `tenant_id` context injection, `Idempotency-Key`, and `X-Correlation-ID`.
+- **Persistence (pgx/v5):** Parameterized `pgx.Tx` transactions over `nursing_observations, early_warning_scores, medication_administrations, mar_schedules` with optimistic `version` checks and post-commit outbox writes (zero PHI on general buses).
+- **API/FHIR & Inertia Parity:** `encoding/json` `snake_case` DTOs matching OpenAPI 3.1 (`Observation, MedicationAdministration`), RFC 9457 errors, and `go test -race ./...` verification.
 - **Safety:** Closed-loop patient + medication barcode/dual-ID verification; explicit witness/co-signature for high-risk administrations.

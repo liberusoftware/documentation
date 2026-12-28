@@ -1,11 +1,10 @@
-# Liberu Health Laravel Rust: Emergency Department & Theatre Workflows
+# Liberu Health Full-Stack Laravel Rust: Emergency Department & Theatre Workflows
 
-- **Crate / Repository:** `module-healthcare-hospital-emergency-theatre-laravel-rust` (`liberu-healthcare-hospital-emergency-theatre`)
-- **Host:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
-- **Authoritative specs:** [Core](../core/hospital-emergency-theatre.md) · [API](../api/hospital-emergency-theatre.md) · [Inertia React](../react/hospital-emergency-theatre.md) · [LARAVEL-RUST.md](../../../standards/LARAVEL-RUST.md)
+- **Host repository:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
+- **Authoritative specs:** [Feature](../features/hospital-emergency-theatre.md) · [Core](../core/hospital-emergency-theatre.md) · [API](../api/hospital-emergency-theatre.md)
 
-## Rust Implementation Specification
-- **Domain & SQLx:** Implement `ed_attendances, triage_assessments, theatre_sessions, surgical_cases, perioperative_checklists` migrations (`team_id` / `tenant_id` indexed first, UUIDv7/ULID PKs, `i64` minor units), domain value objects, and policy traits with zero dependency on the host binary crate.
-- **Axum + Filament Rust + Inertia 3:** Expose Axum Inertia handlers (`Inertia::render` / `303`) and `filament-laravel` panel resources/actions (`src/filament/`) paired with `@liberusoftware/module-healthcare-hospital-emergency-theatre-react-inertia`, plus optional `/api/v1/hospital/acute` parity.
-- **Verification:** `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Rust (Axum / Tokio / SQLx) Specification
+- **Router & Extractors:** Axum handlers under `/api/v1/hospital/acute` with typed `State<AppState>` and server-resolved `TenantContext` (`tenant_id`, `organisation_id`, `site_id`, ABAC claims).
+- **Persistence (SQLx):** Compile-time checked PostgreSQL queries with `sqlx::Transaction`, UTC + clinical `effective_at`, and `WHERE id = $1 AND tenant_id = $2 AND version = $3` optimistic locking.
+- **API/FHIR & Inertia Parity:** `serde` `snake_case` DTOs matching OpenAPI 3.1 (`Encounter, Procedure, Task`), RFC 9457 Problem Details, and `cargo test` two-tenant `404` concealment suites.
 - **Safety:** High-acuity hazard controls; no autonomous triage disposition; mandatory WHO surgical safety checklist states.

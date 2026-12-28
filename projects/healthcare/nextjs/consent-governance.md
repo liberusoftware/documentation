@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-next-react`](https://github.com/liberusoftware/project-healthcare-next-react)
 - **Authoritative specs:** [Feature](../features/consent-governance.md) · [Core](../core/consent-governance.md) · [API](../api/consent-governance.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Patient consent records, UK GDPR Article 6/9 legal bases, confidentiality flags, disclosure logs, and data-subject rights.
-- **Entities / API:** Consumes `/api/v1/healthcare/consent` (FHIR: `Consent`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Next.js App Router & BFF Specification
+- **BFF & Rendering:** Server Components fetch initial views via BFF proxy against `/api/v1/healthcare/consent` (`Consent`); Client Components handle interactive forms with `Idempotency-Key` and `If-Match`.
+- **Session & PHI Protection:** `HttpOnly`, `Secure`, `SameSite=Lax` BFF cookies (never store tokens or PHI in `localStorage`/URLs); strict CSP and PHI-scrubbed error boundaries.
+- **UX States:** Loading Suspense fallbacks, empty, `403`, `409`/`412`, `422`, and WCAG 2.2 AA accessibility.
 - **Safety:** Separate consent from statutory/care legal basis; enforce confidentiality flags across APIs, exports, and search.

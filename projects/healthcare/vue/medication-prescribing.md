@@ -1,10 +1,10 @@
-# Liberu Health Laravel + Inertia 3 + Vue 3: Medication Catalogue & Prescribing
+# Liberu Health Laravel Inertia 3 + Vue 3: Medication Catalogue & Prescribing
 
 - **Host repository:** [`project-healthcare-laravel-inertia-vue`](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue)
 - **Authoritative specs:** [Feature](../features/medication-prescribing.md) · [Core](../core/medication-prescribing.md) · [API](../api/medication-prescribing.md)
 
-## Presentation & Boundary Contract
-- **Scope:** dm+d medication catalogue, prescribing decisions, prescription requests, reconciliation, and interaction/allergy checks.
-- **Entities / API:** Consumes `/api/v1/clinical/medications` (FHIR: `Medication, MedicationRequest, MedicationStatement`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Inertia 3 + Vue 3 Specification
+- **SFCs & Composables:** `<script setup lang="ts">` pages and typed composables consuming server-allowlisted props for `medication_products, medication_requests, prescription_items, medication_statements, reconciliations`.
+- **Forms & Concurrency:** Inertia `useForm` with `Idempotency-Key`, `422` field error binding, and `409`/`412` conflict resolution prompts.
+- **Accessibility & PHI Guard:** Loading/empty/`403` states, WCAG 2.2 AA focus management, and zero PHI in URLs, analytics, or `localStorage`.
 - **Safety:** Separate request, authorisation, dispense, administration, and patient-reported statement; preserve dose, units, route; require override reason for alerts.

@@ -3,6 +3,7 @@
 - **Host repository:** [`project-banking-laravel-php-filament`](https://github.com/liberusoftware/project-banking-laravel-php-filament)
 - **Specs:** [Feature](../features/budgeting-analytics.md) · [Core](../core/budgeting-analytics.md) · [API](../api/budgeting-analytics.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Automated MCC/merchant categorization, monthly category budgets & alerts, recurring subscription detection, cashflow forecasting, and unified fiat + crypto + shares net worth.
-- **Contract:** Consumes `/api/v1/banking/analytics` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Livewire 4 Component Contract
+- **State & Locking:** Server-authoritative state with `#[Locked]` on IDs/tenant keys and `#[Computed]` for derived read projections; zero sensitive PII/PAN in public snapshot properties.
+- **Actions & Validation:** Livewire Form Objects delegating directly to `module-banking-budgeting-analytics` core actions; every public action calls `$this->authorize(...)`.
+- **Real-Time & UX:** Laravel Reverb listeners for live status updates (`read-only event-driven projections updated asynchronously via Horizon queues`), `wire:loading` skeletons, `wire:confirm` on destructive/financial actions, and WCAG 2.2 AA markup.

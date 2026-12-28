@@ -3,8 +3,7 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/pharma-quality-regulatory.md) · [Core](../core/pharma-quality-regulatory.md) · [API](../api/pharma-quality-regulatory.md)
 
-## Presentation & Boundary Contract
-- **Scope:** In-process controls, deviations, CAPA, change control, QP quality release, stability studies, and regulatory submissions.
-- **Entities / API:** Consumes `/api/v1/pharma/quality` (FHIR: `RegulatedAuthorization, Task`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
-- **Safety:** GMP/validated-system audit trails (21 CFR Part 11 / Annex 11 principles); electronic signatures for QP batch release.
+## Livewire 4 Component Contract
+- **State & Security:** Use `#[Locked]` on record/tenant IDs and `#[Computed]` for derived projections; never store unmasked PHI in public Livewire snapshot payloads.
+- **Actions & Validation:** Livewire Form Objects delegate 100% of business rules to `module-healthcare-pharma-quality-regulatory`; every public method calls `$this->authorize(...)`.
+- **UX & Accessibility:** `wire:loading` skeletons, `wire:confirm` on high-risk clinical actions, WCAG 2.2 AA compliance, and `GMP/validated-system audit trails (21 CFR Part 11 / Annex 11 principles); electronic signatures for QP batch release.`

@@ -3,6 +3,7 @@
 - **Host repository:** [`project-banking-laravel-php-filament`](https://github.com/liberusoftware/project-banking-laravel-php-filament)
 - **Specs:** [Feature](../features/multi-currency-accounts.md) · [Core](../core/multi-currency-accounts.md) · [API](../api/multi-currency-accounts.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Personal, joint, teen/family, and business multi-currency accounts, virtual/local account numbers (IBAN, UK Sort Code, US Routing), Pockets, and interest-bearing Savings Vaults.
-- **Contract:** Consumes `/api/v1/banking/accounts` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Livewire 4 Component Contract
+- **State & Locking:** Server-authoritative state with `#[Locked]` on IDs/tenant keys and `#[Computed]` for derived read projections; zero sensitive PII/PAN in public snapshot properties.
+- **Actions & Validation:** Livewire Form Objects delegating directly to `module-banking-multi-currency-accounts` core actions; every public action calls `$this->authorize(...)`.
+- **Real-Time & UX:** Laravel Reverb listeners for live status updates (`provisioning -> active -> frozen -> closing -> closed`), `wire:loading` skeletons, `wire:confirm` on destructive/financial actions, and WCAG 2.2 AA markup.

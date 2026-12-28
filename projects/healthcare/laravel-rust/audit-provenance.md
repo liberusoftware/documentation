@@ -1,11 +1,10 @@
-# Liberu Health Laravel Rust: Audit, Provenance & Record Signing
+# Liberu Health Full-Stack Laravel Rust: Audit, Provenance & Record Signing
 
-- **Crate / Repository:** `module-healthcare-audit-provenance-laravel-rust` (`liberu-healthcare-audit-provenance`)
-- **Host:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
-- **Authoritative specs:** [Core](../core/audit-provenance.md) · [API](../api/audit-provenance.md) · [Inertia React](../react/audit-provenance.md) · [LARAVEL-RUST.md](../../../standards/LARAVEL-RUST.md)
+- **Host repository:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
+- **Authoritative specs:** [Feature](../features/audit-provenance.md) · [Core](../core/audit-provenance.md) · [API](../api/audit-provenance.md)
 
-## Rust Implementation Specification
-- **Domain & SQLx:** Implement `audit_events, provenance_records, record_signatures, amendment_history, retention_policies` migrations (`team_id` / `tenant_id` indexed first, UUIDv7/ULID PKs, `i64` minor units), domain value objects, and policy traits with zero dependency on the host binary crate.
-- **Axum + Filament Rust + Inertia 3:** Expose Axum Inertia handlers (`Inertia::render` / `303`) and `filament-laravel` panel resources/actions (`src/filament/`) paired with `@liberusoftware/module-healthcare-audit-provenance-react-inertia`, plus optional `/api/v1/healthcare/audit` parity.
-- **Verification:** `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Rust (Axum / Tokio / SQLx) Specification
+- **Router & Extractors:** Axum handlers under `/api/v1/healthcare/audit` with typed `State<AppState>` and server-resolved `TenantContext` (`tenant_id`, `organisation_id`, `site_id`, ABAC claims).
+- **Persistence (SQLx):** Compile-time checked PostgreSQL queries with `sqlx::Transaction`, UTC + clinical `effective_at`, and `WHERE id = $1 AND tenant_id = $2 AND version = $3` optimistic locking.
+- **API/FHIR & Inertia Parity:** `serde` `snake_case` DTOs matching OpenAPI 3.1 (`Provenance, AuditEvent`), RFC 9457 Problem Details, and `cargo test` two-tenant `404` concealment suites.
 - **Safety:** Signed clinical records are immutable; corrections create versioned superseding records with author, timestamp, and reason; no PHI in ordinary logs.

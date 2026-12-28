@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-next-react`](https://github.com/liberusoftware/project-healthcare-next-react)
 - **Authoritative specs:** [Feature](../features/scheduling-appointments.md) · [Core](../core/scheduling-appointments.md) · [API](../api/scheduling-appointments.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Clinician schedules, bookable slots, outpatient appointments, check-in, attendance tracking, and follow-up recall.
-- **Entities / API:** Consumes `/api/v1/clinical/appointments` (FHIR: `Schedule, Slot, Appointment`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Next.js App Router & BFF Specification
+- **BFF & Rendering:** Server Components fetch initial views via BFF proxy against `/api/v1/clinical/appointments` (`Schedule, Slot, Appointment`); Client Components handle interactive forms with `Idempotency-Key` and `If-Match`.
+- **Session & PHI Protection:** `HttpOnly`, `Secure`, `SameSite=Lax` BFF cookies (never store tokens or PHI in `localStorage`/URLs); strict CSP and PHI-scrubbed error boundaries.
+- **UX States:** Loading Suspense fallbacks, empty, `403`, `409`/`412`, `422`, and WCAG 2.2 AA accessibility.
 - **Safety:** Prevent double-booking via optimistic concurrency; confirm patient identity on check-in and arrival.

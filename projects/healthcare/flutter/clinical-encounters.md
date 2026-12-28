@@ -1,10 +1,9 @@
 # Liberu Health Flutter & Dart Mobile/Desktop: Encounters, Notes, Diagnoses & Referrals
 
-- **Host repository:** [`project-healthcare-mobile-flutter`](https://github.com/liberusoftware/project-healthcare-mobile-flutter)
+- **Host repositories:** [`project-healthcare-mobile-flutter`](https://github.com/liberusoftware/project-healthcare-mobile-flutter) · [`project-healthcare-dart-mobile`](https://github.com/liberusoftware/project-healthcare-dart-mobile) · [`project-healthcare-dart-desktop`](https://github.com/liberusoftware/project-healthcare-dart-desktop)
 - **Authoritative specs:** [Feature](../features/clinical-encounters.md) · [Core](../core/clinical-encounters.md) · [API](../api/clinical-encounters.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Outpatient encounter lifecycle, signed consultation notes, problem lists, diagnoses, care plans, and referrals.
-- **Entities / API:** Consumes `/api/v1/clinical/encounters` (FHIR: `Encounter, Condition, CarePlan, ServiceRequest`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
-- **Safety:** Verify patient and encounter context before signing; track referral destination, transmission ACK, and receipt.
+## Flutter Mobile & Dart Desktop Specification
+- **Adaptive UI:** Mobile uses bottom-tab/stack navigation; **Dart Desktop** provides multi-pane clinical/operational layouts, keyboard shortcuts, and governed PDF/label printing.
+- **State & Networking:** Riverpod/Bloc controllers + `dio` client consuming `/api/v1/clinical/encounters` (`Encounter, Condition, CarePlan, ServiceRequest`) with `Idempotency-Key` & `If-Match` interceptors; `flutter_secure_storage` + biometric/step-up auth; zero PHI in crash/analytics logs.
+- **Verification & Safety:** `flutter test` widget/unit tests covering loading, empty, `403`, `409`/`412`, `422`, WCAG 2.2 AA / native accessibility, and `Verify patient and encounter context before signing; track referral destination, transmission ACK, and receipt.`

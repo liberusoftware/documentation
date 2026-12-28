@@ -1,10 +1,10 @@
-# Liberu Health Laravel + Inertia 3 + Vue 3: Scheduling & Appointments
+# Liberu Health Laravel Inertia 3 + Vue 3: Scheduling & Appointments
 
 - **Host repository:** [`project-healthcare-laravel-inertia-vue`](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue)
 - **Authoritative specs:** [Feature](../features/scheduling-appointments.md) · [Core](../core/scheduling-appointments.md) · [API](../api/scheduling-appointments.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Clinician schedules, bookable slots, outpatient appointments, check-in, attendance tracking, and follow-up recall.
-- **Entities / API:** Consumes `/api/v1/clinical/appointments` (FHIR: `Schedule, Slot, Appointment`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Inertia 3 + Vue 3 Specification
+- **SFCs & Composables:** `<script setup lang="ts">` pages and typed composables consuming server-allowlisted props for `schedules, slots, appointments, appointment_participants, attendance_events`.
+- **Forms & Concurrency:** Inertia `useForm` with `Idempotency-Key`, `422` field error binding, and `409`/`412` conflict resolution prompts.
+- **Accessibility & PHI Guard:** Loading/empty/`403` states, WCAG 2.2 AA focus management, and zero PHI in URLs, analytics, or `localStorage`.
 - **Safety:** Prevent double-booking via optimistic concurrency; confirm patient identity on check-in and arrival.

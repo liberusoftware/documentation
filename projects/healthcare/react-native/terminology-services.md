@@ -3,8 +3,7 @@
 - **Host repository:** [`project-healthcare-mobile-react`](https://github.com/liberusoftware/project-healthcare-mobile-react)
 - **Authoritative specs:** [Feature](../features/terminology-services.md) · [Core](../core/terminology-services.md) · [API](../api/terminology-services.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Versioned clinical terminologies (SNOMED CT, dm+d, ICD-10, OPCS-4, LOINC, UCUM), value sets, and concept mappings.
-- **Entities / API:** Consumes `/api/v1/healthcare/terminology` (FHIR: `CodeSystem, ValueSet, ConceptMap`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
-- **Safety:** Pin terminology release versions per record; preserve original code, system version, and display text.
+## React Native + Expo Mobile Specification
+- **Screens & API:** Expo Router screens consuming `/api/v1/healthcare/terminology` (`CodeSystem, ValueSet, ConceptMap`) with cursor-paginated lists, `Idempotency-Key`, and `ETag`/`If-Match` concurrency handling.
+- **Security & Biometrics:** Tokens stored in `expo-secure-store`; step-up biometric/MFA verification for sensitive clinical/patient actions; zero unencrypted PHI in offline caches or crash logs.
+- **Accessibility & Safety:** Native accessibility roles/labels, loading/empty/`403`/`409`/`422` states, and `Pin terminology release versions per record; preserve original code, system version, and display text.`

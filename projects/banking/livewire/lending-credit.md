@@ -3,6 +3,7 @@
 - **Host repository:** [`project-banking-laravel-php-filament`](https://github.com/liberusoftware/project-banking-laravel-php-filament)
 - **Specs:** [Feature](../features/lending-credit.md) · [Core](../core/lending-credit.md) · [API](../api/lending-credit.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Creditworthiness adapter hooks, account overdrafts, personal installment loans, Pay-in-3/BNPL plans, APR/interest accrual schedules, and repayment automation.
-- **Contract:** Consumes `/api/v1/banking/credit` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Livewire 4 Component Contract
+- **State & Locking:** Server-authoritative state with `#[Locked]` on IDs/tenant keys and `#[Computed]` for derived read projections; zero sensitive PII/PAN in public snapshot properties.
+- **Actions & Validation:** Livewire Form Objects delegating directly to `module-banking-lending-credit` core actions; every public action calls `$this->authorize(...)`.
+- **Real-Time & UX:** Laravel Reverb listeners for live status updates (`application: submitted -> underwritten -> approved | declined; facility: active -> paid_off | delinquent`), `wire:loading` skeletons, `wire:confirm` on destructive/financial actions, and WCAG 2.2 AA markup.

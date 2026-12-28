@@ -1,10 +1,10 @@
-# Liberu Health Laravel + Inertia 3 + Vue 3: Practitioner Registry & Registrations
+# Liberu Health Laravel Inertia 3 + Vue 3: Practitioner Registry & Registrations
 
 - **Host repository:** [`project-healthcare-laravel-inertia-vue`](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue)
 - **Authoritative specs:** [Feature](../features/practitioner-registry.md) · [Core](../core/practitioner-registry.md) · [API](../api/practitioner-registry.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Clinician profiles, professional registrations (GMC, NMC, GPhC, HCPC), qualifications, specialties, and site affiliations.
-- **Entities / API:** Consumes `/api/v1/healthcare/practitioners` (FHIR: `Practitioner, PractitionerRole`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Inertia 3 + Vue 3 Specification
+- **SFCs & Composables:** `<script setup lang="ts">` pages and typed composables consuming server-allowlisted props for `practitioners, practitioner_registrations, qualifications, practitioner_affiliations`.
+- **Forms & Concurrency:** Inertia `useForm` with `Idempotency-Key`, `422` field error binding, and `409`/`412` conflict resolution prompts.
+- **Accessibility & PHI Guard:** Loading/empty/`403` states, WCAG 2.2 AA focus management, and zero PHI in URLs, analytics, or `localStorage`.
 - **Safety:** Verify active registration and prescribing authority server-side before allowing clinical sign-off or prescribing.

@@ -3,6 +3,7 @@
 - **Host repository:** [`project-banking-laravel-php-filament`](https://github.com/liberusoftware/project-banking-laravel-php-filament)
 - **Specs:** [Feature](../features/fraud-aml-compliance.md) · [Core](../core/fraud-aml-compliance.md) · [API](../api/fraud-aml-compliance.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Real-time transaction velocity & anomaly scoring, AML/CTF rule engine, sanctions/PEP alert triage, SAR/STR case management, and configurable jurisdiction compliance adapters.
-- **Contract:** Consumes `/api/v1/banking/compliance` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Livewire 4 Component Contract
+- **State & Locking:** Server-authoritative state with `#[Locked]` on IDs/tenant keys and `#[Computed]` for derived read projections; zero sensitive PII/PAN in public snapshot properties.
+- **Actions & Validation:** Livewire Form Objects delegating directly to `module-banking-fraud-aml-compliance` core actions; every public action calls `$this->authorize(...)`.
+- **Real-Time & UX:** Laravel Reverb listeners for live status updates (`alert: open -> escalated -> cleared | confirmed_fraud; case: open -> investigating -> sar_filed | closed`), `wire:loading` skeletons, `wire:confirm` on destructive/financial actions, and WCAG 2.2 AA markup.

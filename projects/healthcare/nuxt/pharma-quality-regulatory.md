@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-nuxt-vue`](https://github.com/liberusoftware/project-healthcare-nuxt-vue)
 - **Authoritative specs:** [Feature](../features/pharma-quality-regulatory.md) · [Core](../core/pharma-quality-regulatory.md) · [API](../api/pharma-quality-regulatory.md)
 
-## Presentation & Boundary Contract
-- **Scope:** In-process controls, deviations, CAPA, change control, QP quality release, stability studies, and regulatory submissions.
-- **Entities / API:** Consumes `/api/v1/pharma/quality` (FHIR: `RegulatedAuthorization, Task`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Nuxt 4 SSR & BFF Specification
+- **Pages & Server Routes:** Nuxt 4 `server/api/` BFF routes proxy `/api/v1/pharma/quality` (`RegulatedAuthorization, Task`) with `HttpOnly` session cookies and forward `Idempotency-Key` / `If-Match`.
+- **Composables & State:** Typed `useFetch`/`$fetch` composables; zero client-side clinical rule evaluation or PHI in URLs/analytics/storage.
+- **UX States:** Loading, empty, `403`, `409`/`412`, `422`, and WCAG 2.2 AA compliance.
 - **Safety:** GMP/validated-system audit trails (21 CFR Part 11 / Annex 11 principles); electronic signatures for QP batch release.

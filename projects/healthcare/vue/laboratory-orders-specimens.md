@@ -1,10 +1,10 @@
-# Liberu Health Laravel + Inertia 3 + Vue 3: Laboratory Orders & Specimen Chain of Custody
+# Liberu Health Laravel Inertia 3 + Vue 3: Laboratory Orders & Specimen Chain of Custody
 
 - **Host repository:** [`project-healthcare-laravel-inertia-vue`](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue)
 - **Authoritative specs:** [Feature](../features/laboratory-orders-specimens.md) · [Core](../core/laboratory-orders-specimens.md) · [API](../api/laboratory-orders-specimens.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Investigation order intake, priority routing, specimen collection, labelling, chain of custody, and accessioning.
-- **Entities / API:** Consumes `/api/v1/laboratory/orders` (FHIR: `ServiceRequest, Specimen`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Inertia 3 + Vue 3 Specification
+- **SFCs & Composables:** `<script setup lang="ts">` pages and typed composables consuming server-allowlisted props for `lab_orders, specimens, specimen_containers, custody_events, accession_records`.
+- **Forms & Concurrency:** Inertia `useForm` with `Idempotency-Key`, `422` field error binding, and `409`/`412` conflict resolution prompts.
+- **Accessibility & PHI Guard:** Loading/empty/`403` states, WCAG 2.2 AA focus management, and zero PHI in URLs, analytics, or `localStorage`.
 - **Safety:** Strict specimen-to-patient label verification; reject unlabelled/mismatched specimens with auditable incident record.

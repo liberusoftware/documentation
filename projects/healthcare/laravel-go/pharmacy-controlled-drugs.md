@@ -1,11 +1,10 @@
-# Liberu Health Laravel Go: Pharmacy Stock, Batches & Controlled Drugs
+# Liberu Health Full-Stack Laravel Go: Pharmacy Stock, Batches & Controlled Drugs
 
-- **Go Module:** `github.com/liberusoftware/module-healthcare-pharmacy-controlled-drugs-laravel-go`
-- **Host:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
-- **Authoritative specs:** [Core](../core/pharmacy-controlled-drugs.md) · [API](../api/pharmacy-controlled-drugs.md) · [Inertia React](../react/pharmacy-controlled-drugs.md) · [LARAVEL-GO.md](../../../standards/LARAVEL-GO.md)
+- **Host repository:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
+- **Authoritative specs:** [Feature](../features/pharmacy-controlled-drugs.md) · [Core](../core/pharmacy-controlled-drugs.md) · [API](../api/pharmacy-controlled-drugs.md)
 
-## Go Implementation Specification
-- **Domain & pgx:** Implement embedded SQL migrations for `pharmacy_stock_items, stock_batches, controlled_drug_registers, cd_reconciliations, cold_chain_logs`, context-aware transactional actions + outbox events, and policy interfaces enforcing `TeamContext` + ABAC.
-- **Chi + Filament Go + Inertia 3:** Expose `http.Handler` Inertia controllers and `filament-laravel-go` panel resources/actions paired with `@liberusoftware/module-healthcare-pharmacy-controlled-drugs-react-inertia`, plus optional `/api/v1/pharmacy/inventory` parity.
-- **Verification:** `gofmt`, `go vet ./...`, `golangci-lint`, `go test -race ./...`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Go (net/http / Chi / pgx) Specification
+- **Router & Middleware:** Chi subrouter at `/api/v1/pharmacy/inventory` with OIDC/ABAC auth, `tenant_id` context injection, `Idempotency-Key`, and `X-Correlation-ID`.
+- **Persistence (pgx/v5):** Parameterized `pgx.Tx` transactions over `pharmacy_stock_items, stock_batches, controlled_drug_registers, cd_reconciliations, cold_chain_logs` with optimistic `version` checks and post-commit outbox writes (zero PHI on general buses).
+- **API/FHIR & Inertia Parity:** `encoding/json` `snake_case` DTOs matching OpenAPI 3.1 (`MedicationKnowledge, SupplyDelivery`), RFC 9457 errors, and `go test -race ./...` verification.
 - **Safety:** Append-only controlled-drug register with dual-witness balance checks; block dispensing of expired or recalled batches.

@@ -1,11 +1,10 @@
-# Liberu Health Laravel Rust: Liberu Health ERP (Finance, Workforce & Assets)
+# Liberu Health Full-Stack Laravel Rust: Liberu Health ERP (Finance, Workforce & Assets)
 
-- **Crate / Repository:** `module-healthcare-health-erp-operations-laravel-rust` (`liberu-healthcare-health-erp-operations`)
-- **Host:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
-- **Authoritative specs:** [Core](../core/health-erp-operations.md) · [API](../api/health-erp-operations.md) · [Inertia React](../react/health-erp-operations.md) · [LARAVEL-RUST.md](../../../standards/LARAVEL-RUST.md)
+- **Host repository:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
+- **Authoritative specs:** [Feature](../features/health-erp-operations.md) · [Core](../core/health-erp-operations.md) · [API](../api/health-erp-operations.md)
 
-## Rust Implementation Specification
-- **Domain & SQLx:** Implement `health_invoices, insurer_claims, purchase_orders, rota_assignments, medical_assets, contracts` migrations (`team_id` / `tenant_id` indexed first, UUIDv7/ULID PKs, `i64` minor units), domain value objects, and policy traits with zero dependency on the host binary crate.
-- **Axum + Filament Rust + Inertia 3:** Expose Axum Inertia handlers (`Inertia::render` / `303`) and `filament-laravel` panel resources/actions (`src/filament/`) paired with `@liberusoftware/module-healthcare-health-erp-operations-react-inertia`, plus optional `/api/v1/health-erp` parity.
-- **Verification:** `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Rust (Axum / Tokio / SQLx) Specification
+- **Router & Extractors:** Axum handlers under `/api/v1/health-erp` with typed `State<AppState>` and server-resolved `TenantContext` (`tenant_id`, `organisation_id`, `site_id`, ABAC claims).
+- **Persistence (SQLx):** Compile-time checked PostgreSQL queries with `sqlx::Transaction`, UTC + clinical `effective_at`, and `WHERE id = $1 AND tenant_id = $2 AND version = $3` optimistic locking.
+- **API/FHIR & Inertia Parity:** `serde` `snake_case` DTOs matching OpenAPI 3.1 (`Claim, Coverage, Device, Account`), RFC 9457 Problem Details, and `cargo test` two-tenant `404` concealment suites.
 - **Safety:** Reuse Liberu Accounting/ERP contracts; segregate financial billing from clinical record mutation; full auditability.

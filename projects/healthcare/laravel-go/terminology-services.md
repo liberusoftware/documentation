@@ -1,11 +1,10 @@
-# Liberu Health Laravel Go: Terminology & Code Systems
+# Liberu Health Full-Stack Laravel Go: Terminology & Code Systems
 
-- **Go Module:** `github.com/liberusoftware/module-healthcare-terminology-services-laravel-go`
-- **Host:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
-- **Authoritative specs:** [Core](../core/terminology-services.md) · [API](../api/terminology-services.md) · [Inertia React](../react/terminology-services.md) · [LARAVEL-GO.md](../../../standards/LARAVEL-GO.md)
+- **Host repository:** [`project-healthcare-laravel-go`](https://github.com/liberusoftware/project-healthcare-laravel-go)
+- **Authoritative specs:** [Feature](../features/terminology-services.md) · [Core](../core/terminology-services.md) · [API](../api/terminology-services.md)
 
-## Go Implementation Specification
-- **Domain & pgx:** Implement embedded SQL migrations for `code_systems, code_system_versions, concepts, value_sets, concept_maps`, context-aware transactional actions + outbox events, and policy interfaces enforcing `TeamContext` + ABAC.
-- **Chi + Filament Go + Inertia 3:** Expose `http.Handler` Inertia controllers and `filament-laravel-go` panel resources/actions paired with `@liberusoftware/module-healthcare-terminology-services-react-inertia`, plus optional `/api/v1/healthcare/terminology` parity.
-- **Verification:** `gofmt`, `go vet ./...`, `golangci-lint`, `go test -race ./...`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Go (net/http / Chi / pgx) Specification
+- **Router & Middleware:** Chi subrouter at `/api/v1/healthcare/terminology` with OIDC/ABAC auth, `tenant_id` context injection, `Idempotency-Key`, and `X-Correlation-ID`.
+- **Persistence (pgx/v5):** Parameterized `pgx.Tx` transactions over `code_systems, code_system_versions, concepts, value_sets, concept_maps` with optimistic `version` checks and post-commit outbox writes (zero PHI on general buses).
+- **API/FHIR & Inertia Parity:** `encoding/json` `snake_case` DTOs matching OpenAPI 3.1 (`CodeSystem, ValueSet, ConceptMap`), RFC 9457 errors, and `go test -race ./...` verification.
 - **Safety:** Pin terminology release versions per record; preserve original code, system version, and display text.

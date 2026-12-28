@@ -3,8 +3,7 @@
 - **Host repository:** [`project-healthcare-mobile-react`](https://github.com/liberusoftware/project-healthcare-mobile-react)
 - **Authoritative specs:** [Feature](../features/laboratory-analytics-results.md) · [Core](../core/laboratory-analytics-results.md) · [API](../api/laboratory-analytics-results.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Analytical worklists, instrument interfaces, quality control, result validation, critical-result escalation, and reports.
-- **Entities / API:** Consumes `/api/v1/laboratory/results` (FHIR: `DiagnosticReport, Observation`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
-- **Safety:** Model units, reference ranges, and method explicitly; critical results require tracked clinician acknowledgement and escalation.
+## React Native + Expo Mobile Specification
+- **Screens & API:** Expo Router screens consuming `/api/v1/laboratory/results` (`DiagnosticReport, Observation`) with cursor-paginated lists, `Idempotency-Key`, and `ETag`/`If-Match` concurrency handling.
+- **Security & Biometrics:** Tokens stored in `expo-secure-store`; step-up biometric/MFA verification for sensitive clinical/patient actions; zero unencrypted PHI in offline caches or crash logs.
+- **Accessibility & Safety:** Native accessibility roles/labels, loading/empty/`403`/`409`/`422` states, and `Model units, reference ranges, and method explicitly; critical results require tracked clinician acknowledgement and escalation.`

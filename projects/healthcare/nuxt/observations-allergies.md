@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-nuxt-vue`](https://github.com/liberusoftware/project-healthcare-nuxt-vue)
 - **Authoritative specs:** [Feature](../features/observations-allergies.md) · [Core](../core/observations-allergies.md) · [API](../api/observations-allergies.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Vital signs, clinical observations with UCUM units, allergies/adverse reactions, intolerances, and clinical procedures.
-- **Entities / API:** Consumes `/api/v1/clinical/observations` (FHIR: `Observation, AllergyIntolerance, Procedure`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Nuxt 4 SSR & BFF Specification
+- **Pages & Server Routes:** Nuxt 4 `server/api/` BFF routes proxy `/api/v1/clinical/observations` (`Observation, AllergyIntolerance, Procedure`) with `HttpOnly` session cookies and forward `Idempotency-Key` / `If-Match`.
+- **Composables & State:** Typed `useFetch`/`$fetch` composables; zero client-side clinical rule evaluation or PHI in URLs/analytics/storage.
+- **UX States:** Loading, empty, `403`, `409`/`412`, `422`, and WCAG 2.2 AA compliance.
 - **Safety:** Enforce UCUM units and reference ranges; highlight active severe allergies persistently across prescribing and clinical views.

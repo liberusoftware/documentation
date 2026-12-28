@@ -3,8 +3,7 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/doctor-workspace.md) · [Core](../core/doctor-workspace.md) · [API](../api/doctor-workspace.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Clinician task queues, consultation cockpit, prescribing & investigation shortcuts, results inbox, and referral tracking.
-- **Entities / API:** Consumes `/api/v1/doctor-workspace` (FHIR: `Task, Communication, DiagnosticReport`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
-- **Safety:** Persistent active-patient context guard; track acknowledgement of abnormal/critical results.
+## Livewire 4 Component Contract
+- **State & Security:** Use `#[Locked]` on record/tenant IDs and `#[Computed]` for derived projections; never store unmasked PHI in public Livewire snapshot payloads.
+- **Actions & Validation:** Livewire Form Objects delegate 100% of business rules to `module-healthcare-doctor-workspace`; every public method calls `$this->authorize(...)`.
+- **UX & Accessibility:** `wire:loading` skeletons, `wire:confirm` on high-risk clinical actions, WCAG 2.2 AA compliance, and `Persistent active-patient context guard; track acknowledgement of abnormal/critical results.`

@@ -1,11 +1,10 @@
-# Liberu Health Laravel Rust: Pharma Product Master & Batch Genealogy
+# Liberu Health Full-Stack Laravel Rust: Pharma Product Master & Batch Genealogy
 
-- **Crate / Repository:** `module-healthcare-pharma-manufacturing-batch-laravel-rust` (`liberu-healthcare-pharma-manufacturing-batch`)
-- **Host:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
-- **Authoritative specs:** [Core](../core/pharma-manufacturing-batch.md) · [API](../api/pharma-manufacturing-batch.md) · [Inertia React](../react/pharma-manufacturing-batch.md) · [LARAVEL-RUST.md](../../../standards/LARAVEL-RUST.md)
+- **Host repository:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
+- **Authoritative specs:** [Feature](../features/pharma-manufacturing-batch.md) · [Core](../core/pharma-manufacturing-batch.md) · [API](../api/pharma-manufacturing-batch.md)
 
-## Rust Implementation Specification
-- **Domain & SQLx:** Implement `medicinal_products, formulations, manufacturing_orders, material_lots, batches, batch_genealogy` migrations (`team_id` / `tenant_id` indexed first, UUIDv7/ULID PKs, `i64` minor units), domain value objects, and policy traits with zero dependency on the host binary crate.
-- **Axum + Filament Rust + Inertia 3:** Expose Axum Inertia handlers (`Inertia::render` / `303`) and `filament-laravel` panel resources/actions (`src/filament/`) paired with `@liberusoftware/module-healthcare-pharma-manufacturing-batch-react-inertia`, plus optional `/api/v1/pharma/manufacturing` parity.
-- **Verification:** `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Rust (Axum / Tokio / SQLx) Specification
+- **Router & Extractors:** Axum handlers under `/api/v1/pharma/manufacturing` with typed `State<AppState>` and server-resolved `TenantContext` (`tenant_id`, `organisation_id`, `site_id`, ABAC claims).
+- **Persistence (SQLx):** Compile-time checked PostgreSQL queries with `sqlx::Transaction`, UTC + clinical `effective_at`, and `WHERE id = $1 AND tenant_id = $2 AND version = $3` optimistic locking.
+- **API/FHIR & Inertia Parity:** `serde` `snake_case` DTOs matching OpenAPI 3.1 (`MedicinalProductDefinition, Ingredient`), RFC 9457 Problem Details, and `cargo test` two-tenant `404` concealment suites.
 - **Safety:** Full forward/backward lot traceability; equipment calibration/status checks before batch execution.

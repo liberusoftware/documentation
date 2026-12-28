@@ -1,11 +1,10 @@
-# Liberu Health Laravel Rust: Clinical Documents & Attachments
+# Liberu Health Full-Stack Laravel Rust: Clinical Documents & Attachments
 
-- **Crate / Repository:** `module-healthcare-clinical-documents-laravel-rust` (`liberu-healthcare-clinical-documents`)
-- **Host:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
-- **Authoritative specs:** [Core](../core/clinical-documents.md) · [API](../api/clinical-documents.md) · [Inertia React](../react/clinical-documents.md) · [LARAVEL-RUST.md](../../../standards/LARAVEL-RUST.md)
+- **Host repository:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
+- **Authoritative specs:** [Feature](../features/clinical-documents.md) · [Core](../core/clinical-documents.md) · [API](../api/clinical-documents.md)
 
-## Rust Implementation Specification
-- **Domain & SQLx:** Implement `clinical_documents, document_versions, document_templates, attachment_metadata` migrations (`team_id` / `tenant_id` indexed first, UUIDv7/ULID PKs, `i64` minor units), domain value objects, and policy traits with zero dependency on the host binary crate.
-- **Axum + Filament Rust + Inertia 3:** Expose Axum Inertia handlers (`Inertia::render` / `303`) and `filament-laravel` panel resources/actions (`src/filament/`) paired with `@liberusoftware/module-healthcare-clinical-documents-react-inertia`, plus optional `/api/v1/healthcare/documents` parity.
-- **Verification:** `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Rust (Axum / Tokio / SQLx) Specification
+- **Router & Extractors:** Axum handlers under `/api/v1/healthcare/documents` with typed `State<AppState>` and server-resolved `TenantContext` (`tenant_id`, `organisation_id`, `site_id`, ABAC claims).
+- **Persistence (SQLx):** Compile-time checked PostgreSQL queries with `sqlx::Transaction`, UTC + clinical `effective_at`, and `WHERE id = $1 AND tenant_id = $2 AND version = $3` optimistic locking.
+- **API/FHIR & Inertia Parity:** `serde` `snake_case` DTOs matching OpenAPI 3.1 (`DocumentReference, Binary`), RFC 9457 Problem Details, and `cargo test` two-tenant `404` concealment suites.
 - **Safety:** Encrypted object storage; virus/MIME scanning on upload; signed-document immutability and access-controlled downloads.

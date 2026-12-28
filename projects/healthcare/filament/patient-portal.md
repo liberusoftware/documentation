@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/patient-portal.md) · [Core](../core/patient-portal.md) · [API](../api/patient-portal.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Patient-facing record summaries, appointment booking/viewing, secure messaging, consent management, and proxy access.
-- **Entities / API:** Consumes `/api/v1/patient-portal` (FHIR: `Patient, Appointment, DocumentReference, Consent`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Filament 5 Resources, Actions & Safety UX
+- **Resources & Tables:** Tenant-scoped Filament Resources and RelationManagers for `portal_accounts, proxy_relationships, patient_messages, release_policies` with server-side pagination, masked PHI/confidentiality indicators, and persistent patient/context banners.
+- **Actions & Modals:** Clinical/operational mutations execute via Filament Actions delegating to `module-healthcare-patient-portal` core actions with confirmation modals and mandatory reason prompts for high-risk or break-glass actions.
+- **Authorization & Exports:** Filament Shield + Laravel Policies (`viewAny`, `create`, `update`, `delete`); exports enforce consent/confidentiality filters and audit logging.
 - **Safety:** Strong identity proofing; respect record-release embargoes and proxy/representation boundaries; no domain logic in client.

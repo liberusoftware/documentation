@@ -3,6 +3,7 @@
 - **Host repository:** [`project-banking-next-react`](https://github.com/liberusoftware/project-banking-next-react)
 - **Specs:** [Feature](../features/open-banking-api.md) · [Core](../core/open-banking-api.md) · [API](../api/open-banking-api.md)
 
-## Presentation & Boundary Contract
-- **Scope:** FAPI/OAuth2 consent management, Account Information Service (AIS) read APIs, Payment Initiation Service (PIS) flows, TPP registry hooks, and signed outbound webhooks.
-- **Contract:** Consumes `/api/v1/banking/open-banking` or server-allowlisted props; never duplicates ledger math, FX pricing, risk scoring, or authorization on the client.
+## Next.js App Router & BFF Specification
+- **Server/Client Boundary:** Server Components fetch initial read views via BFF proxy; Client Components handle interactive forms/modals against `/api/v1/banking/open-banking` with `Idempotency-Key`.
+- **Session & Security:** `HttpOnly`, `Secure`, `SameSite=Lax` BFF cookies (never store bearer tokens in `localStorage`); strict CSP and PII redaction in error boundaries.
+- **UX States:** Loading Suspense fallbacks, empty states, `422` validation, `403` denied, and `409`/`412` conflict recovery.

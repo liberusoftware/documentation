@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/laboratory-analytics-results.md) · [Core](../core/laboratory-analytics-results.md) · [API](../api/laboratory-analytics-results.md)
 
-## Presentation & Boundary Contract
-- **Scope:** Analytical worklists, instrument interfaces, quality control, result validation, critical-result escalation, and reports.
-- **Entities / API:** Consumes `/api/v1/laboratory/results` (FHIR: `DiagnosticReport, Observation`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Filament 5 Resources, Actions & Safety UX
+- **Resources & Tables:** Tenant-scoped Filament Resources and RelationManagers for `lab_worklists, qc_runs, lab_results, result_components, critical_escalations, lab_reports` with server-side pagination, masked PHI/confidentiality indicators, and persistent patient/context banners.
+- **Actions & Modals:** Clinical/operational mutations execute via Filament Actions delegating to `module-healthcare-laboratory-analytics-results` core actions with confirmation modals and mandatory reason prompts for high-risk or break-glass actions.
+- **Authorization & Exports:** Filament Shield + Laravel Policies (`viewAny`, `create`, `update`, `delete`); exports enforce consent/confidentiality filters and audit logging.
 - **Safety:** Model units, reference ranges, and method explicitly; critical results require tracked clinician acknowledgement and escalation.

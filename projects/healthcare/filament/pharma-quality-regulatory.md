@@ -3,8 +3,8 @@
 - **Host repository:** [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament)
 - **Authoritative specs:** [Feature](../features/pharma-quality-regulatory.md) · [Core](../core/pharma-quality-regulatory.md) · [API](../api/pharma-quality-regulatory.md)
 
-## Presentation & Boundary Contract
-- **Scope:** In-process controls, deviations, CAPA, change control, QP quality release, stability studies, and regulatory submissions.
-- **Entities / API:** Consumes `/api/v1/pharma/quality` (FHIR: `RegulatedAuthorization, Task`) or server-allowlisted props/actions; never duplicates clinical domain rules, authorization, or tenant policy on the client.
-- **UI & Accessibility:** Implement loading, empty, validation (`422`), denied (`403`), conflict (`409`/`412`), and WCAG 2.2 AA / native accessibility states; exclude PHI from analytics, URLs, crash reports, and ordinary logs.
+## Filament 5 Resources, Actions & Safety UX
+- **Resources & Tables:** Tenant-scoped Filament Resources and RelationManagers for `in_process_controls, deviations, capas, change_controls, quality_releases, stability_studies` with server-side pagination, masked PHI/confidentiality indicators, and persistent patient/context banners.
+- **Actions & Modals:** Clinical/operational mutations execute via Filament Actions delegating to `module-healthcare-pharma-quality-regulatory` core actions with confirmation modals and mandatory reason prompts for high-risk or break-glass actions.
+- **Authorization & Exports:** Filament Shield + Laravel Policies (`viewAny`, `create`, `update`, `delete`); exports enforce consent/confidentiality filters and audit logging.
 - **Safety:** GMP/validated-system audit trails (21 CFR Part 11 / Annex 11 principles); electronic signatures for QP batch release.

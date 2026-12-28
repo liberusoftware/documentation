@@ -1,11 +1,10 @@
-# Liberu Health Laravel Rust: Pharmacovigilance, Recalls & GDP Distribution
+# Liberu Health Full-Stack Laravel Rust: Pharmacovigilance, Recalls & GDP Distribution
 
-- **Crate / Repository:** `module-healthcare-pharma-pharmacovigilance-distribution-laravel-rust` (`liberu-healthcare-pharma-pharmacovigilance-distribution`)
-- **Host:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
-- **Authoritative specs:** [Core](../core/pharma-pharmacovigilance-distribution.md) · [API](../api/pharma-pharmacovigilance-distribution.md) · [Inertia React](../react/pharma-pharmacovigilance-distribution.md) · [LARAVEL-RUST.md](../../../standards/LARAVEL-RUST.md)
+- **Host repository:** [`project-healthcare-laravel-rust`](https://github.com/liberusoftware/project-healthcare-laravel-rust)
+- **Authoritative specs:** [Feature](../features/pharma-pharmacovigilance-distribution.md) · [Core](../core/pharma-pharmacovigilance-distribution.md) · [API](../api/pharma-pharmacovigilance-distribution.md)
 
-## Rust Implementation Specification
-- **Domain & SQLx:** Implement `safety_signals, pv_cases, recall_notices, serialised_units, distribution_shipments, cold_chain_excursions` migrations (`team_id` / `tenant_id` indexed first, UUIDv7/ULID PKs, `i64` minor units), domain value objects, and policy traits with zero dependency on the host binary crate.
-- **Axum + Filament Rust + Inertia 3:** Expose Axum Inertia handlers (`Inertia::render` / `303`) and `filament-laravel` panel resources/actions (`src/filament/`) paired with `@liberusoftware/module-healthcare-pharma-pharmacovigilance-distribution-react-inertia`, plus optional `/api/v1/pharma/pharmacovigilance` parity.
-- **Verification:** `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace`, two-team `404` concealment, and `npm run typecheck && npm run build`.
+## Rust (Axum / Tokio / SQLx) Specification
+- **Router & Extractors:** Axum handlers under `/api/v1/pharma/pharmacovigilance` with typed `State<AppState>` and server-resolved `TenantContext` (`tenant_id`, `organisation_id`, `site_id`, ABAC claims).
+- **Persistence (SQLx):** Compile-time checked PostgreSQL queries with `sqlx::Transaction`, UTC + clinical `effective_at`, and `WHERE id = $1 AND tenant_id = $2 AND version = $3` optimistic locking.
+- **API/FHIR & Inertia Parity:** `serde` `snake_case` DTOs matching OpenAPI 3.1 (`AdverseEvent, SupplyDelivery`), RFC 9457 Problem Details, and `cargo test` two-tenant `404` concealment suites.
 - **Safety:** Rapid batch recall propagation to pharmacy/hospital stock; tamper-evident excursion logging.
