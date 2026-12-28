@@ -1,10 +1,10 @@
 # Automation: observed source modules
 
-Observed repository: [project-automation-laravel-filament](https://github.com/liberusoftware/project-automation-laravel-filament/tree/68e5f07a67041f8438530c71bc86515cbd11da70).
+Observed repository: [project-automation-laravel-php-filament](https://github.com/liberusoftware/project-automation-laravel-php-filament/tree/b2642d33e337ef1c046800de48934535de18fc70).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **100 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **102 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 
