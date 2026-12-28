@@ -1,6 +1,6 @@
 # Boilerplate: observed source modules
 
-Observed repository: [project-boilerplate-laravel-filament](https://github.com/liberusoftware/project-boilerplate-laravel-filament).
+Observed repository: [project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) at commit `0c3be76cf12853fff1445bda245b311c8f6de017`.
 
 This is a manifest inventory of all installed modules in the reference boilerplate application. Use the exact manifest identity for dependency resolution.
 

@@ -2,9 +2,9 @@
 
 ## Canonical Application Foundation Scope
 
-**Repository:** `liberusoftware/project-boilerplate-laravel-filament`
+**Repository:** `liberusoftware/project-boilerplate-laravel-php-filament`
 **Purpose:** Reusable application foundation for every Liberu Laravel repository.
-**Target stack:** Laravel 13, PHP 8.5, Filament 5, Livewire 4
+**Target stack:** Laravel `^13.38`, PHP `^8.5|^8.6`, Filament `^5.11`, Livewire `^4.4` (with Horizon `^5.50`, Octane `^2.22`, Pulse `^1.8`, Reverb `^1.12`, Sanctum `^4.3`, Jetstream `^5.5`, Filament Shield `^4.3`)
 **Architecture:** Modules conform to [MODULES.md](../../architecture/MODULES.md); API access, integrations, and webhooks conform to [API.md](../../architecture/API.md); foundation UI and assets conform to [THEMES.md](../../standards/THEMES.md).
 **Engineering standards:** Documentation follows [DOCUMENTATION.md](../../standards/DOCUMENTATION.md); automated testing and coverage follow [TESTING.md](../../standards/TESTING.md).
 
