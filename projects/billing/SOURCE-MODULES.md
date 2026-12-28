@@ -1,10 +1,10 @@
 # Billing: observed source modules
 
-Observed repository: [project-billing-laravel-filament](https://github.com/liberusoftware/project-billing-laravel-filament/tree/4743bdfebd1c122e10bf80171d0210ab27e34a54).
+Observed repository: [project-billing-laravel-php-filament](https://github.com/liberusoftware/project-billing-laravel-php-filament/tree/461057f6b1d1bdd03fbdc175a7d1b97367feb360).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **146 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **170 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 

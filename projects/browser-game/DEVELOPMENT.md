@@ -1,22 +1,24 @@
 # Browser Game: work with a project clone
 
-**Source snapshot:** `project-browser-game-laravel-filament` at `790fdffebd3a19bf914aea8a4ef049f87f52c62d`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
+**Source snapshot:** `project-browser-game-laravel-php-filament` at `4d956843c92de9fae7025f29dc603a365fe0f09c`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
 
 For the gameplay extraction and its verification commands, see the [shipped gameplay module map](PLAY-MODULES.md).
 
 ## Choose the source and environment
 
-The requested clone is available at `/home/liberu/projects/project-browser-game-laravel-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
+The requested clone is available at `/home/liberu/projects/project-browser-game-laravel-php-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
 
 | Requirement | Observed constraint or source |
 | --- | --- |
 | PHP | `^8.5` |
-| Laravel | `^13.0` |
+| Laravel | `^13.38.0` |
+| Filament | `^5.11.0` |
+| Livewire | `^4.4.8` |
 | Installer | `^1.1` |
 | Node/npm engines | `{}` |
 | npm application private flag | `true` |
-| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-browser-game-laravel-filament/blob/790fdffebd3a19bf914aea8a4ef049f87f52c62d/composer.lock) |
-| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-browser-game-laravel-filament/blob/790fdffebd3a19bf914aea8a4ef049f87f52c62d/package-lock.json) |
+| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-browser-game-laravel-php-filament/blob/4d956843c92de9fae7025f29dc603a365fe0f09c/composer.lock) |
+| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-browser-game-laravel-php-filament/blob/4d956843c92de9fae7025f29dc603a365fe0f09c/package-lock.json) |
 
 Use the actual package constraints and CI/build images to select runtime versions. A PHP constraint does not list every required extension; `composer check-platform-reqs` checks the resolved installation. A missing Node engine field is not proof of compatibility with every Node release.
 
@@ -27,7 +29,7 @@ Setup entry points: [README.md](https://github.com/liberusoftware/project-browse
 Work in the clone root. For a new local environment, create `.env` from the example only if it is absent, then configure application URL, database, cache, queues, mail and any required integration sandbox settings. Use the source setup guide for its service topology; a Compose file may have additional environment requirements.
 
 ```bash
-cd /home/liberu/projects/project-browser-game-laravel-filament
+cd /home/liberu/projects/project-browser-game-laravel-php-filament
 test -f .env || cp .env.example .env
 composer install
 composer check-platform-reqs

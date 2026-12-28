@@ -1,10 +1,10 @@
 # Browser Game: observed source modules
 
-Observed repository: [project-browser-game-laravel-filament](https://github.com/liberusoftware/project-browser-game-laravel-filament/tree/790fdffebd3a19bf914aea8a4ef049f87f52c62d).
+Observed repository: [project-browser-game-laravel-php-filament](https://github.com/liberusoftware/project-browser-game-laravel-php-filament/tree/4d956843c92de9fae7025f29dc603a365fe0f09c).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **100 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **102 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 
