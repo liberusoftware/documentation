@@ -1,6 +1,6 @@
 # Accounting: observed source modules
 
-Observed repository: [project-accounting-erp-laravel-filament](https://github.com/liberusoftware/project-accounting-erp-laravel-filament/tree/39a49babafc0b8caf12c018abdd765f215ecf207).
+Observed repository: [project-accounting-erp-laravel-php-filament](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament/tree/3f88a83db2cac50b0ddf40268d2a8afbaf0f6296).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 

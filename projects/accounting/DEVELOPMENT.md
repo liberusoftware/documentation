@@ -1,20 +1,22 @@
 # Accounting: work with a project clone
 
-**Source snapshot:** `project-accounting-erp-laravel-filament` at `39a49babafc0b8caf12c018abdd765f215ecf207`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
+**Source snapshot:** `project-accounting-erp-laravel-php-filament` at `3f88a83db2cac50b0ddf40268d2a8afbaf0f6296`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
 
 ## Choose the source and environment
 
-The requested clone is available at `/home/liberu/projects/project-accounting-erp-laravel-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
+The requested clone is available at `/home/liberu/projects/project-accounting-erp-laravel-php-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
 
 | Requirement | Observed constraint or source |
 | --- | --- |
 | PHP | `^8.5` |
-| Laravel | `^13.0` |
+| Laravel | `^13.38.0` |
+| Filament | `^5.11.0` |
+| Livewire | `^4.4.8` |
 | Installer | `^1.1` |
 | Node/npm engines | `{}` |
 | npm application private flag | `true` |
-| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-accounting-erp-laravel-filament/blob/39a49babafc0b8caf12c018abdd765f215ecf207/composer.lock) |
-| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-accounting-erp-laravel-filament/blob/39a49babafc0b8caf12c018abdd765f215ecf207/package-lock.json) |
+| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament/blob/3f88a83db2cac50b0ddf40268d2a8afbaf0f6296/composer.lock) |
+| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament/blob/3f88a83db2cac50b0ddf40268d2a8afbaf0f6296/package-lock.json) |
 
 Use the actual package constraints and CI/build images to select runtime versions. A PHP constraint does not list every required extension; `composer check-platform-reqs` checks the resolved installation. A missing Node engine field is not proof of compatibility with every Node release.
 
@@ -25,7 +27,7 @@ Setup entry points: [README.md](https://github.com/liberusoftware/project-accoun
 Work in the clone root. For a new local environment, create `.env` from the example only if it is absent, then configure application URL, database, cache, queues, mail and any required integration sandbox settings. Use the source setup guide for its service topology; a Compose file may have additional environment requirements.
 
 ```bash
-cd /home/liberu/projects/project-accounting-erp-laravel-filament
+cd /home/liberu/projects/project-accounting-erp-laravel-php-filament
 test -f .env || cp .env.example .env
 composer install
 composer check-platform-reqs
