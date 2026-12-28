@@ -1,10 +1,10 @@
 # Social Network: observed source modules
 
-Observed repository: [project-social-network-laravel-filament](https://github.com/liberusoftware/project-social-network-laravel-filament/tree/08bbc484b50fc7e841a499375329c6de32614145).
+Observed repository: [project-social-network-laravel-php-filament](https://github.com/liberusoftware/project-social-network-laravel-php-filament/tree/6aa18d89f75b802e8f4002986520ed58e5915363).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **101 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **103 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 

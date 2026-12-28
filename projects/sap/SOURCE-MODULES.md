@@ -1,10 +1,10 @@
 # Sap: observed source modules
 
-Observed repository: [project-enterprise-sap-laravel-filament](https://github.com/liberusoftware/project-enterprise-sap-laravel-filament/tree/b12a8c841c6a9054e52cac99d9ac1f233924a041).
+Observed repository: [project-enterprise-sap-laravel-php-filament](https://github.com/liberusoftware/project-enterprise-sap-laravel-php-filament/tree/83b28dbea0cd2f360453a0702ba82e3369de7101).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **40 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **56 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 

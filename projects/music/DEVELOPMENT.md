@@ -1,6 +1,6 @@
 # Liberu Music delivery plan
 
-**Status:** design only. No application source checkout, verified Composer/npm/pub identities, implementation inventory or installation procedure has been established by this documentation change. Do not turn design identifiers into installation commands.
+**Observed host skeleton:** [`project-music-daw-laravel-php-filament`](https://github.com/liberusoftware/project-music-daw-laravel-php-filament) at commit `ba19bbb66c513d2657dde58fdc08d9f523ba5665` (`/home/liberu/projects/project-music-daw-laravel-php-filament`), running `PHP ^8.5`, `Laravel ^13.38.0`, `Filament ^5.11.0`, `Livewire ^4.4.8`, with **49** foundation/host modules under `modules/`. Native DAW engine/audio-graph packages remain in design/implementation; do not turn design identifiers into installation commands without verifying package releases.
 
 ## Delivery sequence
 

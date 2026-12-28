@@ -1,10 +1,10 @@
 # Real Estate: observed source modules
 
-Observed repository: [project-real-estate-laravel-filament](https://github.com/liberusoftware/project-real-estate-laravel-filament/tree/178d8015b601c99dec43acfdc12724aae2b3731a).
+Observed repository: [project-real-estate-laravel-php-filament](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/tree/0606a64dc9482a386009d17f7370cd86109c0944).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **197 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **196 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 
