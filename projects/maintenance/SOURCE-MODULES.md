@@ -1,10 +1,10 @@
 # Maintenance: observed source modules
 
-Observed repository: [project-maintenance-laravel-filament](https://github.com/liberusoftware/project-maintenance-laravel-filament/tree/c267d625e264e86ad223be8a3a08a3728afc7344).
+Observed repository: [project-maintenance-laravel-php-filament](https://github.com/liberusoftware/project-maintenance-laravel-php-filament/tree/213dd22b1f5ec17d330ffe1f3107d55726efc844).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **96 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **104 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 
