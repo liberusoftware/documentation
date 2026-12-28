@@ -1,20 +1,22 @@
 # Crm: work with a project clone
 
-**Source snapshot:** `project-crm-laravel-filament` at `63aad94e94c0f9a18038e301eb979138c657be64`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
+**Source snapshot:** `project-crm-laravel-php-filament` at `69d5b65fa4b8f937f01932a133b179cfc89edef7`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
 
 ## Choose the source and environment
 
-The requested clone is available at `/home/liberu/projects/project-crm-laravel-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
+The requested clone is available at `/home/liberu/projects/project-crm-laravel-php-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
 
 | Requirement | Observed constraint or source |
 | --- | --- |
 | PHP | `^8.5` |
-| Laravel | `^13.0` |
+| Laravel | `^13.38.0` |
+| Filament | `^5.11.0` |
+| Livewire | `^4.4.8` |
 | Installer | `^1.1` |
 | Node/npm engines | `{}` |
 | npm application private flag | `true` |
-| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-crm-laravel-filament/blob/63aad94e94c0f9a18038e301eb979138c657be64/composer.lock) |
-| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-crm-laravel-filament/blob/63aad94e94c0f9a18038e301eb979138c657be64/package-lock.json) |
+| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-crm-laravel-php-filament/blob/69d5b65fa4b8f937f01932a133b179cfc89edef7/composer.lock) |
+| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-crm-laravel-php-filament/blob/69d5b65fa4b8f937f01932a133b179cfc89edef7/package-lock.json) |
 
 Use the actual package constraints and CI/build images to select runtime versions. A PHP constraint does not list every required extension; `composer check-platform-reqs` checks the resolved installation. A missing Node engine field is not proof of compatibility with every Node release.
 
@@ -25,7 +27,7 @@ Setup entry points: [README.md](https://github.com/liberusoftware/project-crm-la
 Work in the clone root. For a new local environment, create `.env` from the example only if it is absent, then configure application URL, database, cache, queues, mail and any required integration sandbox settings. Use the source setup guide for its service topology; a Compose file may have additional environment requirements.
 
 ```bash
-cd /home/liberu/projects/project-crm-laravel-filament
+cd /home/liberu/projects/project-crm-laravel-php-filament
 test -f .env || cp .env.example .env
 composer install
 composer check-platform-reqs

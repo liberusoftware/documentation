@@ -1,10 +1,10 @@
 # Control Panel: observed source modules
 
-Observed repository: [project-control-panel-laravel-filament](https://github.com/liberusoftware/project-control-panel-laravel-filament/tree/1797f25d705f780bacddcdf228c9a1dc995c3580).
+Observed repository: [project-control-panel-laravel-php-filament](https://github.com/liberusoftware/project-control-panel-laravel-php-filament/tree/ae19382feecdcf200e227d13744a5a11315ff42e).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **100 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **178 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 

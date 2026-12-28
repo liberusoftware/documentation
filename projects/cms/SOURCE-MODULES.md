@@ -1,10 +1,10 @@
 # Cms: observed source modules
 
-Observed repository: [project-cms-laravel-filament](https://github.com/liberusoftware/project-cms-laravel-filament/tree/5d91aa9c0a3d4ae6b1cf238b324e9d0a05ba68e7).
+Observed repository: [project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament/tree/157abc565bf828ef7d2ca50033eca099046a2d4b).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **357 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **371 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **70 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 

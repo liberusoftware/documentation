@@ -1,10 +1,10 @@
 # Crm: observed source modules
 
-Observed repository: [project-crm-laravel-filament](https://github.com/liberusoftware/project-crm-laravel-filament/tree/63aad94e94c0f9a18038e301eb979138c657be64).
+Observed repository: [project-crm-laravel-php-filament](https://github.com/liberusoftware/project-crm-laravel-php-filament/tree/69d5b65fa4b8f937f01932a133b179cfc89edef7).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **500 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **510 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 

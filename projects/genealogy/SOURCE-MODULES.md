@@ -1,10 +1,10 @@
 # Genealogy: observed source modules
 
-Observed repository: [project-genealogy-laravel-filament](https://github.com/liberusoftware/project-genealogy-laravel-filament/tree/577e93db23cc969fd532086c06524f9f2bb2b5ea).
+Observed repository: [project-genealogy-laravel-php-filament](https://github.com/liberusoftware/project-genealogy-laravel-php-filament/tree/54ac87ec2d60f4d8e9fc2fd4b9095a2d52a18bb5).
 
 This is a manifest inventory, not a claim that a module is complete, tested, independently released, or available from a registry. Planned feature specifications may use different names. Use the exact manifest identity for dependency resolution.
 
-Found **113 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
+Found **115 immediate directories under `modules/`**. This count does not measure capabilities implemented elsewhere in the application. Existing documented modules are preserved independently of their current source location. See [inventory method and shared identities](../../architecture/SOURCE-INVENTORY.md).
 
 Of these, **0 are symlink aliases**, not additional package implementations. Their target directories are recorded below and are counted once in shared-package comparisons.
 

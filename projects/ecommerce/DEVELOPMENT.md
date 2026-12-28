@@ -1,20 +1,22 @@
 # Ecommerce: work with a project clone
 
-**Source snapshot:** `project-ecommerce-laravel-filament` at `af5a2b29c9c26ba89c97b9daccbb3facf20a8c2f`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
+**Source snapshot:** `project-ecommerce-laravel-php-filament` at `08b79a051aab553a30bc7f9b787079a82264e4c3`. This guide reads the root manifests and setup paths; it does not claim a completed local installation or passing application tests. Start with the [project documentation](README.md) and [source mapping](SOURCE-MAPPING.md).
 
 ## Choose the source and environment
 
-The requested clone is available at `/home/liberu/projects/project-ecommerce-laravel-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
+The requested clone is available at `/home/liberu/projects/project-ecommerce-laravel-php-filament`. It is a shallow application checkout; deepen history when a migration or implementation review needs earlier commits. Read its README and contribution instructions before changing it.
 
 | Requirement | Observed constraint or source |
 | --- | --- |
 | PHP | `^8.5` |
-| Laravel | `^13` |
+| Laravel | `^13.38.0` |
+| Filament | `^5.11.0` |
+| Livewire | `^4.4.8` |
 | Installer | `^1.1` |
 | Node/npm engines | `{}` |
 | npm application private flag | `true` |
-| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-ecommerce-laravel-filament/blob/af5a2b29c9c26ba89c97b9daccbb3facf20a8c2f/composer.lock) |
-| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-ecommerce-laravel-filament/blob/af5a2b29c9c26ba89c97b9daccbb3facf20a8c2f/package-lock.json) |
+| PHP dependency lock | [composer.lock](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament/blob/08b79a051aab553a30bc7f9b787079a82264e4c3/composer.lock) |
+| npm dependency lock | [package-lock.json](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament/blob/08b79a051aab553a30bc7f9b787079a82264e4c3/package-lock.json) |
 
 Use the actual package constraints and CI/build images to select runtime versions. A PHP constraint does not list every required extension; `composer check-platform-reqs` checks the resolved installation. A missing Node engine field is not proof of compatibility with every Node release.
 
@@ -25,7 +27,7 @@ Setup entry points: [README.md](https://github.com/liberusoftware/project-ecomme
 Work in the clone root. For a new local environment, create `.env` from the example only if it is absent, then configure application URL, database, cache, queues, mail and any required integration sandbox settings. Use the source setup guide for its service topology; a Compose file may have additional environment requirements.
 
 ```bash
-cd /home/liberu/projects/project-ecommerce-laravel-filament
+cd /home/liberu/projects/project-ecommerce-laravel-php-filament
 test -f .env || cp .env.example .env
 composer install
 composer check-platform-reqs
