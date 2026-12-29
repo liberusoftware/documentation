@@ -912,3 +912,16 @@ A pinned search of all fourteen Module Manager hosts found:
 `composer validate --strict` is not a substitute; it validates Composer metadata, not the Module Manager provider-discovery/lifecycle contract.
 
 Add the strict command to the canonical CI workflow for every Module Manager host. The command should run after Composer install and before application tests. Its failure must block release.
+
+
+## 23. Product feature-module example and toggleability policy
+
+The 51 Boilerplate modules are all infrastructure by default, so none is eligible for the Module Manager Filament page's feature-module toggle. In the pinned product-host manifests, the only explicit `module_type: feature` modules found in this pass are Ecommerce's `ecommerce-dropxl` and `ecommerce-printful`:
+- both are category `adapter`;
+- both declare `default_enabled: false`;
+- both depend on the provider-neutral `ecommerce-contracts` package;
+- both are described as activated per store.
+
+This is a useful example of separating an optional provider adapter from its provider-neutral contract and from team/store activation. The feature-module manifests are a better toggleability model than marking all adapters as features: infrastructure and required capabilities should remain locked, while optional connectors can be disabled globally and then made available/enabled per tenant.
+
+The full product-module manifest inventory is still required before asserting that no other product host uses `module_type: feature`. Add it to P1-B; do not change the 51 foundation module types or defaults in bulk.
