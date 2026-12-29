@@ -1,6 +1,8 @@
 name: Documentation quality
 
 on:
+  push:
+    branches: [fix/documentation-audit-remediation]
   pull_request:
     branches: [main]
   workflow_dispatch:
