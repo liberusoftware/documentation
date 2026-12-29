@@ -48,7 +48,7 @@ def main() -> None:
     parser.add_argument("--projects", type=Path, default=ROOT / "projects", help="projects directory")
     args = parser.parse_args()
     matched, skipped, changed = 0, 0, 0
-    for layer in ("core", "api"):
+    for layer in ("core",):
         for path in sorted(args.projects.glob(f"*/{layer}/*.md")):
             if path.name == "README.md":
                 continue
