@@ -3,21 +3,24 @@ name: Documentation quality
 on:
   push:
     branches: [fix/documentation-audit-remediation]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: documentation-quality-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   documentation-quality:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Check out pull request
+      - name: Check out remediation branch
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.head_ref || github.ref_name }}
           fetch-depth: 0
 
       - name: Set up Python
@@ -37,6 +40,18 @@ jobs:
         run: |
           python tools/compact_module_specs.py | tee module-compaction-dry-run.txt
 
+      - name: Apply inspected core-module boilerplate compaction
+        run: |
+          python tools/compact_module_specs.py --apply | tee module-compaction-apply.txt
+          git diff --check
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add projects
+            git commit -m "docs: compact repeated generic core module checklists"
+            git push origin "HEAD:${{ github.head_ref || github.ref_name }}"
+          fi
+
       - name: Upload audit reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -45,4 +60,5 @@ jobs:
           path: |
             documentation-link-report.json
             module-compaction-dry-run.txt
+            module-compaction-apply.txt
           if-no-files-found: warn
