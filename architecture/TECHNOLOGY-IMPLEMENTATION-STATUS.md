@@ -36,13 +36,13 @@ Treat these as host/package scaffolds until each capability has concrete typed A
 
 ## Reusable module repository samples
 
-The sample list and observed root contents are in the JSON inventory. Eight sampled Rust module repositories were README-only. Seven of eight sampled Go module repositories were README-only; the Boilerplate Go module sample had a `go.mod` but no source directory in its root listing. Eight sampled Dart module repositories had a package manifest and one public library file whose exported `moduleDefinition` was registration metadata with skeleton status—not domain behavior.
+The sample list and observed root contents are in the JSON inventory. Banking, Healthcare and Music Label also lack source-mapped PHP/API code in the inspected repositories, so their product-specific module plans remain design proposals until implementation sources are provisioned. Eight sampled Rust module repositories were README-only. Seven of eight sampled Go module repositories were README-only; the Boilerplate Go module sample had a `go.mod` but no source directory in its root listing. Eight sampled Dart module repositories had a package manifest and one public library file whose exported `moduleDefinition` was registration metadata with skeleton status—not domain behavior.
 
 This sample is diagnostic, not a claim that every module repository has the same state. The next scan should inventory every repository returned by the module repository search, classify actual source/test paths, and pin immutable commits.
 
 ## Source-mapping gap
 
-The current [source-design mapping](source-design-mapping.json) covers 16 projects: Accounting, Automation, Billing, Boilerplate, Browser Game, CMS, Control Panel, CRM, Ecommerce, Genealogy, Liberu Platform, Maintenance, Music DAW, Real Estate, SAP and Social Network. Banking, Healthcare and Music Label are not in that mapping. The current source inventory is not a source-backed inventory for the Rust, Go or Dart host families.
+The current [source-design mapping](source-design-mapping.json) covers 16 projects: Accounting, Automation, Billing, Boilerplate, Browser Game, CMS, Control Panel, CRM, Ecommerce, Genealogy, Liberu Platform, Maintenance, Music DAW, Real Estate, SAP and Social Network. Banking, Healthcare and Music Label are not in that mapping. Their inspected Laravel PHP/Filament and Laravel API repositories also contain README.md only at the root, so no source-backed extraction can be claimed from those hosts at this audit. The current source inventory is not a source-backed inventory for the Rust, Go or Dart host families.
 
 ## Required evidence before marking a host or module implemented
 
