@@ -28,7 +28,7 @@ def heading_slug(text):
     text = re.sub(re.escape(FENCE) + r'([^' + re.escape(FENCE) + r']+)' + re.escape(FENCE), r'\1', text)
     text = unicodedata.normalize('NFKD', text).encode('ascii', 'ignore').decode().lower()
     text = re.sub(r'[^\w\- ]', '', text)
-    return re.sub(r'\s+', '-', text).strip('-')
+    return text.replace(' ', '-').strip('-')
 
 
 def anchors_for(content):
