@@ -39,7 +39,7 @@ The evidence is static and pinned to the recorded refs. File presence, manifests
 | Workstream | Evidence status | Remaining work |
 |---|---|---|
 | Repository inventory | Initial pass complete: 19/19 pinned | Re-pin immediately before any later implementation work |
-| Composer baseline | Initial pass complete: 16/19 manifests and locks inspected | Complete package-by-package constraint, source URL/ref and dependency graph comparison |
+| Composer baseline | Targeted Liberu package graph complete for 16/16 hosts (2,662 rows); 3/19 are README-only | Third-party transitive dependency/security diff remains |
 | Boilerplate module audit | 51/51 package trees and metadata compared | Inspect runtime behavior, migrations, tests and package API contracts in depth |
 | Shared capability ownership | Initial ownership matrix published | Obtain product/domain owner approval and resolve disputed boundaries |
 | Filament/Livewire adapters | Initial adapter and host-composition audit | Complete conformance matrix across every host and panel |
@@ -63,7 +63,7 @@ The evidence is static and pinned to the recorded refs. File presence, manifests
 | F-10 | Medium | Composer autoload overlays vary significantly. Billing, Browser Game and CRM use broad classmaps; CRM scans all module source paths. Namespace overlap is not yet proven, but must be checked. | Host maintainers |
 | F-11 | Medium | Shared lock versions drift: identity-core-filament 1.8.3/1.8.4 and organizations-teams 1.16.0/1.16.1. | Package release owners |
 | F-12 | Medium | Several README files have stale package names or default-enabled statements that contradict Composer/module manifests. | Package maintainers |
-| F-13 | Medium | CMS does not use Module Manager at its pinned ref; Liberu Platform is an older framework baseline; Banking, Healthcare and Music Label are not Composer applications at their pinned refs. | Product owners |
+| F-13 | Medium | CMS does not use Module Manager at its pinned ref; Liberu Platform is an older framework baseline; Banking, Healthcare and Music Label are not Composer applications at their pinned refs. | Product owners |\n| F-14 | High | Integration packages contain Filament resources without declaring Filament and import an undeclared host App trait; Boilerplate test stubs mask the missing production dependency. | Integrations + Module Manager Filament |\n| F-15 | High | Roles/Permissions is used in 13 hosts but only CRM has the required permissions catalog config. The global UserResource is unscoped and tests bypass Gate; require platform-only authorization. | Roles/Permissions + host owners |\n| F-16 | Medium | Only Ecommerce and SAP run strict Module Manager validation in CI; 3 hosts run non-strict scripts and 9 have no invocation found. | Module Manager + host owners |
 
 ### Fleet-wide provider-discovery exception
 
