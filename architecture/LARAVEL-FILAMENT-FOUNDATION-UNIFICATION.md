@@ -925,3 +925,12 @@ The 51 Boilerplate modules are all infrastructure by default, so none is eligibl
 This is a useful example of separating an optional provider adapter from its provider-neutral contract and from team/store activation. The feature-module manifests are a better toggleability model than marking all adapters as features: infrastructure and required capabilities should remain locked, while optional connectors can be disabled globally and then made available/enabled per tenant.
 
 The full product-module manifest inventory is still required before asserting that no other product host uses `module_type: feature`. Add it to P1-B; do not change the 51 foundation module types or defaults in bulk.
+
+
+### 21.4 Category labels must describe actual adapter dependencies
+
+Two more category assignments should be reviewed:
+- `jetstream-bridge` is currently category `foundation`, but its source registers Fortify actions, password rules and rate limiters and its Composer manifest depends on Laravel Fortify/Jetstream. It is a framework adapter, not a framework-neutral foundation capability; classify it as `adapter` or split its provider integration from neutral identity contracts.
+- `search-api` is category `presentation`, but its provider loads HTTP API routes/controllers. Consider `adapter` as the more precise transport boundary.
+
+These category changes do not change runtime behavior by themselves; they make package ownership, dependency rules and future automated validation accurate.
