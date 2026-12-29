@@ -945,3 +945,18 @@ Ecommerce's authorization layering was also inspected:
 - DropXL/Printful import pages require per-store `MANAGE_CATALOGUE` permission and check `ModuleState::isActive()` before using provider credentials or importing products.
 
 This is a good example of platform availability, team activation/configuration and store-level action authorization being separate. Keep the service layer authorization-neutral only if every public entrypoint continues to authorize explicitly.
+
+
+## 24. Structural inventory of all 51 Boilerplate modules
+
+A recursive tree inventory at the pinned Boilerplate HEAD was not truncated (2,426 tree entries) and confirms:
+- 51/51 module directories have `composer.json`, `module.json`, at least one provider class, and at least one PHP test file.
+- 50/51 have a README; `tenancy` is the exception.
+- 22/51 contain migration files.
+- Eleven modules have only one PHP test file: `files-media` and ten provider-specific integration adapters (Google, IMAP/POP3, LinkedIn, Mailchimp, Meta, Microsoft, Stripe, Twilio, Twitter and Zernio). This is a risk-based review signal, not a statement that those tests are insufficient.
+- Four modules contain PHP files in a `src/Filament/` directory: `integrations`, `integrations-meta`, `integrations-sso` and `integrations-twilio`. This matches the undeclared UI dependency finding in §21.
+- Two modules contain a `src/Livewire/` directory: Localization Core Livewire and Theme Support Livewire.
+
+The machine-readable inventory is [`architecture/data/boilerplate-module-structure-inventory.csv`](data/boilerplate-module-structure-inventory.csv). It records file counts, provider/test/migration footprints and manifest/README presence for every module. The package trees match the separately published source trees at the lockfile refs, so these structural counts apply to both the tracked Boilerplate checkouts and their package sources.
+
+This is a structural inventory only. It does not establish code quality, line coverage, runtime correctness, migration reversibility or API stability; those require package-level review and CI execution.
