@@ -677,3 +677,34 @@ The lockfile is the reproducible dependency snapshot, but the repository declara
 3. No stale `host/src` or local overlay shadows a separately versioned package.
 4. Classmap and PSR-4 discovery must be constrained to the active module inventory where runtime enablement is intended.
 5. CI generates and checks the FQCN/file map for duplicate declarations and namespace collisions across the 19 hosts.
+
+
+## 19. Module Manager UI authorization and test coverage across hosts
+
+### 19.1 Host Gate coverage
+
+The Module Manager Filament page checks for the host-defined `ModuleManagement::ABILITY` Gate. At the pinned refs, the Gate is explicitly defined in 11 of the 14 hosts requiring Module Manager:
+- Boilerplate, Accounting ERP, Automation, Billing, Browser Game, Control Panel, CRM, Genealogy, Maintenance, Real Estate and Social Network.
+
+No explicit `ModuleManagement::ABILITY` Gate definition was found in Ecommerce, Music DAW or SAP. The page therefore remains inaccessible under the adapter's fail-closed behavior unless those hosts define the Gate through another supported mechanism. Ecommerce has its separate team-level `TeamModules` feature management; Music DAW and SAP need an explicit decision whether the global Modules page is intentionally unavailable or whether the host Gate is missing.
+
+Gate ownership is host-level and must remain so. The Filament adapter must never invent a universal admin role or silently grant access. Add a host conformance test requiring either an explicit Gate definition with positive/negative authorization tests or a documented “module management UI disabled” declaration.
+
+### 19.2 Existing tests do not cover the newly found panel-inventory mismatch
+
+Boilerplate's `FoundationModulesCoverageTest` exercises `ModuleManagement`, `ModuleActivations`, `ModuleValidator` and `ModuleValidationGuard`; it tests feature-module enable/disable, required/dependency locks, Composer installation checks, and the missing-table fallback. The focused `ModulesPageTest` checks page registration and the host Gate. These tests do not exercise `App\\Filament\\ModulePlugins` against database activation choices, nor prove that disabled modules have no registered resources/pages/widgets/routes.
+
+The Module Manager's current missing-table test asserts that `ModuleActivations::all()` returns an empty array after the table is dropped. It does not distinguish a legitimate first-install missing table from a database outage or query permission failure. Add those negative operational-failure tests before changing the fallback behavior.
+
+### 19.3 Required host conformance matrix
+
+For each of the 14 Module Manager hosts, record:
+- module provider lifecycle source (ModuleInventory/ModuleActivations versus static config);
+- Filament plugin resolver source;
+- resource/page/widget discovery source and whether it filters to active modules;
+- Gate definition and positive/negative user authorization;
+- Laravel package-discovery exclusions;
+- Admin/App/Client panel behavior;
+- test proving disabled module UI is absent.
+
+This matrix becomes a release gate for Module Manager / Module Manager Filament package releases.
