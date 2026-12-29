@@ -640,6 +640,7 @@ def main():
                     '',
                     f'**Domain module:** \`{domain_mod}\`',
                     f'**Host repository:** [\`{host_repository}\`](https://github.com/liberusoftware/{host_repository})',
+                    f'**Capability module package:** {skeleton_reference}',
                     f'**Host source status:** {host_status}',
                     '',
                     'The domain evidence below is observed in the pinned Laravel/PHP source mapping. It defines the behavior the adapter must preserve; it does not claim that this Rust, Go or Dart adapter already implements that behavior.',
