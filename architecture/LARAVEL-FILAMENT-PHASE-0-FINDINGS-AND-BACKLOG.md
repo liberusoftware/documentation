@@ -269,3 +269,6 @@ This is a hidden host dependency and a likely source of host-specific resource d
 - **Owner:** Integrations package maintainer + Module Manager Filament maintainer.
 - **Dependencies:** shared authorization adapter contract and canonical plugin registry (P1-A).
 - **Acceptance:** provider-neutral integrations packages load without Filament installed; separate Filament adapters declare Filament dependencies, register resources through package plugin manifests, use no undeclared host `App\\` traits, and pass real host boot/authorization tests. Test stubs must not be the only provider of a required production class.
+
+
+The path-package review also confirmed explicit Composer path repositories: Browser Game overrides Organizations/Teams and Theme Support from local directories alongside its product-owned `modules/browser-game-*` packages; Real Estate overrides Localization Core Livewire from a local path with `symlink: false`. Treat the former as host extensions requiring a documented contract and the latter as a fork requiring reconciliation, not as ordinary package version drift.
