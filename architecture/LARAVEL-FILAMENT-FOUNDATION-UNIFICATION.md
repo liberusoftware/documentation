@@ -156,3 +156,101 @@ The audit work package #35 defines the authoritative host audit scope and accept
 - `architecture/FILAMENT-PACKAGE-BASELINE.md`
 - Updated source mapping, ownership/consumer matrix, ADR index and #43 Phase 1 backlog.
 
+
+
+---
+
+## 11. Preliminary source audit — pinned findings (2026-12-29)
+
+This is an initial repository-tree and manifest inspection. It is not the final host scorecard, a full nested-tree comparison, or a test/security verification. Refs are pinned where recorded below.
+
+### 11.1 Repository state
+
+All repositories below use `main`. The 19 current canonical names were checked against the connected GitHub organization. Sixteen have substantial Laravel application root structure (including `app/`, `bootstrap/`, `composer.json`, `composer.lock`, `database/`, `modules/`, `routes/` and `tests/`); three are README-only at the root.
+
+| Product | Repository | Initial root classification |
+|---|---|---|
+| Boilerplate | [project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament/tree/main) | Application host + foundation candidate |
+| Accounting ERP | [project-accounting-erp-laravel-php-filament](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament/tree/main) | Application host with modules |
+| Automation | [project-automation-laravel-php-filament](https://github.com/liberusoftware/project-automation-laravel-php-filament/tree/main) | Application host with modules |
+| Banking | [project-banking-laravel-php-filament](https://github.com/liberusoftware/project-banking-laravel-php-filament) | **README-only** |
+| Billing | [project-billing-laravel-php-filament](https://github.com/liberusoftware/project-billing-laravel-php-filament/tree/main) | Application host with modules |
+| Browser Game | [project-browser-game-laravel-php-filament](https://github.com/liberusoftware/project-browser-game-laravel-php-filament/tree/main) | Application host with modules |
+| CMS | [project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament/tree/main) | Application host with modules |
+| Control Panel | [project-control-panel-laravel-php-filament](https://github.com/liberusoftware/project-control-panel-laravel-php-filament/tree/main) | Application host with modules |
+| CRM | [project-crm-laravel-php-filament](https://github.com/liberusoftware/project-crm-laravel-php-filament/tree/main) | Application host with modules |
+| Ecommerce | [project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament/tree/main) | Application host with modules |
+| Genealogy | [project-genealogy-laravel-php-filament](https://github.com/liberusoftware/project-genealogy-laravel-php-filament/tree/main) | Application host with modules |
+| Healthcare | [project-healthcare-laravel-php-filament](https://github.com/liberusoftware/project-healthcare-laravel-php-filament) | **README-only** |
+| Liberu Platform | [project-liberu-official-laravel-filament](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | Application host; **private repository** |
+| Maintenance | [project-maintenance-laravel-php-filament](https://github.com/liberusoftware/project-maintenance-laravel-php-filament/tree/main) | Application host with modules |
+| Music DAW | [project-music-daw-laravel-php-filament](https://github.com/liberusoftware/project-music-daw-laravel-php-filament/tree/main) | Application host with modules |
+| Music Label | [project-music-label-laravel-php-filament](https://github.com/liberusoftware/project-music-label-laravel-php-filament) | **README-only** |
+| Real Estate | [project-real-estate-laravel-php-filament](https://github.com/liberusoftware/project-real-estate-laravel-php-filament/tree/main) | Application host with modules |
+| SAP | [project-enterprise-sap-laravel-php-filament](https://github.com/liberusoftware/project-enterprise-sap-laravel-php-filament/tree/main) | Application host with modules |
+| Social Network | [project-social-network-laravel-php-filament](https://github.com/liberusoftware/project-social-network-laravel-php-filament/tree/main) | Application host with modules |
+
+**Important:** “Application host with modules” is only a root-tree classification. It does not prove the modules contain substantive behavior, that their dependencies resolve, or that tests pass. Do not describe these 16 as feature-complete. Banking, Healthcare and Music Label need a provisioning/source decision before any package adoption plan can include them as working hosts. Liberu Platform's private visibility means its content can only be audited through the authorized connection; it must not be treated as a public template consumer.
+
+### 11.2 Pinned commit evidence
+
+The following commit refs were captured during this pass:
+
+| Repository | HEAD commit |
+|---|---|
+| Boilerplate | `2be5ceb2c48dfe2e65bafaf2dc10707f980eaf66` |
+| Accounting ERP | `ca50cd92ebe244a5cffa5d02fd6290345e8bb816` |
+| Automation | `f31eac5219dc4317e07bdbfbd120c2456b74f16d` |
+| Billing | `f11120a66219896d3e9dd39f87e25edcb52c7942` |
+| CRM | `70231eb36e6f7f6d87bd6b2774cb6db07bc19baf` |
+
+All five returned the same family-list documentation commit subject, suggesting a synchronized metadata commit. It is not evidence that their application code is identical. Capture the remaining 14 HEAD refs before the final inventory is marked complete.
+
+### 11.3 Boilerplate manifest and module baseline
+
+At Boilerplate commit `2be5ceb2c48dfe2e65bafaf2dc10707f980eaf66`:
+
+- `composer.json` declares PHP `^8.5`, Laravel Framework `^13.38.0`, Filament `^5.11.0` and Livewire `^4.4.8`.
+- It requires distinct Filament/Livewire integration packages for Identity Core, Localization Core, Module Manager, Organizations/Teams, Roles/Permissions, Sessions/Devices, Settings and Theme Support.
+- The root `modules/` directory contains 51 module directories, including both core/domain-neutral folders and Filament/Livewire-specific adapters.
+- Composer autoload at root maps `App\\`, database factories and seeders; the inspected manifest does not show a root PSR-4 mapping for the entire `modules/*/src` tree.
+- The manifest declares 28 Git VCS repositories for a number of module packages and integrations, including both generic and Filament-specific package identities.
+- Root contains `phpstan.neon`, `phpunit.xml`, `pint.json`, `rector.php`, `tests/`, `scripts/`, Docker and Kubernetes configuration. Presence is not a passing result.
+
+This reveals a key architecture question to resolve before migration: **what is the source-of-truth relationship between the 51 in-tree modules, separately published Composer packages, and the Filament/Livewire adapter packages?** For each capability, the audit must prove whether the local folder is (a) canonical source, (b) a package mirror, (c) a compatibility shim, (d) a product-specific implementation, or (e) stale/duplicate code. No blanket extraction from `/modules` should happen until this map is complete.
+
+### 11.4 Initial cross-host manifest signals
+
+The inspected Boilerplate, Accounting ERP, Automation, CMS and CRM manifests show a common baseline of PHP `^8.5`, Laravel `^13.38.0`, Filament `^5.11.0` and Livewire `^4.4.8` where present. They also declare many Liberu Composer packages, with product-specific package sets.
+
+Notable evidence:
+- Accounting ERP declares a large product-specific package surface with paired `-filament` and `-livewire` packages across its accounting modules, while also depending on shared packages such as Identity Core, Localization Core, Module Manager, Organizations/Teams, Roles/Permissions, Sessions/Devices, Settings and Theme Support.
+- CRM similarly declares broad product-specific CRM package pairs and a broad shared capability set (including Activity/Comments, Analytics, API Access, Audit, Currency Context, Developer Experience, Feature Flags, Files/Media, Identity, Import/Export, Integrations, Localization, Module Manager, Notifications, Observability, Organizations/Teams, Profiles, Roles/Permissions, Scheduler/Queues, Search, Sessions/Devices, Settings, Theme Support, Two-Factor Authentication and Webhooks).
+- CMS and CRM show PSR-4 autoload entries and/or classmap rules for selected in-tree module folders. This is a distinct loading mechanism from Composer package dependencies and must be checked for namespace overlap and duplicate class registration.
+- Boilerplate declares several VCS repositories under `module-*` URLs while Composer package names use `liberusoftware/*`. Keep repository source URL, package identity and code ownership as separate inventory fields.
+
+These observations are candidates for the package/host comparison, not yet proof of duplicate code or unsafe runtime behavior.
+
+### 11.5 Priority findings for the next audit pass
+
+| Priority | Finding to verify | Why it matters |
+|---|---|---|
+| Critical | Three README-only product hosts | They cannot yet consume or validate the shared foundation as real application hosts. |
+| High | Boilerplate's 51 in-tree modules versus Composer packages and adapters | Ambiguous source ownership can cause drift, duplicate classes and split release authority. |
+| High | Product hosts combine Composer packages with local `modules/` and classmap/PSR-4 entries | Must prove there is no duplicate registration, class shadowing or hidden fork. |
+| High | Shared package versions appear as broad `^1.0` constraints | Need lockfile commit refs and package compatibility policy; version range alone does not prove compatible APIs. |
+| High | Filament/Livewire adapters are separately versioned from capability cores | Need explicit core/adapter compatibility contracts and conformance tests. |
+| Medium | Root static-analysis/test configuration exists across hosts | Need actual CI workflow results, not config-file presence. |
+| Medium | Boilerplate contains both framework-neutral modules and UI-specific adapters | Keep domain/core behavior independent from Filament presentation packages. |
+
+### 11.6 Next audit actions
+
+1. Capture the remaining HEAD commit SHAs and metadata for all 19 repositories, including private Liberu Platform through the authorized connection.
+2. Fetch and compare every `composer.json` and `composer.lock` in a machine-readable report; extract dependency names, versions, source refs, platform requirements, path/VCS repositories, autoload and package-discovery settings.
+3. Enumerate each host's `modules/`, `app/`, `bootstrap/`, Filament panel provider and workflow directories; compare module directory hashes and namespace declarations to package sources.
+4. Audit the 51 Boilerplate module directories individually for manifests, service providers, migrations, tests, UI adapter dependencies and lifecycle hooks.
+5. Trace the most central packages first: Module Manager, Identity Core, Organizations/Teams, Roles/Permissions, Tenancy, Audit, API Access, Settings, Sessions/Devices, Localization, Notifications, Scheduler/Queues, Search, Webhooks and Integrations.
+6. Inspect module enable/disable code and tests; do not claim optional-module isolation based on config names or UI toggles alone.
+7. Run no migrations or runtime-changing commands during this evidence pass. Build/test checks should be executed in isolated CI or disposable environments and recorded separately.
+8. Update #34/#35 and this register with immutable evidence and create only source-owner follow-up issues once divergence is confirmed.
+
