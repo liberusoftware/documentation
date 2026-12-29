@@ -900,3 +900,15 @@ CRM API controllers do contain some independent tenant checks (for example, Cont
 `TenantContext::forUser()` also trusts the resolved `currentTeam` relationship without verifying that the authenticated user is still a member of that team. The replacement must validate membership (or use a host-provided trusted tenant resolver) before setting context; a stale or tampered `current_team_id` must not grant tenant access.
 
 Positive finding: both `SetTenantContext` and `SetPermissionsTeamContext` implement `terminate()` cleanup. The former clears `TenantContext`; the latter resets Spatie's permission team ID. The `TenantAware` queue middleware also restores/clears job context. Preserve these protections and add tests for exceptions, long-lived workers and consecutive requests/jobs so one tenant can never leak into another request.
+
+
+### 19.4 Strict module validation is not consistently enforced in CI
+
+A pinned search of all fourteen Module Manager hosts found:
+- Ecommerce and SAP invoke `php artisan module:validate --strict` in GitHub Actions workflows.
+- Accounting ERP, Automation and Genealogy include `php artisan module:validate` in release/verification scripts, but without `--strict`.
+- No equivalent strict invocation was found in Boilerplate, Billing, Browser Game, Control Panel, CRM, Maintenance, Music DAW, Real Estate or Social Network.
+
+`composer validate --strict` is not a substitute; it validates Composer metadata, not the Module Manager provider-discovery/lifecycle contract.
+
+Add the strict command to the canonical CI workflow for every Module Manager host. The command should run after Composer install and before application tests. Its failure must block release.
