@@ -848,3 +848,10 @@ The resource delegates authorization to the `UserPolicy` in `users-roles`, which
 - User resource tests bypass Gate with `Gate::before(fn () => true)`; add real policy tests without a global Gate bypass.
 - Verify global/system roles (`team_id = null`) and team-scoped roles cannot be confused by the permission context middleware.
 - Verify the `PrivilegedActor` bypass is limited to the intended platform role and cannot be obtained by implementing the interface without an audited privileged identity source.
+
+
+### 22.4 Fleet scope of the missing permission catalog
+
+The lock inventory confirms `liberusoftware/roles-permissions` and `roles-permissions-filament` are installed in 13 Composer hosts. A pinned path check for `config/permissions.php` found it only in CRM; it is absent in the other 12 consumers: Boilerplate, Accounting ERP, Automation, Billing, Browser Game, Control Panel, Genealogy, Maintenance, Music DAW, Real Estate, SAP and Social Network.
+
+This is therefore a shared-package integration requirement missing from twelve hosts, not just a Boilerplate local omission. Either ship/publish a canonical default config from the package or make each host provide a required config with a validation command. The package should fail validation with a clear error rather than silently producing an empty catalog.
