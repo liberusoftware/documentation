@@ -272,3 +272,16 @@ This is a hidden host dependency and a likely source of host-specific resource d
 
 
 The path-package review also confirmed explicit Composer path repositories: Browser Game overrides Organizations/Teams and Theme Support from local directories alongside its product-owned `modules/browser-game-*` packages; Real Estate overrides Localization Core Livewire from a local path with `symlink: false`. Treat the former as host extensions requiring a documented contract and the latter as a fork requiring reconciliation, not as ordinary package version drift.
+
+
+## 10. Additional authorization/configuration findings
+
+Two further host-level issues were found in Boilerplate:
+
+1. The Roles/Permissions catalog reads `config/permissions.php`, but that file is absent from Boilerplate's tracked config tree and the package provider does not merge/publish one. Its tests manually inject the config, masking the production gap. Without it, the permission catalog and Filament role builder receive empty groups/actions.
+2. Identity Core Filament deliberately leaves UserResource unscoped to a tenant so platform administrators can manage users across teams. The tests assert global visibility but use a global Gate bypass; they do not prove that an ordinary team administrator cannot see the same global user list. The policy uses generic `ViewAny:User` permission checks, so this must be explicitly platform-only or use a custom query scoped to the actor's teams.
+
+**Backlog addition — P1-G: close permission catalog and global UserResource authorization gaps**
+- **Owner:** Roles/Permissions + Users/Roles + Identity Core Filament maintainers.
+- **Dependencies:** explicit platform-vs-team role policy decision.
+- **Acceptance:** ship/publish a real permission catalog config and test production boot without test-time config injection; restrict global UserResource to platform super-admins or scope its query to owned/member teams; test negative cases for team admins, managers, members and users with permissions in another team. Remove global Gate bypasses from authorization tests.
