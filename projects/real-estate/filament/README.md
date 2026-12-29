@@ -8,7 +8,7 @@ Each file defines the optional Filament 5 presentation package for exactly one m
 
 | Module document | Source/target reference | Related plans |
 | --- | --- | --- |
-| [.graphify source index reference](.graphify.md) | [Target/source map](../SOURCE-MAPPING.md#.graphify) | [core](../core/.graphify.md) · [api](../api/.graphify.md) · [nextjs](../nextjs/.graphify.md) |
+| [.graphify source index reference](.graphify.md) | [Target/source map](../SOURCE-MAPPING.md) | [core](../core/.graphify.md) · [api](../api/.graphify.md) · [nextjs](../nextjs/.graphify.md) |
 | [Activity Comments Filament](activity-comments.md) | [liberusoftware/activity-comments-filament](../../../modules/source/liberusoftware--activity-comments-filament.md) | [core](../core/activity-comments.md) · [api](../api/activity-comments.md) · [nextjs](../nextjs/activity-comments.md) |
 | [Analytics Core Filament](analytics-core.md) | [liberusoftware/analytics-core-filament](../../../modules/source/liberusoftware--analytics-core-filament.md) | [core](../core/analytics-core.md) · [api](../api/analytics-core.md) · [nextjs](../nextjs/analytics-core.md) |
 | [Analytics Google Filament](analytics-google.md) | [liberusoftware/analytics-google-filament](../../../modules/source/liberusoftware--analytics-google-filament.md) | [core](../core/analytics-google.md) · [api](../api/analytics-google.md) · [nextjs](../nextjs/analytics-google.md) |
