@@ -300,3 +300,11 @@ A pinned pass across all 13 Roles/Permissions host User models found that each d
 
 
 Tenant resolution must also verify that the authenticated actor is still a member of the resolved team; do not trust a stale/tampered `current_team_id`. Preserve the existing positive behavior where middleware terminators clear TenantContext and Spatie's permission team ID, and retain the queue middleware's restore/clear behavior. Add consecutive-request/job tests to prevent context leakage in long-lived workers.
+
+
+CI validation coverage is also uneven: only Ecommerce and SAP run `php artisan module:validate --strict` in GitHub Actions. Accounting ERP, Automation and Genealogy run the command without `--strict` in verification scripts. No strict invocation was found for the other nine Module Manager hosts. `composer validate --strict` does not replace this lifecycle check.
+
+**Backlog addition — P1-H: enforce strict module validation in CI**
+- **Owner:** Module Manager maintainers + all fourteen host owners.
+- **Dependencies:** P0-C provider-discovery exclusions.
+- **Acceptance:** every Module Manager host runs `php artisan module:validate --strict` after Composer install and before tests/release; the command verifies provider discovery and module manifest constraints; failure blocks merge/release.
