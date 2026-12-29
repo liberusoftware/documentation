@@ -69,3 +69,7 @@ Liberu Patient and mobile/wearable clients support general health tracking along
 - **Results & home vitals logging:** Home blood pressure, blood glucose, SpO2, weight, peak flow, symptoms, and plain-language views of clinician-released lab/diagnostic results.
 - **Prescription & adherence prompting:** Scheduled medication reminders, repeat-prescription/refill lead-time prompts, missed-dose guidance, and adherence logs—strictly informational, with zero autonomous prescribing or dose changes and zero PHI in lock-screen push payloads.
 - **Provenance separation:** Every patient-logged or wearable measurement carries explicit `patient_manual` or `wearable_*` provenance so clinicians never confuse consumer sensor readings with verified clinical observations.
+
+## Technical specification authority
+
+The authoritative module-by-module design is maintained in [Independent Module Technical Specifications](MODULE-SPECIFICATIONS.md), alongside this product scope and the [cross-project module ownership and duplication analysis](../../architecture/CROSS-PROJECT-MODULE-REUSE.md). Use those documents when implementing package boundaries, data ownership, public contracts, invariants, dependencies and acceptance tests. A specification is not proof that a package is implemented or released.
