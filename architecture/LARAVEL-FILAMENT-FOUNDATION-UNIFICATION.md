@@ -937,3 +937,11 @@ These category changes do not change runtime behavior by themselves; they make p
 
 
 Ecommerce needs a specific resolution: it has two `module_type: feature`, `default_enabled: false` provider adapters and its `TeamModuleOffers` page explicitly says global module on/off is handled by the Modules page. However, no `ModuleManagement::ABILITY` Gate is defined in the pinned host, so the Module Manager page fails closed and is inaccessible. `TeamModuleOffers` only controls whether already-booted definitions are offered to teams; it does not boot a default-disabled Composer module. Define the host Gate and test the global activation path, or explicitly make deployment configuration the only global activation mechanism and update the UI/docs to match.
+
+
+Ecommerce's authorization layering was also inspected:
+- the platform Team Module Offers page checks `StoreAccess::platform(..., 'manage_modules')` and rechecks authorization inside the mutation method;
+- the team Integrations page checks `StoreAccess::allows(..., TeamPermission::STORE_MANAGE, $team)` and authorizes again when resolving the team;
+- DropXL/Printful import pages require per-store `MANAGE_CATALOGUE` permission and check `ModuleState::isActive()` before using provider credentials or importing products.
+
+This is a good example of platform availability, team activation/configuration and store-level action authorization being separate. Keep the service layer authorization-neutral only if every public entrypoint continues to authorize explicitly.
