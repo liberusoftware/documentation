@@ -285,3 +285,6 @@ Two further host-level issues were found in Boilerplate:
 - **Owner:** Roles/Permissions + Users/Roles + Identity Core Filament maintainers.
 - **Dependencies:** explicit platform-vs-team role policy decision.
 - **Acceptance:** ship/publish a real permission catalog config and test production boot without test-time config injection; restrict global UserResource to platform super-admins or scope its query to owned/member teams; test negative cases for team admins, managers, members and users with permissions in another team. Remove global Gate bypasses from authorization tests.
+
+
+The permission catalog gap is fleet-wide: Roles/Permissions and its Filament adapter are locked in 13 Composer hosts, but only CRM has `config/permissions.php`. The other twelve consumers are Boilerplate, Accounting ERP, Automation, Billing, Browser Game, Control Panel, Genealogy, Maintenance, Music DAW, Real Estate, SAP and Social Network. Resolve this in the package contract or require a validated host config in every consumer.
