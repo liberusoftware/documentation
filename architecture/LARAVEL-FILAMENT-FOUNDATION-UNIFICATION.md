@@ -861,7 +861,7 @@ This is therefore a shared-package integration requirement missing from twelve h
 
 ### 22.5 Legacy TeamsPermission middleware is fail-open and not wired in Boilerplate
 
-`organizations-teams/src/Http/Middleware/TeamsPermission.php` was inspected. At the pinned Boilerplate ref, no production registration/use of this middleware was found; references are limited to the package and tests. The adjacent `SetPermissionsTeamContext` class is only a thin compatibility subclass of the Tenancy middleware, so Tenancy remains the canonical owner of Spatie team context.
+`organizations-teams/src/Http/Middleware/TeamsPermission.php` was inspected. It is not registered in Boilerplate production at the pinned ref, but CRM's `AppPanelProvider` registers it in the App panel's `authMiddleware`. The adjacent `SetPermissionsTeamContext` class is only a thin compatibility subclass of the Tenancy middleware, so Tenancy remains the canonical owner of Spatie team context.
 
 If `TeamsPermission` is ever registered, it has unsafe fail-open branches:
 - no current team returns `$next($request)`;
@@ -962,3 +962,6 @@ A recursive tree inventory at the pinned Boilerplate HEAD was not truncated (2,4
 The machine-readable inventory is [`architecture/data/boilerplate-module-structure-inventory.csv`](data/boilerplate-module-structure-inventory.csv). It records file counts, provider/test/migration footprints and manifest/README presence for every module. The package trees match the separately published source trees at the lockfile refs, so these structural counts apply to both the tracked Boilerplate checkouts and their package sources.
 
 This is a structural inventory only. It does not establish code quality, line coverage, runtime correctness, migration reversibility or API stability; those require package-level review and CI execution.
+
+
+CRM's permission catalog explicitly mints snake-case names such as `view_contact`, while `TeamsPermission` looks for colon/case names such as `view:Contact`. The middleware therefore does not find the configured catalog permission and falls through to `$next($request)`. CRM's `EnforcesResourcePermissions` trait separately checks the snake-case catalog and composes with parent resource policies, which may protect resources that use it; however, any resource without that trait relies on the ineffective middleware. In addition, the no-current-team branch allows the request through. Treat this as an active authorization conformance defect in CRM's App panel, not as a proven data breach; enumerate every discovered resource and test denied/allowed actions under real team context.
