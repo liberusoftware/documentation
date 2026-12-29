@@ -230,3 +230,30 @@ Do not begin Phase 1 consolidation until all of the following are true:
 - [ ] No Phase 1 source consolidation is inferred from this audit report.
 
 **Current decision:** Phase 0 remains open. This report is the Laravel PHP / Filament slice of the evidence, not an overall ecosystem sign-off.
+
+
+## 8. Completed targeted Liberu lock graph comparison
+
+The machine-readable inventory is committed at [`architecture/data/laravel-filament-composer-lock-inventory.csv`](data/laravel-filament-composer-lock-inventory.csv). It covers all 16 Composer hosts, including pinned HEAD, Composer/lock blob SHAs, lock content hash, production/development scope, every locked Liberu package, Laravel/Filament/Livewire versions, direct constraints and source/dist references.
+
+The inventory contains 2,662 rows, 1,771 distinct Liberu package names and 168 packages shared by at least two hosts. No direct Liberu requirement was missing from its host lockfile.
+
+The full comparison expands the initial version-drift list to eight packages:
+- `application`: v1.10.3 in Control Panel, CRM and Real Estate versus v2.1.1 in ten other product hosts.
+- `identity-core-filament`: v1.8.3 versus v1.8.4.
+- `integrations`: Genealogy remains on v1.8.4 while other hosts use v1.15.3.
+- `localization-core-livewire`: Real Estate uses a divergent local path fork at v1.4.1.
+- `organizations-teams` and `theme-support`: Browser Game uses local path overlays at older manifest versions; package-owned files match canonical source except for metadata and a separate host extension subtree.
+- `module-billing-invoicing` and `module-billing-orders`: Billing uses v0.1.0 while SAP uses v0.2.2 with different source refs.
+
+The inventory also found 30 local path-package rows: 27 product-owned Browser Game modules, two shared Browser Game package overlays, and the Real Estate Localization Livewire fork. The full evidence and proposed reconciliation are in §20 of the detailed architecture audit.
+
+### Updated backlog additions
+
+- **P1-E1 — Resolve `application` v1/v2 compatibility:** owner: Application package + Control Panel/CRM/Real Estate owners. Acceptance: document API breakpoints, migrate consumers or preserve v1 support, add compatibility tests and align constraints.
+- **P1-E2 — Reconcile Integrations and Identity Filament drift:** owner: respective package maintainers + Genealogy/older-host owners. Acceptance: changelog review, version matrix, API compatibility tests and approved baseline.
+- **P1-E3 — Resolve Billing module release split:** owner: Billing and SAP product owners. Acceptance: approve shared domain ownership, release compatibility contract and tests for both v0.1/v0.2 consumers.
+- **P1-E4 — Standardize Browser Game host overlays:** owner: Browser Game + Organizations/Teams + Theme Support maintainers. Acceptance: host extension contract, no duplicated core code, explicit compatibility/version metadata.
+- **P1-E5 — Re-home Real Estate localization fork:** owner: Real Estate + Localization package maintainers. Acceptance: generic behavior moved to canonical adapter or explicitly owned Filament adapter; remove same-name local fork; tests cover optional locale list and Filament UI.
+
+This completes the targeted Liberu package lock comparison, not the full third-party dependency audit. Non-Liberu transitive dependency security/version review remains outside this CSV and must be handled by each host's dependency/CI process.
