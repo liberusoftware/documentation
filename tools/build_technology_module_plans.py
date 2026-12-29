@@ -163,87 +163,27 @@ def upsert_block(text: str, start_marker: str, end_marker: str, block_body: str)
 
 
 def update_bullet_sections(text: str, labels: list[str], layer: str) -> str:
-    if len(labels) <= 1:
+    """Keep generated navigation concise; never invent feature-level UI behavior from a label."""
+    if not labels:
         return text
-    if layer == 'filament':
-        surf_lines = [
-            f'- **{label}:** resource/table/form/action or page behavior for this module\'s authorized workflow.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.'
-            for label in labels
-        ]
+    scope = ', '.join(f'`{safe(label)}`' for label in labels)
+    scope_lines = [f'- **Declared capability scope:** {scope}.']
+    evidence_lines = [
+        '- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.'
+    ]
+    for heading in ('## 2. Module-specific surfaces', '## 2. Module-specific interactions'):
         text = re.sub(
-            r'(## 2\. Module-specific surfaces\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
+            r'(' + re.escape(heading) + r'\n\n)(?:- \*\*[^\n]+\n)+',
+            lambda m: m.group(1) + '\n'.join(scope_lines) + '\n',
             text,
         )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer == 'livewire':
-        surf_lines = [
-            f'- **{label}:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.'
-            for label in labels
-        ]
-        text = re.sub(
-            r'(## 2\. Module-specific interactions\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
-            text,
-        )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer in ('react', 'vue'):
-        fw = 'React' if layer == 'react' else 'Vue'
-        surf_lines = [
-            f'- **{label}:** page, component, hook, form, and failure-state behavior for this module\'s authorized workflow.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: map the matching API query/action to a focused {fw} page, component, hook, or Inertia form.'
-            for label in labels
-        ]
-        text = re.sub(
-            r'(## 2\. Module-specific surfaces\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
-            text,
-        )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer == 'nuxt':
-        surf_lines = [
-            f'- **{label}:** page/component/composable/API-action behavior for this module\'s authorized workflow.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.'
-            for label in labels
-        ]
-        text = re.sub(
-            r'(## 2\. Module-specific surfaces\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
-            text,
-        )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer == 'api':
-        api_lines = [f'- {label}' for label in labels]
+    text = re.sub(
+        r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
+        lambda m: m.group(1) + '\n'.join(evidence_lines) + '\n',
+        text,
+    )
+    if layer == 'api':
+        api_lines = [f'- {safe(label)}' for label in labels]
         text = re.sub(
             r'(The domain capability includes:\n\n)(?:- [^\n]+\n)+',
             lambda m: m.group(1) + '\n'.join(api_lines) + '\n',
@@ -356,17 +296,12 @@ def main():
                 feat_lines = [
                     '## Cross-technology implementation plan and feature matrix',
                     '',
-                    'Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module\'s persistence.',
+                    'The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.',
                     '',
-                    '### Feature and domain aspect breakdown',
+                    '### Declared feature scope',
                     '',
-                    '| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |',
-                    '| --- | --- | --- |',
                 ]
-                for lbl in labels:
-                    feat_lines.append(
-                        f'| **{safe(lbl)}** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `{safe(lbl.lower())}`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |'
-                    )
+                feat_lines.extend(f'- **{safe(lbl)}**' for lbl in labels)
                 feat_lines += [
                     '',
                     '### Technology delivery matrix',
@@ -397,18 +332,14 @@ def main():
             core_path = ROOT / 'projects' / project / 'core' / f'{stem}.md'
             if core_path.exists() and '<!-- documentation-kind: source-index -->' not in core_path.read_text():
                 core_lines = [
-                    '## Module features, domain aspects, and source architecture',
+                    '## Module-specific implementation evidence',
                     '',
-                    '### Feature and domain aspect implementation matrix',
+                    'This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.',
                     '',
-                    '| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |',
-                    '| --- | --- | --- |',
+                    '### Declared capability scope',
+                    '',
                 ]
-                for lbl in labels:
-                    core_lines.append(
-                        f'| **{safe(lbl)}** | Model `{safe(lbl.lower())}` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |'
-                    )
-                core_lines += ['']
+                core_lines.extend(f'- **{safe(lbl)}**' for lbl in labels)
                 core_lines += render_source_evidence_block(
                     ev, include_routes=False, extra_title='migration', extra_links=ev['migrations']
                 )
@@ -432,15 +363,15 @@ def main():
                     api_extra = [
                         '## Product API backend and feature-to-operation plan',
                         '',
-                        f'This API contract is composed into [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-{slug}-laravel-go`) and Rust (`project-{slug}-laravel-rust`) backends ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)) to serve [`project-{slug}-next-react`](https://github.com/liberusoftware/project-{slug}-next-react), [`project-{slug}-nuxt-vue`](https://github.com/liberusoftware/project-{slug}-nuxt-vue), [`project-{slug}-mobile-react`](https://github.com/liberusoftware/project-{slug}-mobile-react), [`project-{slug}-mobile-flutter`](https://github.com/liberusoftware/project-{slug}-mobile-flutter), [`project-{slug}-dart-mobile`](https://github.com/liberusoftware/project-{slug}-dart-mobile), and [`project-{slug}-dart-desktop`](https://github.com/liberusoftware/project-{slug}-dart-desktop).',
+                        f'This API contract is composed into [project-{slug}-laravel-api](https://github.com/liberusoftware/project-{slug}-laravel-api) (Laravel PHP), or served with /api/v1 parity by the compiled Go and Rust hosts ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)).',
                         '',
-                        '| Feature / aspect | HTTP query and command contract | DTO projection, concurrency & error semantics |',
-                        '| --- | --- | --- |',
+                        '### Declared API capability scope',
+                        '',
+                        'These labels are domain scope only. Define concrete operations, paths, DTO fields, permissions and concurrency behavior from observed source or a separately approved proposal.',
+                        '',
                     ]
-                    for lbl in labels:
-                        api_extra.append(
-                            f'| **{safe(lbl)}** | Expose workspace-scoped read query and explicit command endpoint for `{safe(lbl.lower())}` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |'
-                        )
+                    api_extra.extend(f'- {safe(lbl)}' for lbl in labels)
+                    api_extra += ['']
                     updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(api_extra))
                 if updated != orig:
                     api_path.write_text(updated)
