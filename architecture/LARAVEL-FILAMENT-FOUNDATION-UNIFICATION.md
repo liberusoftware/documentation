@@ -584,3 +584,64 @@ The finding in §13.4 should be treated as a release blocker for feature-module 
 ### 16.5 Permission context and privileged actor composition
 
 Boilerplate's User model explicitly implements `PrivilegedActor` and extends the Users/Roles base model, whose trait provides team-independent role lookup and `isSuperAdmin()`. The Roles/Permissions provider grants a Gate-before bypass only to this interface. This is a valid explicit composition, but all product hosts must prove that their authenticated model implements the contract or deliberately supply an equivalent adapter. The cross-team super-admin bypass must remain explicit, audited and covered by negative tests for ordinary administrators and users with roles in only another team.
+
+
+## 17. Filament host composition audit across product repositories
+
+### 17.1 Module plugin registration is duplicated across hosts
+
+At the pinned refs, ten hosts contain byte-identical `app/Filament/ModulePlugins.php` (same Git blob SHA `d55e9cc8d4d74547ff67f810d5cffc1d7fdec2d2`):
+- Boilerplate
+- Accounting ERP
+- Automation
+- Browser Game
+- Control Panel
+- Genealogy
+- Maintenance
+- Music DAW
+- SAP
+- Social Network
+
+That implementation injects `ModuleRegistry` and calls `resolve(config('modules.enabled'), config('modules.disabled'))`. It does not consume the database activation choices held by `ModuleActivations` / `ModuleInventory`. The same mismatch identified in §13.4 is therefore replicated in ten hosts.
+
+Three further Module Manager hosts use variants with the same static-config problem:
+- CRM uses `ModuleRegistry` and static config, then has a `discoverForPanel()` routine that scans every `modules/*/composer.json` and registers discovered Filament resources/pages without filtering against the active module inventory.
+- Billing uses `ModuleRegistry` and static config. Its `discoverApplicationComponents()` scans all `modules/billing-*/src/Filament/{Admin|App}/{Resources|Pages|Widgets}` directories without checking the module's runtime activation.
+- Real Estate's nested `real-estate-application` package uses `ModuleRegistry` and static config.
+
+Thus **13 of the 14 hosts requiring Module Manager** use a Filament plugin composition path that is not driven by the same database-resolved module inventory as provider boot. The fourteenth, Ecommerce, is a materially better reference implementation.
+
+### 17.2 Ecommerce is the strongest current reference for layered module lifecycle
+
+Ecommerce's `ModulePlugins` injects `ModuleInventory` and enumerates its `booted` manifests, rather than independently resolving the registry from static config. It then adds product-specific definitions implementing `ProvidesPanelPlugins`.
+
+Its `TeamModules` service makes an explicit distinction between:
+1. packages installed and booted in the deployment;
+2. modules made available by the platform;
+3. modules enabled/configured by a team;
+4. stores inheriting their team's module state.
+
+It rejects module settings/activation when the team or module is not active and keeps team-level state separate from Composer installation. The service documentation says callers authorize, so all controllers/pages/actions that call it still need authorization review. Its plugin list is deployment-wide; team-level visibility and access to individual module resources must be enforced by the resource/page layer.
+
+Use Ecommerce's `ModuleInventory` consumption and explicit team availability/activation distinction as a design reference, but extract the shared mechanics into the canonical Module Manager Filament adapter rather than copying Ecommerce's product-specific TeamModules implementation into Boilerplate.
+
+### 17.3 Other host composition patterns
+
+- **Billing:** Module Manager is explicitly registered in `bootstrap/providers.php`; panel providers are inside `modules/billing-filament`. The billing aggregator auto-discovers all billing module components, regardless of module activation. It needs to discover only active modules or use module-owned Filament plugin declarations.
+- **CRM:** Module Manager is explicitly registered, but the host combines manifest plugins, hard-coded product resources/pages, and package-wide resource/page scanning. This creates a second discovery path that bypasses runtime enablement. Replace scanning with active-inventory-aware discovery or package-owned plugin declarations.
+- **Real Estate:** The application/panel composition lives in the `real-estate-application` package rather than root `app/Providers`; its plugin aggregator uses static config. Preserve the product application boundary, but make its plugin list consume ModuleInventory.
+- **CMS:** At its pinned ref it does not require Module Manager or Module Manager Filament. It explicitly registers `UsersRolesServiceProvider` and uses a CMS-owned `CmsAdminPlugin`; the host's panel providers manually compose the CMS UI. Treat this as a separate module-lifecycle migration, not as a host already following the shared Module Manager contract.
+- **Liberu Platform:** No Module Manager package is required at its pinned older ref; it is also a framework-version outlier (§14.2).
+- **Banking, Healthcare and Music Label:** README-only roots at their pinned refs; no host panel/plugin architecture can be audited yet.
+
+### 17.4 Required canonical Filament adapter contract
+
+Move the common panel plugin resolution into `liberusoftware/module-manager-filament` (or a small package with that exact adapter boundary). It must:
+- consume the already resolved `ModuleInventory`, not re-resolve `ModuleRegistry` from static config;
+- return only plugin classes from booted/active modules for the requested panel;
+- reject duplicate plugin IDs and invalid plugin types;
+- provide an explicit extension point for product-specific plugin definitions without bypassing deployment activation;
+- support active-inventory-aware resource/page/widget discovery, or require packages to register them through a plugin class;
+- ensure database activation, configuration overrides, required modules, dependency failures and Laravel package-discovery exclusions produce the same result for provider boot and panel registration.
+
+**Acceptance tests:** default-enabled feature module, default-disabled feature module, database-disabled module, database-enabled module, config-disabled module, required module, missing dependency, provider failure, duplicate plugin ID, and a Filament resource/page belonging to a disabled module. Run against both Admin and App panels. No disabled module may register a provider, plugin, resource, page, widget, route or menu entry unless an explicit documented exception exists.
