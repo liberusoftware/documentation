@@ -763,3 +763,20 @@ Each issue states user outcome, owning package, category, dependencies, public s
 ## Source-backed reuse review
 
 Before introducing another implementation, review [shared ownership and consolidation](SHARED-MODULES.md) and the [pinned source comparison](SHARED-MODULE-COMPARISON.md). Existing application module copies may differ even when their Composer identities match. Preserve product capabilities and data while resolving those differences.
+
+
+## Documentation quality contract
+
+A module specification is a capability contract, not a copy of the framework checklist. Put reusable DDD, Laravel, authorization, tenancy, testing, migration, observability and release rules in this architecture document and the relevant language/framework standards. A module page must link to those canonical rules rather than reproducing them.
+
+Each domain module specification must prioritize evidence and capability-specific design:
+
+1. **Evidence status:** identify pinned source repositories/commits and distinguish observed implementation from proposed design. If no source is matched, say so explicitly; never describe a proposal as an existing table, endpoint or behavior.
+2. **Persistence:** name the actual or proposed tables, columns, types, nullability, uniqueness, foreign keys, indexes, retention and ownership boundary. Mark every unverified schema as proposed.
+3. **Domain model:** define capability-specific aggregates, identifiers, value objects, invariants and lifecycle transitions. Avoid generic sentences that interpolate the feature name into a template.
+4. **Application boundary:** list concrete commands, queries, input/output DTOs, authorization policy, transaction boundary, idempotency and concurrency behavior.
+5. **Events and integrations:** name event types, payload/version, outbox timing, consumer idempotency and external-provider reconciliation.
+6. **Adapters:** describe only the actual or proposed screens, HTTP operations, route ownership, payload fields and error semantics for that adapter. Do not infer endpoints from feature labels.
+7. **Verification:** provide capability-specific invariant, authorization, tenancy, concurrency, failure/recovery and migration tests.
+
+Generated documents may share front matter and navigation metadata, but the body must not repeat generic checklists or present mechanically interpolated aspect matrices as implementation detail. When evidence is unavailable, use a short evidence gap with concrete discovery questions and acceptance criteria. Keep the full reusable checklist here and in standards; keep product/module files focused on what differs.
