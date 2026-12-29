@@ -10,7 +10,7 @@ Each file defines the optional API presentation package for exactly one matching
 
 | Module document | Source/target reference | Related plans |
 | --- | --- | --- |
-| [.graphify source index reference](.graphify.md) | [Target/source map](../SOURCE-MAPPING.md#.graphify) | [core](../core/.graphify.md) · [nextjs](../nextjs/.graphify.md) |
+| [.graphify source index reference](.graphify.md) | [Target/source map](../SOURCE-MAPPING.md) | [core](../core/.graphify.md) · [nextjs](../nextjs/.graphify.md) |
 | [Activity Comments API](activity-comments.md) | [liberusoftware/activity-comments-api](../../../modules/source/liberusoftware--activity-comments-api.md) | [core](../core/activity-comments.md) · [nextjs](../nextjs/activity-comments.md) |
 | [Analytics Core API](analytics-core.md) | [liberusoftware/analytics-core-api](../../../modules/source/liberusoftware--analytics-core-api.md) | [core](../core/analytics-core.md) · [nextjs](../nextjs/analytics-core.md) |
 | [Analytics Google API](analytics-google.md) | [liberusoftware/analytics-google-api](../../../modules/source/liberusoftware--analytics-google-api.md) | [core](../core/analytics-google.md) · [nextjs](../nextjs/analytics-google.md) |
