@@ -35,5 +35,6 @@ The checker validates local inline and reference-style file targets, Markdown he
 - Run the checker against the complete checkout and resolve every reported broken target, heading anchor and reference definition.
 - Reconcile the full 20,375-file inventory against current Git state; do not use the retained 16-project JSON as a current count.
 - Align all project adapter directories with actual repository provisioning. Mark planned adapters as planned and never imply that an index page proves an implementation exists.
-- Replace repetitive generated prose at the generator/template level, then regenerate only after reviewing the diff and preserving source-backed module evidence.
+- Run `python3 tools/compact_module_specs.py` as a dry-run, review its exact-match candidates, then use `--apply` only after reviewing the list; it compacts the fingerprinted generic DDD/Laravel/security checklist in core/API specs without touching capability-specific sections.
+- Keep `tools/build_technology_module_plans.py` as the source of future generated plans; it now emits declared capability lists and source evidence instead of generic feature-interpolated matrices.
 - Re-run source mapping, module fence, schema, API example and Ecommerce preservation checks before release.
