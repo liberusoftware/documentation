@@ -8,6 +8,7 @@ import subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
 LAYERS=('core','api','filament','livewire','react','vue','nuxt','nextjs','react-native','flutter')
+HOST_INDEX_LAYERS=('laravel-rust','laravel-go','dart-desktop','dart-mobile')
 
 
 def normal(value,project):
@@ -56,6 +57,14 @@ def main():
                 fence_checked+=1
                 if layer=='api' and ('example-value' in text or 'additionalProperties: true' in text):
                     failures.append(f'{page.relative_to(ROOT)}: invented payload/unrestricted prototype remains')
+        host_indexes=0
+        for layer in HOST_INDEX_LAYERS:
+            index=ROOT/'projects'/project/layer/'README.md'
+            if not index.is_file():
+                failures.append(f'{project}/{layer}: missing host-layer planning index')
+            else:
+                host_indexes+=1
+        counts[project]['host_indexes']=host_indexes
         features={p.stem for p in (ROOT/'projects'/project/'features').glob('*.md') if p.name!='README.md' and '<!-- documentation-kind: source-index -->' not in p.read_text()}
         if not features.issubset(stems):failures.append(project+': feature has no source/design mapping')
         user_folder=ROOT/'user-guides/projects'/project/'modules'
