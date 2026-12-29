@@ -638,8 +638,8 @@ def main():
                 adapter_lines = [
                     '## Source-backed domain contract and adapter status',
                     '',
-                    f'**Domain module:** \`{domain_mod}\`',
-                    f'**Host repository:** [\`{host_repository}\`](https://github.com/liberusoftware/{host_repository})',
+                    f'**Domain module:** `{domain_mod}`',
+                    f'**Host repository:** [`{host_repository}`](https://github.com/liberusoftware/{host_repository})',
                     f'**Capability module package:** {skeleton_reference}',
                     f'**Host source status:** {host_status}',
                     '',
