@@ -291,3 +291,6 @@ The permission catalog gap is fleet-wide: Roles/Permissions and its Filament ada
 
 
 A legacy `TeamsPermission` middleware in Organizations/Teams is not registered in Boilerplate production at the pinned ref, but its implementation is fail-open when there is no current team or when the expected permission is absent. It also expects colon-style permission names while the canonical PermissionCatalog mints underscore-style names. Retire it or rewrite it around the canonical authorization contract before any host wires it into routes.
+
+
+A positive authorization conformance check: all 13 hosts that install Roles/Permissions implement its `PrivilegedActor` contract on their host User model. Ecommerce does not install that package and is not counted. This validates the host super-admin Gate contract at the static source level, but does not replace real policy tests for the globally unscoped UserResource.
