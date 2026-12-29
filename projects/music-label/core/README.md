@@ -1,6 +1,6 @@
 # Liberu Music Label — Core Domain Modules
 
-Authoritative domain aggregates, value objects, migrations, policies, actions, queries, and outbox events.
+Authoritative domain aggregates, value objects, migrations, policies, actions, queries, and outbox events. See the [independent module technical specifications](../MODULE-SPECIFICATIONS.md) for module ownership, lifecycle, rights/royalty invariants, dependencies and verification requirements.
 
 | Module | Category | Scope |
 | --- | --- | --- |
