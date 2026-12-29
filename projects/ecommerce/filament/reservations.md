@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Cart/checkout/order reservations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Extension:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Release:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Concurrency:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Oversell prevention:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Cart/checkout/order reservations`, `Expiry`, `Extension`, `Conversion`, `Release`, `Concurrency`, `Oversell prevention`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `cart-checkout-order-reservations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `extension`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `release`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `concurrency`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `oversell-prevention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-reservations-filament`](https://github.com/liberusoftware/module-ecommerce-reservations-filament) (`liberusoftware/ecommerce-reservations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/reservations.md) · [API plan](../api/reservations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Cart/checkout/order reservations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cart/checkout/order reservations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Extension** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `extension`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Release** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `release`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Concurrency** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `concurrency`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Oversell prevention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `oversell prevention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cart/checkout/order reservations**
+- **Expiry**
+- **Extension**
+- **Conversion**
+- **Release**
+- **Concurrency**
+- **Oversell prevention**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

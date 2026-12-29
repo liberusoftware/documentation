@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Access services:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Coverage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Installation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **RADIUS/AAA:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Usage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Equipment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Network adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Access services`, `Coverage`, `Installation`, `RADIUS/AAA`, `Usage`, `Equipment`, `Network adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `access-services`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `coverage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `installation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `radius-aaa`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `usage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `equipment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `network-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/isp.md) · [API plan](../api/isp.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Access services** | Expose a focused Livewire 4 component and namespaced Blade default view for `access services` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Coverage** | Expose a focused Livewire 4 component and namespaced Blade default view for `coverage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Installation** | Expose a focused Livewire 4 component and namespaced Blade default view for `installation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **RADIUS/AAA** | Expose a focused Livewire 4 component and namespaced Blade default view for `radius/aaa` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Usage** | Expose a focused Livewire 4 component and namespaced Blade default view for `usage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Equipment** | Expose a focused Livewire 4 component and namespaced Blade default view for `equipment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Network adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `network adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Access services**
+- **Coverage**
+- **Installation**
+- **RADIUS/AAA**
+- **Usage**
+- **Equipment**
+- **Network adapters**
 
 ### Observed domain and transport source evidence
 

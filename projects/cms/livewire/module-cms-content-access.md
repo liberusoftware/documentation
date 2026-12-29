@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Per-site/type/record/field visibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audience rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scheduled access:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Private links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Content partitioning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preview authorization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Per-site/type/record/field visibility`, `Audience rules`, `Scheduled access`, `Private links`, `Content partitioning`, `Preview authorization`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `per-site-type-record-field-visibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audience-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scheduled-access`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `private-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `content-partitioning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preview-authorization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-content-access.md) · [API plan](../api/module-cms-content-access.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Per-site/type/record/field visibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `per-site/type/record/field visibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audience rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `audience rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scheduled access** | Expose a focused Livewire 4 component and namespaced Blade default view for `scheduled access` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Private links** | Expose a focused Livewire 4 component and namespaced Blade default view for `private links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Content partitioning** | Expose a focused Livewire 4 component and namespaced Blade default view for `content partitioning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preview authorization** | Expose a focused Livewire 4 component and namespaced Blade default view for `preview authorization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Per-site/type/record/field visibility**
+- **Audience rules**
+- **Scheduled access**
+- **Private links**
+- **Content partitioning**
+- **Preview authorization**
 
 ### Observed domain and transport source evidence
 

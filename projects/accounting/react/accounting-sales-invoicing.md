@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Draft/approved/final invoices:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Line items:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tax:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Discounts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deposits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recurring sources:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Branding:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PDFs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Immutability:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft/approved/final invoices`, `Line items`, `Tax`, `Discounts`, `Deposits`, `Recurring sources`, `Branding`, `PDFs`, `Delivery`, `Immutability`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `draft-approved-final-invoices`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `line-items`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `tax`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `discounts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `deposits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recurring-sources`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `branding`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pdfs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delivery`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `immutability`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-sales-invoicing-react-inertia`](https://github.com/liberusoftware/module-accounting-sales-invoicing-react-inertia) (`@liberusoftware/module-accounting-sales-invoicing-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-sales-invoicing.md) · [Core plan](../core/accounting-sales-invoicing.md) · [API plan](../api/accounting-sales-invoicing.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Draft/approved/final invoices** | Render `draft/approved/final invoices` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Line items** | Render `line items` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Tax** | Render `tax` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Discounts** | Render `discounts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Deposits** | Render `deposits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recurring sources** | Render `recurring sources` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Branding** | Render `branding` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PDFs** | Render `pdfs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delivery** | Render `delivery` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Immutability** | Render `immutability` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft/approved/final invoices**
+- **Line items**
+- **Tax**
+- **Discounts**
+- **Deposits**
+- **Recurring sources**
+- **Branding**
+- **PDFs**
+- **Delivery**
+- **Immutability**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **TOTP enrollment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recovery codes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Enforcement:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Trusted devices:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recovery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audit:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `TOTP enrollment`, `Recovery codes`, `Enforcement`, `Trusted devices`, `Recovery`, `Audit`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `totp-enrollment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recovery-codes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `enforcement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `trusted-devices`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recovery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-genealogy-laravel-api`](https://github.com/liberusoftware/project-genealogy-laravel-api) (or `/api/v1` parity on `project-genealogy-laravel-go` / `project-genealogy-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/two-factor-authentication.md)) |
 | Capability Nuxt module skeleton | [`module-two-factor-authentication-nuxt`](https://github.com/liberusoftware/module-two-factor-authentication-nuxt) (`@liberusoftware/module-two-factor-authentication-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **TOTP enrollment** | Expose composable and Vue 3 component for `totp enrollment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/two-factor-authentication.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Recovery codes** | Expose composable and Vue 3 component for `recovery codes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/two-factor-authentication.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Enforcement** | Expose composable and Vue 3 component for `enforcement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/two-factor-authentication.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Trusted devices** | Expose composable and Vue 3 component for `trusted devices` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/two-factor-authentication.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Recovery** | Expose composable and Vue 3 component for `recovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/two-factor-authentication.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Audit** | Expose composable and Vue 3 component for `audit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/two-factor-authentication.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **TOTP enrollment**
+- **Recovery codes**
+- **Enforcement**
+- **Trusted devices**
+- **Recovery**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

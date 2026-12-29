@@ -18,19 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Parties:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Clauses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Obligations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Negotiation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Signatures:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Amendments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renewals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notices:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Repository links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compliance dates:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Parties`, `Terms`, `Clauses`, `Obligations`, `Versions`, `Negotiation`, `Approvals`, `Signatures`, `Amendments`, `Renewals`, `Notices`, `Repository links`, `Compliance dates`.
 
 ## 3. Filament 5 implementation
 
@@ -41,19 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `parties`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `clauses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `obligations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `negotiation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `signatures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `amendments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renewals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notices`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `repository-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compliance-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -76,23 +52,22 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-contracts-filament`](https://github.com/liberusoftware/module-crm-contracts-filament) (`liberusoftware/crm-contracts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/contracts.md) · [API plan](../api/contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Parties** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `parties`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Clauses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `clauses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Obligations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `obligations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Negotiation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `negotiation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Signatures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `signatures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Amendments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `amendments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renewals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renewals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notices** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notices`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Repository links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `repository links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compliance dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compliance dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parties**
+- **Terms**
+- **Clauses**
+- **Obligations**
+- **Versions**
+- **Negotiation**
+- **Approvals**
+- **Signatures**
+- **Amendments**
+- **Renewals**
+- **Notices**
+- **Repository links**
+- **Compliance dates**
 
 ### Observed domain and transport source evidence
 

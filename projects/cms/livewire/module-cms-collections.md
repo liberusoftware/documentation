@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Custom collections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Hierarchical and flat taxonomies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Term assignments and ordering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Filterable archive queries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Localized term slugs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Custom collections`, `Hierarchical and flat taxonomies`, `Term assignments and ordering`, `Filterable archive queries`, `Localized term slugs`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `custom-collections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hierarchical-and-flat-taxonomies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `term-assignments-and-ordering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `filterable-archive-queries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `localized-term-slugs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-collections.md) · [API plan](../api/module-cms-collections.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Custom collections** | Expose a focused Livewire 4 component and namespaced Blade default view for `custom collections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Hierarchical and flat taxonomies** | Expose a focused Livewire 4 component and namespaced Blade default view for `hierarchical and flat taxonomies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Term assignments and ordering** | Expose a focused Livewire 4 component and namespaced Blade default view for `term assignments and ordering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Filterable archive queries** | Expose a focused Livewire 4 component and namespaced Blade default view for `filterable archive queries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Localized term slugs** | Expose a focused Livewire 4 component and namespaced Blade default view for `localized term slugs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Custom collections**
+- **Hierarchical and flat taxonomies**
+- **Term assignments and ordering**
+- **Filterable archive queries**
+- **Localized term slugs**
 
 ### Observed domain and transport source evidence
 

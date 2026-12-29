@@ -35,15 +35,14 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cms-contracts.md)) |
 | Capability React Native module skeleton | [`module-cms-contracts-react-native`](https://github.com/liberusoftware/module-cms-contracts-react-native) (`@liberusoftware/module-cms-contracts-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Content and media repository contracts** | Progressive mobile list/detail/sheet flow for `content and media repository contracts` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-cms-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Block and rendering pipeline interfaces** | Progressive mobile list/detail/sheet flow for `block and rendering pipeline interfaces` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-cms-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Publication state and revision DTOs** | Progressive mobile list/detail/sheet flow for `publication state and revision dtos` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-cms-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Menu and taxonomy query contracts** | Progressive mobile list/detail/sheet flow for `menu and taxonomy query contracts` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-cms-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Headless delivery and webhook event interfaces** | Progressive mobile list/detail/sheet flow for `headless delivery and webhook event interfaces` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-cms-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content and media repository contracts**
+- **Block and rendering pipeline interfaces**
+- **Publication state and revision DTOs**
+- **Menu and taxonomy query contracts**
+- **Headless delivery and webhook event interfaces**
 
 ### Observed domain and transport source evidence
 

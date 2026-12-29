@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Unified payment-contracts and payment-core integration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Methods and vaulted payment instruments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mandates and Direct Debit lifecycles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gateway drivers and capability discovery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capture, partial invoice payments, and allocation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refunds and credit reversals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes and chargeback evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation and settlement batches:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Unified payment-contracts and payment-core integration`, `Methods and vaulted payment instruments`, `Mandates and Direct Debit lifecycles`, `Gateway drivers and capability discovery`, `Capture, partial invoice payments, and allocation`, `Refunds and credit reversals`, `Disputes and chargeback evidence`, `Reconciliation and settlement batches`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `unified-payment-contracts-and-payment-core-integration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `methods-and-vaulted-payment-instruments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mandates-and-direct-debit-lifecycles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gateway-drivers-and-capability-discovery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capture-partial-invoice-payments-and-allocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refunds-and-credit-reversals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes-and-chargeback-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation-and-settlement-batches`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-payments-filament`](https://github.com/liberusoftware/module-billing-payments-filament) (`liberusoftware/billing-payments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payments.md) · [API plan](../api/payments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Unified payment-contracts and payment-core integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unified payment-contracts and payment-core integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Methods and vaulted payment instruments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `methods and vaulted payment instruments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mandates and Direct Debit lifecycles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mandates and direct debit lifecycles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gateway drivers and capability discovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gateway drivers and capability discovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capture, partial invoice payments, and allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capture, partial invoice payments, and allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refunds and credit reversals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refunds and credit reversals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes and chargeback evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes and chargeback evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation and settlement batches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation and settlement batches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unified payment-contracts and payment-core integration**
+- **Methods and vaulted payment instruments**
+- **Mandates and Direct Debit lifecycles**
+- **Gateway drivers and capability discovery**
+- **Capture, partial invoice payments, and allocation**
+- **Refunds and credit reversals**
+- **Disputes and chargeback evidence**
+- **Reconciliation and settlement batches**
 
 ### Observed domain and transport source evidence
 

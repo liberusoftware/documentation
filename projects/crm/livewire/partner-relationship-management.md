@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Partner accounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Contacts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tiers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recruitment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Onboarding:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Competencies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Agreements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Enablement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Certification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Plans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Performance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Partner accounts`, `Contacts`, `Tiers`, `Recruitment`, `Onboarding`, `Competencies`, `Agreements`, `Enablement`, `Certification`, `Plans`, `Performance`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `partner-accounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `contacts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tiers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recruitment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `onboarding`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `competencies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `agreements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `enablement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `certification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `plans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `performance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/partner-relationship-management.md) · [API plan](../api/partner-relationship-management.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Partner accounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `partner accounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Contacts** | Expose a focused Livewire 4 component and namespaced Blade default view for `contacts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tiers** | Expose a focused Livewire 4 component and namespaced Blade default view for `tiers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recruitment** | Expose a focused Livewire 4 component and namespaced Blade default view for `recruitment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Onboarding** | Expose a focused Livewire 4 component and namespaced Blade default view for `onboarding` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Competencies** | Expose a focused Livewire 4 component and namespaced Blade default view for `competencies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Agreements** | Expose a focused Livewire 4 component and namespaced Blade default view for `agreements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Enablement** | Expose a focused Livewire 4 component and namespaced Blade default view for `enablement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Certification** | Expose a focused Livewire 4 component and namespaced Blade default view for `certification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Plans** | Expose a focused Livewire 4 component and namespaced Blade default view for `plans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Performance** | Expose a focused Livewire 4 component and namespaced Blade default view for `performance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Partner accounts**
+- **Contacts**
+- **Tiers**
+- **Recruitment**
+- **Onboarding**
+- **Competencies**
+- **Agreements**
+- **Enablement**
+- **Certification**
+- **Plans**
+- **Performance**
 
 ### Observed domain and transport source evidence
 

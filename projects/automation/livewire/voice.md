@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Speech-to-text:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Text-to-speech:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Streaming sessions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Interruption:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transcripts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Speech-to-text`, `Text-to-speech`, `Streaming sessions`, `Interruption`, `Transcripts`, `Consent controls`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `speech-to-text`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `text-to-speech`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `streaming-sessions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `interruption`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transcripts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent-controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/voice.md) · [API plan](../api/voice.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Speech-to-text** | Expose a focused Livewire 4 component and namespaced Blade default view for `speech-to-text` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Text-to-speech** | Expose a focused Livewire 4 component and namespaced Blade default view for `text-to-speech` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Streaming sessions** | Expose a focused Livewire 4 component and namespaced Blade default view for `streaming sessions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Interruption** | Expose a focused Livewire 4 component and namespaced Blade default view for `interruption` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transcripts** | Expose a focused Livewire 4 component and namespaced Blade default view for `transcripts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Speech-to-text**
+- **Text-to-speech**
+- **Streaming sessions**
+- **Interruption**
+- **Transcripts**
+- **Consent controls**
 
 ### Observed domain and transport source evidence
 

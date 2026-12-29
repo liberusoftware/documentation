@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Account hierarchies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Stakeholders:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Influence maps:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Whitespace:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account plans:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Objectives:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Risks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Mutual action plans:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account-based coordination:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account hierarchies`, `Stakeholders`, `Influence maps`, `Whitespace`, `Account plans`, `Objectives`, `Risks`, `Mutual action plans`, `Account-based coordination`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `account-hierarchies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `stakeholders`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `influence-maps`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `whitespace`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-plans`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `objectives`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `risks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `mutual-action-plans`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-based-coordination`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-account-planning-react-inertia`](https://github.com/liberusoftware/module-crm-account-planning-react-inertia) (`@liberusoftware/module-crm-account-planning-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-account-planning.md) · [Core plan](../core/crm-account-planning.md) · [API plan](../api/crm-account-planning.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Account hierarchies** | Render `account hierarchies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Stakeholders** | Render `stakeholders` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Influence maps** | Render `influence maps` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Whitespace** | Render `whitespace` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account plans** | Render `account plans` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Objectives** | Render `objectives` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Risks** | Render `risks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Mutual action plans** | Render `mutual action plans` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account-based coordination** | Render `account-based coordination` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account hierarchies**
+- **Stakeholders**
+- **Influence maps**
+- **Whitespace**
+- **Account plans**
+- **Objectives**
+- **Risks**
+- **Mutual action plans**
+- **Account-based coordination**
 
 ### Observed domain and transport source evidence
 

@@ -35,17 +35,16 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/social-commerce.md)) |
 | Capability React Native module skeleton | [`module-ecommerce-social-commerce-react-native`](https://github.com/liberusoftware/module-ecommerce-social-commerce-react-native) (`@liberusoftware/module-ecommerce-social-commerce-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Product feeds** | Progressive mobile list/detail/sheet flow for `product feeds` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Shops** | Progressive mobile list/detail/sheet flow for `shops` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Tagged products** | Progressive mobile list/detail/sheet flow for `tagged products` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Checkout handoff** | Progressive mobile list/detail/sheet flow for `checkout handoff` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Lead/order events** | Progressive mobile list/detail/sheet flow for `lead/order events` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Policy status** | Progressive mobile list/detail/sheet flow for `policy status` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Channel adapters** | Progressive mobile list/detail/sheet flow for `channel adapters` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Product feeds**
+- **Shops**
+- **Tagged products**
+- **Checkout handoff**
+- **Lead/order events**
+- **Policy status**
+- **Channel adapters**
 
 ### Observed domain and transport source evidence
 

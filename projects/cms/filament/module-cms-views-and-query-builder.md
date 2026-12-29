@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Permission-safe listings from content/fields/relationships with filters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sorting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Grouping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exposed filters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pagination:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Feeds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Displays:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-safe listings from content/fields/relationships with filters`, `Sorting`, `Grouping`, `Exposed filters`, `Pagination`, `Feeds`, `Displays`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `permission-safe-listings-from-content-fields-relationships-with-filters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sorting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `grouping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exposed-filters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pagination`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `feeds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `displays`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-views-and-query-builder-filament`](https://github.com/liberusoftware/module-cms-views-and-query-builder-filament) (`liberusoftware/cms-views-and-query-builder-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-views-and-query-builder.md) · [API plan](../api/module-cms-views-and-query-builder.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Permission-safe listings from content/fields/relationships with filters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permission-safe listings from content/fields/relationships with filters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sorting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sorting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Grouping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `grouping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exposed filters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exposed filters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pagination** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pagination`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Feeds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `feeds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Displays** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `displays`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-safe listings from content/fields/relationships with filters**
+- **Sorting**
+- **Grouping**
+- **Exposed filters**
+- **Pagination**
+- **Feeds**
+- **Displays**
 
 ### Observed domain and transport source evidence
 

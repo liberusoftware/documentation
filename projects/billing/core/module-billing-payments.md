@@ -29,20 +29,21 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 - Release with Composer metadata, module manifest, service provider, changelog, migration notes, README, compatibility matrix, runbook, and safe install/enable/disable/upgrade/uninstall behavior. Disabling or removal never silently deletes user data.
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Unified payment-contracts and payment-core integration** | Model `unified payment-contracts and payment-core integration` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Methods and vaulted payment instruments** | Model `methods and vaulted payment instruments` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Mandates and Direct Debit lifecycles** | Model `mandates and direct debit lifecycles` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Gateway drivers and capability discovery** | Model `gateway drivers and capability discovery` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Capture and allocation** | Model `capture and allocation` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Refunds and disputes** | Model `refunds and disputes` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Reconciliation** | Model `reconciliation` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Unified payment-contracts and payment-core integration**
+- **Methods and vaulted payment instruments**
+- **Mandates and Direct Debit lifecycles**
+- **Gateway drivers and capability discovery**
+- **Capture and allocation**
+- **Refunds and disputes**
+- **Reconciliation**
 ### Observed domain and transport source evidence
 
 **Observed migration files:** [2026_08_24_040000_create_billing_payment_tables.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-payments/database/migrations/2026_08_24_040000_create_billing_payment_tables.php) · [2026_08_30_000000_add_status_to_payment_methods.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-payments/database/migrations/2026_08_30_000000_add_status_to_payment_methods.php).

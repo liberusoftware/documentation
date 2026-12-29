@@ -29,19 +29,20 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 - Release with Composer metadata, module manifest, service provider, changelog, migration notes, README, compatibility matrix, runbook, and safe install/enable/disable/upgrade/uninstall behavior. Disabling or removal never silently deletes user data.
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Hosting accounts** | Model `hosting accounts` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Plans** | Model `plans` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Control-panel adapters** | Model `control-panel adapters` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **SSL** | Model `ssl` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Resources** | Model `resources` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Lifecycle operations** | Model `lifecycle operations` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Hosting accounts**
+- **Plans**
+- **Control-panel adapters**
+- **SSL**
+- **Resources**
+- **Lifecycle operations**
 ### Observed domain and transport source evidence
 
 **Observed migration files:** [2026_08_24_130000_create_billing_hosting_records_table.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-hosting/database/migrations/2026_08_24_130000_create_billing_hosting_records_table.php) · [2026_08_24_190000_create_billing_hosting_capabilities_table.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-hosting/database/migrations/2026_08_24_190000_create_billing_hosting_capabilities_table.php) · [2026_08_30_020000_create_billing_hosting_servers_table.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-hosting/database/migrations/2026_08_30_020000_create_billing_hosting_servers_table.php).

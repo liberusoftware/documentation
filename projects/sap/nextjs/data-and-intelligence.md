@@ -43,17 +43,16 @@ Also verify session expiry, cross-tenant cache isolation, secret exclusion from 
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/data-and-intelligence.md)) |
 | Capability Next.js module skeleton | [`module-sap-data-and-intelligence-nextjs`](https://github.com/liberusoftware/module-sap-data-and-intelligence-nextjs) (`@liberusoftware/module-sap-data-and-intelligence-nextjs`) | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |
 
-### Next.js feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Server & Client Component boundary | API transport, caching & recovery contract |
-| --- | --- | --- |
-| **Governed metrics** | Server Component fetches authorized `governed metrics` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Semantic models** | Server Component fetches authorized `semantic models` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Reports** | Server Component fetches authorized `reports` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Planning** | Server Component fetches authorized `planning` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Forecasts** | Server Component fetches authorized `forecasts` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Data quality** | Server Component fetches authorized `data quality` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Lineage** | Server Component fetches authorized `lineage` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Exports** | Server Component fetches authorized `exports` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **AI assistance** | Server Component fetches authorized `ai assistance` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed metrics**
+- **Semantic models**
+- **Reports**
+- **Planning**
+- **Forecasts**
+- **Data quality**
+- **Lineage**
+- **Exports**
+- **AI assistance**
 <!-- layer-implementation-plan:end -->

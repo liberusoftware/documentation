@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Backlog:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Response:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **First-time fix:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Downtime:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cost:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Utilization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stock:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SLA:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compliance metrics:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Backlog`, `Response`, `First-time fix`, `Downtime`, `Cost`, `Utilization`, `Stock`, `SLA`, `Compliance metrics`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `backlog`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `response`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `first-time-fix`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `downtime`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cost`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `utilization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stock`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sla`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compliance-metrics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) (or `/api/v1` parity on `project-maintenance-laravel-go` / `project-maintenance-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-maintenance-reporting.md)) |
 | Capability Nuxt module skeleton | [`module-maintenance-reporting-nuxt`](https://github.com/liberusoftware/module-maintenance-reporting-nuxt) (`@liberusoftware/module-maintenance-reporting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Backlog** | Expose composable and Vue 3 component for `backlog` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Response** | Expose composable and Vue 3 component for `response` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **First-time fix** | Expose composable and Vue 3 component for `first-time fix` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Downtime** | Expose composable and Vue 3 component for `downtime` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Cost** | Expose composable and Vue 3 component for `cost` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Utilization** | Expose composable and Vue 3 component for `utilization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Stock** | Expose composable and Vue 3 component for `stock` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **SLA** | Expose composable and Vue 3 component for `sla` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Compliance metrics** | Expose composable and Vue 3 component for `compliance metrics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Backlog**
+- **Response**
+- **First-time fix**
+- **Downtime**
+- **Cost**
+- **Utilization**
+- **Stock**
+- **SLA**
+- **Compliance metrics**
 
 ### Observed domain and transport source evidence
 

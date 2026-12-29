@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Menu locations and trees:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Internal and external link targets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Visibility and audience rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Breadcrumbs and active state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Localized navigation structures:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Menu locations and trees`, `Internal and external link targets`, `Visibility and audience rules`, `Breadcrumbs and active state`, `Localized navigation structures`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `menu-locations-and-trees`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `internal-and-external-link-targets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `visibility-and-audience-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `breadcrumbs-and-active-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `localized-navigation-structures`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-menus.md) · [API plan](../api/cms-menus.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Menu locations and trees** | Expose a focused Livewire 4 component and namespaced Blade default view for `menu locations and trees` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Internal and external link targets** | Expose a focused Livewire 4 component and namespaced Blade default view for `internal and external link targets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Visibility and audience rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `visibility and audience rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Breadcrumbs and active state** | Expose a focused Livewire 4 component and namespaced Blade default view for `breadcrumbs and active state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Localized navigation structures** | Expose a focused Livewire 4 component and namespaced Blade default view for `localized navigation structures` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Menu locations and trees**
+- **Internal and external link targets**
+- **Visibility and audience rules**
+- **Breadcrumbs and active state**
+- **Localized navigation structures**
 
 ### Observed domain and transport source evidence
 

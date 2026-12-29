@@ -29,22 +29,23 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 - Release with Composer metadata, module manifest, service provider, changelog, migration notes, README, compatibility matrix, runbook, and safe install/enable/disable/upgrade/uninstall behavior. Disabling or removal never silently deletes user data.
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Search** | Model `search` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Contacts** | Model `contacts` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Registration** | Model `registration` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Transfer** | Model `transfer` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Renewal** | Model `renewal` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Redemption** | Model `redemption` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **EPP** | Model `epp` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **DNS** | Model `dns` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Registrar adapters** | Model `registrar adapters` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Search**
+- **Contacts**
+- **Registration**
+- **Transfer**
+- **Renewal**
+- **Redemption**
+- **EPP**
+- **DNS**
+- **Registrar adapters**
 ### Observed domain and transport source evidence
 
 **Observed migration files:** [2026_08_24_130000_create_billing_domains_records_table.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-domains/database/migrations/2026_08_24_130000_create_billing_domains_records_table.php) · [2026_08_24_180000_create_billing_domain_support_tables.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-domains/database/migrations/2026_08_24_180000_create_billing_domain_support_tables.php) · [2026_08_25_020000_create_billing_domain_tlds_table.php](https://github.com/liberusoftware/project-billing-laravel-filament/blob/4743bdfebd1c122e10bf80171d0210ab27e34a54/modules/module-billing-domains/database/migrations/2026_08_25_020000_create_billing_domain_tlds_table.php).

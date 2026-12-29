@@ -31,15 +31,14 @@ Verify sample scheduling, seek/chase state and smoothing under dense automation.
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/automation-modulation.md) · [API plan](../api/automation-modulation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Parameter automation lanes** | Expose a focused Livewire 4 component and namespaced Blade default view for `parameter automation lanes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Read/write/touch/latch modes** | Expose a focused Livewire 4 component and namespaced Blade default view for `read/write/touch/latch modes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Envelopes** | Expose a focused Livewire 4 component and namespaced Blade default view for `envelopes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **LFOs** | Expose a focused Livewire 4 component and namespaced Blade default view for `lfos` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Modulation mappings** | Expose a focused Livewire 4 component and namespaced Blade default view for `modulation mappings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parameter automation lanes**
+- **Read/write/touch/latch modes**
+- **Envelopes**
+- **LFOs**
+- **Modulation mappings**
 
 ### Observed domain and transport source evidence
 

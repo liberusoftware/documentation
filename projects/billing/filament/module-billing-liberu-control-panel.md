@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Account provisioning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Suspension and unsuspension:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Package changes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Addon management:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Termination:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account provisioning`, `Suspension and unsuspension`, `Package changes`, `Addon management`, `Termination`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `account-provisioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `suspension-and-unsuspension`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `package-changes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `addon-management`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `termination`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-liberu-control-panel-filament`](https://github.com/liberusoftware/module-billing-liberu-control-panel-filament) (`liberusoftware/billing-liberu-control-panel-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-liberu-control-panel.md) · [API plan](../api/module-billing-liberu-control-panel.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Account provisioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account provisioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Suspension and unsuspension** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suspension and unsuspension`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Package changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `package changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Addon management** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `addon management`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Termination** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `termination`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account provisioning**
+- **Suspension and unsuspension**
+- **Package changes**
+- **Addon management**
+- **Termination**
 
 ### Observed domain and transport source evidence
 

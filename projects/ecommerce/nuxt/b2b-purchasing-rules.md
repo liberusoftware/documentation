@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Minimum/maximum/increment quantities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Case packs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order thresholds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment/shipping methods:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deposits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PO numbers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Minimum/maximum/increment quantities`, `Case packs`, `Order thresholds`, `Payment/shipping methods`, `Deposits`, `PO numbers`, `Approvals`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `minimum-maximum-increment-quantities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `case-packs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-thresholds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment-shipping-methods`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deposits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `po-numbers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/b2b-purchasing-rules.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-b2b-purchasing-rules-nuxt`](https://github.com/liberusoftware/module-ecommerce-b2b-purchasing-rules-nuxt) (`@liberusoftware/module-ecommerce-b2b-purchasing-rules-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Minimum/maximum/increment quantities** | Expose composable and Vue 3 component for `minimum/maximum/increment quantities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/b2b-purchasing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Case packs** | Expose composable and Vue 3 component for `case packs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/b2b-purchasing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Order thresholds** | Expose composable and Vue 3 component for `order thresholds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/b2b-purchasing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Payment/shipping methods** | Expose composable and Vue 3 component for `payment/shipping methods` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/b2b-purchasing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Deposits** | Expose composable and Vue 3 component for `deposits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/b2b-purchasing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **PO numbers** | Expose composable and Vue 3 component for `po numbers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/b2b-purchasing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Approvals** | Expose composable and Vue 3 component for `approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/b2b-purchasing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Minimum/maximum/increment quantities**
+- **Case packs**
+- **Order thresholds**
+- **Payment/shipping methods**
+- **Deposits**
+- **PO numbers**
+- **Approvals**
 
 ### Observed domain and transport source evidence
 

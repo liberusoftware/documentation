@@ -88,19 +88,17 @@ The Module Cms Views And Query Builder module owns module cms views and query bu
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Permission-safe listings from content/fields/relationships with filters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `permission-safe listings from content/fields/relationships with filters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sorting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sorting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Grouping** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `grouping`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exposed filters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exposed filters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pagination** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pagination`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Feeds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `feeds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Displays** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `displays`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Permission-safe listings from content/fields/relationships with filters**
+- **Sorting**
+- **Grouping**
+- **Exposed filters**
+- **Pagination**
+- **Feeds**
+- **Displays**
 
 ### Technology delivery matrix
 

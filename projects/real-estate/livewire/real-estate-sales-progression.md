@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Chain:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Milestones:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Memoranda:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Legal/finance contacts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dependencies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Risks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Completion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Chain`, `Milestones`, `Memoranda`, `Legal/finance contacts`, `Dependencies`, `Risks`, `Completion`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `chain`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `milestones`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `memoranda`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `legal-finance-contacts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dependencies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `risks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `completion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/real-estate-sales-progression.md) · [API plan](../api/real-estate-sales-progression.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Chain** | Expose a focused Livewire 4 component and namespaced Blade default view for `chain` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Milestones** | Expose a focused Livewire 4 component and namespaced Blade default view for `milestones` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Memoranda** | Expose a focused Livewire 4 component and namespaced Blade default view for `memoranda` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Legal/finance contacts** | Expose a focused Livewire 4 component and namespaced Blade default view for `legal/finance contacts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dependencies** | Expose a focused Livewire 4 component and namespaced Blade default view for `dependencies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Risks** | Expose a focused Livewire 4 component and namespaced Blade default view for `risks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Completion** | Expose a focused Livewire 4 component and namespaced Blade default view for `completion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chain**
+- **Milestones**
+- **Memoranda**
+- **Legal/finance contacts**
+- **Dependencies**
+- **Risks**
+- **Completion**
 
 ### Observed domain and transport source evidence
 

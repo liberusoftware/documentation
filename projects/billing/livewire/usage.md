@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Meter definitions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ingestion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deduplication:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Aggregation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rating:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Corrections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Thresholds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Meter definitions`, `Ingestion`, `Deduplication`, `Aggregation`, `Rating`, `Corrections`, `Thresholds`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `meter-definitions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ingestion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deduplication`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `aggregation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rating`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `corrections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `thresholds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/usage.md) · [API plan](../api/usage.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Meter definitions** | Expose a focused Livewire 4 component and namespaced Blade default view for `meter definitions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ingestion** | Expose a focused Livewire 4 component and namespaced Blade default view for `ingestion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deduplication** | Expose a focused Livewire 4 component and namespaced Blade default view for `deduplication` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Aggregation** | Expose a focused Livewire 4 component and namespaced Blade default view for `aggregation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rating** | Expose a focused Livewire 4 component and namespaced Blade default view for `rating` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Corrections** | Expose a focused Livewire 4 component and namespaced Blade default view for `corrections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Thresholds** | Expose a focused Livewire 4 component and namespaced Blade default view for `thresholds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Meter definitions**
+- **Ingestion**
+- **Deduplication**
+- **Aggregation**
+- **Rating**
+- **Corrections**
+- **Thresholds**
 
 ### Observed domain and transport source evidence
 

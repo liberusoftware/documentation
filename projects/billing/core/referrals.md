@@ -32,18 +32,19 @@ Test domain rules, contract compliance, actions, policies, validation, persisten
 API, Filament, Livewire, React, Vue, Next.js, Nuxt, React Native, and Flutter/Dart consumers use only this package's public contracts. See [AFFILIATES.md](../../../architecture/AFFILIATES.md), [DDD patterns](../../../standards/DOMAIN-DRIVEN-DESIGN-PATTERNS.md), and [testing](../../../standards/TESTING.md).
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Referral programs and two-sided reward rules** | Model `referral programs and two-sided reward rules` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Advocate share links and referral codes** | Model `advocate share links and referral codes` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Referred signup and subscription qualification** | Model `referred signup and subscription qualification` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Duplicate, household, and self-referral prevention** | Model `duplicate, household, and self-referral prevention` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Automated reward fulfillment and clawback handling** | Model `automated reward fulfillment and clawback handling` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Referral programs and two-sided reward rules**
+- **Advocate share links and referral codes**
+- **Referred signup and subscription qualification**
+- **Duplicate, household, and self-referral prevention**
+- **Automated reward fulfillment and clawback handling**
 ### Observed domain and transport source evidence
 
 No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.

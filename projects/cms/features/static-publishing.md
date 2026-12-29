@@ -94,19 +94,17 @@ The Static Publishing module owns Full/incremental builds, route manifests, cach
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Full/incremental builds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `full/incremental builds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Route manifests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `route manifests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cache invalidation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cache invalidation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deployment adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deployment adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preview builds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preview builds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Build diagnostics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `build diagnostics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Full/incremental builds**
+- **Route manifests**
+- **Cache invalidation**
+- **Deployment adapters**
+- **Preview builds**
+- **Rollback**
+- **Build diagnostics**
 
 ### Technology delivery matrix
 

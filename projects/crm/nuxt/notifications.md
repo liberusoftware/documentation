@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Channels:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Inbox:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quiet hours:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Localization:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Templates`, `Channels`, `Preferences`, `Inbox`, `Delivery status`, `Retries`, `Quiet hours`, `Localization`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `channels`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `inbox`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quiet-hours`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `localization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/notifications.md)) |
 | Capability Nuxt module skeleton | [`module-notifications-nuxt`](https://github.com/liberusoftware/module-notifications-nuxt) (`@liberusoftware/module-notifications-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Channels** | Expose composable and Vue 3 component for `channels` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Preferences** | Expose composable and Vue 3 component for `preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Inbox** | Expose composable and Vue 3 component for `inbox` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Delivery status** | Expose composable and Vue 3 component for `delivery status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Retries** | Expose composable and Vue 3 component for `retries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Quiet hours** | Expose composable and Vue 3 component for `quiet hours` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Localization** | Expose composable and Vue 3 component for `localization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/notifications.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Templates**
+- **Channels**
+- **Preferences**
+- **Inbox**
+- **Delivery status**
+- **Retries**
+- **Quiet hours**
+- **Localization**
 
 ### Observed domain and transport source evidence
 

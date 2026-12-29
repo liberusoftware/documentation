@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Plans:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Triggers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Frequencies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Meter rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Forecasts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Generation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Optimization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Plans`, `Triggers`, `Frequencies`, `Meter rules`, `Forecasts`, `Generation`, `Optimization`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `plans`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `triggers`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `frequencies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `meter-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `forecasts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `generation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `optimization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-maintenance-preventative-maintenance-react-inertia`](https://github.com/liberusoftware/module-maintenance-preventative-maintenance-react-inertia) (`@liberusoftware/module-maintenance-preventative-maintenance-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-maintenance-preventative-maintenance.md) · [Core plan](../core/module-maintenance-preventative-maintenance.md) · [API plan](../api/module-maintenance-preventative-maintenance.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Plans** | Render `plans` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Triggers** | Render `triggers` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Frequencies** | Render `frequencies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Meter rules** | Render `meter rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Forecasts** | Render `forecasts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Generation** | Render `generation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Optimization** | Render `optimization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Plans**
+- **Triggers**
+- **Frequencies**
+- **Meter rules**
+- **Forecasts**
+- **Generation**
+- **Optimization**
 
 ### Observed domain and transport source evidence
 

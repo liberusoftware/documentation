@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Account/tax/dimension/payee suggestions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Confidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Explanations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **User feedback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Policy thresholds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Review:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account/tax/dimension/payee suggestions`, `Confidence`, `Explanations`, `User feedback`, `Policy thresholds`, `Review`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `account-tax-dimension-payee-suggestions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `confidence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `explanations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `user-feedback`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `policy-thresholds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `review`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-coding-suggestions-vue-inertia`](https://github.com/liberusoftware/module-accounting-coding-suggestions-vue-inertia) (`@liberusoftware/module-accounting-coding-suggestions-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-coding-suggestions.md) · [Core plan](../core/accounting-coding-suggestions.md) · [API plan](../api/accounting-coding-suggestions.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Account/tax/dimension/payee suggestions** | Render `account/tax/dimension/payee suggestions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Confidence** | Render `confidence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Explanations** | Render `explanations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **User feedback** | Render `user feedback` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Policy thresholds** | Render `policy thresholds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Review** | Render `review` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account/tax/dimension/payee suggestions**
+- **Confidence**
+- **Explanations**
+- **User feedback**
+- **Policy thresholds**
+- **Review**
 
 ### Observed domain and transport source evidence
 

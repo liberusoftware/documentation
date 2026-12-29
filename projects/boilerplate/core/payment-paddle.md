@@ -32,18 +32,19 @@ Test domain rules, contract compliance, actions, policies, validation, persisten
 API, Filament, Livewire, React, Vue, Next.js, Nuxt, React Native, and Flutter/Dart consumers use only this package's public contracts. See [PAYMENTS.md](../../../architecture/PAYMENTS.md), [DDD patterns](../../../standards/DOMAIN-DRIVEN-DESIGN-PATTERNS.md), and [testing](../../../standards/TESTING.md).
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Model `paddle billing transactions and merchant-of-record checkout` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Paddle adjustments for full/partial refunds and credits** | Model `paddle adjustments for full/partial refunds and credits` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Customer saved payment methods and subscription bridge** | Model `customer saved payment methods and subscription bridge` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Paddle-Signature ts/h1 HMAC webhook verification** | Model `paddle-signature ts/h1 hmac webhook verification` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Tax, Merchant-of-Record fee, and payout reconciliation** | Model `tax, merchant-of-record fee, and payout reconciliation` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Paddle adjustments for full/partial refunds and credits**
+- **Customer saved payment methods and subscription bridge**
+- **Paddle-Signature ts/h1 HMAC webhook verification**
+- **Tax, Merchant-of-Record fee, and payout reconciliation**
 ### Observed domain and transport source evidence
 
 No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.

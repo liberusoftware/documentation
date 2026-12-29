@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Estimates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invoices:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Credits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment history:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Documents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Communication preferences:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Estimates`, `Invoices`, `Credits`, `Statements`, `Payment links`, `Payment history`, `Disputes`, `Documents`, `Communication preferences`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `estimates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invoices`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `credits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `communication-preferences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-customer-portal-filament`](https://github.com/liberusoftware/module-accounting-customer-portal-filament) (`liberusoftware/accounting-customer-portal-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-customer-portal.md) · [API plan](../api/accounting-customer-portal.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Estimates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `estimates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invoices** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invoices`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Credits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `credits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Communication preferences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `communication preferences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Estimates**
+- **Invoices**
+- **Credits**
+- **Statements**
+- **Payment links**
+- **Payment history**
+- **Disputes**
+- **Documents**
+- **Communication preferences**
 
 ### Observed domain and transport source evidence
 

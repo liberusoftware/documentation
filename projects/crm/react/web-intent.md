@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **First-party visits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account identification adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Page/content engagement:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scoring signals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Alerts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Buyer intent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Consent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Lead/account conversion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `First-party visits`, `Account identification adapters`, `Page/content engagement`, `Scoring signals`, `Alerts`, `Buyer intent`, `Consent`, `Lead/account conversion`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `first-party-visits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-identification-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `page-content-engagement`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scoring-signals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `alerts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `buyer-intent`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `consent`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `lead-account-conversion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-web-intent-react-inertia`](https://github.com/liberusoftware/module-crm-web-intent-react-inertia) (`@liberusoftware/module-crm-web-intent-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/web-intent.md) · [Core plan](../core/web-intent.md) · [API plan](../api/web-intent.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **First-party visits** | Render `first-party visits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account identification adapters** | Render `account identification adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Page/content engagement** | Render `page/content engagement` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scoring signals** | Render `scoring signals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Alerts** | Render `alerts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Buyer intent** | Render `buyer intent` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Consent** | Render `consent` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Lead/account conversion** | Render `lead/account conversion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **First-party visits**
+- **Account identification adapters**
+- **Page/content engagement**
+- **Scoring signals**
+- **Alerts**
+- **Buyer intent**
+- **Consent**
+- **Lead/account conversion**
 
 ### Observed domain and transport source evidence
 

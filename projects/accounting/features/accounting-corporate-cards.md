@@ -90,21 +90,19 @@ The Accounting Corporate Cards module owns accounting corporate cards domain beh
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Card accounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `card accounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Holders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `holders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Feeds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `feeds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Controls references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `controls references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transaction assignment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transaction assignment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Receipt collection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receipt collection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Coding** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `coding`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Card accounts**
+- **Holders**
+- **Feeds**
+- **Controls references**
+- **Transaction assignment**
+- **Receipt collection**
+- **Coding**
+- **Approval**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

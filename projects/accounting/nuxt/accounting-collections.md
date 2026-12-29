@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Reminder schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Statement runs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Promise-to-pay:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Disputes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Late fees/interest policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Collection stages:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Write-offs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Agency adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reminder schedules`, `Statement runs`, `Promise-to-pay`, `Disputes`, `Late fees/interest policy`, `Collection stages`, `Write-offs`, `Agency adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `reminder-schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `statement-runs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `promise-to-pay`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `disputes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `late-fees-interest-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `collection-stages`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `write-offs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `agency-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-collections.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-collections-nuxt`](https://github.com/liberusoftware/module-accounting-collections-nuxt) (`@liberusoftware/module-accounting-collections-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Reminder schedules** | Expose composable and Vue 3 component for `reminder schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Statement runs** | Expose composable and Vue 3 component for `statement runs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Promise-to-pay** | Expose composable and Vue 3 component for `promise-to-pay` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Disputes** | Expose composable and Vue 3 component for `disputes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Late fees/interest policy** | Expose composable and Vue 3 component for `late fees/interest policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Collection stages** | Expose composable and Vue 3 component for `collection stages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Write-offs** | Expose composable and Vue 3 component for `write-offs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Agency adapters** | Expose composable and Vue 3 component for `agency adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reminder schedules**
+- **Statement runs**
+- **Promise-to-pay**
+- **Disputes**
+- **Late fees/interest policy**
+- **Collection stages**
+- **Write-offs**
+- **Agency adapters**
 
 ### Observed domain and transport source evidence
 

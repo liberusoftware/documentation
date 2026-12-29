@@ -96,20 +96,18 @@ The Inventory module owns Parts, warehouses/vans, stock ledger, reservations, is
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Parts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `parts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Warehouses/vans** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `warehouses/vans`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stock ledger** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stock ledger`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reservations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reservations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Issues/returns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `issues/returns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transfers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transfers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reorder** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reorder`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Counts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `counts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Parts**
+- **Warehouses/vans**
+- **Stock ledger**
+- **Reservations**
+- **Issues/returns**
+- **Transfers**
+- **Reorder**
+- **Counts**
 
 ### Technology delivery matrix
 

@@ -94,25 +94,23 @@ The Crm Templates And Snapshots module owns crm templates and snapshots domain b
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Versioned bundles of fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versioned bundles of fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pipelines** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pipelines`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Workflows** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workflows`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Forms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `forms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Funnels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `funnels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calendars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calendars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dashboards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dashboards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Settings with preview** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `settings with preview`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Protected sharing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `protected sharing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Install** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `install`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Update** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `update`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Versioned bundles of fields**
+- **Pipelines**
+- **Workflows**
+- **Forms**
+- **Funnels**
+- **Calendars**
+- **Templates**
+- **Dashboards**
+- **Settings with preview**
+- **Protected sharing**
+- **Install**
+- **Update**
+- **Rollback**
 
 ### Technology delivery matrix
 

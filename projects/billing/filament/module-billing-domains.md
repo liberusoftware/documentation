@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Search:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contacts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Registration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transfer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renewal:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redemption:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **EPP:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **DNS:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Registrar adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Search`, `Contacts`, `Registration`, `Transfer`, `Renewal`, `Redemption`, `EPP`, `DNS`, `Registrar adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `search`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contacts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `registration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transfer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renewal`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redemption`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `epp`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `registrar-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-domains-filament`](https://github.com/liberusoftware/module-billing-domains-filament) (`liberusoftware/billing-domains-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-domains.md) · [API plan](../api/module-billing-domains.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Search** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `search`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contacts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contacts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Registration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `registration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transfer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renewal** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renewal`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redemption** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redemption`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **EPP** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `epp`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **DNS** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Registrar adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `registrar adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Search**
+- **Contacts**
+- **Registration**
+- **Transfer**
+- **Renewal**
+- **Redemption**
+- **EPP**
+- **DNS**
+- **Registrar adapters**
 
 ### Observed domain and transport source evidence
 

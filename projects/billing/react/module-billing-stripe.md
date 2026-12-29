@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Consolidate into shared liberusoftware/payment-stripe:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PaymentIntent and SetupIntent orchestration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment capture and idempotent refunds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Stripe-Signature webhook verification and normalization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dispute defense and settlement reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider references and gateway driver bridge:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consolidate into shared liberusoftware/payment-stripe`, `PaymentIntent and SetupIntent orchestration`, `Payment capture and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Dispute defense and settlement reconciliation`, `Provider references and gateway driver bridge`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `consolidate-into-shared-liberusoftware-payment-stripe`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paymentintent-and-setupintent-orchestration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payment-capture-and-idempotent-refunds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `stripe-signature-webhook-verification-and-normalization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dispute-defense-and-settlement-reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `provider-references-and-gateway-driver-bridge`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-billing-stripe-react-inertia`](https://github.com/liberusoftware/module-billing-stripe-react-inertia) (`@liberusoftware/module-billing-stripe-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-billing-stripe.md) · [Core plan](../core/module-billing-stripe.md) · [API plan](../api/module-billing-stripe.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Consolidate into shared liberusoftware/payment-stripe** | Render `consolidate into shared liberusoftware/payment-stripe` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PaymentIntent and SetupIntent orchestration** | Render `paymentintent and setupintent orchestration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payment capture and idempotent refunds** | Render `payment capture and idempotent refunds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Stripe-Signature webhook verification and normalization** | Render `stripe-signature webhook verification and normalization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dispute defense and settlement reconciliation** | Render `dispute defense and settlement reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Provider references and gateway driver bridge** | Render `provider references and gateway driver bridge` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consolidate into shared liberusoftware/payment-stripe**
+- **PaymentIntent and SetupIntent orchestration**
+- **Payment capture and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Dispute defense and settlement reconciliation**
+- **Provider references and gateway driver bridge**
 
 ### Observed domain and transport source evidence
 

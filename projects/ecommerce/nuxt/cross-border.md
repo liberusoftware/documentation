@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Duties/import taxes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Landed cost estimates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Restrictions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Harmonized codes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Origin:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Importer policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Customs documents:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Duties/import taxes`, `Landed cost estimates`, `Restrictions`, `Harmonized codes`, `Origin`, `Importer policy`, `Customs documents`, `Adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `duties-import-taxes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `landed-cost-estimates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `restrictions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `harmonized-codes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `origin`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `importer-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `customs-documents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cross-border.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-cross-border-nuxt`](https://github.com/liberusoftware/module-ecommerce-cross-border-nuxt) (`@liberusoftware/module-ecommerce-cross-border-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Duties/import taxes** | Expose composable and Vue 3 component for `duties/import taxes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Landed cost estimates** | Expose composable and Vue 3 component for `landed cost estimates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Restrictions** | Expose composable and Vue 3 component for `restrictions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Harmonized codes** | Expose composable and Vue 3 component for `harmonized codes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Origin** | Expose composable and Vue 3 component for `origin` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Importer policy** | Expose composable and Vue 3 component for `importer policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Customs documents** | Expose composable and Vue 3 component for `customs documents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Adapters** | Expose composable and Vue 3 component for `adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cross-border.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Duties/import taxes**
+- **Landed cost estimates**
+- **Restrictions**
+- **Harmonized codes**
+- **Origin**
+- **Importer policy**
+- **Customs documents**
+- **Adapters**
 
 ### Observed domain and transport source evidence
 

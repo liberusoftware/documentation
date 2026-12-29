@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Guided stages:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Required steps/data:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Service processes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exception routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Process versioning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Guided stages`, `Required steps/data`, `Approvals`, `Validations`, `Service processes`, `Exception routing`, `Process versioning`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `guided-stages`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `required-steps-data`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `service-processes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exception-routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `process-versioning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-business-process-management.md) · [API plan](../api/crm-business-process-management.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Guided stages** | Expose a focused Livewire 4 component and namespaced Blade default view for `guided stages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Required steps/data** | Expose a focused Livewire 4 component and namespaced Blade default view for `required steps/data` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validations** | Expose a focused Livewire 4 component and namespaced Blade default view for `validations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Service processes** | Expose a focused Livewire 4 component and namespaced Blade default view for `service processes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exception routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `exception routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Process versioning** | Expose a focused Livewire 4 component and namespaced Blade default view for `process versioning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided stages**
+- **Required steps/data**
+- **Approvals**
+- **Validations**
+- **Service processes**
+- **Exception routing**
+- **Process versioning**
 
 ### Observed domain and transport source evidence
 

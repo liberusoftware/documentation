@@ -18,17 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Base/sale prices:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Price lists/books:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Currencies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Markets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channels:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Customer groups:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Schedules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tiers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cost:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **MAP:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Snapshots:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Base/sale prices`, `Price lists/books`, `Currencies`, `Markets`, `Channels`, `Customer groups`, `Schedules`, `Tiers`, `Cost`, `MAP`, `Snapshots`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `base-sale-prices`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `price-lists-books`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `currencies`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `markets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `channels`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `customer-groups`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `schedules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tiers`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cost`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `map`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `snapshots`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-pricing-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-pricing-vue-inertia) (`@liberusoftware/module-ecommerce-pricing-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/pricing.md) · [Core plan](../core/pricing.md) · [API plan](../api/pricing.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Base/sale prices** | Render `base/sale prices` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Price lists/books** | Render `price lists/books` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Currencies** | Render `currencies` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Markets** | Render `markets` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Channels** | Render `channels` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Customer groups** | Render `customer groups` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Schedules** | Render `schedules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tiers** | Render `tiers` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cost** | Render `cost` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **MAP** | Render `map` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Snapshots** | Render `snapshots` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Base/sale prices**
+- **Price lists/books**
+- **Currencies**
+- **Markets**
+- **Channels**
+- **Customer groups**
+- **Schedules**
+- **Tiers**
+- **Cost**
+- **MAP**
+- **Snapshots**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Partner-submitted leads/deals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Duplicate/conflict checks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Territory rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Protection windows:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Collaboration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attribution:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Partner-submitted leads/deals`, `Duplicate/conflict checks`, `Territory rules`, `Approval`, `Protection windows`, `Collaboration`, `Attribution`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `partner-submitted-leads-deals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `duplicate-conflict-checks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `territory-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `protection-windows`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `collaboration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attribution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-deal-registration.md)) |
 | Capability Nuxt module skeleton | [`module-crm-deal-registration-nuxt`](https://github.com/liberusoftware/module-crm-deal-registration-nuxt) (`@liberusoftware/module-crm-deal-registration-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Partner-submitted leads/deals** | Expose composable and Vue 3 component for `partner-submitted leads/deals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-deal-registration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Duplicate/conflict checks** | Expose composable and Vue 3 component for `duplicate/conflict checks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-deal-registration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Territory rules** | Expose composable and Vue 3 component for `territory rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-deal-registration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-deal-registration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Protection windows** | Expose composable and Vue 3 component for `protection windows` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-deal-registration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Collaboration** | Expose composable and Vue 3 component for `collaboration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-deal-registration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Attribution** | Expose composable and Vue 3 component for `attribution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-deal-registration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Partner-submitted leads/deals**
+- **Duplicate/conflict checks**
+- **Territory rules**
+- **Approval**
+- **Protection windows**
+- **Collaboration**
+- **Attribution**
 
 ### Observed domain and transport source evidence
 

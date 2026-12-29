@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Advocate links/codes via ReferralAttributionContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Referred customers and checkout attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order qualification via ConversionRecorderContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Two-sided rewards via RewardFulfillmentContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attribution and status tracking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Advocate links/codes via ReferralAttributionContract`, `Referred customers and checkout attribution`, `Order qualification via ConversionRecorderContract`, `Two-sided rewards via RewardFulfillmentContract`, `Duplicate/fraud rules via FraudAndSelfReferralPolicyContract`, `Attribution and status tracking`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `advocate-links-codes-via-referralattributioncontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `referred-customers-and-checkout-attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-qualification-via-conversionrecordercontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `two-sided-rewards-via-rewardfulfillmentcontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `duplicate-fraud-rules-via-fraudandselfreferralpolicycontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attribution-and-status-tracking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Advocate links/codes via ReferralAttributionContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `advocate links/codes via referralattributioncontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Referred customers and checkout attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `referred customers and checkout attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order qualification via ConversionRecorderContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `order qualification via conversionrecordercontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Two-sided rewards via RewardFulfillmentContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `two-sided rewards via rewardfulfillmentcontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `duplicate/fraud rules via fraudandselfreferralpolicycontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attribution and status tracking** | Expose a focused Livewire 4 component and namespaced Blade default view for `attribution and status tracking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Advocate links/codes via ReferralAttributionContract**
+- **Referred customers and checkout attribution**
+- **Order qualification via ConversionRecorderContract**
+- **Two-sided rewards via RewardFulfillmentContract**
+- **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract**
+- **Attribution and status tracking**
 
 ### Observed domain and transport source evidence
 

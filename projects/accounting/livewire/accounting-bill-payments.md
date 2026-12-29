@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Payment proposals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Due-date/discount optimization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bank details validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maker-checker approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Files/APIs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Remittances:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Status:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Payment proposals`, `Due-date/discount optimization`, `Bank details validation`, `Maker-checker approval`, `Files/APIs`, `Remittances`, `Status`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `payment-proposals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `due-date-discount-optimization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bank-details-validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maker-checker-approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `files-apis`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `remittances`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `status`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-bill-payments.md) · [API plan](../api/accounting-bill-payments.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Payment proposals** | Expose a focused Livewire 4 component and namespaced Blade default view for `payment proposals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Due-date/discount optimization** | Expose a focused Livewire 4 component and namespaced Blade default view for `due-date/discount optimization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bank details validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `bank details validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maker-checker approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `maker-checker approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Files/APIs** | Expose a focused Livewire 4 component and namespaced Blade default view for `files/apis` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Remittances** | Expose a focused Livewire 4 component and namespaced Blade default view for `remittances` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Status** | Expose a focused Livewire 4 component and namespaced Blade default view for `status` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment proposals**
+- **Due-date/discount optimization**
+- **Bank details validation**
+- **Maker-checker approval**
+- **Files/APIs**
+- **Remittances**
+- **Status**
 
 ### Observed domain and transport source evidence
 

@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Shared payment-contracts and payment-core integration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tender selection and dynamic capability routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Authorize/capture/void/refund references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Saved payment method vault and 3DS/SCA continuation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment status projection and settlement reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Shared payment-contracts and payment-core integration`, `Tender selection and dynamic capability routing`, `Authorize/capture/void/refund references`, `Saved payment method vault and 3DS/SCA continuation`, `Payment status projection and settlement reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `shared-payment-contracts-and-payment-core-integration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tender-selection-and-dynamic-capability-routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `authorize-capture-void-refund-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `saved-payment-method-vault-and-3ds-sca-continuation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-status-projection-and-settlement-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-payments-filament`](https://github.com/liberusoftware/module-ecommerce-payments-filament) (`liberusoftware/ecommerce-payments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payments.md) · [API plan](../api/payments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Shared payment-contracts and payment-core integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared payment-contracts and payment-core integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tender selection and dynamic capability routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tender selection and dynamic capability routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authorize/capture/void/refund references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authorize/capture/void/refund references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Saved payment method vault and 3DS/SCA continuation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `saved payment method vault and 3ds/sca continuation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment status projection and settlement reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment status projection and settlement reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Shared payment-contracts and payment-core integration**
+- **Tender selection and dynamic capability routing**
+- **Authorize/capture/void/refund references**
+- **Saved payment method vault and 3DS/SCA continuation**
+- **Payment status projection and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

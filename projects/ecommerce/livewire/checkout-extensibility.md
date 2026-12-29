@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Validated extension points:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **UI blocks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery/payment customization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Business rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scopes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compatibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Failure fallback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Validated extension points`, `UI blocks`, `Delivery/payment customization`, `Business rules`, `Scopes`, `Compatibility`, `Failure fallback`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `validated-extension-points`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ui-blocks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-payment-customization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `business-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scopes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compatibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `failure-fallback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/checkout-extensibility.md) · [API plan](../api/checkout-extensibility.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Validated extension points** | Expose a focused Livewire 4 component and namespaced Blade default view for `validated extension points` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **UI blocks** | Expose a focused Livewire 4 component and namespaced Blade default view for `ui blocks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery/payment customization** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery/payment customization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Business rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `business rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scopes** | Expose a focused Livewire 4 component and namespaced Blade default view for `scopes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compatibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `compatibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Failure fallback** | Expose a focused Livewire 4 component and namespaced Blade default view for `failure fallback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Validated extension points**
+- **UI blocks**
+- **Delivery/payment customization**
+- **Business rules**
+- **Scopes**
+- **Compatibility**
+- **Failure fallback**
 
 ### Observed domain and transport source evidence
 

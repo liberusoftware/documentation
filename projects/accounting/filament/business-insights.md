@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Trends:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ratios:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Working capital:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Profitability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cash runway:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Anomalies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Benchmarks adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Explanations:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Trends`, `Ratios`, `Working capital`, `Profitability`, `Cash runway`, `Anomalies`, `Benchmarks adapters`, `Explanations`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `trends`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ratios`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `working-capital`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `profitability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cash-runway`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `anomalies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `benchmarks-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `explanations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-business-insights-filament`](https://github.com/liberusoftware/module-accounting-business-insights-filament) (`liberusoftware/accounting-business-insights-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/business-insights.md) · [API plan](../api/business-insights.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Trends** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trends`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ratios** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ratios`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Working capital** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `working capital`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Profitability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `profitability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cash runway** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cash runway`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Anomalies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `anomalies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Benchmarks adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `benchmarks adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Explanations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `explanations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Trends**
+- **Ratios**
+- **Working capital**
+- **Profitability**
+- **Cash runway**
+- **Anomalies**
+- **Benchmarks adapters**
+- **Explanations**
 
 ### Observed domain and transport source evidence
 

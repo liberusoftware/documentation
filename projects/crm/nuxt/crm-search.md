@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Permission-aware global search:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Saved views:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Filters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Related-record search:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recents:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suggestions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Index reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-aware global search`, `Saved views`, `Filters`, `Related-record search`, `Recents`, `Suggestions`, `Index reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `permission-aware-global-search`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `saved-views`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `filters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `related-record-search`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suggestions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `index-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-search.md)) |
 | Capability Nuxt module skeleton | [`module-crm-search-nuxt`](https://github.com/liberusoftware/module-crm-search-nuxt) (`@liberusoftware/module-crm-search-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Permission-aware global search** | Expose composable and Vue 3 component for `permission-aware global search` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-search.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Saved views** | Expose composable and Vue 3 component for `saved views` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-search.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Filters** | Expose composable and Vue 3 component for `filters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-search.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Related-record search** | Expose composable and Vue 3 component for `related-record search` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-search.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Recents** | Expose composable and Vue 3 component for `recents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-search.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Suggestions** | Expose composable and Vue 3 component for `suggestions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-search.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Index reconciliation** | Expose composable and Vue 3 component for `index reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-search.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-aware global search**
+- **Saved views**
+- **Filters**
+- **Related-record search**
+- **Recents**
+- **Suggestions**
+- **Index reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Company/market-specific assortment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Price lists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Category access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Product visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Effective dates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inheritance:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Company/market-specific assortment`, `Price lists`, `Category access`, `Product visibility`, `Effective dates`, `Inheritance`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `company-market-specific-assortment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `price-lists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `category-access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `product-visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `effective-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inheritance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-shared-catalogs-filament`](https://github.com/liberusoftware/module-ecommerce-shared-catalogs-filament) (`liberusoftware/ecommerce-shared-catalogs-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/shared-catalogs.md) · [API plan](../api/shared-catalogs.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Company/market-specific assortment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `company/market-specific assortment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Price lists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `price lists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Category access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `category access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Product visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `product visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Effective dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `effective dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inheritance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inheritance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Company/market-specific assortment**
+- **Price lists**
+- **Category access**
+- **Product visibility**
+- **Effective dates**
+- **Inheritance**
 
 ### Observed domain and transport source evidence
 

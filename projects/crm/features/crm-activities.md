@@ -93,24 +93,22 @@ The Crm Activities module owns crm activities domain behavior. It is the authori
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Tasks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tasks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Meetings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `meetings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Emails** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `emails`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deadlines** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deadlines`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recurrence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recurrence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bulk completion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bulk completion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reminders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reminders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Outcomes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `outcomes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Goals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `goals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Activity reporting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `activity reporting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Tasks**
+- **Calls**
+- **Meetings**
+- **Emails**
+- **Deadlines**
+- **Recurrence**
+- **Queues**
+- **Bulk completion**
+- **Reminders**
+- **Outcomes**
+- **Goals**
+- **Activity reporting**
 
 ### Technology delivery matrix
 

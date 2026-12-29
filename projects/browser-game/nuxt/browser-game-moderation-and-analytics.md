@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Reports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sanctions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Appeals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Telemetry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Funnels:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Balance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Economy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fraud:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Health:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reports`, `Sanctions`, `Appeals`, `Telemetry`, `Funnels`, `Balance`, `Economy`, `Fraud`, `Health`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `reports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sanctions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `appeals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `telemetry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `funnels`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `balance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `economy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fraud`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `health`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/browser-game-moderation-and-analytics.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-moderation-and-analytics-nuxt`](https://github.com/liberusoftware/module-browser-game-moderation-and-analytics-nuxt) (`@liberusoftware/module-browser-game-moderation-and-analytics-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Reports** | Expose composable and Vue 3 component for `reports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Sanctions** | Expose composable and Vue 3 component for `sanctions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Appeals** | Expose composable and Vue 3 component for `appeals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Telemetry** | Expose composable and Vue 3 component for `telemetry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Funnels** | Expose composable and Vue 3 component for `funnels` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Balance** | Expose composable and Vue 3 component for `balance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Economy** | Expose composable and Vue 3 component for `economy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Fraud** | Expose composable and Vue 3 component for `fraud` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Health** | Expose composable and Vue 3 component for `health` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-moderation-and-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reports**
+- **Sanctions**
+- **Appeals**
+- **Telemetry**
+- **Funnels**
+- **Balance**
+- **Economy**
+- **Fraud**
+- **Health**
 
 ### Observed domain and transport source evidence
 

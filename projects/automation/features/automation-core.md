@@ -100,22 +100,20 @@ The Automation Core module owns Workflow definitions, versions, triggers, state,
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Workflow definitions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workflow definitions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Triggers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `triggers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **State** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `state`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Runs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `runs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Variables** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `variables`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cancellation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cancellation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compensation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compensation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Workflow definitions**
+- **Versions**
+- **Triggers**
+- **State**
+- **Runs**
+- **Variables**
+- **Schedules**
+- **Retries**
+- **Cancellation**
+- **Compensation**
 
 ### Technology delivery matrix
 

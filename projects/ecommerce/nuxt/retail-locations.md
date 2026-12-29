@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Store hierarchy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Hours:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Market:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stock source:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pickup:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Registers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Staff assignments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fulfillment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Location reporting:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Store hierarchy`, `Hours`, `Market`, `Stock source`, `Pickup`, `Registers`, `Staff assignments`, `Fulfillment`, `Location reporting`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `store-hierarchy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `hours`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `market`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stock-source`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pickup`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `registers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `staff-assignments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fulfillment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `location-reporting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/retail-locations.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-retail-locations-nuxt`](https://github.com/liberusoftware/module-ecommerce-retail-locations-nuxt) (`@liberusoftware/module-ecommerce-retail-locations-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Store hierarchy** | Expose composable and Vue 3 component for `store hierarchy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Hours** | Expose composable and Vue 3 component for `hours` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Market** | Expose composable and Vue 3 component for `market` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Stock source** | Expose composable and Vue 3 component for `stock source` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Pickup** | Expose composable and Vue 3 component for `pickup` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Registers** | Expose composable and Vue 3 component for `registers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Staff assignments** | Expose composable and Vue 3 component for `staff assignments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fulfillment** | Expose composable and Vue 3 component for `fulfillment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Location reporting** | Expose composable and Vue 3 component for `location reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/retail-locations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Store hierarchy**
+- **Hours**
+- **Market**
+- **Stock source**
+- **Pickup**
+- **Registers**
+- **Staff assignments**
+- **Fulfillment**
+- **Location reporting**
 
 ### Observed domain and transport source evidence
 

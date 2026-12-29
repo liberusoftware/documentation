@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Review requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review-site connections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Monitoring:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Response workflow:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Escalation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sentiment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Location rollups:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reputation reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Review requests`, `Review-site connections`, `Monitoring`, `Response workflow`, `Templates`, `Escalation`, `Sentiment`, `Location rollups`, `Reputation reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `review-requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review-site-connections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `monitoring`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `response-workflow`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `escalation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sentiment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `location-rollups`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reputation-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-reputation-management-filament`](https://github.com/liberusoftware/module-crm-reputation-management-filament) (`liberusoftware/crm-reputation-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/reputation-management.md) · [API plan](../api/reputation-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Review requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review-site connections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review-site connections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Monitoring** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `monitoring`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Response workflow** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `response workflow`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Escalation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `escalation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sentiment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sentiment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Location rollups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `location rollups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reputation reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reputation reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Review requests**
+- **Review-site connections**
+- **Monitoring**
+- **Response workflow**
+- **Templates**
+- **Escalation**
+- **Sentiment**
+- **Location rollups**
+- **Reputation reporting**
 
 ### Observed domain and transport source evidence
 

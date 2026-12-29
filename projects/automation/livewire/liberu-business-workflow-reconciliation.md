@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Workflow run registry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **State mapping:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recovery coordination:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audit timeline:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Workflow run registry`, `State mapping`, `Reconciliation rules`, `Recovery coordination`, `Audit timeline`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `workflow-run-registry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `state-mapping`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recovery-coordination`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audit-timeline`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/liberu-business-workflow-reconciliation.md) · [API plan](../api/liberu-business-workflow-reconciliation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Workflow run registry** | Expose a focused Livewire 4 component and namespaced Blade default view for `workflow run registry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **State mapping** | Expose a focused Livewire 4 component and namespaced Blade default view for `state mapping` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recovery coordination** | Expose a focused Livewire 4 component and namespaced Blade default view for `recovery coordination` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audit timeline** | Expose a focused Livewire 4 component and namespaced Blade default view for `audit timeline` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Workflow run registry**
+- **State mapping**
+- **Reconciliation rules**
+- **Recovery coordination**
+- **Audit timeline**
 
 ### Observed domain and transport source evidence
 

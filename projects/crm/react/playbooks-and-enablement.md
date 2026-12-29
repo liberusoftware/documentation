@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Guided scripts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Qualification cards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Battlecards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Onboarding content:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Required evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Coaching checklists:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Document/content recommendations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Usage analytics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guided scripts`, `Qualification cards`, `Battlecards`, `Onboarding content`, `Required evidence`, `Coaching checklists`, `Document/content recommendations`, `Usage analytics`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `guided-scripts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `qualification-cards`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `battlecards`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `onboarding-content`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `required-evidence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `coaching-checklists`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `document-content-recommendations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `usage-analytics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-playbooks-and-enablement-react-inertia`](https://github.com/liberusoftware/module-crm-playbooks-and-enablement-react-inertia) (`@liberusoftware/module-crm-playbooks-and-enablement-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/playbooks-and-enablement.md) · [Core plan](../core/playbooks-and-enablement.md) · [API plan](../api/playbooks-and-enablement.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Guided scripts** | Render `guided scripts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Qualification cards** | Render `qualification cards` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Battlecards** | Render `battlecards` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Onboarding content** | Render `onboarding content` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Required evidence** | Render `required evidence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Coaching checklists** | Render `coaching checklists` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Document/content recommendations** | Render `document/content recommendations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Usage analytics** | Render `usage analytics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided scripts**
+- **Qualification cards**
+- **Battlecards**
+- **Onboarding content**
+- **Required evidence**
+- **Coaching checklists**
+- **Document/content recommendations**
+- **Usage analytics**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Full/incremental builds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Route manifests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cache invalidation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deployment adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preview builds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rollback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Build diagnostics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Full/incremental builds`, `Route manifests`, `Cache invalidation`, `Deployment adapters`, `Preview builds`, `Rollback`, `Build diagnostics`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `full-incremental-builds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `route-manifests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cache-invalidation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deployment-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preview-builds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rollback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `build-diagnostics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-static-publishing.md) · [API plan](../api/cms-static-publishing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Full/incremental builds** | Expose a focused Livewire 4 component and namespaced Blade default view for `full/incremental builds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Route manifests** | Expose a focused Livewire 4 component and namespaced Blade default view for `route manifests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cache invalidation** | Expose a focused Livewire 4 component and namespaced Blade default view for `cache invalidation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deployment adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `deployment adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preview builds** | Expose a focused Livewire 4 component and namespaced Blade default view for `preview builds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rollback** | Expose a focused Livewire 4 component and namespaced Blade default view for `rollback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Build diagnostics** | Expose a focused Livewire 4 component and namespaced Blade default view for `build diagnostics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Full/incremental builds**
+- **Route manifests**
+- **Cache invalidation**
+- **Deployment adapters**
+- **Preview builds**
+- **Rollback**
+- **Build diagnostics**
 
 ### Observed domain and transport source evidence
 

@@ -100,22 +100,20 @@ The Employee Expenses module owns Claims, categories, policy checks, per diem, a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Claims** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `claims`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Categories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `categories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Policy checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `policy checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Per diem** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `per diem`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attendees** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attendees`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Projects/dimensions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `projects/dimensions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reimbursement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reimbursement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rejection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rejection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Posting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `posting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Claims**
+- **Categories**
+- **Policy checks**
+- **Per diem**
+- **Attendees**
+- **Projects/dimensions**
+- **Approval**
+- **Reimbursement**
+- **Rejection**
+- **Posting**
 
 ### Technology delivery matrix
 

@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Page/render/query/object cache contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cache tags:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Warming:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Invalidation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Asset optimization hooks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Diagnostics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Page/render/query/object cache contracts`, `Cache tags`, `Warming`, `Invalidation`, `Asset optimization hooks`, `Diagnostics`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `page-render-query-object-cache-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cache-tags`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `warming`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `invalidation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `asset-optimization-hooks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `diagnostics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-cache-and-performance.md) · [API plan](../api/cms-cache-and-performance.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Page/render/query/object cache contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `page/render/query/object cache contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cache tags** | Expose a focused Livewire 4 component and namespaced Blade default view for `cache tags` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Warming** | Expose a focused Livewire 4 component and namespaced Blade default view for `warming` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Invalidation** | Expose a focused Livewire 4 component and namespaced Blade default view for `invalidation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Asset optimization hooks** | Expose a focused Livewire 4 component and namespaced Blade default view for `asset optimization hooks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Diagnostics** | Expose a focused Livewire 4 component and namespaced Blade default view for `diagnostics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Page/render/query/object cache contracts**
+- **Cache tags**
+- **Warming**
+- **Invalidation**
+- **Asset optimization hooks**
+- **Diagnostics**
 
 ### Observed domain and transport source evidence
 

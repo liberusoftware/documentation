@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Input/output VAT:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reverse charge:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Partial exemption hooks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Import/export:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schemes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Boxes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adjustments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Digital records:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audit trail:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Input/output VAT`, `Reverse charge`, `Partial exemption hooks`, `Import/export`, `Schemes`, `Boxes`, `Adjustments`, `Digital records`, `Audit trail`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `input-output-vat`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reverse-charge`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `partial-exemption-hooks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `import-export`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schemes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `boxes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adjustments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `digital-records`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audit-trail`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/vat.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-vat-nuxt`](https://github.com/liberusoftware/module-accounting-vat-nuxt) (`@liberusoftware/module-accounting-vat-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Input/output VAT** | Expose composable and Vue 3 component for `input/output vat` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reverse charge** | Expose composable and Vue 3 component for `reverse charge` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Partial exemption hooks** | Expose composable and Vue 3 component for `partial exemption hooks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Import/export** | Expose composable and Vue 3 component for `import/export` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Schemes** | Expose composable and Vue 3 component for `schemes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Boxes** | Expose composable and Vue 3 component for `boxes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Adjustments** | Expose composable and Vue 3 component for `adjustments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Digital records** | Expose composable and Vue 3 component for `digital records` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Audit trail** | Expose composable and Vue 3 component for `audit trail` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/vat.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Input/output VAT**
+- **Reverse charge**
+- **Partial exemption hooks**
+- **Import/export**
+- **Schemes**
+- **Boxes**
+- **Adjustments**
+- **Digital records**
+- **Audit trail**
 
 ### Observed domain and transport source evidence
 

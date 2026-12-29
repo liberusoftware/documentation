@@ -96,20 +96,18 @@ The Site Factory module owns Site templates/recipes, provisioning, domain verifi
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Site templates/recipes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `site templates/recipes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provisioning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provisioning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Domain verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `domain verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Initial content/configuration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `initial content/configuration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cloning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cloning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Suspension** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `suspension`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Archival** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `archival`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Teardown** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `teardown`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Site templates/recipes**
+- **Provisioning**
+- **Domain verification**
+- **Initial content/configuration**
+- **Cloning**
+- **Suspension**
+- **Archival**
+- **Teardown**
 
 ### Technology delivery matrix
 

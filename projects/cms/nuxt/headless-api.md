@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Versioned REST/GraphQL-style delivery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sparse fields:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Includes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Filters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pagination:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locales:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Previews:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Persisted queries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rate limits:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Versioned REST/GraphQL-style delivery`, `Sparse fields`, `Includes`, `Filters`, `Pagination`, `Locales`, `Previews`, `Persisted queries`, `Rate limits`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `versioned-rest-graphql-style-delivery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sparse-fields`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `includes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `filters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pagination`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locales`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `previews`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `persisted-queries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rate-limits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/headless-api.md)) |
 | Capability Nuxt module skeleton | [`module-cms-headless-api-nuxt`](https://github.com/liberusoftware/module-cms-headless-api-nuxt) (`@liberusoftware/module-cms-headless-api-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Versioned REST/GraphQL-style delivery** | Expose composable and Vue 3 component for `versioned rest/graphql-style delivery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Sparse fields** | Expose composable and Vue 3 component for `sparse fields` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Includes** | Expose composable and Vue 3 component for `includes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Filters** | Expose composable and Vue 3 component for `filters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Pagination** | Expose composable and Vue 3 component for `pagination` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Locales** | Expose composable and Vue 3 component for `locales` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Previews** | Expose composable and Vue 3 component for `previews` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Persisted queries** | Expose composable and Vue 3 component for `persisted queries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Rate limits** | Expose composable and Vue 3 component for `rate limits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/headless-api.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned REST/GraphQL-style delivery**
+- **Sparse fields**
+- **Includes**
+- **Filters**
+- **Pagination**
+- **Locales**
+- **Previews**
+- **Persisted queries**
+- **Rate limits**
 
 ### Observed domain and transport source evidence
 

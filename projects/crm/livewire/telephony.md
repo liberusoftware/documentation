@@ -18,19 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Numbers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Caller ID:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **IVR:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Business hours:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Skills:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recording:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Voicemail:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transfers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dispositions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Click-to-call:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Call logging:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Numbers`, `Caller ID`, `IVR`, `Queues`, `Business hours`, `Skills`, `Recording`, `Voicemail`, `Transfers`, `Dispositions`, `Click-to-call`, `Call logging`, `Provider adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -41,19 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `numbers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `caller-id`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ivr`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `business-hours`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `skills`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recording`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `voicemail`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transfers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dispositions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `click-to-call`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `call-logging`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -76,23 +52,22 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/telephony.md) · [API plan](../api/telephony.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Numbers** | Expose a focused Livewire 4 component and namespaced Blade default view for `numbers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Caller ID** | Expose a focused Livewire 4 component and namespaced Blade default view for `caller id` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **IVR** | Expose a focused Livewire 4 component and namespaced Blade default view for `ivr` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Business hours** | Expose a focused Livewire 4 component and namespaced Blade default view for `business hours` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Skills** | Expose a focused Livewire 4 component and namespaced Blade default view for `skills` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recording** | Expose a focused Livewire 4 component and namespaced Blade default view for `recording` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Voicemail** | Expose a focused Livewire 4 component and namespaced Blade default view for `voicemail` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transfers** | Expose a focused Livewire 4 component and namespaced Blade default view for `transfers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dispositions** | Expose a focused Livewire 4 component and namespaced Blade default view for `dispositions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Click-to-call** | Expose a focused Livewire 4 component and namespaced Blade default view for `click-to-call` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Call logging** | Expose a focused Livewire 4 component and namespaced Blade default view for `call logging` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Numbers**
+- **Caller ID**
+- **IVR**
+- **Queues**
+- **Business hours**
+- **Skills**
+- **Recording**
+- **Voicemail**
+- **Transfers**
+- **Dispositions**
+- **Click-to-call**
+- **Call logging**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

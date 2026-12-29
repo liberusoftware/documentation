@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Account provisioning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suspension and unsuspension:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Package changes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Addon management:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Termination:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Account provisioning`, `Suspension and unsuspension`, `Package changes`, `Addon management`, `Termination`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `account-provisioning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suspension-and-unsuspension`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `package-changes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `addon-management`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `termination`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-billing-liberu-control-panel.md) · [API plan](../api/module-billing-liberu-control-panel.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Account provisioning** | Expose a focused Livewire 4 component and namespaced Blade default view for `account provisioning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suspension and unsuspension** | Expose a focused Livewire 4 component and namespaced Blade default view for `suspension and unsuspension` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Package changes** | Expose a focused Livewire 4 component and namespaced Blade default view for `package changes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Addon management** | Expose a focused Livewire 4 component and namespaced Blade default view for `addon management` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Termination** | Expose a focused Livewire 4 component and namespaced Blade default view for `termination` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account provisioning**
+- **Suspension and unsuspension**
+- **Package changes**
+- **Addon management**
+- **Termination**
 
 ### Observed domain and transport source evidence
 

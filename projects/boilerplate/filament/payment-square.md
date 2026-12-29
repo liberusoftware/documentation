@@ -19,11 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Square Payments API and Web Payments SDK tokenization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delayed capture, CompletePayment, CancelPayment, and Refunds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Square Cards on File and customer vaulting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Square Terminal API and in-person POS hardware bridge:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **HMAC-SHA256 webhook verification, Disputes API, and Payouts:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Square Payments API and Web Payments SDK tokenization`, `Delayed capture, CompletePayment, CancelPayment, and Refunds`, `Square Cards on File and customer vaulting`, `Square Terminal API and in-person POS hardware bridge`, `HMAC-SHA256 webhook verification, Disputes API, and Payouts`.
 
 ## 3. Filament 5 implementation
 
@@ -34,11 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `square-payments-api-and-web-payments-sdk-tokenization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delayed-capture-completepayment-cancelpayment-and-refunds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `square-cards-on-file-and-customer-vaulting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `square-terminal-api-and-in-person-pos-hardware-bridge`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hmac-sha256-webhook-verification-disputes-api-and-payouts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -55,15 +47,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-payment-square-filament` (`liberusoftware/payment-square-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-square.md) · [API plan](../api/payment-square.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Square Payments API and Web Payments SDK tokenization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `square payments api and web payments sdk tokenization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delayed capture, CompletePayment, CancelPayment, and Refunds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delayed capture, completepayment, cancelpayment, and refunds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Square Cards on File and customer vaulting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `square cards on file and customer vaulting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Square Terminal API and in-person POS hardware bridge** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `square terminal api and in-person pos hardware bridge`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **HMAC-SHA256 webhook verification, Disputes API, and Payouts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hmac-sha256 webhook verification, disputes api, and payouts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Square Payments API and Web Payments SDK tokenization**
+- **Delayed capture, CompletePayment, CancelPayment, and Refunds**
+- **Square Cards on File and customer vaulting**
+- **Square Terminal API and in-person POS hardware bridge**
+- **HMAC-SHA256 webhook verification, Disputes API, and Payouts**
 
 ### Observed domain and transport source evidence
 

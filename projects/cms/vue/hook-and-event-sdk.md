@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Stable content/editor/render/admin/CLI events:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Typed extension points:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Priorities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Isolation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Diagnostics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deprecation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Stable content/editor/render/admin/CLI events`, `Typed extension points`, `Priorities`, `Isolation`, `Diagnostics`, `Deprecation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `stable-content-editor-render-admin-cli-events`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `typed-extension-points`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `priorities`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `isolation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `diagnostics`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `deprecation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-hook-and-event-sdk-vue-inertia`](https://github.com/liberusoftware/module-cms-hook-and-event-sdk-vue-inertia) (`@liberusoftware/module-cms-hook-and-event-sdk-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/hook-and-event-sdk.md) · [Core plan](../core/hook-and-event-sdk.md) · [API plan](../api/hook-and-event-sdk.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Stable content/editor/render/admin/CLI events** | Render `stable content/editor/render/admin/cli events` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Typed extension points** | Render `typed extension points` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Priorities** | Render `priorities` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Isolation** | Render `isolation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Diagnostics** | Render `diagnostics` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Deprecation** | Render `deprecation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Stable content/editor/render/admin/CLI events**
+- **Typed extension points**
+- **Priorities**
+- **Isolation**
+- **Diagnostics**
+- **Deprecation**
 
 ### Observed domain and transport source evidence
 

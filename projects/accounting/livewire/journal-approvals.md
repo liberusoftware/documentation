@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Journal sources/types:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Thresholds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preparer/reviewer:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rejection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Posting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Emergency controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Journal sources/types`, `Thresholds`, `Preparer/reviewer`, `Evidence`, `Rejection`, `Posting`, `Emergency controls`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `journal-sources-types`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `thresholds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preparer-reviewer`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rejection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `posting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `emergency-controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/journal-approvals.md) · [API plan](../api/journal-approvals.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Journal sources/types** | Expose a focused Livewire 4 component and namespaced Blade default view for `journal sources/types` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Thresholds** | Expose a focused Livewire 4 component and namespaced Blade default view for `thresholds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preparer/reviewer** | Expose a focused Livewire 4 component and namespaced Blade default view for `preparer/reviewer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rejection** | Expose a focused Livewire 4 component and namespaced Blade default view for `rejection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Posting** | Expose a focused Livewire 4 component and namespaced Blade default view for `posting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Emergency controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `emergency controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Journal sources/types**
+- **Thresholds**
+- **Preparer/reviewer**
+- **Evidence**
+- **Rejection**
+- **Posting**
+- **Emergency controls**
 
 ### Observed domain and transport source evidence
 

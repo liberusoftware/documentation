@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Draft translations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Glossary/style enforcement:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Confidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Review:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider/model provenance:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft translations`, `Glossary/style enforcement`, `Confidence`, `Review`, `Provider/model provenance`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `draft-translations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `glossary-style-enforcement`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `confidence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `review`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `provider-model-provenance`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-translation-assistant-react-inertia`](https://github.com/liberusoftware/module-cms-translation-assistant-react-inertia) (`@liberusoftware/module-cms-translation-assistant-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/translation-assistant.md) · [Core plan](../core/translation-assistant.md) · [API plan](../api/translation-assistant.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Draft translations** | Render `draft translations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Glossary/style enforcement** | Render `glossary/style enforcement` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Confidence** | Render `confidence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Review** | Render `review` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Provider/model provenance** | Render `provider/model provenance` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft translations**
+- **Glossary/style enforcement**
+- **Confidence**
+- **Review**
+- **Provider/model provenance**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Prioritized seller feed:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Leads/deals inbox:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Overdue/risk indicators:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Next best action:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Daily agenda:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quick updates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contextual customer history:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Prioritized seller feed`, `Leads/deals inbox`, `Overdue/risk indicators`, `Next best action`, `Daily agenda`, `Quick updates`, `Contextual customer history`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `prioritized-seller-feed`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `leads-deals-inbox`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `overdue-risk-indicators`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `next-best-action`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `daily-agenda`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quick-updates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contextual-customer-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sales-workspace.md)) |
 | Capability Nuxt module skeleton | [`module-crm-sales-workspace-nuxt`](https://github.com/liberusoftware/module-crm-sales-workspace-nuxt) (`@liberusoftware/module-crm-sales-workspace-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Prioritized seller feed** | Expose composable and Vue 3 component for `prioritized seller feed` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Leads/deals inbox** | Expose composable and Vue 3 component for `leads/deals inbox` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Overdue/risk indicators** | Expose composable and Vue 3 component for `overdue/risk indicators` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Next best action** | Expose composable and Vue 3 component for `next best action` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Daily agenda** | Expose composable and Vue 3 component for `daily agenda` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Quick updates** | Expose composable and Vue 3 component for `quick updates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Contextual customer history** | Expose composable and Vue 3 component for `contextual customer history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Prioritized seller feed**
+- **Leads/deals inbox**
+- **Overdue/risk indicators**
+- **Next best action**
+- **Daily agenda**
+- **Quick updates**
+- **Contextual customer history**
 
 ### Observed domain and transport source evidence
 

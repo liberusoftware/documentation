@@ -96,20 +96,18 @@ The Document Capture module owns Mobile/web/email upload, OCR/extraction adapter
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Mobile/web/email upload** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mobile/web/email upload`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **OCR/extraction adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ocr/extraction adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Supplier matching** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `supplier matching`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Line/tax capture** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `line/tax capture`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Confidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `confidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Duplicate checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `duplicate checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Mobile/web/email upload**
+- **OCR/extraction adapters**
+- **Supplier matching**
+- **Line/tax capture**
+- **Confidence**
+- **Duplicate checks**
+- **Review**
+- **Source retention**
 
 ### Technology delivery matrix
 

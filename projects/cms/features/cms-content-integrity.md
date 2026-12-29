@@ -88,19 +88,17 @@ The Cms Content Integrity module owns cms content integrity domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Broken links/embeds/media** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `broken links/embeds/media`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Orphan detection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `orphan detection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schema validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schema validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Duplicate content** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `duplicate content`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scheduled scans** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scheduled scans`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Repair queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `repair queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Broken links/embeds/media**
+- **Orphan detection**
+- **Schema validation**
+- **Duplicate content**
+- **Scheduled scans**
+- **Repair queues**
+- **Reports**
 
 ### Technology delivery matrix
 

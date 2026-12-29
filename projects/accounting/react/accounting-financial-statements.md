@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Profit and loss:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Balance sheet:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cash flow:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Changes in equity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Comparative periods:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dimensions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Drill-through:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Profit and loss`, `Balance sheet`, `Cash flow`, `Changes in equity`, `Comparative periods`, `Dimensions`, `Drill-through`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `profit-and-loss`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `balance-sheet`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cash-flow`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `changes-in-equity`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `comparative-periods`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dimensions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `drill-through`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-financial-statements-react-inertia`](https://github.com/liberusoftware/module-accounting-financial-statements-react-inertia) (`@liberusoftware/module-accounting-financial-statements-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-financial-statements.md) · [Core plan](../core/accounting-financial-statements.md) · [API plan](../api/accounting-financial-statements.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Profit and loss** | Render `profit and loss` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Balance sheet** | Render `balance sheet` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cash flow** | Render `cash flow` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Changes in equity** | Render `changes in equity` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Comparative periods** | Render `comparative periods` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dimensions** | Render `dimensions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Drill-through** | Render `drill-through` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Profit and loss**
+- **Balance sheet**
+- **Cash flow**
+- **Changes in equity**
+- **Comparative periods**
+- **Dimensions**
+- **Drill-through**
 
 ### Observed domain and transport source evidence
 

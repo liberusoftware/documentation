@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Source profiles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Identity resolution:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Unified profiles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audience activation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Event ingestion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent-aware calculated attributes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Profile lineage:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Source profiles`, `Identity resolution`, `Unified profiles`, `Audience activation`, `Event ingestion`, `Consent-aware calculated attributes`, `Profile lineage`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `source-profiles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `identity-resolution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `unified-profiles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audience-activation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `event-ingestion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent-aware-calculated-attributes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `profile-lineage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-customer-data-platform-filament`](https://github.com/liberusoftware/module-crm-customer-data-platform-filament) (`liberusoftware/crm-customer-data-platform-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/customer-data-platform.md) · [API plan](../api/customer-data-platform.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Source profiles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source profiles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Identity resolution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `identity resolution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unified profiles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unified profiles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audience activation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audience activation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Event ingestion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `event ingestion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent-aware calculated attributes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent-aware calculated attributes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Profile lineage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `profile lineage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Source profiles**
+- **Identity resolution**
+- **Unified profiles**
+- **Audience activation**
+- **Event ingestion**
+- **Consent-aware calculated attributes**
+- **Profile lineage**
 
 ### Observed domain and transport source evidence
 

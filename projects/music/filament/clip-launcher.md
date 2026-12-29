@@ -31,14 +31,13 @@ Verify quantized launches during tempo changes and reject invalid follow-action 
 | Capability Filament package | [`module-music-clip-launcher-filament`](https://github.com/liberusoftware/module-music-clip-launcher-filament) (`liberusoftware/music-clip-launcher-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/clip-launcher.md) · [API plan](../api/clip-launcher.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Quantized clip launch** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quantized clip launch`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scenes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scenes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Follow actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `follow actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recording performances into the arrangement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recording performances into the arrangement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quantized clip launch**
+- **Scenes**
+- **Follow actions**
+- **Recording performances into the arrangement**
 
 ### Observed domain and transport source evidence
 

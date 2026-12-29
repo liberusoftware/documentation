@@ -31,17 +31,16 @@ The package is optional and installable independently. Applications may omit it,
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/identity.md)) |
 | Capability Nuxt module skeleton | [`module-identity-core-nuxt`](https://github.com/liberusoftware/module-identity-core-nuxt) (`@liberusoftware/module-identity-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Registration** | Expose composable and Vue 3 component for `registration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Authentication** | Expose composable and Vue 3 component for `authentication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Logout** | Expose composable and Vue 3 component for `logout` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Password recovery** | Expose composable and Vue 3 component for `password recovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Verification** | Expose composable and Vue 3 component for `verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Identity linking** | Expose composable and Vue 3 component for `identity linking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Security events** | Expose composable and Vue 3 component for `security events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Registration**
+- **Authentication**
+- **Logout**
+- **Password recovery**
+- **Verification**
+- **Identity linking**
+- **Security events**
 
 ### Observed domain and transport source evidence
 

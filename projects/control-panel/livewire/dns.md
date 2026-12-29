@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Zones:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Records:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **DNSSEC:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Providers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Propagation checks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Zones`, `Records`, `Templates`, `DNSSEC`, `Validation`, `Providers`, `Propagation checks`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `zones`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `records`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dnssec`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `providers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `propagation-checks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/dns.md) · [API plan](../api/dns.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Zones** | Expose a focused Livewire 4 component and namespaced Blade default view for `zones` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Records** | Expose a focused Livewire 4 component and namespaced Blade default view for `records` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **DNSSEC** | Expose a focused Livewire 4 component and namespaced Blade default view for `dnssec` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Providers** | Expose a focused Livewire 4 component and namespaced Blade default view for `providers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Propagation checks** | Expose a focused Livewire 4 component and namespaced Blade default view for `propagation checks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Zones**
+- **Records**
+- **Templates**
+- **DNSSEC**
+- **Validation**
+- **Providers**
+- **Propagation checks**
 
 ### Observed domain and transport source evidence
 

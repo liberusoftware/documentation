@@ -33,17 +33,16 @@ Verify routing cycle detection, solo behavior, channel layouts and delay compens
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/mixer-routing.md)) |
 | Capability Next.js module skeleton | [`module-music-mixer-routing-nextjs`](https://github.com/liberusoftware/module-music-mixer-routing-nextjs) (`@liberusoftware/module-music-mixer-routing-nextjs`) | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |
 
-### Next.js feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Server & Client Component boundary | API transport, caching & recovery contract |
-| --- | --- | --- |
-| **Channels** | Server Component fetches authorized `channels` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Buses** | Server Component fetches authorized `buses` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Sends** | Server Component fetches authorized `sends` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Sidechains** | Server Component fetches authorized `sidechains` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Pan** | Server Component fetches authorized `pan` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Gain** | Server Component fetches authorized `gain` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Groups** | Server Component fetches authorized `groups` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Solo/mute** | Server Component fetches authorized `solo/mute` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Routing snapshots** | Server Component fetches authorized `routing snapshots` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Channels**
+- **Buses**
+- **Sends**
+- **Sidechains**
+- **Pan**
+- **Gain**
+- **Groups**
+- **Solo/mute**
+- **Routing snapshots**
 <!-- layer-implementation-plan:end -->

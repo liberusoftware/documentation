@@ -94,19 +94,17 @@ The Memberships module owns Membership plans, gated resources, lifecycle, access
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Membership plans** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `membership plans`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Gated resources** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gated resources`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Access grants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `access grants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Renewal references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `renewal references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Community/course bundles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `community/course bundles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Member portal** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `member portal`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Membership plans**
+- **Gated resources**
+- **Lifecycle**
+- **Access grants**
+- **Renewal references**
+- **Community/course bundles**
+- **Member portal**
 
 ### Technology delivery matrix
 

@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Files/media entities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Folders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tags:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Collections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Usage references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Search:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bulk operations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Replacement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Files/media entities`, `Folders`, `Tags`, `Collections`, `Metadata`, `Usage references`, `Search`, `Bulk operations`, `Replacement`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `files-media-entities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `folders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tags`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `collections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `usage-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `search`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bulk-operations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `replacement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-media.md) · [API plan](../api/module-cms-media.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Files/media entities** | Expose a focused Livewire 4 component and namespaced Blade default view for `files/media entities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Folders** | Expose a focused Livewire 4 component and namespaced Blade default view for `folders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tags** | Expose a focused Livewire 4 component and namespaced Blade default view for `tags` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Collections** | Expose a focused Livewire 4 component and namespaced Blade default view for `collections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Usage references** | Expose a focused Livewire 4 component and namespaced Blade default view for `usage references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Search** | Expose a focused Livewire 4 component and namespaced Blade default view for `search` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bulk operations** | Expose a focused Livewire 4 component and namespaced Blade default view for `bulk operations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Replacement** | Expose a focused Livewire 4 component and namespaced Blade default view for `replacement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Files/media entities**
+- **Folders**
+- **Tags**
+- **Collections**
+- **Metadata**
+- **Usage references**
+- **Search**
+- **Bulk operations**
+- **Replacement**
 
 ### Observed domain and transport source evidence
 

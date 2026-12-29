@@ -31,14 +31,13 @@ Verify supported frame-rate conversions, long-session drift and missing video re
 | Capability Filament package | [`module-music-video-timecode-filament`](https://github.com/liberusoftware/module-music-video-timecode-filament) (`liberusoftware/music-video-timecode-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/video-timecode.md) · [API plan](../api/video-timecode.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Reference video** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reference video`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Frame-rate-aware timeline display** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `frame-rate-aware timeline display`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Timecode offsets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `timecode offsets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audio-to-picture synchronization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audio-to-picture synchronization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reference video**
+- **Frame-rate-aware timeline display**
+- **Timecode offsets**
+- **Audio-to-picture synchronization**
 
 ### Observed domain and transport source evidence
 

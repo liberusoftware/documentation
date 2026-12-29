@@ -100,22 +100,20 @@ The Pickup and Local Delivery module owns Locations, availability, slots, prepar
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Locations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Slots** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `slots`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preparation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preparation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ready-for-pickup** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ready-for-pickup`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Curbside** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `curbside`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Proof** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `proof`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **No-collection policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `no-collection policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Locations**
+- **Availability**
+- **Slots**
+- **Preparation**
+- **Ready-for-pickup**
+- **Verification**
+- **Curbside**
+- **Routes**
+- **Proof**
+- **No-collection policy**
 
 ### Technology delivery matrix
 

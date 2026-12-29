@@ -87,18 +87,16 @@ The Accounting Reimbursements module owns accounting reimbursements domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Approved expense/mileage liabilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approved expense/mileage liabilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment batches** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment batches`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bank export/provider status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank export/provider status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Remittance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `remittance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Failure** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `failure`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Approved expense/mileage liabilities**
+- **Payment batches**
+- **Bank export/provider status**
+- **Remittance**
+- **Failure**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

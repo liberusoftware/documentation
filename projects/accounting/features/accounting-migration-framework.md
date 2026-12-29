@@ -92,23 +92,21 @@ The Accounting Migration Framework module owns accounting migration framework do
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Source inventory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source inventory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mapping** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mapping`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dry run** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dry run`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transforms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transforms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Batches** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `batches`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Resume** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `resume`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attachments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attachments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Errors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `errors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Counts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `counts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Source inventory**
+- **Mapping**
+- **Dry run**
+- **Transforms**
+- **Validation**
+- **Batches**
+- **Resume**
+- **Attachments**
+- **Errors**
+- **Counts**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

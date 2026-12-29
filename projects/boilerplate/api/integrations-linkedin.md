@@ -16,7 +16,7 @@ This optional API presentation package exposes approved HTTP operations for the 
 
 The domain capability includes:
 
-- LinkedIn Integrations
+- Integrations LinkedIn
 
 Installation does not expose every capability automatically. The host application selects this package, API version, audiences, route groups, and operations in its API manifest.
 

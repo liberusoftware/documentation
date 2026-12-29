@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Immutable revisions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Autosave:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compare:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Restore:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Branching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Published-versus-working copies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Immutable revisions`, `Autosave`, `Compare`, `Restore`, `Branching`, `Attribution`, `Retention`, `Published-versus-working copies`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `immutable-revisions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `autosave`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compare`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `restore`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `branching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `published-versus-working-copies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/revisions.md) · [API plan](../api/revisions.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Immutable revisions** | Expose a focused Livewire 4 component and namespaced Blade default view for `immutable revisions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Autosave** | Expose a focused Livewire 4 component and namespaced Blade default view for `autosave` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compare** | Expose a focused Livewire 4 component and namespaced Blade default view for `compare` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Restore** | Expose a focused Livewire 4 component and namespaced Blade default view for `restore` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Branching** | Expose a focused Livewire 4 component and namespaced Blade default view for `branching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retention** | Expose a focused Livewire 4 component and namespaced Blade default view for `retention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Published-versus-working copies** | Expose a focused Livewire 4 component and namespaced Blade default view for `published-versus-working copies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Immutable revisions**
+- **Autosave**
+- **Compare**
+- **Restore**
+- **Branching**
+- **Attribution**
+- **Retention**
+- **Published-versus-working copies**
 
 ### Observed domain and transport source evidence
 

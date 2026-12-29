@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Sites:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Channels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Content identity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Aliases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ownership:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared terminology:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Settings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Domain events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Sites`, `Channels`, `Content identity`, `Aliases`, `Ownership`, `Shared terminology`, `Settings`, `Domain events`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `sites`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `channels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `content-identity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `aliases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ownership`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-terminology`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `settings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `domain-events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/core.md) · [API plan](../api/core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Sites** | Expose a focused Livewire 4 component and namespaced Blade default view for `sites` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Channels** | Expose a focused Livewire 4 component and namespaced Blade default view for `channels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Content identity** | Expose a focused Livewire 4 component and namespaced Blade default view for `content identity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Aliases** | Expose a focused Livewire 4 component and namespaced Blade default view for `aliases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ownership** | Expose a focused Livewire 4 component and namespaced Blade default view for `ownership` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared terminology** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared terminology` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Settings** | Expose a focused Livewire 4 component and namespaced Blade default view for `settings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Domain events** | Expose a focused Livewire 4 component and namespaced Blade default view for `domain events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sites**
+- **Channels**
+- **Content identity**
+- **Aliases**
+- **Ownership**
+- **Shared terminology**
+- **Settings**
+- **Domain events**
 
 ### Observed domain and transport source evidence
 

@@ -98,21 +98,19 @@ The Custom Report Builder module owns Governed measures/dimensions, filters, gro
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Governed measures/dimensions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `governed measures/dimensions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Filters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `filters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Grouping** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `grouping`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Formulas** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `formulas`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Comparisons** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `comparisons`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Layouts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `layouts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Permissions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `permissions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Saved variants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `saved variants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Governed measures/dimensions**
+- **Filters**
+- **Grouping**
+- **Formulas**
+- **Comparisons**
+- **Layouts**
+- **Permissions**
+- **Saved variants**
+- **Exports**
 
 ### Technology delivery matrix
 

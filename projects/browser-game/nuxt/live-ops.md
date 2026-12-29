@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Daily activities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Seasons:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Content schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Announcements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Grants:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rollback:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Daily activities`, `Events`, `Seasons`, `Content schedules`, `Announcements`, `Grants`, `Rollback`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `daily-activities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `seasons`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `content-schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `announcements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `grants`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rollback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/live-ops.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-live-ops-nuxt`](https://github.com/liberusoftware/module-browser-game-live-ops-nuxt) (`@liberusoftware/module-browser-game-live-ops-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Daily activities** | Expose composable and Vue 3 component for `daily activities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-ops.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Events** | Expose composable and Vue 3 component for `events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-ops.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Seasons** | Expose composable and Vue 3 component for `seasons` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-ops.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Content schedules** | Expose composable and Vue 3 component for `content schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-ops.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Announcements** | Expose composable and Vue 3 component for `announcements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-ops.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Grants** | Expose composable and Vue 3 component for `grants` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-ops.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Rollback** | Expose composable and Vue 3 component for `rollback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-ops.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Daily activities**
+- **Events**
+- **Seasons**
+- **Content schedules**
+- **Announcements**
+- **Grants**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

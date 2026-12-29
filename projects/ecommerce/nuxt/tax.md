@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Inclusive/exclusive pricing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Classes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Nexus/registration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Destination/origin rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exemptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rounding:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Calculation adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reports:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Inclusive/exclusive pricing`, `Classes`, `Nexus/registration`, `Destination/origin rules`, `Exemptions`, `Evidence`, `Rounding`, `Calculation adapters`, `Reports`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `inclusive-exclusive-pricing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `classes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `nexus-registration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `destination-origin-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exemptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rounding`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `calculation-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/tax.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-tax-nuxt`](https://github.com/liberusoftware/module-ecommerce-tax-nuxt) (`@liberusoftware/module-ecommerce-tax-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Inclusive/exclusive pricing** | Expose composable and Vue 3 component for `inclusive/exclusive pricing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Classes** | Expose composable and Vue 3 component for `classes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Nexus/registration** | Expose composable and Vue 3 component for `nexus/registration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Destination/origin rules** | Expose composable and Vue 3 component for `destination/origin rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Exemptions** | Expose composable and Vue 3 component for `exemptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Evidence** | Expose composable and Vue 3 component for `evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Rounding** | Expose composable and Vue 3 component for `rounding` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Calculation adapters** | Expose composable and Vue 3 component for `calculation adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reports** | Expose composable and Vue 3 component for `reports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tax.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Inclusive/exclusive pricing**
+- **Classes**
+- **Nexus/registration**
+- **Destination/origin rules**
+- **Exemptions**
+- **Evidence**
+- **Rounding**
+- **Calculation adapters**
+- **Reports**
 
 ### Observed domain and transport source evidence
 

@@ -31,17 +31,16 @@ Capture sustained multitrack audio and recover complete blocks after a forced pr
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/recording.md)) |
 | Capability Nuxt module skeleton | [`module-music-recording-nuxt`](https://github.com/liberusoftware/module-music-recording-nuxt) (`@liberusoftware/module-music-recording-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Track arming** | Expose composable and Vue 3 component for `track arming` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recording.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Count-in** | Expose composable and Vue 3 component for `count-in` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recording.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Punch** | Expose composable and Vue 3 component for `punch` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recording.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Loop recording** | Expose composable and Vue 3 component for `loop recording` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recording.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Take lanes** | Expose composable and Vue 3 component for `take lanes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recording.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Comp segments** | Expose composable and Vue 3 component for `comp segments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recording.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Recoverable disk writes** | Expose composable and Vue 3 component for `recoverable disk writes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recording.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Track arming**
+- **Count-in**
+- **Punch**
+- **Loop recording**
+- **Take lanes**
+- **Comp segments**
+- **Recoverable disk writes**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Party self-service plus pipeline:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fee:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Time-to-complete:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Occupancy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compliance metrics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Party self-service plus pipeline`, `Conversion`, `Source`, `Fee`, `Time-to-complete`, `Occupancy`, `Compliance metrics`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `party-self-service-plus-pipeline`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fee`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `time-to-complete`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `occupancy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compliance-metrics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-portals-and-reporting-filament`](https://github.com/liberusoftware/module-real-estate-portals-and-reporting-filament) (`liberusoftware/real-estate-portals-and-reporting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/portals-and-reporting.md) · [API plan](../api/portals-and-reporting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Party self-service plus pipeline** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `party self-service plus pipeline`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fee** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fee`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Time-to-complete** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `time-to-complete`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Occupancy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `occupancy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compliance metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compliance metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Party self-service plus pipeline**
+- **Conversion**
+- **Source**
+- **Fee**
+- **Time-to-complete**
+- **Occupancy**
+- **Compliance metrics**
 
 ### Observed domain and transport source evidence
 

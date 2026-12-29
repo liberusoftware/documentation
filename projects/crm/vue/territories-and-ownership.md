@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Territories:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Books of business:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Teams:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Queues:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Assignment rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Round-robin/capacity routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Temporary coverage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Ownership history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Territories`, `Books of business`, `Teams`, `Queues`, `Assignment rules`, `Round-robin/capacity routing`, `Temporary coverage`, `Ownership history`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `territories`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `books-of-business`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `teams`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `queues`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `assignment-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `round-robin-capacity-routing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `temporary-coverage`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `ownership-history`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-territories-and-ownership-vue-inertia`](https://github.com/liberusoftware/module-crm-territories-and-ownership-vue-inertia) (`@liberusoftware/module-crm-territories-and-ownership-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/territories-and-ownership.md) · [Core plan](../core/territories-and-ownership.md) · [API plan](../api/territories-and-ownership.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Territories** | Render `territories` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Books of business** | Render `books of business` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Teams** | Render `teams` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Queues** | Render `queues` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Assignment rules** | Render `assignment rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Round-robin/capacity routing** | Render `round-robin/capacity routing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Temporary coverage** | Render `temporary coverage` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Ownership history** | Render `ownership history` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Territories**
+- **Books of business**
+- **Teams**
+- **Queues**
+- **Assignment rules**
+- **Round-robin/capacity routing**
+- **Temporary coverage**
+- **Ownership history**
 
 ### Observed domain and transport source evidence
 

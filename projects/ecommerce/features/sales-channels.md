@@ -94,19 +94,17 @@ The Sales Channels module owns Channel registry, assortment/pricing/inventory/or
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Channel registry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channel registry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assortment/pricing/inventory/order mappings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assortment/pricing/inventory/order mappings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Publication** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `publication`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sync cursors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sync cursors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conflicts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conflicts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Health** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `health`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Channel registry**
+- **Assortment/pricing/inventory/order mappings**
+- **Publication**
+- **Sync cursors**
+- **Conflicts**
+- **Health**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

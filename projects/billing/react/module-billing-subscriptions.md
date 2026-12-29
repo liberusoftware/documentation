@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Activation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Renewal:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Trial:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Upgrade/downgrade:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pause:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cancellation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Entitlement state:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Activation`, `Renewal`, `Trial`, `Upgrade/downgrade`, `Pause`, `Cancellation`, `Entitlement state`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `activation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `renewal`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `trial`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `upgrade-downgrade`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pause`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cancellation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `entitlement-state`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-billing-subscriptions-react-inertia`](https://github.com/liberusoftware/module-billing-subscriptions-react-inertia) (`@liberusoftware/module-billing-subscriptions-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-billing-subscriptions.md) · [Core plan](../core/module-billing-subscriptions.md) · [API plan](../api/module-billing-subscriptions.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Activation** | Render `activation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Renewal** | Render `renewal` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Trial** | Render `trial` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Upgrade/downgrade** | Render `upgrade/downgrade` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pause** | Render `pause` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cancellation** | Render `cancellation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Entitlement state** | Render `entitlement state` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Activation**
+- **Renewal**
+- **Trial**
+- **Upgrade/downgrade**
+- **Pause**
+- **Cancellation**
+- **Entitlement state**
 
 ### Observed domain and transport source evidence
 

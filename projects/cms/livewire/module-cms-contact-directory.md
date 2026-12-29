@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **People/departments/contact records:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Categories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Locations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Contact forms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Protected fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Directory views:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `People/departments/contact records`, `Categories`, `Locations`, `Contact forms`, `Protected fields`, `Directory views`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `people-departments-contact-records`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `categories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `locations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `contact-forms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `protected-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `directory-views`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-contact-directory.md) · [API plan](../api/module-cms-contact-directory.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **People/departments/contact records** | Expose a focused Livewire 4 component and namespaced Blade default view for `people/departments/contact records` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Categories** | Expose a focused Livewire 4 component and namespaced Blade default view for `categories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Locations** | Expose a focused Livewire 4 component and namespaced Blade default view for `locations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Contact forms** | Expose a focused Livewire 4 component and namespaced Blade default view for `contact forms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Protected fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `protected fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Directory views** | Expose a focused Livewire 4 component and namespaced Blade default view for `directory views` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **People/departments/contact records**
+- **Categories**
+- **Locations**
+- **Contact forms**
+- **Protected fields**
+- **Directory views**
 
 ### Observed domain and transport source evidence
 

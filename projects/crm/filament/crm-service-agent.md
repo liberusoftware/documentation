@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Case classification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Knowledge retrieval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Response drafts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Resolution plans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tool use:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Escalation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quality review:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Case classification`, `Knowledge retrieval`, `Response drafts`, `Resolution plans`, `Tool use`, `Confidence`, `Escalation`, `Quality review`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `case-classification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `knowledge-retrieval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `response-drafts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `resolution-plans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tool-use`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `escalation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quality-review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-service-agent-filament`](https://github.com/liberusoftware/module-crm-service-agent-filament) (`liberusoftware/crm-service-agent-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-service-agent.md) · [API plan](../api/crm-service-agent.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Case classification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `case classification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Knowledge retrieval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `knowledge retrieval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Response drafts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `response drafts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resolution plans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resolution plans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tool use** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tool use`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Escalation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `escalation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quality review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quality review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Case classification**
+- **Knowledge retrieval**
+- **Response drafts**
+- **Resolution plans**
+- **Tool use**
+- **Confidence**
+- **Escalation**
+- **Quality review**
 
 ### Observed domain and transport source evidence
 

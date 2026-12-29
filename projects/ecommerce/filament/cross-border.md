@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Duties/import taxes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Landed cost estimates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Restrictions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Harmonized codes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Origin:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Importer policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customs documents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Duties/import taxes`, `Landed cost estimates`, `Restrictions`, `Harmonized codes`, `Origin`, `Importer policy`, `Customs documents`, `Adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `duties-import-taxes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `landed-cost-estimates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `restrictions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `harmonized-codes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `origin`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `importer-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customs-documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-cross-border-filament`](https://github.com/liberusoftware/module-ecommerce-cross-border-filament) (`liberusoftware/ecommerce-cross-border-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cross-border.md) · [API plan](../api/cross-border.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Duties/import taxes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duties/import taxes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Landed cost estimates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `landed cost estimates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Restrictions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `restrictions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Harmonized codes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `harmonized codes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Origin** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `origin`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Importer policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `importer policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customs documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customs documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Duties/import taxes**
+- **Landed cost estimates**
+- **Restrictions**
+- **Harmonized codes**
+- **Origin**
+- **Importer policy**
+- **Customs documents**
+- **Adapters**
 
 ### Observed domain and transport source evidence
 

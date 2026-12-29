@@ -18,18 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Resources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Services:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Staff:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Availability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Durations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capacity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Buffers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Questions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Price:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confirmation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reschedule:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **No-show:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Resources`, `Services`, `Staff`, `Availability`, `Durations`, `Capacity`, `Buffers`, `Questions`, `Price`, `Confirmation`, `Reschedule`, `No-show`.
 
 ## 3. Filament 5 implementation
 
@@ -40,18 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `resources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `services`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `staff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `availability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `durations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capacity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `buffers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `questions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `price`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confirmation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reschedule`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `no-show`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-bookings-and-appointments-filament`](https://github.com/liberusoftware/module-ecommerce-bookings-and-appointments-filament) (`liberusoftware/ecommerce-bookings-and-appointments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/bookings-and-appointments.md) · [API plan](../api/bookings-and-appointments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Resources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Services** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `services`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Staff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `staff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Durations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `durations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capacity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capacity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Buffers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `buffers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Questions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `questions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Price** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `price`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confirmation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confirmation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reschedule** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reschedule`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **No-show** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `no-show`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Resources**
+- **Services**
+- **Staff**
+- **Availability**
+- **Durations**
+- **Capacity**
+- **Buffers**
+- **Questions**
+- **Price**
+- **Confirmation**
+- **Reschedule**
+- **No-show**
 
 ### Observed domain and transport source evidence
 

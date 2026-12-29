@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Dependencies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Split/routing decisions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Holds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Releases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Backorders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Partial operations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fallout queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compensation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Status aggregation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Dependencies`, `Split/routing decisions`, `Holds`, `Releases`, `Backorders`, `Partial operations`, `Fallout queues`, `Compensation`, `Status aggregation`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `dependencies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `split-routing-decisions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `holds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `releases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `backorders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `partial-operations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fallout-queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compensation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `status-aggregation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/order-orchestration.md) · [API plan](../api/order-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Dependencies** | Expose a focused Livewire 4 component and namespaced Blade default view for `dependencies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Split/routing decisions** | Expose a focused Livewire 4 component and namespaced Blade default view for `split/routing decisions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Holds** | Expose a focused Livewire 4 component and namespaced Blade default view for `holds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Releases** | Expose a focused Livewire 4 component and namespaced Blade default view for `releases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Backorders** | Expose a focused Livewire 4 component and namespaced Blade default view for `backorders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Partial operations** | Expose a focused Livewire 4 component and namespaced Blade default view for `partial operations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fallout queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `fallout queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compensation** | Expose a focused Livewire 4 component and namespaced Blade default view for `compensation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Status aggregation** | Expose a focused Livewire 4 component and namespaced Blade default view for `status aggregation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Dependencies**
+- **Split/routing decisions**
+- **Holds**
+- **Releases**
+- **Backorders**
+- **Partial operations**
+- **Fallout queues**
+- **Compensation**
+- **Status aggregation**
 
 ### Observed domain and transport source evidence
 

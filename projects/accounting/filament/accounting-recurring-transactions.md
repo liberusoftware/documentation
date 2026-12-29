@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Date/amount rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Draft/automatic generation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Templates`, `Schedules`, `Date/amount rules`, `Approval`, `Draft/automatic generation`, `Exceptions`, `Expiry`, `History`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `date-amount-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `draft-automatic-generation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-recurring-transactions-filament`](https://github.com/liberusoftware/module-accounting-recurring-transactions-filament) (`liberusoftware/accounting-recurring-transactions-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-recurring-transactions.md) · [API plan](../api/accounting-recurring-transactions.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Date/amount rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `date/amount rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Draft/automatic generation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `draft/automatic generation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Templates**
+- **Schedules**
+- **Date/amount rules**
+- **Approval**
+- **Draft/automatic generation**
+- **Exceptions**
+- **Expiry**
+- **History**
 
 ### Observed domain and transport source evidence
 

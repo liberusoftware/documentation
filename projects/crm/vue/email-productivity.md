@@ -18,16 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Mailbox sync:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Send/log:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Snippets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scheduling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Open/click/reply tracking policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shared/team inbox:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Signatures:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sidebars:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Gmail/Outlook adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Mailbox sync`, `Send/log`, `Templates`, `Snippets`, `Scheduling`, `Open/click/reply tracking policy`, `Shared/team inbox`, `Signatures`, `Sidebars`, `Gmail/Outlook adapters`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `mailbox-sync`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `send-log`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `templates`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `snippets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `scheduling`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `open-click-reply-tracking-policy`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `shared-team-inbox`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `signatures`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sidebars`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `gmail-outlook-adapters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-email-productivity-vue-inertia`](https://github.com/liberusoftware/module-crm-email-productivity-vue-inertia) (`@liberusoftware/module-crm-email-productivity-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/email-productivity.md) · [Core plan](../core/email-productivity.md) · [API plan](../api/email-productivity.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Mailbox sync** | Render `mailbox sync` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Send/log** | Render `send/log` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Templates** | Render `templates` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Snippets** | Render `snippets` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Scheduling** | Render `scheduling` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Open/click/reply tracking policy** | Render `open/click/reply tracking policy` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Shared/team inbox** | Render `shared/team inbox` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Signatures** | Render `signatures` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sidebars** | Render `sidebars` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Gmail/Outlook adapters** | Render `gmail/outlook adapters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Mailbox sync**
+- **Send/log**
+- **Templates**
+- **Snippets**
+- **Scheduling**
+- **Open/click/reply tracking policy**
+- **Shared/team inbox**
+- **Signatures**
+- **Sidebars**
+- **Gmail/Outlook adapters**
 
 ### Observed domain and transport source evidence
 

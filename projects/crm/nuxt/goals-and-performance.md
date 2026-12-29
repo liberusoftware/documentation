@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Individual/team/company goals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Activity/outcome targets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scorecards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Leaderboards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reviews:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Coaching plans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Performance history:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Individual/team/company goals`, `Activity/outcome targets`, `Scorecards`, `Leaderboards`, `Reviews`, `Coaching plans`, `Performance history`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `individual-team-company-goals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `activity-outcome-targets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scorecards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `leaderboards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reviews`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `coaching-plans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `performance-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/goals-and-performance.md)) |
 | Capability Nuxt module skeleton | [`module-crm-goals-and-performance-nuxt`](https://github.com/liberusoftware/module-crm-goals-and-performance-nuxt) (`@liberusoftware/module-crm-goals-and-performance-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Individual/team/company goals** | Expose composable and Vue 3 component for `individual/team/company goals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/goals-and-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Activity/outcome targets** | Expose composable and Vue 3 component for `activity/outcome targets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/goals-and-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Scorecards** | Expose composable and Vue 3 component for `scorecards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/goals-and-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Leaderboards** | Expose composable and Vue 3 component for `leaderboards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/goals-and-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reviews** | Expose composable and Vue 3 component for `reviews` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/goals-and-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Coaching plans** | Expose composable and Vue 3 component for `coaching plans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/goals-and-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Performance history** | Expose composable and Vue 3 component for `performance history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/goals-and-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Individual/team/company goals**
+- **Activity/outcome targets**
+- **Scorecards**
+- **Leaderboards**
+- **Reviews**
+- **Coaching plans**
+- **Performance history**
 
 ### Observed domain and transport source evidence
 

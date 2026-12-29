@@ -92,18 +92,16 @@ The Instructions module owns Agency agreements, ownership checks, terms, disclos
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Agency agreements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `agency agreements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ownership checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ownership checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Terms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `terms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Disclosures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disclosures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Withdrawal** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `withdrawal`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Agency agreements**
+- **Ownership checks**
+- **Terms**
+- **Disclosures**
+- **Approvals**
+- **Withdrawal**
 
 ### Technology delivery matrix
 

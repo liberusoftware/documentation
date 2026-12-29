@@ -18,17 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Supplier items:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Prices:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quantities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Approval:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Issue:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Receipts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Partials:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Changes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Closure:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Commitments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Supplier items`, `Prices`, `Quantities`, `Delivery`, `Approval`, `Issue`, `Receipts`, `Partials`, `Changes`, `Closure`, `Commitments`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `supplier-items`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `prices`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `quantities`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `delivery`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `approval`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `issue`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `receipts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `partials`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `changes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `closure`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `commitments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-purchase-orders-vue-inertia`](https://github.com/liberusoftware/module-accounting-purchase-orders-vue-inertia) (`@liberusoftware/module-accounting-purchase-orders-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-purchase-orders.md) · [Core plan](../core/accounting-purchase-orders.md) · [API plan](../api/accounting-purchase-orders.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Supplier items** | Render `supplier items` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Prices** | Render `prices` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Quantities** | Render `quantities` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Delivery** | Render `delivery` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Approval** | Render `approval` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Issue** | Render `issue` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Receipts** | Render `receipts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Partials** | Render `partials` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Changes** | Render `changes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Closure** | Render `closure` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Commitments** | Render `commitments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Supplier items**
+- **Prices**
+- **Quantities**
+- **Delivery**
+- **Approval**
+- **Issue**
+- **Receipts**
+- **Partials**
+- **Changes**
+- **Closure**
+- **Commitments**
 
 ### Observed domain and transport source evidence
 

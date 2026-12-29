@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **First/last/multi-touch models:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Campaign members:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Source normalization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **UTM/click IDs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Offline conversions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Influence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cost allocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Model comparison:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `First/last/multi-touch models`, `Campaign members`, `Source normalization`, `UTM/click IDs`, `Offline conversions`, `Influence`, `Cost allocation`, `Model comparison`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `first-last-multi-touch-models`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `campaign-members`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `source-normalization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `utm-click-ids`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `offline-conversions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `influence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cost-allocation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `model-comparison`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-attribution-react-inertia`](https://github.com/liberusoftware/module-crm-attribution-react-inertia) (`@liberusoftware/module-crm-attribution-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-attribution.md) · [Core plan](../core/crm-attribution.md) · [API plan](../api/crm-attribution.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **First/last/multi-touch models** | Render `first/last/multi-touch models` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Campaign members** | Render `campaign members` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Source normalization** | Render `source normalization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **UTM/click IDs** | Render `utm/click ids` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Offline conversions** | Render `offline conversions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Influence** | Render `influence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cost allocation** | Render `cost allocation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Model comparison** | Render `model comparison` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **First/last/multi-touch models**
+- **Campaign members**
+- **Source normalization**
+- **UTM/click IDs**
+- **Offline conversions**
+- **Influence**
+- **Cost allocation**
+- **Model comparison**
 
 ### Observed domain and transport source evidence
 

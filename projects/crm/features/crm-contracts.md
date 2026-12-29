@@ -94,25 +94,23 @@ The Crm Contracts module owns crm contracts domain behavior. It is the authorita
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Parties** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `parties`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Terms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `terms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Clauses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `clauses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Obligations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `obligations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Negotiation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `negotiation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Signatures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `signatures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Amendments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `amendments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Renewals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `renewals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Notices** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `notices`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Repository links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `repository links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compliance dates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compliance dates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Parties**
+- **Terms**
+- **Clauses**
+- **Obligations**
+- **Versions**
+- **Negotiation**
+- **Approvals**
+- **Signatures**
+- **Amendments**
+- **Renewals**
+- **Notices**
+- **Repository links**
+- **Compliance dates**
 
 ### Technology delivery matrix
 

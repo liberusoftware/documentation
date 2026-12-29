@@ -18,18 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Tasks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Calls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Meetings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Emails:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deadlines:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recurrence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bulk completion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reminders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Outcomes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Goals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Activity reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Tasks`, `Calls`, `Meetings`, `Emails`, `Deadlines`, `Recurrence`, `Queues`, `Bulk completion`, `Reminders`, `Outcomes`, `Goals`, `Activity reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -40,18 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `tasks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `calls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `meetings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `emails`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deadlines`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recurrence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bulk-completion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reminders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `outcomes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `goals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `activity-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-activities-filament`](https://github.com/liberusoftware/module-crm-activities-filament) (`liberusoftware/crm-activities-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/activities.md) · [API plan](../api/activities.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Tasks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tasks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Calls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `calls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Meetings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `meetings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Emails** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `emails`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deadlines** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deadlines`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recurrence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recurrence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bulk completion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bulk completion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reminders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reminders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Outcomes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `outcomes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Goals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `goals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Activity reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `activity reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tasks**
+- **Calls**
+- **Meetings**
+- **Emails**
+- **Deadlines**
+- **Recurrence**
+- **Queues**
+- **Bulk completion**
+- **Reminders**
+- **Outcomes**
+- **Goals**
+- **Activity reporting**
 
 ### Observed domain and transport source evidence
 

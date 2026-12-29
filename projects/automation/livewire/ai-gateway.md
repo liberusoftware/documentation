@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Provider contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Model catalog:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fallback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Structured output:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tool policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Usage metering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Provider contracts`, `Model catalog`, `Routing`, `Fallback`, `Structured output`, `Tool policy`, `Usage metering`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `provider-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `model-catalog`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fallback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `structured-output`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tool-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `usage-metering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/ai-gateway.md) · [API plan](../api/ai-gateway.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Provider contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Model catalog** | Expose a focused Livewire 4 component and namespaced Blade default view for `model catalog` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fallback** | Expose a focused Livewire 4 component and namespaced Blade default view for `fallback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Structured output** | Expose a focused Livewire 4 component and namespaced Blade default view for `structured output` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tool policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `tool policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Usage metering** | Expose a focused Livewire 4 component and namespaced Blade default view for `usage metering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider contracts**
+- **Model catalog**
+- **Routing**
+- **Fallback**
+- **Structured output**
+- **Tool policy**
+- **Usage metering**
 
 ### Observed domain and transport source evidence
 

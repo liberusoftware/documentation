@@ -31,16 +31,15 @@ Test impulses, silence, finite outputs, parameter smoothing and CPU limits. Veri
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/effects.md)) |
 | Capability Nuxt module skeleton | [`module-music-effects-nuxt`](https://github.com/liberusoftware/module-music-effects-nuxt) (`@liberusoftware/module-music-effects-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **EQ** | Expose composable and Vue 3 component for `eq` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/effects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Dynamics** | Expose composable and Vue 3 component for `dynamics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/effects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Delay** | Expose composable and Vue 3 component for `delay` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/effects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Reverb** | Expose composable and Vue 3 component for `reverb` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/effects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Modulation effects** | Expose composable and Vue 3 component for `modulation effects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/effects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Independently designed amp/cabinet processing** | Expose composable and Vue 3 component for `independently designed amp/cabinet processing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/effects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **EQ**
+- **Dynamics**
+- **Delay**
+- **Reverb**
+- **Modulation effects**
+- **Independently designed amp/cabinet processing**
 
 ### Observed domain and transport source evidence
 

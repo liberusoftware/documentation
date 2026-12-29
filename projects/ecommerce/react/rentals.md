@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Inventory units:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Availability:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reservation periods:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deposits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pickup/return:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Late/damage charges:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Inspection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Maintenance blocks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Inventory units`, `Availability`, `Reservation periods`, `Deposits`, `Pickup/return`, `Late/damage charges`, `Inspection`, `Maintenance blocks`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `inventory-units`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `availability`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reservation-periods`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `deposits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pickup-return`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `late-damage-charges`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `inspection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `maintenance-blocks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-rentals-react-inertia`](https://github.com/liberusoftware/module-ecommerce-rentals-react-inertia) (`@liberusoftware/module-ecommerce-rentals-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/rentals.md) · [Core plan](../core/rentals.md) · [API plan](../api/rentals.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Inventory units** | Render `inventory units` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Availability** | Render `availability` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reservation periods** | Render `reservation periods` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Deposits** | Render `deposits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pickup/return** | Render `pickup/return` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Late/damage charges** | Render `late/damage charges` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Inspection** | Render `inspection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Maintenance blocks** | Render `maintenance blocks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Inventory units**
+- **Availability**
+- **Reservation periods**
+- **Deposits**
+- **Pickup/return**
+- **Late/damage charges**
+- **Inspection**
+- **Maintenance blocks**
 
 ### Observed domain and transport source evidence
 

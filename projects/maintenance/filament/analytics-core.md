@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Provider-neutral events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Identity/consent context:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Destinations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deduplication:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery audit:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider-neutral events`, `Identity/consent context`, `Destinations`, `Routing`, `Deduplication`, `Delivery audit`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `provider-neutral-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `identity-consent-context`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `destinations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deduplication`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-analytics-core-filament`](https://github.com/liberusoftware/module-analytics-core-filament) (`liberusoftware/analytics-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/analytics-core.md) · [API plan](../api/analytics-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Provider-neutral events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider-neutral events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Identity/consent context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `identity/consent context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Destinations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `destinations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deduplication** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deduplication`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider-neutral events**
+- **Identity/consent context**
+- **Destinations**
+- **Routing**
+- **Deduplication**
+- **Delivery audit**
 
 ### Observed domain and transport source evidence
 

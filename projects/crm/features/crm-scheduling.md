@@ -91,22 +91,20 @@ The Crm Scheduling module owns crm scheduling domain behavior. It is the authori
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Personal/team/round-robin links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `personal/team/round-robin links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Buffers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `buffers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Minimum notice** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `minimum notice`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Questions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `questions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reminders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reminders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reschedule/cancel** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reschedule/cancel`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **No-show** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `no-show`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calendar adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calendar adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Personal/team/round-robin links**
+- **Availability**
+- **Buffers**
+- **Minimum notice**
+- **Questions**
+- **Reminders**
+- **Reschedule/cancel**
+- **No-show**
+- **Routing**
+- **Calendar adapters**
 
 ### Technology delivery matrix
 

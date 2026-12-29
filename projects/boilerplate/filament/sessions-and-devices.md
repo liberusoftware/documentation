@@ -31,16 +31,15 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-sessions-devices-filament`](https://github.com/liberusoftware/module-sessions-devices-filament) (`liberusoftware/sessions-devices-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/sessions-and-devices.md) · [API plan](../api/sessions-and-devices.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Active sessions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `active sessions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Device metadata** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `device metadata`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Timeout policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `timeout policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Suspicious access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suspicious access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Active sessions**
+- **Device metadata**
+- **Revocation**
+- **Timeout policy**
+- **Suspicious access**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Time/payroll cost allocation to project:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Department:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Class/location:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capitalization rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Profitability reporting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Time/payroll cost allocation to project`, `Department`, `Class/location`, `Capitalization rules`, `Profitability reporting`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `time-payroll-cost-allocation-to-project`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `department`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `class-location`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `capitalization-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `profitability-reporting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-workforce-costing-react-inertia`](https://github.com/liberusoftware/module-accounting-workforce-costing-react-inertia) (`@liberusoftware/module-accounting-workforce-costing-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-workforce-costing.md) · [Core plan](../core/accounting-workforce-costing.md) · [API plan](../api/accounting-workforce-costing.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Time/payroll cost allocation to project** | Render `time/payroll cost allocation to project` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Department** | Render `department` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Class/location** | Render `class/location` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Capitalization rules** | Render `capitalization rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Profitability reporting** | Render `profitability reporting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Time/payroll cost allocation to project**
+- **Department**
+- **Class/location**
+- **Capitalization rules**
+- **Profitability reporting**
 
 ### Observed domain and transport source evidence
 

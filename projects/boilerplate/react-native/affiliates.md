@@ -37,17 +37,16 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [AFFILIA
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/affiliates.md)) |
 | Capability React Native module skeleton | `module-affiliates-react-native` (`@liberusoftware/module-affiliates-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Affiliate program and commission tier rules** | Progressive mobile list/detail/sheet flow for `affiliate program and commission tier rules` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Partner applications, KYC/tax readiness, and approval** | Progressive mobile list/detail/sheet flow for `partner applications, kyc/tax readiness, and approval` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Tracking links, campaign parameters, and promo codes** | Progressive mobile list/detail/sheet flow for `tracking links, campaign parameters, and promo codes` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Authoritative conversion ingestion and hold ledger** | Progressive mobile list/detail/sheet flow for `authoritative conversion ingestion and hold ledger` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Automated refund, cancellation, and dispute clawbacks** | Progressive mobile list/detail/sheet flow for `automated refund, cancellation, and dispute clawbacks` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Self-referral, velocity, and fraud screening** | Progressive mobile list/detail/sheet flow for `self-referral, velocity, and fraud screening` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Payout approval batches and settlement handoff** | Progressive mobile list/detail/sheet flow for `payout approval batches and settlement handoff` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliate program and commission tier rules**
+- **Partner applications, KYC/tax readiness, and approval**
+- **Tracking links, campaign parameters, and promo codes**
+- **Authoritative conversion ingestion and hold ledger**
+- **Automated refund, cancellation, and dispute clawbacks**
+- **Self-referral, velocity, and fraud screening**
+- **Payout approval batches and settlement handoff**
 
 ### Observed domain and transport source evidence
 

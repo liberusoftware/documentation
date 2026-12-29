@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conditional checklists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Readings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Failures:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Signatures:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Certificates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Follow-up:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Templates`, `Conditional checklists`, `Readings`, `Failures`, `Signatures`, `Certificates`, `Follow-up`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conditional-checklists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `readings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `failures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `signatures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `certificates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `follow-up`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-inspections-filament`](https://github.com/liberusoftware/module-maintenance-inspections-filament) (`liberusoftware/maintenance-inspections-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-maintenance-inspections.md) · [API plan](../api/module-maintenance-inspections.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conditional checklists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conditional checklists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Readings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `readings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Failures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `failures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Signatures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `signatures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Certificates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `certificates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Follow-up** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `follow-up`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Templates**
+- **Conditional checklists**
+- **Readings**
+- **Failures**
+- **Signatures**
+- **Certificates**
+- **Follow-up**
 
 ### Observed domain and transport source evidence
 

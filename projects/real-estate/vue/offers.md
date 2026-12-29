@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Terms:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Qualification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Negotiation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Proof:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Decision history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Accepted-offer controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Terms`, `Qualification`, `Negotiation`, `Proof`, `Decision history`, `Accepted-offer controls`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `terms`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `qualification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `negotiation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `proof`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `decision-history`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `accepted-offer-controls`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-real-estate-offers-vue-inertia`](https://github.com/liberusoftware/module-real-estate-offers-vue-inertia) (`@liberusoftware/module-real-estate-offers-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/offers.md) · [Core plan](../core/offers.md) · [API plan](../api/offers.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Terms** | Render `terms` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Qualification** | Render `qualification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Negotiation** | Render `negotiation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Proof** | Render `proof` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Decision history** | Render `decision history` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Accepted-offer controls** | Render `accepted-offer controls` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Terms**
+- **Qualification**
+- **Negotiation**
+- **Proof**
+- **Decision history**
+- **Accepted-offer controls**
 
 ### Observed domain and transport source evidence
 

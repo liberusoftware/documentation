@@ -59,20 +59,21 @@ Monitor pending conversion age, retries, stale revisions, availability rejection
 Record owner approval for: (1) immediate versus optional Quotes/Bookings integration, (2) which quote fields/line snapshots live in Negotiated Quotes versus Catering, (3) the authoritative availability/accepted-quote confirmation transition that permits order creation, (4) currency/tax/pricing inputs and retention obligations. Until resolved, implementation issues are planning work and must not prescribe schema or claim these choices are approved.
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Meals and ingredient composition** | Model `meals and ingredient composition` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Recipes and preparation yields** | Model `recipes and preparation yields` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Staff-managed catering packages** | Model `staff-managed catering packages` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Event requirements and venue context** | Model `event requirements and venue context` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Immutable menu revisions** | Model `immutable menu revisions` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Reproducible quotation context** | Model `reproducible quotation context` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Availability confirmation and order conversion** | Model `availability confirmation and order conversion` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Meals and ingredient composition**
+- **Recipes and preparation yields**
+- **Staff-managed catering packages**
+- **Event requirements and venue context**
+- **Immutable menu revisions**
+- **Reproducible quotation context**
+- **Availability confirmation and order conversion**
 ### Observed domain and transport source evidence
 
 No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Ideal-customer profiles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Prospect searches:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **List building:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Research queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Contact reveal/credits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider provenance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compliant export/outreach handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Ideal-customer profiles`, `Prospect searches`, `List building`, `Research queues`, `Contact reveal/credits`, `Provider provenance`, `Compliant export/outreach handoff`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `ideal-customer-profiles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `prospect-searches`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `list-building`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `research-queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `contact-reveal-credits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-provenance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compliant-export-outreach-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/prospecting.md) · [API plan](../api/prospecting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Ideal-customer profiles** | Expose a focused Livewire 4 component and namespaced Blade default view for `ideal-customer profiles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Prospect searches** | Expose a focused Livewire 4 component and namespaced Blade default view for `prospect searches` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **List building** | Expose a focused Livewire 4 component and namespaced Blade default view for `list building` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Research queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `research queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Contact reveal/credits** | Expose a focused Livewire 4 component and namespaced Blade default view for `contact reveal/credits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider provenance** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider provenance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compliant export/outreach handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `compliant export/outreach handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Ideal-customer profiles**
+- **Prospect searches**
+- **List building**
+- **Research queues**
+- **Contact reveal/credits**
+- **Provider provenance**
+- **Compliant export/outreach handoff**
 
 ### Observed domain and transport source evidence
 

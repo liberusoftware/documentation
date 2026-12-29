@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Registration/guest conversion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order history:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Returns:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Saved carts/lists:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment-method references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Privacy requests:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Registration/guest conversion`, `Order history`, `Returns`, `Saved carts/lists`, `Payment-method references`, `Preferences`, `Privacy requests`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `registration-guest-conversion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `returns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `saved-carts-lists`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment-method-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `privacy-requests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/customer-accounts.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-customer-accounts-nuxt`](https://github.com/liberusoftware/module-ecommerce-customer-accounts-nuxt) (`@liberusoftware/module-ecommerce-customer-accounts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Registration/guest conversion** | Expose composable and Vue 3 component for `registration/guest conversion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Order history** | Expose composable and Vue 3 component for `order history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Returns** | Expose composable and Vue 3 component for `returns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Saved carts/lists** | Expose composable and Vue 3 component for `saved carts/lists` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Payment-method references** | Expose composable and Vue 3 component for `payment-method references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Preferences** | Expose composable and Vue 3 component for `preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Privacy requests** | Expose composable and Vue 3 component for `privacy requests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Registration/guest conversion**
+- **Order history**
+- **Returns**
+- **Saved carts/lists**
+- **Payment-method references**
+- **Preferences**
+- **Privacy requests**
 
 ### Observed domain and transport source evidence
 

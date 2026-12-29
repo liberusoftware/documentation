@@ -35,16 +35,15 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/customer-payments.md)) |
 | Capability React Native module skeleton | [`module-accounting-customer-payments-react-native`](https://github.com/liberusoftware/module-accounting-customer-payments-react-native) (`@liberusoftware/module-accounting-customer-payments-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Receipts and online payment links via payment-contracts** | Progressive mobile list/detail/sheet flow for `receipts and online payment links via payment-contracts` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-accounting-erp-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Gateway/bank references and provider provenance** | Progressive mobile list/detail/sheet flow for `gateway/bank references and provider provenance` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-accounting-erp-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Deposits and undeposited funds clearing** | Progressive mobile list/detail/sheet flow for `deposits and undeposited funds clearing` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-accounting-erp-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Allocations and partial/overpayments** | Progressive mobile list/detail/sheet flow for `allocations and partial/overpayments` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-accounting-erp-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Refunds and chargeback adjustments** | Progressive mobile list/detail/sheet flow for `refunds and chargeback adjustments` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-accounting-erp-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Reconciliation with merchant settlements** | Progressive mobile list/detail/sheet flow for `reconciliation with merchant settlements` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-accounting-erp-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipts and online payment links via payment-contracts**
+- **Gateway/bank references and provider provenance**
+- **Deposits and undeposited funds clearing**
+- **Allocations and partial/overpayments**
+- **Refunds and chargeback adjustments**
+- **Reconciliation with merchant settlements**
 
 ### Observed domain and transport source evidence
 

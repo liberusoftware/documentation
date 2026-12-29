@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Terms:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Qualification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Negotiation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Proof:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Decision history:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Accepted-offer controls:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Terms`, `Qualification`, `Negotiation`, `Proof`, `Decision history`, `Accepted-offer controls`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `terms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `qualification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `negotiation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `proof`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `decision-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `accepted-offer-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) (or `/api/v1` parity on `project-real-estate-laravel-go` / `project-real-estate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/real-estate-offers.md)) |
 | Capability Nuxt module skeleton | [`module-real-estate-offers-nuxt`](https://github.com/liberusoftware/module-real-estate-offers-nuxt) (`@liberusoftware/module-real-estate-offers-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Terms** | Expose composable and Vue 3 component for `terms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/real-estate-offers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Qualification** | Expose composable and Vue 3 component for `qualification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/real-estate-offers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Negotiation** | Expose composable and Vue 3 component for `negotiation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/real-estate-offers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Proof** | Expose composable and Vue 3 component for `proof` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/real-estate-offers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Decision history** | Expose composable and Vue 3 component for `decision history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/real-estate-offers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Accepted-offer controls** | Expose composable and Vue 3 component for `accepted-offer controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/real-estate-offers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Terms**
+- **Qualification**
+- **Negotiation**
+- **Proof**
+- **Decision history**
+- **Accepted-offer controls**
 
 ### Observed domain and transport source evidence
 

@@ -94,19 +94,17 @@ The Goals and Performance module owns Individual/team/company goals, activity/ou
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Individual/team/company goals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `individual/team/company goals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Activity/outcome targets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `activity/outcome targets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scorecards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scorecards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Leaderboards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `leaderboards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reviews** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reviews`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Coaching plans** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `coaching plans`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Performance history** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `performance history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Individual/team/company goals**
+- **Activity/outcome targets**
+- **Scorecards**
+- **Leaderboards**
+- **Reviews**
+- **Coaching plans**
+- **Performance history**
 
 ### Technology delivery matrix
 

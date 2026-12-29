@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Activity-data imports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Factors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scopes/categories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Calculations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Estimates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dashboards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Export (optional):** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Activity-data imports`, `Factors`, `Scopes/categories`, `Calculations`, `Evidence`, `Estimates`, `Dashboards`, `Export (optional)`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `activity-data-imports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `factors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scopes-categories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `calculations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `estimates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dashboards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `export-optional`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-carbon-accounting.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-carbon-accounting-nuxt`](https://github.com/liberusoftware/module-accounting-carbon-accounting-nuxt) (`@liberusoftware/module-accounting-carbon-accounting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Activity-data imports** | Expose composable and Vue 3 component for `activity-data imports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Factors** | Expose composable and Vue 3 component for `factors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Scopes/categories** | Expose composable and Vue 3 component for `scopes/categories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Calculations** | Expose composable and Vue 3 component for `calculations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Evidence** | Expose composable and Vue 3 component for `evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Estimates** | Expose composable and Vue 3 component for `estimates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Dashboards** | Expose composable and Vue 3 component for `dashboards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Export (optional)** | Expose composable and Vue 3 component for `export (optional)` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-carbon-accounting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Activity-data imports**
+- **Factors**
+- **Scopes/categories**
+- **Calculations**
+- **Evidence**
+- **Estimates**
+- **Dashboards**
+- **Export (optional)**
 
 ### Observed domain and transport source evidence
 

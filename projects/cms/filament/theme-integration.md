@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Theme selection by site/channel:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Regions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **View contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Component registry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inheritance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preview:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Safe fallback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Theme selection by site/channel`, `Regions`, `View contracts`, `Component registry`, `Inheritance`, `Preview`, `Safe fallback`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `theme-selection-by-site-channel`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `regions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `view-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `component-registry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inheritance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preview`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `safe-fallback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-theme-integration-filament`](https://github.com/liberusoftware/module-cms-theme-integration-filament) (`liberusoftware/cms-theme-integration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/theme-integration.md) · [API plan](../api/theme-integration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Theme selection by site/channel** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `theme selection by site/channel`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Regions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `regions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **View contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `view contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Component registry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `component registry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inheritance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inheritance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preview** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preview`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Safe fallback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `safe fallback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme selection by site/channel**
+- **Regions**
+- **View contracts**
+- **Component registry**
+- **Inheritance**
+- **Preview**
+- **Safe fallback**
 
 ### Observed domain and transport source evidence
 

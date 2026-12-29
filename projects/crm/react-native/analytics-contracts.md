@@ -35,15 +35,14 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/analytics-contracts.md)) |
 | Capability React Native module skeleton | [`module-analytics-contracts-react-native`](https://github.com/liberusoftware/module-analytics-contracts-react-native) (`@liberusoftware/module-analytics-contracts-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Destination adapter interface contracts** | Progressive mobile list/detail/sheet flow for `destination adapter interface contracts` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-crm-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Versioned analytics event envelope DTOs** | Progressive mobile list/detail/sheet flow for `versioned analytics event envelope dtos` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-crm-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Actor and consent context value objects** | Progressive mobile list/detail/sheet flow for `actor and consent context value objects` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-crm-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Delivery status and retry result contracts** | Progressive mobile list/detail/sheet flow for `delivery status and retry result contracts` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-crm-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Redaction and field-minimization rules** | Progressive mobile list/detail/sheet flow for `redaction and field-minimization rules` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-crm-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Destination adapter interface contracts**
+- **Versioned analytics event envelope DTOs**
+- **Actor and consent context value objects**
+- **Delivery status and retry result contracts**
+- **Redaction and field-minimization rules**
 
 ### Observed domain and transport source evidence
 

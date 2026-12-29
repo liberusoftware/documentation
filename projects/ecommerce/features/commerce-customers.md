@@ -96,20 +96,18 @@ The Customers module owns Commerce profiles, addresses, preferences, tax status,
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Commerce profiles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commerce profiles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Addresses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `addresses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preferences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preferences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer groups** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer groups`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tags** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tags`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CRM identity references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `crm identity references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Commerce profiles**
+- **Addresses**
+- **Preferences**
+- **Tax status**
+- **Customer groups**
+- **Tags**
+- **Lifecycle**
+- **CRM identity references**
 
 ### Technology delivery matrix
 

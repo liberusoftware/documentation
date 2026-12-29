@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Theme manifests and parent inheritance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Design tokens and typography:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Template and layout overrides:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Safe asset compilation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preview and activation checks:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Theme manifests and parent inheritance`, `Design tokens and typography`, `Template and layout overrides`, `Safe asset compilation`, `Preview and activation checks`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `theme-manifests-and-parent-inheritance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `design-tokens-and-typography`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `template-and-layout-overrides`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `safe-asset-compilation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preview-and-activation-checks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-themes-filament`](https://github.com/liberusoftware/module-cms-themes-filament) (`liberusoftware/cms-themes-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-themes.md) · [API plan](../api/cms-themes.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Theme manifests and parent inheritance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `theme manifests and parent inheritance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Design tokens and typography** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `design tokens and typography`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Template and layout overrides** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `template and layout overrides`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Safe asset compilation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `safe asset compilation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preview and activation checks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preview and activation checks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme manifests and parent inheritance**
+- **Design tokens and typography**
+- **Template and layout overrides**
+- **Safe asset compilation**
+- **Preview and activation checks**
 
 ### Observed domain and transport source evidence
 

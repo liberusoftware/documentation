@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Editorial workspaces:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Role-aware navigation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Saved views and filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bulk editorial actions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Activity and status widgets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Editorial workspaces`, `Role-aware navigation`, `Saved views and filters`, `Bulk editorial actions`, `Activity and status widgets`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `editorial-workspaces`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `role-aware-navigation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `saved-views-and-filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bulk-editorial-actions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `activity-and-status-widgets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-admin.md) · [API plan](../api/module-cms-admin.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Editorial workspaces** | Expose a focused Livewire 4 component and namespaced Blade default view for `editorial workspaces` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Role-aware navigation** | Expose a focused Livewire 4 component and namespaced Blade default view for `role-aware navigation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Saved views and filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `saved views and filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bulk editorial actions** | Expose a focused Livewire 4 component and namespaced Blade default view for `bulk editorial actions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Activity and status widgets** | Expose a focused Livewire 4 component and namespaced Blade default view for `activity and status widgets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Editorial workspaces**
+- **Role-aware navigation**
+- **Saved views and filters**
+- **Bulk editorial actions**
+- **Activity and status widgets**
 
 ### Observed domain and transport source evidence
 

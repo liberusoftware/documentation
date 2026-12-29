@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Account types:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Codes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hierarchies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Control accounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Normal balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Restrictions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Localization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account types`, `Codes`, `Hierarchies`, `Control accounts`, `Normal balances`, `Templates`, `Restrictions`, `Localization`, `Lifecycle`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `account-types`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `codes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hierarchies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `control-accounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `normal-balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `restrictions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `localization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-chart-of-accounts-filament`](https://github.com/liberusoftware/module-accounting-chart-of-accounts-filament) (`liberusoftware/accounting-chart-of-accounts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-chart-of-accounts.md) · [API plan](../api/accounting-chart-of-accounts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Account types** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account types`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Codes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `codes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hierarchies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hierarchies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Control accounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `control accounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Normal balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `normal balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Restrictions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `restrictions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Localization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `localization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account types**
+- **Codes**
+- **Hierarchies**
+- **Control accounts**
+- **Normal balances**
+- **Templates**
+- **Restrictions**
+- **Localization**
+- **Lifecycle**
 
 ### Observed domain and transport source evidence
 

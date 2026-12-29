@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Classes/categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Departments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost/profit centers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Projects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dimensional balances:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Classes/categories`, `Locations`, `Departments`, `Cost/profit centers`, `Projects`, `Tags`, `Validation`, `Allocations`, `Dimensional balances`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `classes-categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `departments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-profit-centers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `projects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dimensional-balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-dimensions-and-tracking-filament`](https://github.com/liberusoftware/module-accounting-dimensions-and-tracking-filament) (`liberusoftware/accounting-dimensions-and-tracking-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-dimensions-and-tracking.md) · [API plan](../api/accounting-dimensions-and-tracking.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Classes/categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `classes/categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Departments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `departments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost/profit centers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost/profit centers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Projects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `projects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dimensional balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dimensional balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Classes/categories**
+- **Locations**
+- **Departments**
+- **Cost/profit centers**
+- **Projects**
+- **Tags**
+- **Validation**
+- **Allocations**
+- **Dimensional balances**
 
 ### Observed domain and transport source evidence
 

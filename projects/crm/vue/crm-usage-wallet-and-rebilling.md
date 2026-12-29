@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Provider usage imports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Wallets/credits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Threshold reloads:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cost/markup rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Client charges:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exceptions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Billing/Accounting handoff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider usage imports`, `Wallets/credits`, `Threshold reloads`, `Cost/markup rules`, `Client charges`, `Exceptions`, `Reconciliation`, `Billing/Accounting handoff`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `provider-usage-imports`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `wallets-credits`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `threshold-reloads`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cost-markup-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `client-charges`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `exceptions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `billing-accounting-handoff`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-usage-wallet-and-rebilling-vue-inertia`](https://github.com/liberusoftware/module-crm-usage-wallet-and-rebilling-vue-inertia) (`@liberusoftware/module-crm-usage-wallet-and-rebilling-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/crm-usage-wallet-and-rebilling.md) · [Core plan](../core/crm-usage-wallet-and-rebilling.md) · [API plan](../api/crm-usage-wallet-and-rebilling.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Provider usage imports** | Render `provider usage imports` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Wallets/credits** | Render `wallets/credits` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Threshold reloads** | Render `threshold reloads` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cost/markup rules** | Render `cost/markup rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Client charges** | Render `client charges` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Exceptions** | Render `exceptions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reconciliation** | Render `reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Billing/Accounting handoff** | Render `billing/accounting handoff` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider usage imports**
+- **Wallets/credits**
+- **Threshold reloads**
+- **Cost/markup rules**
+- **Client charges**
+- **Exceptions**
+- **Reconciliation**
+- **Billing/Accounting handoff**
 
 ### Observed domain and transport source evidence
 

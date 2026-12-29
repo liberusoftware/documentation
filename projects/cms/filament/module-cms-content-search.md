@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Authorized indexing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Facets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Spelling:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Synonyms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Relevance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Autocomplete:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Federated sources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reindex:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Search analytics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Authorized indexing`, `Facets`, `Spelling`, `Synonyms`, `Relevance`, `Autocomplete`, `Federated sources`, `Reindex`, `Search analytics`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `authorized-indexing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `facets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `spelling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `synonyms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `relevance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `autocomplete`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `federated-sources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reindex`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `search-analytics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-module-cms-content-search-filament`](https://github.com/liberusoftware/module-cms-module-cms-content-search-filament) (`liberusoftware/cms-module-cms-content-search-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-content-search.md) · [API plan](../api/module-cms-content-search.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Authorized indexing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authorized indexing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Facets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `facets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Spelling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `spelling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Synonyms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `synonyms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Relevance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `relevance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Autocomplete** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `autocomplete`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Federated sources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `federated sources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reindex** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reindex`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Search analytics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `search analytics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Authorized indexing**
+- **Facets**
+- **Spelling**
+- **Synonyms**
+- **Relevance**
+- **Autocomplete**
+- **Federated sources**
+- **Reindex**
+- **Search analytics**
 
 ### Observed domain and transport source evidence
 

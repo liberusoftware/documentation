@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Pipeline inspection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Health/risk:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Engagement gaps:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Opportunity scoring:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Relationship maps:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **White-space/next-product suggestions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Anomaly detection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Alerts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Pipeline inspection`, `Health/risk`, `Engagement gaps`, `Opportunity scoring`, `Relationship maps`, `White-space/next-product suggestions`, `Anomaly detection`, `Alerts`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `pipeline-inspection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `health-risk`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `engagement-gaps`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `opportunity-scoring`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `relationship-maps`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `white-space-next-product-suggestions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `anomaly-detection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `alerts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-revenue-intelligence-react-inertia`](https://github.com/liberusoftware/module-crm-revenue-intelligence-react-inertia) (`@liberusoftware/module-crm-revenue-intelligence-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-revenue-intelligence.md) · [Core plan](../core/crm-revenue-intelligence.md) · [API plan](../api/crm-revenue-intelligence.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Pipeline inspection** | Render `pipeline inspection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Health/risk** | Render `health/risk` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Engagement gaps** | Render `engagement gaps` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Opportunity scoring** | Render `opportunity scoring` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Relationship maps** | Render `relationship maps` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **White-space/next-product suggestions** | Render `white-space/next-product suggestions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Anomaly detection** | Render `anomaly detection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Alerts** | Render `alerts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Pipeline inspection**
+- **Health/risk**
+- **Engagement gaps**
+- **Opportunity scoring**
+- **Relationship maps**
+- **White-space/next-product suggestions**
+- **Anomaly detection**
+- **Alerts**
 
 ### Observed domain and transport source evidence
 

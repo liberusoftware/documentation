@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Category/product placement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pins:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Boosts/buries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Badges:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Campaigns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preview:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Performance:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Category/product placement`, `Pins`, `Boosts/buries`, `Badges`, `Rules`, `Campaigns`, `Preview`, `Schedules`, `Performance`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `category-product-placement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pins`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `boosts-buries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `badges`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `campaigns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preview`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `performance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-merchandising-filament`](https://github.com/liberusoftware/module-ecommerce-merchandising-filament) (`liberusoftware/ecommerce-merchandising-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/merchandising.md) · [API plan](../api/merchandising.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Category/product placement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `category/product placement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pins** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pins`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Boosts/buries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `boosts/buries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Badges** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `badges`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Campaigns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `campaigns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preview** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preview`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Performance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `performance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Category/product placement**
+- **Pins**
+- **Boosts/buries**
+- **Badges**
+- **Rules**
+- **Campaigns**
+- **Preview**
+- **Schedules**
+- **Performance**
 
 ### Observed domain and transport source evidence
 

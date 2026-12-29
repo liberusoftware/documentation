@@ -90,21 +90,19 @@ The Accounting Projects And Jobs module owns accounting projects and jobs domain
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Customers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Project/job hierarchy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `project/job hierarchy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Managers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `managers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Budgets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `budgets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dimensions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dimensions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Customers**
+- **Project/job hierarchy**
+- **Status**
+- **Dates**
+- **Managers**
+- **Budgets**
+- **Dimensions**
+- **Source links**
+- **Lifecycle**
 
 ### Technology delivery matrix
 

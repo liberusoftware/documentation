@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Site network:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared/isolated content:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Domains:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Site admins:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quotas:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Site lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Network operations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Safe cross-site references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Site network`, `Shared/isolated content`, `Domains`, `Site admins`, `Quotas`, `Site lifecycle`, `Network operations`, `Safe cross-site references`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `site-network`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-isolated-content`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `domains`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `site-admins`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quotas`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `site-lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `network-operations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `safe-cross-site-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-multisite.md) · [API plan](../api/module-cms-multisite.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Site network** | Expose a focused Livewire 4 component and namespaced Blade default view for `site network` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared/isolated content** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared/isolated content` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Domains** | Expose a focused Livewire 4 component and namespaced Blade default view for `domains` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Site admins** | Expose a focused Livewire 4 component and namespaced Blade default view for `site admins` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quotas** | Expose a focused Livewire 4 component and namespaced Blade default view for `quotas` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Site lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `site lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Network operations** | Expose a focused Livewire 4 component and namespaced Blade default view for `network operations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Safe cross-site references** | Expose a focused Livewire 4 component and namespaced Blade default view for `safe cross-site references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site network**
+- **Shared/isolated content**
+- **Domains**
+- **Site admins**
+- **Quotas**
+- **Site lifecycle**
+- **Network operations**
+- **Safe cross-site references**
 
 ### Observed domain and transport source evidence
 

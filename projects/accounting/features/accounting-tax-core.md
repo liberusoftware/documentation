@@ -89,20 +89,18 @@ The Accounting Tax Core module owns accounting tax core domain behavior. It is t
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Tax types/codes/rates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax types/codes/rates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inclusive/exclusive treatment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inclusive/exclusive treatment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Jurisdictions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `jurisdictions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Effective dates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `effective dates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exemptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exemptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rounding** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rounding`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Control accounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `control accounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Tax types/codes/rates**
+- **Inclusive/exclusive treatment**
+- **Jurisdictions**
+- **Effective dates**
+- **Exemptions**
+- **Rounding**
+- **Evidence**
+- **Control accounts**
 
 ### Technology delivery matrix
 

@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **ACME accounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Issuance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deployment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Renewal:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Revocation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry monitoring:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `ACME accounts`, `Issuance`, `Deployment`, `Renewal`, `Revocation`, `Expiry monitoring`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `acme-accounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `issuance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deployment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `renewal`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `revocation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry-monitoring`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/certificates.md) · [API plan](../api/certificates.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **ACME accounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `acme accounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Issuance** | Expose a focused Livewire 4 component and namespaced Blade default view for `issuance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deployment** | Expose a focused Livewire 4 component and namespaced Blade default view for `deployment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Renewal** | Expose a focused Livewire 4 component and namespaced Blade default view for `renewal` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Revocation** | Expose a focused Livewire 4 component and namespaced Blade default view for `revocation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry monitoring** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry monitoring` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **ACME accounts**
+- **Issuance**
+- **Deployment**
+- **Renewal**
+- **Revocation**
+- **Expiry monitoring**
 
 ### Observed domain and transport source evidence
 

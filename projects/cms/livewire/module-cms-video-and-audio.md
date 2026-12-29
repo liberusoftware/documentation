@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Upload/remote media:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transcoding adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Posters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Chapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Captions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transcripts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Streaming:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Playback metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Upload/remote media`, `Transcoding adapters`, `Posters`, `Chapters`, `Captions`, `Transcripts`, `Streaming`, `Playback metadata`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `upload-remote-media`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transcoding-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `posters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `chapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `captions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transcripts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `streaming`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `playback-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-video-and-audio.md) · [API plan](../api/module-cms-video-and-audio.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Upload/remote media** | Expose a focused Livewire 4 component and namespaced Blade default view for `upload/remote media` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transcoding adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `transcoding adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Posters** | Expose a focused Livewire 4 component and namespaced Blade default view for `posters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Chapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `chapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Captions** | Expose a focused Livewire 4 component and namespaced Blade default view for `captions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transcripts** | Expose a focused Livewire 4 component and namespaced Blade default view for `transcripts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Streaming** | Expose a focused Livewire 4 component and namespaced Blade default view for `streaming` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Playback metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `playback metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Upload/remote media**
+- **Transcoding adapters**
+- **Posters**
+- **Chapters**
+- **Captions**
+- **Transcripts**
+- **Streaming**
+- **Playback metadata**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Date/amount rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Draft/automatic generation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exceptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **History:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Templates`, `Schedules`, `Date/amount rules`, `Approval`, `Draft/automatic generation`, `Exceptions`, `Expiry`, `History`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `date-amount-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `draft-automatic-generation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exceptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/recurring-transactions.md) · [API plan](../api/recurring-transactions.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Date/amount rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `date/amount rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Draft/automatic generation** | Expose a focused Livewire 4 component and namespaced Blade default view for `draft/automatic generation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exceptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `exceptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **History** | Expose a focused Livewire 4 component and namespaced Blade default view for `history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Templates**
+- **Schedules**
+- **Date/amount rules**
+- **Approval**
+- **Draft/automatic generation**
+- **Exceptions**
+- **Expiry**
+- **History**
 
 ### Observed domain and transport source evidence
 

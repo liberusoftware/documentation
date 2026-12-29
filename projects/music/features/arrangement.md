@@ -42,20 +42,18 @@ See the [core plan](../core/arrangement.md), [API plan](../api/arrangement.md) a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Timeline clips** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `timeline clips`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fades** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fades`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Splits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `splits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Slip edits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `slip edits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Crossfades** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `crossfades`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Markers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `markers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Warp anchors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `warp anchors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Nondestructive pitch/time changes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `nondestructive pitch/time changes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Timeline clips**
+- **Fades**
+- **Splits**
+- **Slip edits**
+- **Crossfades**
+- **Markers**
+- **Warp anchors**
+- **Nondestructive pitch/time changes**
 
 ### Technology delivery matrix
 

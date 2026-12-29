@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Forecast categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rollups:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Manager adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Commit/best-case/pipeline views:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Coverage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Trend:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scenario:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accuracy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Submission workflow:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Forecast categories`, `Rollups`, `Manager adjustments`, `Commit/best-case/pipeline views`, `Coverage`, `Trend`, `Scenario`, `History`, `Accuracy`, `Submission workflow`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `forecast-categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rollups`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `manager-adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `commit-best-case-pipeline-views`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `coverage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `trend`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scenario`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accuracy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `submission-workflow`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-forecasting-filament`](https://github.com/liberusoftware/module-crm-forecasting-filament) (`liberusoftware/crm-forecasting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-forecasting.md) · [API plan](../api/crm-forecasting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Forecast categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forecast categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rollups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rollups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Manager adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `manager adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Commit/best-case/pipeline views** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `commit/best-case/pipeline views`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Coverage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `coverage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Trend** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trend`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scenario** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scenario`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accuracy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accuracy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Submission workflow** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `submission workflow`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Forecast categories**
+- **Rollups**
+- **Manager adjustments**
+- **Commit/best-case/pipeline views**
+- **Coverage**
+- **Trend**
+- **Scenario**
+- **History**
+- **Accuracy**
+- **Submission workflow**
 
 ### Observed domain and transport source evidence
 

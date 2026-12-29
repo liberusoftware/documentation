@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Posts/articles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Authors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Excerpts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Series:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Featured content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Related content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Archives:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Posts/articles`, `Authors`, `Excerpts`, `Series`, `Categories`, `Tags`, `Featured content`, `Related content`, `Archives`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `posts-articles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `authors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `excerpts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `series`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `featured-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `related-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `archives`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-editorial-content-filament`](https://github.com/liberusoftware/module-cms-editorial-content-filament) (`liberusoftware/cms-editorial-content-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/editorial-content.md) · [API plan](../api/editorial-content.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Posts/articles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `posts/articles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Excerpts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `excerpts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Series** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `series`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Featured content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `featured content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Related content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `related content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Archives** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `archives`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Posts/articles**
+- **Authors**
+- **Excerpts**
+- **Series**
+- **Categories**
+- **Tags**
+- **Featured content**
+- **Related content**
+- **Archives**
 
 ### Observed domain and transport source evidence
 

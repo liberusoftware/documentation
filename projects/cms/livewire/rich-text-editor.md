@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Semantic rich text:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tables:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Embeds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Code:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Paste cleanup:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accessibility hints:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Formats:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sanitization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Semantic rich text`, `Links`, `Tables`, `Embeds`, `Code`, `Paste cleanup`, `Accessibility hints`, `Formats`, `Sanitization`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `semantic-rich-text`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tables`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `embeds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `code`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `paste-cleanup`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accessibility-hints`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `formats`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sanitization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/rich-text-editor.md) · [API plan](../api/rich-text-editor.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Semantic rich text** | Expose a focused Livewire 4 component and namespaced Blade default view for `semantic rich text` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Links** | Expose a focused Livewire 4 component and namespaced Blade default view for `links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tables** | Expose a focused Livewire 4 component and namespaced Blade default view for `tables` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Embeds** | Expose a focused Livewire 4 component and namespaced Blade default view for `embeds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Code** | Expose a focused Livewire 4 component and namespaced Blade default view for `code` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Paste cleanup** | Expose a focused Livewire 4 component and namespaced Blade default view for `paste cleanup` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accessibility hints** | Expose a focused Livewire 4 component and namespaced Blade default view for `accessibility hints` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Formats** | Expose a focused Livewire 4 component and namespaced Blade default view for `formats` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sanitization** | Expose a focused Livewire 4 component and namespaced Blade default view for `sanitization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Semantic rich text**
+- **Links**
+- **Tables**
+- **Embeds**
+- **Code**
+- **Paste cleanup**
+- **Accessibility hints**
+- **Formats**
+- **Sanitization**
 
 ### Observed domain and transport source evidence
 

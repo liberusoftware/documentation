@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Sales-facing catalog projections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bundles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Entitlements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Price-book references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Product eligibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Governed Billing/Ecommerce synchronization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sales-facing catalog projections`, `Bundles`, `Entitlements`, `Price-book references`, `Product eligibility`, `Governed Billing/Ecommerce synchronization`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `sales-facing-catalog-projections`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `bundles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `entitlements`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `price-book-references`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `product-eligibility`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `governed-billing-ecommerce-synchronization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-product-workspace-vue-inertia`](https://github.com/liberusoftware/module-crm-product-workspace-vue-inertia) (`@liberusoftware/module-crm-product-workspace-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/crm-product-workspace.md) · [Core plan](../core/crm-product-workspace.md) · [API plan](../api/crm-product-workspace.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Sales-facing catalog projections** | Render `sales-facing catalog projections` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Bundles** | Render `bundles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Entitlements** | Render `entitlements` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Price-book references** | Render `price-book references` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Product eligibility** | Render `product eligibility` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Governed Billing/Ecommerce synchronization** | Render `governed billing/ecommerce synchronization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sales-facing catalog projections**
+- **Bundles**
+- **Entitlements**
+- **Price-book references**
+- **Product eligibility**
+- **Governed Billing/Ecommerce synchronization**
 
 ### Observed domain and transport source evidence
 

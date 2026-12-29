@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Fixed fee:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Time/material:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Milestone:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Progress:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retainer:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Billable time/expense:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Write-up/down:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Invoice handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Fixed fee`, `Time/material`, `Milestone`, `Progress`, `Retainer`, `Billable time/expense`, `Write-up/down`, `Invoice handoff`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `fixed-fee`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `time-material`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `milestone`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `progress`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retainer`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `billable-time-expense`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `write-up-down`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `invoice-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/project-billing.md) · [API plan](../api/project-billing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Fixed fee** | Expose a focused Livewire 4 component and namespaced Blade default view for `fixed fee` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Time/material** | Expose a focused Livewire 4 component and namespaced Blade default view for `time/material` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Milestone** | Expose a focused Livewire 4 component and namespaced Blade default view for `milestone` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Progress** | Expose a focused Livewire 4 component and namespaced Blade default view for `progress` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retainer** | Expose a focused Livewire 4 component and namespaced Blade default view for `retainer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Billable time/expense** | Expose a focused Livewire 4 component and namespaced Blade default view for `billable time/expense` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Write-up/down** | Expose a focused Livewire 4 component and namespaced Blade default view for `write-up/down` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Invoice handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `invoice handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Fixed fee**
+- **Time/material**
+- **Milestone**
+- **Progress**
+- **Retainer**
+- **Billable time/expense**
+- **Write-up/down**
+- **Invoice handoff**
 
 ### Observed domain and transport source evidence
 

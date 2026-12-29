@@ -86,17 +86,15 @@ The Cms Posts module owns cms posts domain behavior. It is the authoritative bou
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Articles and editorial posts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `articles and editorial posts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Authors and contributor attribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `authors and contributor attribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Series and category assignments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `series and category assignments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scheduled publication and feeds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scheduled publication and feeds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reading metadata and SEO** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reading metadata and seo`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Articles and editorial posts**
+- **Authors and contributor attribution**
+- **Series and category assignments**
+- **Scheduled publication and feeds**
+- **Reading metadata and SEO**
 
 ### Technology delivery matrix
 

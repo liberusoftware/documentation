@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Guest/customer/company carts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lines:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Configuration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quantity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Validation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Persistence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Merge:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sharing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Estimates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recalculation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guest/customer/company carts`, `Lines`, `Configuration`, `Quantity`, `Validation`, `Persistence`, `Merge`, `Sharing`, `Estimates`, `Recalculation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `guest-customer-company-carts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lines`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `configuration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quantity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `persistence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `merge`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sharing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `estimates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recalculation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cart.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-cart-nuxt`](https://github.com/liberusoftware/module-ecommerce-cart-nuxt) (`@liberusoftware/module-ecommerce-cart-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Guest/customer/company carts** | Expose composable and Vue 3 component for `guest/customer/company carts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Lines** | Expose composable and Vue 3 component for `lines` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Configuration** | Expose composable and Vue 3 component for `configuration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Quantity** | Expose composable and Vue 3 component for `quantity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Validation** | Expose composable and Vue 3 component for `validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Persistence** | Expose composable and Vue 3 component for `persistence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Merge** | Expose composable and Vue 3 component for `merge` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Sharing** | Expose composable and Vue 3 component for `sharing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Estimates** | Expose composable and Vue 3 component for `estimates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Recalculation** | Expose composable and Vue 3 component for `recalculation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cart.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guest/customer/company carts**
+- **Lines**
+- **Configuration**
+- **Quantity**
+- **Validation**
+- **Persistence**
+- **Merge**
+- **Sharing**
+- **Estimates**
+- **Recalculation**
 
 ### Observed domain and transport source evidence
 

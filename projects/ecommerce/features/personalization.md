@@ -94,19 +94,17 @@ The Personalization module owns Audience/market/customer context, catalog/conten
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Audience/market/customer context** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audience/market/customer context`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Catalog/content/offer variants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `catalog/content/offer variants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Eligibility** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `eligibility`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fallback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fallback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Holdouts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `holdouts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Decision history** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `decision history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Audience/market/customer context**
+- **Catalog/content/offer variants**
+- **Eligibility**
+- **Consent**
+- **Fallback**
+- **Holdouts**
+- **Decision history**
 
 ### Technology delivery matrix
 

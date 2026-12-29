@@ -89,20 +89,18 @@ The Accounting Workpapers module owns accounting workpapers domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Lead schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lead schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **References** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attachments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attachments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Procedures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `procedures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conclusions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conclusions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preparer/reviewer** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preparer/reviewer`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollover** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollover`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Export** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `export`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Lead schedules**
+- **References**
+- **Attachments**
+- **Procedures**
+- **Conclusions**
+- **Preparer/reviewer**
+- **Rollover**
+- **Export**
 
 ### Technology delivery matrix
 

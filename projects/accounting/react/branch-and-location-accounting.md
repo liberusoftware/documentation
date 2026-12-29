@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Branch/location dimensions or books:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Local sequences/tax:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Allocations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Performance:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Statutory requirements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Branch/location dimensions or books`, `Local sequences/tax`, `Allocations`, `Performance`, `Statutory requirements`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `branch-location-dimensions-or-books`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `local-sequences-tax`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `allocations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `performance`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `statutory-requirements`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-branch-and-location-accounting-react-inertia`](https://github.com/liberusoftware/module-accounting-branch-and-location-accounting-react-inertia) (`@liberusoftware/module-accounting-branch-and-location-accounting-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/branch-and-location-accounting.md) · [Core plan](../core/branch-and-location-accounting.md) · [API plan](../api/branch-and-location-accounting.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Branch/location dimensions or books** | Render `branch/location dimensions or books` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Local sequences/tax** | Render `local sequences/tax` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Allocations** | Render `allocations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Performance** | Render `performance` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Statutory requirements** | Render `statutory requirements` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Branch/location dimensions or books**
+- **Local sequences/tax**
+- **Allocations**
+- **Performance**
+- **Statutory requirements**
 
 ### Observed domain and transport source evidence
 

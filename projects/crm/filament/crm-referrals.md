@@ -18,9 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Referral programs and links/codes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Advocates, prospects, and qualification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rewards, fraud/duplicate controls, status, and attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Referral programs and links/codes`, `Advocates, prospects, and qualification`, `Rewards, fraud/duplicate controls, status, and attribution`.
 
 ## 3. Filament 5 implementation
 
@@ -31,9 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `referral-programs-and-links-codes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `advocates-prospects-and-qualification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rewards-fraud-duplicate-controls-status-and-attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,13 +52,12 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-referrals-filament`](https://github.com/liberusoftware/module-crm-referrals-filament) (`liberusoftware/crm-referrals-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-referrals.md) · [API plan](../api/crm-referrals.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Referral programs and links/codes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `referral programs and links/codes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Advocates, prospects, and qualification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `advocates, prospects, and qualification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rewards, fraud/duplicate controls, status, and attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rewards, fraud/duplicate controls, status, and attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and links/codes**
+- **Advocates, prospects, and qualification**
+- **Rewards, fraud/duplicate controls, status, and attribution**
 
 ### Observed domain and transport source evidence
 

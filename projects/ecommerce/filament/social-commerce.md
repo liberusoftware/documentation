@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Product feeds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shops:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tagged products:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Checkout handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lead/order events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policy status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Product feeds`, `Shops`, `Tagged products`, `Checkout handoff`, `Lead/order events`, `Policy status`, `Channel adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `product-feeds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shops`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tagged-products`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `checkout-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lead-order-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policy-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-social-commerce-filament`](https://github.com/liberusoftware/module-ecommerce-social-commerce-filament) (`liberusoftware/ecommerce-social-commerce-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/social-commerce.md) · [API plan](../api/social-commerce.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Product feeds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `product feeds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shops** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shops`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tagged products** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tagged products`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Checkout handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `checkout handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lead/order events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lead/order events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policy status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policy status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Product feeds**
+- **Shops**
+- **Tagged products**
+- **Checkout handoff**
+- **Lead/order events**
+- **Policy status**
+- **Channel adapters**
 
 ### Observed domain and transport source evidence
 

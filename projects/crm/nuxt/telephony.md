@@ -18,19 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Numbers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Caller ID:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **IVR:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Queues:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Business hours:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Skills:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recording:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Voicemail:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transfers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dispositions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Click-to-call:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Call logging:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Numbers`, `Caller ID`, `IVR`, `Queues`, `Business hours`, `Skills`, `Recording`, `Voicemail`, `Transfers`, `Dispositions`, `Click-to-call`, `Call logging`, `Provider adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -41,19 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `numbers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `caller-id`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ivr`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `queues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `business-hours`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `skills`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recording`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `voicemail`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transfers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dispositions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `click-to-call`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `call-logging`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -84,23 +60,22 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/telephony.md)) |
 | Capability Nuxt module skeleton | [`module-crm-telephony-nuxt`](https://github.com/liberusoftware/module-crm-telephony-nuxt) (`@liberusoftware/module-crm-telephony-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Numbers** | Expose composable and Vue 3 component for `numbers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Caller ID** | Expose composable and Vue 3 component for `caller id` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **IVR** | Expose composable and Vue 3 component for `ivr` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Queues** | Expose composable and Vue 3 component for `queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Business hours** | Expose composable and Vue 3 component for `business hours` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Skills** | Expose composable and Vue 3 component for `skills` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Recording** | Expose composable and Vue 3 component for `recording` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Voicemail** | Expose composable and Vue 3 component for `voicemail` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Transfers** | Expose composable and Vue 3 component for `transfers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Dispositions** | Expose composable and Vue 3 component for `dispositions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Click-to-call** | Expose composable and Vue 3 component for `click-to-call` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Call logging** | Expose composable and Vue 3 component for `call logging` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Provider adapters** | Expose composable and Vue 3 component for `provider adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/telephony.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Numbers**
+- **Caller ID**
+- **IVR**
+- **Queues**
+- **Business hours**
+- **Skills**
+- **Recording**
+- **Voicemail**
+- **Transfers**
+- **Dispositions**
+- **Click-to-call**
+- **Call logging**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

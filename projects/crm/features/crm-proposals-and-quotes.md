@@ -93,24 +93,22 @@ The Crm Proposals And Quotes module owns crm proposals and quotes domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Branded templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `branded templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scope** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scope`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Line items** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `line items`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Optional choices** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `optional choices`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Comments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `comments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Engagement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `engagement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Acceptance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `acceptance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expiry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expiry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Branded templates**
+- **Sections**
+- **Scope**
+- **Line items**
+- **Optional choices**
+- **Versions**
+- **Comments**
+- **Approvals**
+- **Delivery**
+- **Engagement**
+- **Acceptance**
+- **Expiry**
 
 ### Technology delivery matrix
 

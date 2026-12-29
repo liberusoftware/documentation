@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Pedigree:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Descendants:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fan/chart views:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Navigation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Large-tree rendering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Pedigree`, `Descendants`, `Fan/chart views`, `Navigation`, `Filters`, `Large-tree rendering`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `pedigree`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `descendants`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fan-chart-views`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `navigation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `large-tree-rendering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/tree-viewer.md) · [API plan](../api/tree-viewer.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Pedigree** | Expose a focused Livewire 4 component and namespaced Blade default view for `pedigree` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Descendants** | Expose a focused Livewire 4 component and namespaced Blade default view for `descendants` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fan/chart views** | Expose a focused Livewire 4 component and namespaced Blade default view for `fan/chart views` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Navigation** | Expose a focused Livewire 4 component and namespaced Blade default view for `navigation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Large-tree rendering** | Expose a focused Livewire 4 component and namespaced Blade default view for `large-tree rendering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Pedigree**
+- **Descendants**
+- **Fan/chart views**
+- **Navigation**
+- **Filters**
+- **Large-tree rendering**
 
 ### Observed domain and transport source evidence
 

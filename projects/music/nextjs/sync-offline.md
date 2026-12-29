@@ -33,13 +33,12 @@ Test expired credentials, interrupted uploads, full disk and divergent offline r
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sync-offline.md)) |
 | Capability Next.js module skeleton | [`module-music-sync-offline-nextjs`](https://github.com/liberusoftware/module-music-sync-offline-nextjs) (`@liberusoftware/module-music-sync-offline-nextjs`) | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |
 
-### Next.js feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Server & Client Component boundary | API transport, caching & recovery contract |
-| --- | --- | --- |
-| **Local journals** | Server Component fetches authorized `local journals` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Pinned assets** | Server Component fetches authorized `pinned assets` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Resumable transfer** | Server Component fetches authorized `resumable transfer` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Revision reconciliation** | Server Component fetches authorized `revision reconciliation` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Storage quotas** | Server Component fetches authorized `storage quotas` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local journals**
+- **Pinned assets**
+- **Resumable transfer**
+- **Revision reconciliation**
+- **Storage quotas**
 <!-- layer-implementation-plan:end -->

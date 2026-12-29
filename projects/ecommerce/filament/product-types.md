@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Simple:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Configurable/variant:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Grouped:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bundle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Kit:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Virtual:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Downloadable:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Service:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Subscription:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gift card:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Custom type contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Simple`, `Configurable/variant`, `Grouped`, `Bundle`, `Kit`, `Virtual`, `Downloadable`, `Service`, `Subscription`, `Gift card`, `Custom type contracts`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `simple`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `configurable-variant`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `grouped`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bundle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `kit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `virtual`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `downloadable`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `service`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `subscription`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gift-card`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `custom-type-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-product-types-filament`](https://github.com/liberusoftware/module-ecommerce-product-types-filament) (`liberusoftware/ecommerce-product-types-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/product-types.md) · [API plan](../api/product-types.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Simple** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `simple`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Configurable/variant** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `configurable/variant`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Grouped** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `grouped`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bundle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bundle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Kit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `kit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Virtual** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `virtual`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Downloadable** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `downloadable`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Service** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Subscription** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `subscription`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gift card** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gift card`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Custom type contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `custom type contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Simple**
+- **Configurable/variant**
+- **Grouped**
+- **Bundle**
+- **Kit**
+- **Virtual**
+- **Downloadable**
+- **Service**
+- **Subscription**
+- **Gift card**
+- **Custom type contracts**
 
 ### Observed domain and transport source evidence
 

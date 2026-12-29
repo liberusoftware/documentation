@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Permission-bounded search:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Summaries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drafting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transforms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Metadata:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Internal links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Action confirmation via Automation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-bounded search`, `Summaries`, `Drafting`, `Transforms`, `Metadata`, `Internal links`, `Action confirmation via Automation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `permission-bounded-search`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `summaries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drafting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transforms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `metadata`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `internal-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `action-confirmation-via-automation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-cms-copilot-filament`](https://github.com/liberusoftware/module-cms-cms-copilot-filament) (`liberusoftware/cms-cms-copilot-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-cms-copilot.md) · [API plan](../api/module-cms-cms-copilot.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Permission-bounded search** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permission-bounded search`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Summaries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `summaries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drafting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drafting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transforms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transforms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Metadata** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `metadata`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Internal links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `internal links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Action confirmation via Automation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `action confirmation via automation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded search**
+- **Summaries**
+- **Drafting**
+- **Transforms**
+- **Metadata**
+- **Internal links**
+- **Action confirmation via Automation**
 
 ### Observed domain and transport source evidence
 

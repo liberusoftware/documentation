@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Branded status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Instructions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Documents:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Product registration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Review/referral prompts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Support links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Relevant recommendations:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Branded status`, `Instructions`, `Documents`, `Product registration`, `Review/referral prompts`, `Support links`, `Relevant recommendations`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `branded-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `instructions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `documents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `product-registration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `review-referral-prompts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `support-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `relevant-recommendations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/post-purchase-experience.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-post-purchase-experience-nuxt`](https://github.com/liberusoftware/module-ecommerce-post-purchase-experience-nuxt) (`@liberusoftware/module-ecommerce-post-purchase-experience-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Branded status** | Expose composable and Vue 3 component for `branded status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/post-purchase-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Instructions** | Expose composable and Vue 3 component for `instructions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/post-purchase-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Documents** | Expose composable and Vue 3 component for `documents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/post-purchase-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Product registration** | Expose composable and Vue 3 component for `product registration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/post-purchase-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Review/referral prompts** | Expose composable and Vue 3 component for `review/referral prompts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/post-purchase-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Support links** | Expose composable and Vue 3 component for `support links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/post-purchase-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Relevant recommendations** | Expose composable and Vue 3 component for `relevant recommendations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/post-purchase-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Branded status**
+- **Instructions**
+- **Documents**
+- **Product registration**
+- **Review/referral prompts**
+- **Support links**
+- **Relevant recommendations**
 
 ### Observed domain and transport source evidence
 

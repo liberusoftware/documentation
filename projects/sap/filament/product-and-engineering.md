@@ -66,19 +66,18 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Capability Filament package | [`module-sap-product-and-engineering-filament`](https://github.com/liberusoftware/module-sap-product-and-engineering-filament) (`liberusoftware/sap-product-and-engineering-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/product-and-engineering.md) · [API plan](../api/product-and-engineering.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Products** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `products`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Roadmaps** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `roadmaps`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Requirements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `requirements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Releases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `releases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Licenses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `licenses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Repositories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `repositories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Issues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `issues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CI/CD links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ci/cd links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Support feedback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `support feedback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Products**
+- **Roadmaps**
+- **Requirements**
+- **Releases**
+- **Licenses**
+- **Repositories**
+- **Issues**
+- **CI/CD links**
+- **Support feedback**
 
 ### Observed domain and transport source evidence
 

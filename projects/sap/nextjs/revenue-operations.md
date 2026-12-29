@@ -43,17 +43,16 @@ Also verify session expiry, cross-tenant cache isolation, secret exclusion from 
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/revenue-operations.md)) |
 | Capability Next.js module skeleton | [`module-sap-revenue-operations-nextjs`](https://github.com/liberusoftware/module-sap-revenue-operations-nextjs) (`@liberusoftware/module-sap-revenue-operations-nextjs`) | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |
 
-### Next.js feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Server & Client Component boundary | API transport, caching & recovery contract |
-| --- | --- | --- |
-| **Catalog** | Server Component fetches authorized `catalog` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Pricing** | Server Component fetches authorized `pricing` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Subscriptions** | Server Component fetches authorized `subscriptions` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Usage** | Server Component fetches authorized `usage` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Licensing** | Server Component fetches authorized `licensing` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Billing** | Server Component fetches authorized `billing` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Payments** | Server Component fetches authorized `payments` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Collections** | Server Component fetches authorized `collections` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Revenue schedules** | Server Component fetches authorized `revenue schedules` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-enterprise-sap-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Catalog**
+- **Pricing**
+- **Subscriptions**
+- **Usage**
+- **Licensing**
+- **Billing**
+- **Payments**
+- **Collections**
+- **Revenue schedules**
 <!-- layer-implementation-plan:end -->

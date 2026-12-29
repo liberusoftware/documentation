@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Staff-created carts/orders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Customer selection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quotes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Negotiated adjustments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Impersonation safeguards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Conversion:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Staff-created carts/orders`, `Customer selection`, `Quotes`, `Negotiated adjustments`, `Payment links`, `Impersonation safeguards`, `Conversion`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `staff-created-carts-orders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `customer-selection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quotes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `negotiated-adjustments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `impersonation-safeguards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conversion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/draft-and-assisted-orders.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-draft-and-assisted-orders-nuxt`](https://github.com/liberusoftware/module-ecommerce-draft-and-assisted-orders-nuxt) (`@liberusoftware/module-ecommerce-draft-and-assisted-orders-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Staff-created carts/orders** | Expose composable and Vue 3 component for `staff-created carts/orders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/draft-and-assisted-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Customer selection** | Expose composable and Vue 3 component for `customer selection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/draft-and-assisted-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Quotes** | Expose composable and Vue 3 component for `quotes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/draft-and-assisted-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Negotiated adjustments** | Expose composable and Vue 3 component for `negotiated adjustments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/draft-and-assisted-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Payment links** | Expose composable and Vue 3 component for `payment links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/draft-and-assisted-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Impersonation safeguards** | Expose composable and Vue 3 component for `impersonation safeguards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/draft-and-assisted-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Conversion** | Expose composable and Vue 3 component for `conversion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/draft-and-assisted-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Staff-created carts/orders**
+- **Customer selection**
+- **Quotes**
+- **Negotiated adjustments**
+- **Payment links**
+- **Impersonation safeguards**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

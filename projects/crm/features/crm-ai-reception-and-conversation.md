@@ -90,21 +90,19 @@ The Crm Ai Reception And Conversation module owns crm ai reception and conversat
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Governed chat/voice agents** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `governed chat/voice agents`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approved knowledge/tools** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approved knowledge/tools`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Qualification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `qualification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Booking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `booking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Summaries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `summaries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Confidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `confidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Live handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `live handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Testing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `testing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Human-approval policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `human-approval policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Governed chat/voice agents**
+- **Approved knowledge/tools**
+- **Qualification**
+- **Booking**
+- **Summaries**
+- **Confidence**
+- **Live handoff**
+- **Testing**
+- **Human-approval policy**
 
 ### Technology delivery matrix
 

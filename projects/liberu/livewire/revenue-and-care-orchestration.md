@@ -19,16 +19,15 @@ Build a mobile-friendly server-driven queue and detail panels over the [API cont
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/revenue-and-care-orchestration.md) · [API plan](../api/revenue-and-care-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Customer health constellation** | Expose a focused Livewire 4 component and namespaced Blade default view for `customer health constellation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Revenue-aware service recovery** | Expose a focused Livewire 4 component and namespaced Blade default view for `revenue-aware service recovery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Contact-protection ledger** | Expose a focused Livewire 4 component and namespaced Blade default view for `contact-protection ledger` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cross-brand consent and quiet-hour evaluation** | Expose a focused Livewire 4 component and namespaced Blade default view for `cross-brand consent and quiet-hour evaluation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval-gated AI recommendations** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval-gated ai recommendations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Mobile-ready daily queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `mobile-ready daily queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer health constellation**
+- **Revenue-aware service recovery**
+- **Contact-protection ledger**
+- **Cross-brand consent and quiet-hour evaluation**
+- **Approval-gated AI recommendations**
+- **Mobile-ready daily queues**
 
 ### Observed domain and transport source evidence
 

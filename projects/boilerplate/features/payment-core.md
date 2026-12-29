@@ -95,18 +95,16 @@ The Payment Core module owns provider-neutral merchant payment orchestration, ga
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Payment gateway registry and tenant/currency routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment gateway registry and tenant/currency routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment intent orchestration and state machine** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment intent orchestration and state machine`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Idempotency locking and immutable transaction ledger** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `idempotency locking and immutable transaction ledger`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tokenized payment method vault and mandate directory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tokenized payment method vault and mandate directory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Verified webhook inbox and out-of-order reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `verified webhook inbox and out-of-order reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dispute management and settlement batch reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dispute management and settlement batch reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Payment gateway registry and tenant/currency routing**
+- **Payment intent orchestration and state machine**
+- **Idempotency locking and immutable transaction ledger**
+- **Tokenized payment method vault and mandate directory**
+- **Verified webhook inbox and out-of-order reconciliation**
+- **Dispute management and settlement batch reconciliation**
 
 ### Technology delivery matrix
 

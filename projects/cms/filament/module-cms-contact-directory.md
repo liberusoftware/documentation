@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **People/departments/contact records:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contact forms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Protected fields:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Directory views:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `People/departments/contact records`, `Categories`, `Locations`, `Contact forms`, `Protected fields`, `Directory views`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `people-departments-contact-records`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contact-forms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `protected-fields`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `directory-views`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-contact-directory-filament`](https://github.com/liberusoftware/module-cms-contact-directory-filament) (`liberusoftware/cms-contact-directory-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-contact-directory.md) · [API plan](../api/module-cms-contact-directory.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **People/departments/contact records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `people/departments/contact records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contact forms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contact forms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Protected fields** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `protected fields`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Directory views** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `directory views`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **People/departments/contact records**
+- **Categories**
+- **Locations**
+- **Contact forms**
+- **Protected fields**
+- **Directory views**
 
 ### Observed domain and transport source evidence
 

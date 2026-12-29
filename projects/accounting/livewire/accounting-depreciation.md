@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Methods:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conventions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Useful life:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Residual value:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Runs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Journals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax books:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Forecast:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Methods`, `Conventions`, `Useful life`, `Residual value`, `Schedules`, `Runs`, `Journals`, `Tax books`, `Forecast`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `methods`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conventions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `useful-life`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `residual-value`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `runs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `journals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax-books`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `forecast`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-depreciation.md) · [API plan](../api/accounting-depreciation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Methods** | Expose a focused Livewire 4 component and namespaced Blade default view for `methods` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conventions** | Expose a focused Livewire 4 component and namespaced Blade default view for `conventions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Useful life** | Expose a focused Livewire 4 component and namespaced Blade default view for `useful life` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Residual value** | Expose a focused Livewire 4 component and namespaced Blade default view for `residual value` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Runs** | Expose a focused Livewire 4 component and namespaced Blade default view for `runs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Journals** | Expose a focused Livewire 4 component and namespaced Blade default view for `journals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax books** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax books` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Forecast** | Expose a focused Livewire 4 component and namespaced Blade default view for `forecast` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Methods**
+- **Conventions**
+- **Useful life**
+- **Residual value**
+- **Schedules**
+- **Runs**
+- **Journals**
+- **Tax books**
+- **Forecast**
 
 ### Observed domain and transport source evidence
 

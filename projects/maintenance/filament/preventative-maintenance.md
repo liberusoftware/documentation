@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Plans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Triggers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Frequencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Meter rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Forecasts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Generation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Optimization:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Plans`, `Triggers`, `Frequencies`, `Meter rules`, `Forecasts`, `Generation`, `Optimization`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `plans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `triggers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `frequencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `meter-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `forecasts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `generation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `optimization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-preventative-maintenance-filament`](https://github.com/liberusoftware/module-maintenance-preventative-maintenance-filament) (`liberusoftware/maintenance-preventative-maintenance-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/preventative-maintenance.md) · [API plan](../api/preventative-maintenance.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Plans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `plans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Triggers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `triggers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Frequencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `frequencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Meter rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `meter rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Forecasts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forecasts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Generation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `generation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Optimization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `optimization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Plans**
+- **Triggers**
+- **Frequencies**
+- **Meter rules**
+- **Forecasts**
+- **Generation**
+- **Optimization**
 
 ### Observed domain and transport source evidence
 

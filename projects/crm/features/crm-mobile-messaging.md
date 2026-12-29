@@ -89,20 +89,18 @@ The Crm Mobile Messaging module owns crm mobile messaging domain behavior. It is
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Consent-aware SMS/MMS/WhatsApp/push campaigns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent-aware sms/mms/whatsapp/push campaigns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Short links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `short links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Keywords** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `keywords`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Opt-in/out** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `opt-in/out`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quiet hours** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quiet hours`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sender governance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sender governance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery/reply handling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery/reply handling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Consent-aware SMS/MMS/WhatsApp/push campaigns**
+- **Templates**
+- **Short links**
+- **Keywords**
+- **Opt-in/out**
+- **Quiet hours**
+- **Sender governance**
+- **Delivery/reply handling**
 
 ### Technology delivery matrix
 

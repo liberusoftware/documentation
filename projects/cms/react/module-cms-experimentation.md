@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **A/B/multivariate content tests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Allocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Goals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Guardrails:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Analysis policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Winner promotion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **History:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `A/B/multivariate content tests`, `Allocation`, `Goals`, `Guardrails`, `Analysis policy`, `Winner promotion`, `History`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `a-b-multivariate-content-tests`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `allocation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `goals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `guardrails`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `analysis-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `winner-promotion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `history`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-experimentation-react-inertia`](https://github.com/liberusoftware/module-cms-experimentation-react-inertia) (`@liberusoftware/module-cms-experimentation-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-experimentation.md) · [Core plan](../core/module-cms-experimentation.md) · [API plan](../api/module-cms-experimentation.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **A/B/multivariate content tests** | Render `a/b/multivariate content tests` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Allocation** | Render `allocation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Goals** | Render `goals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Guardrails** | Render `guardrails` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Analysis policy** | Render `analysis policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Winner promotion** | Render `winner promotion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **History** | Render `history` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **A/B/multivariate content tests**
+- **Allocation**
+- **Goals**
+- **Guardrails**
+- **Analysis policy**
+- **Winner promotion**
+- **History**
 
 ### Observed domain and transport source evidence
 

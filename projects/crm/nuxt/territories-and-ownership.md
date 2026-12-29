@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Territories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Books of business:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Teams:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Queues:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assignment rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Round-robin/capacity routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Temporary coverage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ownership history:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Territories`, `Books of business`, `Teams`, `Queues`, `Assignment rules`, `Round-robin/capacity routing`, `Temporary coverage`, `Ownership history`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `territories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `books-of-business`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `teams`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `queues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assignment-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `round-robin-capacity-routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `temporary-coverage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ownership-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/territories-and-ownership.md)) |
 | Capability Nuxt module skeleton | [`module-crm-territories-and-ownership-nuxt`](https://github.com/liberusoftware/module-crm-territories-and-ownership-nuxt) (`@liberusoftware/module-crm-territories-and-ownership-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Territories** | Expose composable and Vue 3 component for `territories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Books of business** | Expose composable and Vue 3 component for `books of business` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Teams** | Expose composable and Vue 3 component for `teams` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Queues** | Expose composable and Vue 3 component for `queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Assignment rules** | Expose composable and Vue 3 component for `assignment rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Round-robin/capacity routing** | Expose composable and Vue 3 component for `round-robin/capacity routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Temporary coverage** | Expose composable and Vue 3 component for `temporary coverage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Ownership history** | Expose composable and Vue 3 component for `ownership history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/territories-and-ownership.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Territories**
+- **Books of business**
+- **Teams**
+- **Queues**
+- **Assignment rules**
+- **Round-robin/capacity routing**
+- **Temporary coverage**
+- **Ownership history**
 
 ### Observed domain and transport source evidence
 

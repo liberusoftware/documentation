@@ -66,19 +66,18 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Capability Filament package | [`module-sap-data-and-intelligence-filament`](https://github.com/liberusoftware/module-sap-data-and-intelligence-filament) (`liberusoftware/sap-data-and-intelligence-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/data-and-intelligence.md) · [API plan](../api/data-and-intelligence.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Governed metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `governed metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Semantic models** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `semantic models`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Planning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `planning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Forecasts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forecasts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Data quality** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `data quality`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lineage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lineage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **AI assistance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ai assistance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed metrics**
+- **Semantic models**
+- **Reports**
+- **Planning**
+- **Forecasts**
+- **Data quality**
+- **Lineage**
+- **Exports**
+- **AI assistance**
 
 ### Observed domain and transport source evidence
 

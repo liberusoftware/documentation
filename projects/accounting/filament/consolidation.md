@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Group hierarchy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mappings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Currency translation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Intercompany eliminations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership/minority interests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Group close:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Group hierarchy`, `Mappings`, `Currency translation`, `Intercompany eliminations`, `Ownership/minority interests`, `Adjustments`, `Group close`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `group-hierarchy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mappings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `currency-translation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `intercompany-eliminations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership-minority-interests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `group-close`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-consolidation-filament`](https://github.com/liberusoftware/module-accounting-consolidation-filament) (`liberusoftware/accounting-consolidation-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/consolidation.md) · [API plan](../api/consolidation.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Group hierarchy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `group hierarchy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mappings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mappings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Currency translation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `currency translation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Intercompany eliminations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `intercompany eliminations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership/minority interests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership/minority interests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Group close** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `group close`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Group hierarchy**
+- **Mappings**
+- **Currency translation**
+- **Intercompany eliminations**
+- **Ownership/minority interests**
+- **Adjustments**
+- **Group close**
 
 ### Observed domain and transport source evidence
 

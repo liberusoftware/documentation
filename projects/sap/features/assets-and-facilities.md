@@ -98,20 +98,18 @@ The Assets and Facilities module owns Asset lifecycle, maintenance, leases, loca
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Asset lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `asset lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Maintenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `maintenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Leases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `leases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Facilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `facilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Energy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `energy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Safety** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `safety`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Disposal** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disposal`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Asset lifecycle**
+- **Maintenance**
+- **Leases**
+- **Locations**
+- **Facilities**
+- **Energy**
+- **Safety**
+- **Disposal**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Staff-created carts/orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer selection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quotes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Negotiated adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Impersonation safeguards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Staff-created carts/orders`, `Customer selection`, `Quotes`, `Negotiated adjustments`, `Payment links`, `Impersonation safeguards`, `Conversion`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `staff-created-carts-orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer-selection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quotes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `negotiated-adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `impersonation-safeguards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-draft-and-assisted-orders-filament`](https://github.com/liberusoftware/module-ecommerce-draft-and-assisted-orders-filament) (`liberusoftware/ecommerce-draft-and-assisted-orders-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/draft-and-assisted-orders.md) · [API plan](../api/draft-and-assisted-orders.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Staff-created carts/orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `staff-created carts/orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer selection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer selection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quotes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quotes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Negotiated adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `negotiated adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Impersonation safeguards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `impersonation safeguards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Staff-created carts/orders**
+- **Customer selection**
+- **Quotes**
+- **Negotiated adjustments**
+- **Payment links**
+- **Impersonation safeguards**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

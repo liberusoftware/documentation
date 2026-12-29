@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Versioned bundles of configuration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Catalog samples:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pages:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Navigation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Workflows:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Themes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider requirements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Versioned bundles of configuration`, `Catalog samples`, `Pages`, `Navigation`, `Workflows`, `Themes`, `Provider requirements`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `versioned-bundles-of-configuration`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `catalog-samples`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `pages`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `navigation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `workflows`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `themes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `provider-requirements`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-store-templates-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-store-templates-vue-inertia) (`@liberusoftware/module-ecommerce-store-templates-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/store-templates.md) · [Core plan](../core/store-templates.md) · [API plan](../api/store-templates.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Versioned bundles of configuration** | Render `versioned bundles of configuration` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Catalog samples** | Render `catalog samples` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Pages** | Render `pages` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Navigation** | Render `navigation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Workflows** | Render `workflows` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Themes** | Render `themes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Provider requirements** | Render `provider requirements` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned bundles of configuration**
+- **Catalog samples**
+- **Pages**
+- **Navigation**
+- **Workflows**
+- **Themes**
+- **Provider requirements**
 
 ### Observed domain and transport source evidence
 

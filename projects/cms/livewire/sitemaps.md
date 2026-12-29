@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Site/type/locale-aware indexes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exclusions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Images/video/news extensions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Chunking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cache:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Search-engine notification adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Site/type/locale-aware indexes`, `Exclusions`, `Images/video/news extensions`, `Chunking`, `Cache`, `Search-engine notification adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `site-type-locale-aware-indexes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exclusions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `images-video-news-extensions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `chunking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cache`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `search-engine-notification-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/sitemaps.md) · [API plan](../api/sitemaps.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Site/type/locale-aware indexes** | Expose a focused Livewire 4 component and namespaced Blade default view for `site/type/locale-aware indexes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exclusions** | Expose a focused Livewire 4 component and namespaced Blade default view for `exclusions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Images/video/news extensions** | Expose a focused Livewire 4 component and namespaced Blade default view for `images/video/news extensions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Chunking** | Expose a focused Livewire 4 component and namespaced Blade default view for `chunking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cache** | Expose a focused Livewire 4 component and namespaced Blade default view for `cache` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Search-engine notification adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `search-engine notification adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site/type/locale-aware indexes**
+- **Exclusions**
+- **Images/video/news extensions**
+- **Chunking**
+- **Cache**
+- **Search-engine notification adapters**
 
 ### Observed domain and transport source evidence
 

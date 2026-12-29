@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Web chat:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bot/playbook builder:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Qualification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Knowledge answers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Meeting booking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Live-agent handoff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Office hours:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Transcripts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel identity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Web chat`, `Bot/playbook builder`, `Qualification`, `Knowledge answers`, `Meeting booking`, `Live-agent handoff`, `Office hours`, `Transcripts`, `Channel identity`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `web-chat`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `bot-playbook-builder`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `qualification`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `knowledge-answers`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `meeting-booking`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `live-agent-handoff`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `office-hours`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `transcripts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `channel-identity`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-chat-and-bots-react-inertia`](https://github.com/liberusoftware/module-crm-chat-and-bots-react-inertia) (`@liberusoftware/module-crm-chat-and-bots-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/chat-and-bots.md) · [Core plan](../core/chat-and-bots.md) · [API plan](../api/chat-and-bots.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Web chat** | Render `web chat` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Bot/playbook builder** | Render `bot/playbook builder` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Qualification** | Render `qualification` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Knowledge answers** | Render `knowledge answers` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Meeting booking** | Render `meeting booking` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Live-agent handoff** | Render `live-agent handoff` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Office hours** | Render `office hours` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Transcripts** | Render `transcripts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Channel identity** | Render `channel identity` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Web chat**
+- **Bot/playbook builder**
+- **Qualification**
+- **Knowledge answers**
+- **Meeting booking**
+- **Live-agent handoff**
+- **Office hours**
+- **Transcripts**
+- **Channel identity**
 
 ### Observed domain and transport source evidence
 

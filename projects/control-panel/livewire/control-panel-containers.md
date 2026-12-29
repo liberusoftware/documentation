@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Images:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Registries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Workloads:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Networks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Volumes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Secrets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Limits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Images`, `Registries`, `Workloads`, `Networks`, `Volumes`, `Secrets`, `Limits`, `Lifecycle`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `images`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `registries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `workloads`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `networks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `volumes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `secrets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `limits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/control-panel-containers.md) · [API plan](../api/control-panel-containers.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Images** | Expose a focused Livewire 4 component and namespaced Blade default view for `images` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Registries** | Expose a focused Livewire 4 component and namespaced Blade default view for `registries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Workloads** | Expose a focused Livewire 4 component and namespaced Blade default view for `workloads` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Networks** | Expose a focused Livewire 4 component and namespaced Blade default view for `networks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Volumes** | Expose a focused Livewire 4 component and namespaced Blade default view for `volumes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Secrets** | Expose a focused Livewire 4 component and namespaced Blade default view for `secrets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Limits** | Expose a focused Livewire 4 component and namespaced Blade default view for `limits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Images**
+- **Registries**
+- **Workloads**
+- **Networks**
+- **Volumes**
+- **Secrets**
+- **Limits**
+- **Lifecycle**
 
 ### Observed domain and transport source evidence
 

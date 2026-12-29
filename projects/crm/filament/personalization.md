@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Rules and decisioning for content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Offer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Send time:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locale:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer attributes with holdouts and fallback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rules and decisioning for content`, `Offer`, `Channel`, `Send time`, `Locale`, `Lifecycle`, `Customer attributes with holdouts and fallback`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `rules-and-decisioning-for-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `offer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `send-time`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locale`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer-attributes-with-holdouts-and-fallback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-personalization-filament`](https://github.com/liberusoftware/module-crm-personalization-filament) (`liberusoftware/crm-personalization-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/personalization.md) · [API plan](../api/personalization.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Rules and decisioning for content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rules and decisioning for content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Offer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `offer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Send time** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `send time`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locale** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locale`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer attributes with holdouts and fallback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer attributes with holdouts and fallback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rules and decisioning for content**
+- **Offer**
+- **Channel**
+- **Send time**
+- **Locale**
+- **Lifecycle**
+- **Customer attributes with holdouts and fallback**
 
 ### Observed domain and transport source evidence
 

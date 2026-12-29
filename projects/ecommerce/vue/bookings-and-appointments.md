@@ -18,18 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Resources:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Services:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Staff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Availability:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Durations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capacity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Buffers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Questions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Price:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Confirmation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reschedule:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **No-show:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Resources`, `Services`, `Staff`, `Availability`, `Durations`, `Capacity`, `Buffers`, `Questions`, `Price`, `Confirmation`, `Reschedule`, `No-show`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -40,18 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `resources`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `services`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `staff`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `availability`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `durations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `capacity`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `buffers`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `questions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `price`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `confirmation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reschedule`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `no-show`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -94,22 +72,21 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-bookings-and-appointments-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-bookings-and-appointments-vue-inertia) (`@liberusoftware/module-ecommerce-bookings-and-appointments-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/bookings-and-appointments.md) · [Core plan](../core/bookings-and-appointments.md) · [API plan](../api/bookings-and-appointments.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Resources** | Render `resources` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Services** | Render `services` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Staff** | Render `staff` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Availability** | Render `availability` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Durations** | Render `durations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Capacity** | Render `capacity` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Buffers** | Render `buffers` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Questions** | Render `questions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Price** | Render `price` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Confirmation** | Render `confirmation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reschedule** | Render `reschedule` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **No-show** | Render `no-show` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Resources**
+- **Services**
+- **Staff**
+- **Availability**
+- **Durations**
+- **Capacity**
+- **Buffers**
+- **Questions**
+- **Price**
+- **Confirmation**
+- **Reschedule**
+- **No-show**
 
 ### Observed domain and transport source evidence
 

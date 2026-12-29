@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Customer/partner groups:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Spaces:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Memberships:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Posts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Comments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Events:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Moderation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Gamification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Knowledge links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **CRM profile activity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Customer/partner groups`, `Spaces`, `Memberships`, `Posts`, `Comments`, `Events`, `Moderation`, `Gamification`, `Knowledge links`, `CRM profile activity`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `customer-partner-groups`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `spaces`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `memberships`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `posts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `comments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `events`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `moderation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `gamification`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `knowledge-links`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `crm-profile-activity`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-communities-react-inertia`](https://github.com/liberusoftware/module-crm-communities-react-inertia) (`@liberusoftware/module-crm-communities-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-communities.md) · [Core plan](../core/crm-communities.md) · [API plan](../api/crm-communities.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Customer/partner groups** | Render `customer/partner groups` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Spaces** | Render `spaces` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Memberships** | Render `memberships` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Posts** | Render `posts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Comments** | Render `comments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Events** | Render `events` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Moderation** | Render `moderation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Gamification** | Render `gamification` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Knowledge links** | Render `knowledge links` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **CRM profile activity** | Render `crm profile activity` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer/partner groups**
+- **Spaces**
+- **Memberships**
+- **Posts**
+- **Comments**
+- **Events**
+- **Moderation**
+- **Gamification**
+- **Knowledge links**
+- **CRM profile activity**
 
 ### Observed domain and transport source evidence
 

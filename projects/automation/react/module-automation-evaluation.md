@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Quality suites:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Regression comparison:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Latency/cost metrics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Safety checks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Release gates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Quality suites`, `Regression comparison`, `Latency/cost metrics`, `Safety checks`, `Release gates`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `quality-suites`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `regression-comparison`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `latency-cost-metrics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `safety-checks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `release-gates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-automation-evaluation-react-inertia`](https://github.com/liberusoftware/module-automation-evaluation-react-inertia) (`@liberusoftware/module-automation-evaluation-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-automation-evaluation.md) · [Core plan](../core/module-automation-evaluation.md) · [API plan](../api/module-automation-evaluation.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Quality suites** | Render `quality suites` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Regression comparison** | Render `regression comparison` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Latency/cost metrics** | Render `latency/cost metrics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Safety checks** | Render `safety checks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Release gates** | Render `release gates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quality suites**
+- **Regression comparison**
+- **Latency/cost metrics**
+- **Safety checks**
+- **Release gates**
 
 ### Observed domain and transport source evidence
 

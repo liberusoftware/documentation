@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Vehicles/rates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Trip capture/import:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Distance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Business purpose:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Projects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reimbursement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Regional reporting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Vehicles/rates`, `Trip capture/import`, `Distance`, `Business purpose`, `Projects`, `Policy`, `Approval`, `Reimbursement`, `Regional reporting`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `vehicles-rates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `trip-capture-import`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `distance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `business-purpose`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `projects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reimbursement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `regional-reporting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-mileage.md) · [API plan](../api/accounting-mileage.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Vehicles/rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `vehicles/rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Trip capture/import** | Expose a focused Livewire 4 component and namespaced Blade default view for `trip capture/import` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Distance** | Expose a focused Livewire 4 component and namespaced Blade default view for `distance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Business purpose** | Expose a focused Livewire 4 component and namespaced Blade default view for `business purpose` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Projects** | Expose a focused Livewire 4 component and namespaced Blade default view for `projects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reimbursement** | Expose a focused Livewire 4 component and namespaced Blade default view for `reimbursement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Regional reporting** | Expose a focused Livewire 4 component and namespaced Blade default view for `regional reporting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Vehicles/rates**
+- **Trip capture/import**
+- **Distance**
+- **Business purpose**
+- **Projects**
+- **Policy**
+- **Approval**
+- **Reimbursement**
+- **Regional reporting**
 
 ### Observed domain and transport source evidence
 

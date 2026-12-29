@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Full/partial credits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reasons:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Invoice allocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Refund/store-credit references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax correction:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audit:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Full/partial credits`, `Reasons`, `Approval`, `Invoice allocation`, `Refund/store-credit references`, `Tax correction`, `Audit`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `full-partial-credits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reasons`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `invoice-allocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `refund-store-credit-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax-correction`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/credit-notes-and-adjustments.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-credit-notes-and-adjustments-nuxt`](https://github.com/liberusoftware/module-accounting-credit-notes-and-adjustments-nuxt) (`@liberusoftware/module-accounting-credit-notes-and-adjustments-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Full/partial credits** | Expose composable and Vue 3 component for `full/partial credits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/credit-notes-and-adjustments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reasons** | Expose composable and Vue 3 component for `reasons` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/credit-notes-and-adjustments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/credit-notes-and-adjustments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Invoice allocation** | Expose composable and Vue 3 component for `invoice allocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/credit-notes-and-adjustments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Refund/store-credit references** | Expose composable and Vue 3 component for `refund/store-credit references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/credit-notes-and-adjustments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Tax correction** | Expose composable and Vue 3 component for `tax correction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/credit-notes-and-adjustments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Audit** | Expose composable and Vue 3 component for `audit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/credit-notes-and-adjustments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Full/partial credits**
+- **Reasons**
+- **Approval**
+- **Invoice allocation**
+- **Refund/store-credit references**
+- **Tax correction**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

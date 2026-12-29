@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Network settings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deployment mode:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Terminology:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Feature policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared IDs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Events:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Network settings`, `Deployment mode`, `Terminology`, `Feature policy`, `Shared IDs`, `Events`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `network-settings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deployment-mode`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `terminology`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `feature-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-ids`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-social-network-social-core-filament`](https://github.com/liberusoftware/module-social-network-social-core-filament) (`liberusoftware/social-network-social-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/social-network-social-core.md) · [API plan](../api/social-network-social-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Network settings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `network settings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deployment mode** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deployment mode`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Terminology** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `terminology`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Feature policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `feature policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared IDs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared ids`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Network settings**
+- **Deployment mode**
+- **Terminology**
+- **Feature policy**
+- **Shared IDs**
+- **Events**
 
 ### Observed domain and transport source evidence
 

@@ -18,10 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Genealogy gamification points:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Genealogy gamification achievements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Genealogy gamification progress:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Genealogy gamification leaderboard:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Genealogy gamification points`, `Genealogy gamification achievements`, `Genealogy gamification progress`, `Genealogy gamification leaderboard`.
 
 ## 3. Nuxt 4 implementation
 
@@ -32,10 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `genealogy-gamification-points`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `genealogy-gamification-achievements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `genealogy-gamification-progress`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `genealogy-gamification-leaderboard`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -66,14 +60,13 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-genealogy-laravel-api`](https://github.com/liberusoftware/project-genealogy-laravel-api) (or `/api/v1` parity on `project-genealogy-laravel-go` / `project-genealogy-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/genealogy-gamification.md)) |
 | Capability Nuxt module skeleton | [`module-genealogy-gamification-nuxt`](https://github.com/liberusoftware/module-genealogy-gamification-nuxt) (`@liberusoftware/module-genealogy-gamification-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Genealogy gamification points** | Expose composable and Vue 3 component for `genealogy gamification points` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-gamification.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Genealogy gamification achievements** | Expose composable and Vue 3 component for `genealogy gamification achievements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-gamification.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Genealogy gamification progress** | Expose composable and Vue 3 component for `genealogy gamification progress` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-gamification.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Genealogy gamification leaderboard** | Expose composable and Vue 3 component for `genealogy gamification leaderboard` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-gamification.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Genealogy gamification points**
+- **Genealogy gamification achievements**
+- **Genealogy gamification progress**
+- **Genealogy gamification leaderboard**
 
 ### Observed domain and transport source evidence
 

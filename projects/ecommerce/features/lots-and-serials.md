@@ -94,19 +94,17 @@ The Lots and Serials module owns Lot/batch/serial identity, expiry, traceability
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Lot/batch/serial identity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lot/batch/serial identity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expiry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expiry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Traceability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `traceability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocation policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocation policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recall** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recall`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Warranty links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `warranty links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fulfillment/return capture** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fulfillment/return capture`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Lot/batch/serial identity**
+- **Expiry**
+- **Traceability**
+- **Allocation policy**
+- **Recall**
+- **Warranty links**
+- **Fulfillment/return capture**
 
 ### Technology delivery matrix
 

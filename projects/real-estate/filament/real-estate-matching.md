@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Applicant requirements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Affordability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preferences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scoring:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alerts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Feedback:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exclusions:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Applicant requirements`, `Affordability`, `Preferences`, `Scoring`, `Alerts`, `Feedback`, `Exclusions`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `applicant-requirements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `affordability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preferences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scoring`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alerts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `feedback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exclusions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-matching-filament`](https://github.com/liberusoftware/module-real-estate-matching-filament) (`liberusoftware/real-estate-matching-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/real-estate-matching.md) · [API plan](../api/real-estate-matching.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Applicant requirements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `applicant requirements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Affordability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `affordability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preferences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preferences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scoring** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scoring`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alerts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alerts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Feedback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `feedback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exclusions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exclusions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Applicant requirements**
+- **Affordability**
+- **Preferences**
+- **Scoring**
+- **Alerts**
+- **Feedback**
+- **Exclusions**
 
 ### Observed domain and transport source evidence
 

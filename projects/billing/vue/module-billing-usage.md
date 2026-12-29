@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Meter definitions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Ingestion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deduplication:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Aggregation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rating:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Corrections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Thresholds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Meter definitions`, `Ingestion`, `Deduplication`, `Aggregation`, `Rating`, `Corrections`, `Thresholds`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `meter-definitions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `ingestion`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `deduplication`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `aggregation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `rating`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `corrections`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `thresholds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-billing-usage-vue-inertia`](https://github.com/liberusoftware/module-billing-usage-vue-inertia) (`@liberusoftware/module-billing-usage-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-billing-usage.md) · [Core plan](../core/module-billing-usage.md) · [API plan](../api/module-billing-usage.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Meter definitions** | Render `meter definitions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Ingestion** | Render `ingestion` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Deduplication** | Render `deduplication` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Aggregation** | Render `aggregation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Rating** | Render `rating` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Corrections** | Render `corrections` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Thresholds** | Render `thresholds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Meter definitions**
+- **Ingestion**
+- **Deduplication**
+- **Aggregation**
+- **Rating**
+- **Corrections**
+- **Thresholds**
 
 ### Observed domain and transport source evidence
 

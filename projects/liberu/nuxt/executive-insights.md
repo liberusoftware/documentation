@@ -55,15 +55,14 @@ This optional Nuxt 4 package presents exactly one new Liberu cross-product modul
 | Shared product API backend | [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) (or `/api/v1` parity on `project-liberu-official-laravel-go` / `project-liberu-official-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/executive-insights.md)) |
 | Capability Nuxt module skeleton | [`module-planned-liberu-executive-insights-0532ffee-nuxt`](https://github.com/liberusoftware/module-planned-liberu-executive-insights-0532ffee-nuxt) (`@liberusoftware/module-planned-liberu-executive-insights-0532ffee-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Metric registry** | Expose composable and Vue 3 component for `metric registry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/executive-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Cross-product projections** | Expose composable and Vue 3 component for `cross-product projections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/executive-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Evidence drill-through** | Expose composable and Vue 3 component for `evidence drill-through` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/executive-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Decision snapshots** | Expose composable and Vue 3 component for `decision snapshots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/executive-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Data-quality operations** | Expose composable and Vue 3 component for `data-quality operations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/executive-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Metric registry**
+- **Cross-product projections**
+- **Evidence drill-through**
+- **Decision snapshots**
+- **Data-quality operations**
 
 ### Observed domain and transport source evidence
 

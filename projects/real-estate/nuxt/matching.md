@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Applicant requirements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Affordability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scoring:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Alerts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Feedback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exclusions:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Applicant requirements`, `Affordability`, `Preferences`, `Scoring`, `Alerts`, `Feedback`, `Exclusions`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `applicant-requirements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `affordability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scoring`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `alerts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `feedback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exclusions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) (or `/api/v1` parity on `project-real-estate-laravel-go` / `project-real-estate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/matching.md)) |
 | Capability Nuxt module skeleton | [`module-real-estate-matching-nuxt`](https://github.com/liberusoftware/module-real-estate-matching-nuxt) (`@liberusoftware/module-real-estate-matching-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Applicant requirements** | Expose composable and Vue 3 component for `applicant requirements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/matching.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Affordability** | Expose composable and Vue 3 component for `affordability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/matching.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Preferences** | Expose composable and Vue 3 component for `preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/matching.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Scoring** | Expose composable and Vue 3 component for `scoring` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/matching.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Alerts** | Expose composable and Vue 3 component for `alerts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/matching.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Feedback** | Expose composable and Vue 3 component for `feedback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/matching.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Exclusions** | Expose composable and Vue 3 component for `exclusions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/matching.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Applicant requirements**
+- **Affordability**
+- **Preferences**
+- **Scoring**
+- **Alerts**
+- **Feedback**
+- **Exclusions**
 
 ### Observed domain and transport source evidence
 

@@ -31,16 +31,15 @@ Test wrong-tenant assets, revoked shares and concurrent edits after offline work
 | Capability Filament package | [`module-music-collaboration-filament`](https://github.com/liberusoftware/module-music-collaboration-filament) (`liberusoftware/music-collaboration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/collaboration.md) · [API plan](../api/collaboration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Project membership integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `project membership integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revision sharing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revision sharing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Comments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `comments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review markers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review markers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conflict branches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conflict branches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Project membership integration**
+- **Revision sharing**
+- **Comments**
+- **Review markers**
+- **Locks**
+- **Conflict branches**
 
 ### Observed domain and transport source evidence
 

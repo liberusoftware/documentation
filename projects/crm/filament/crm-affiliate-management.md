@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Affiliates and partner profiles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Applications and onboarding approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Links, campaigns, and clicks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversions and commission rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payout approvals/exports, disputes, assets, and portal:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Affiliates and partner profiles`, `Applications and onboarding approval`, `Links, campaigns, and clicks`, `Conversions and commission rules`, `Payout approvals/exports, disputes, assets, and portal`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `affiliates-and-partner-profiles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `applications-and-onboarding-approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `links-campaigns-and-clicks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversions-and-commission-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payout-approvals-exports-disputes-assets-and-portal`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-affiliate-management-filament`](https://github.com/liberusoftware/module-crm-affiliate-management-filament) (`liberusoftware/crm-affiliate-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-affiliate-management.md) · [API plan](../api/crm-affiliate-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Affiliates and partner profiles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `affiliates and partner profiles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Applications and onboarding approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `applications and onboarding approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Links, campaigns, and clicks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `links, campaigns, and clicks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversions and commission rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversions and commission rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payout approvals/exports, disputes, assets, and portal** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payout approvals/exports, disputes, assets, and portal`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliates and partner profiles**
+- **Applications and onboarding approval**
+- **Links, campaigns, and clicks**
+- **Conversions and commission rules**
+- **Payout approvals/exports, disputes, assets, and portal**
 
 ### Observed domain and transport source evidence
 

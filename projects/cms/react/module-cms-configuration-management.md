@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Exportable versioned CMS configuration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Environment comparison:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dependency validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Promotion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Secrets exclusion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rollback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Exportable versioned CMS configuration`, `Environment comparison`, `Dependency validation`, `Promotion`, `Secrets exclusion`, `Rollback`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `exportable-versioned-cms-configuration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `environment-comparison`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dependency-validation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `promotion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `secrets-exclusion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `rollback`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-configuration-management-react-inertia`](https://github.com/liberusoftware/module-cms-configuration-management-react-inertia) (`@liberusoftware/module-cms-configuration-management-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-configuration-management.md) · [Core plan](../core/module-cms-configuration-management.md) · [API plan](../api/module-cms-configuration-management.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Exportable versioned CMS configuration** | Render `exportable versioned cms configuration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Environment comparison** | Render `environment comparison` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dependency validation** | Render `dependency validation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Promotion** | Render `promotion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Secrets exclusion** | Render `secrets exclusion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Rollback** | Render `rollback` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Exportable versioned CMS configuration**
+- **Environment comparison**
+- **Dependency validation**
+- **Promotion**
+- **Secrets exclusion**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

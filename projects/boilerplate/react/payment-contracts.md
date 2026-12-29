@@ -19,12 +19,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **PaymentGatewayAdapterContract and capability descriptors:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PaymentIntentServiceContract and 3DS/SCA client actions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PaymentCaptureAndRefundContract with idempotency:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **SavedPaymentMethodVaultContract and mandates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **MerchantWebhookVerifierContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `PaymentGatewayAdapterContract and capability descriptors`, `PaymentIntentServiceContract and 3DS/SCA client actions`, `PaymentCaptureAndRefundContract with idempotency`, `SavedPaymentMethodVaultContract and mandates`, `MerchantWebhookVerifierContract`, `DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,12 +30,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `paymentgatewayadaptercontract-and-capability-descriptors`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paymentintentservicecontract-and-3ds-sca-client-actions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paymentcaptureandrefundcontract-with-idempotency`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `savedpaymentmethodvaultcontract-and-mandates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `merchantwebhookverifiercontract`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `disputeandchargebackhandlercontract-and-payoutandsettlementreconcilercontract`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -70,16 +60,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | `module-payment-contracts-react-inertia` (`@liberusoftware/module-payment-contracts-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/payment-contracts.md) · [Core plan](../core/payment-contracts.md) · [API plan](../api/payment-contracts.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **PaymentGatewayAdapterContract and capability descriptors** | Render `paymentgatewayadaptercontract and capability descriptors` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PaymentIntentServiceContract and 3DS/SCA client actions** | Render `paymentintentservicecontract and 3ds/sca client actions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PaymentCaptureAndRefundContract with idempotency** | Render `paymentcaptureandrefundcontract with idempotency` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **SavedPaymentMethodVaultContract and mandates** | Render `savedpaymentmethodvaultcontract and mandates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **MerchantWebhookVerifierContract** | Render `merchantwebhookverifiercontract` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract** | Render `disputeandchargebackhandlercontract and payoutandsettlementreconcilercontract` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PaymentGatewayAdapterContract and capability descriptors**
+- **PaymentIntentServiceContract and 3DS/SCA client actions**
+- **PaymentCaptureAndRefundContract with idempotency**
+- **SavedPaymentMethodVaultContract and mandates**
+- **MerchantWebhookVerifierContract**
+- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract**
 
 ### Observed domain and transport source evidence
 

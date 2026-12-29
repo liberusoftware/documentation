@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Read-only auditor access:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Samples:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Evidence requests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Immutable exports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Source drill-through:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Access logs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Read-only auditor access`, `Samples`, `Evidence requests`, `Immutable exports`, `Source drill-through`, `Access logs`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `read-only-auditor-access`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `samples`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `evidence-requests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `immutable-exports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `source-drill-through`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `access-logs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-audit-support.md) · [API plan](../api/accounting-audit-support.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Read-only auditor access** | Expose a focused Livewire 4 component and namespaced Blade default view for `read-only auditor access` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Samples** | Expose a focused Livewire 4 component and namespaced Blade default view for `samples` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence requests** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence requests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Immutable exports** | Expose a focused Livewire 4 component and namespaced Blade default view for `immutable exports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Source drill-through** | Expose a focused Livewire 4 component and namespaced Blade default view for `source drill-through` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Access logs** | Expose a focused Livewire 4 component and namespaced Blade default view for `access logs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Read-only auditor access**
+- **Samples**
+- **Evidence requests**
+- **Immutable exports**
+- **Source drill-through**
+- **Access logs**
 
 ### Observed domain and transport source evidence
 

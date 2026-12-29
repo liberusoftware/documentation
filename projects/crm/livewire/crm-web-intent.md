@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **First-party visits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Account identification adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Page/content engagement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scoring signals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Alerts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Buyer intent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lead/account conversion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `First-party visits`, `Account identification adapters`, `Page/content engagement`, `Scoring signals`, `Alerts`, `Buyer intent`, `Consent`, `Lead/account conversion`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `first-party-visits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `account-identification-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `page-content-engagement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scoring-signals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `alerts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `buyer-intent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lead-account-conversion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-web-intent.md) · [API plan](../api/crm-web-intent.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **First-party visits** | Expose a focused Livewire 4 component and namespaced Blade default view for `first-party visits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Account identification adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `account identification adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Page/content engagement** | Expose a focused Livewire 4 component and namespaced Blade default view for `page/content engagement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scoring signals** | Expose a focused Livewire 4 component and namespaced Blade default view for `scoring signals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Alerts** | Expose a focused Livewire 4 component and namespaced Blade default view for `alerts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Buyer intent** | Expose a focused Livewire 4 component and namespaced Blade default view for `buyer intent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lead/account conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `lead/account conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **First-party visits**
+- **Account identification adapters**
+- **Page/content engagement**
+- **Scoring signals**
+- **Alerts**
+- **Buyer intent**
+- **Consent**
+- **Lead/account conversion**
 
 ### Observed domain and transport source evidence
 

@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Agent presence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capacity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Skills:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Supervisor views:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Whisper/barge policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quality review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Workforce demand:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Queue SLA:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Overflow:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agent presence`, `Capacity`, `Skills`, `Routing`, `Supervisor views`, `Whisper/barge policy`, `Quality review`, `Workforce demand`, `Queue SLA`, `Overflow`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `agent-presence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capacity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `skills`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `supervisor-views`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `whisper-barge-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quality-review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `workforce-demand`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `queue-sla`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `overflow`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-contact-center-filament`](https://github.com/liberusoftware/module-crm-contact-center-filament) (`liberusoftware/crm-contact-center-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/contact-center.md) · [API plan](../api/contact-center.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Agent presence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agent presence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capacity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capacity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Skills** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `skills`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Supervisor views** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `supervisor views`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Whisper/barge policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `whisper/barge policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quality review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quality review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Workforce demand** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `workforce demand`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Queue SLA** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `queue sla`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Overflow** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `overflow`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agent presence**
+- **Capacity**
+- **Skills**
+- **Routing**
+- **Supervisor views**
+- **Whisper/barge policy**
+- **Quality review**
+- **Workforce demand**
+- **Queue SLA**
+- **Overflow**
 
 ### Observed domain and transport source evidence
 

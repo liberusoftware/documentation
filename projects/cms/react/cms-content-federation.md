@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Content APIs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Remote-source adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Normalized references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cache/revalidation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Source health:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Failure fallbacks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content APIs`, `Remote-source adapters`, `Normalized references`, `Cache/revalidation`, `Source health`, `Failure fallbacks`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `content-apis`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `remote-source-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `normalized-references`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cache-revalidation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `source-health`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `failure-fallbacks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-content-federation-react-inertia`](https://github.com/liberusoftware/module-cms-content-federation-react-inertia) (`@liberusoftware/module-cms-content-federation-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/cms-content-federation.md) · [Core plan](../core/cms-content-federation.md) · [API plan](../api/cms-content-federation.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Content APIs** | Render `content apis` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Remote-source adapters** | Render `remote-source adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Normalized references** | Render `normalized references` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cache/revalidation** | Render `cache/revalidation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Source health** | Render `source health` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Failure fallbacks** | Render `failure fallbacks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content APIs**
+- **Remote-source adapters**
+- **Normalized references**
+- **Cache/revalidation**
+- **Source health**
+- **Failure fallbacks**
 
 ### Observed domain and transport source evidence
 

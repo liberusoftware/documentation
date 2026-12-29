@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Classification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Extraction:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Summarization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Translation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Enrichment:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Redaction:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Batch processing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Classification`, `Extraction`, `Summarization`, `Translation`, `Enrichment`, `Redaction`, `Batch processing`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `classification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `extraction`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `summarization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `translation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `enrichment`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `redaction`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `batch-processing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-automation-data-processing-vue-inertia`](https://github.com/liberusoftware/module-automation-data-processing-vue-inertia) (`@liberusoftware/module-automation-data-processing-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/data-processing.md) · [Core plan](../core/data-processing.md) · [API plan](../api/data-processing.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Classification** | Render `classification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Extraction** | Render `extraction` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Summarization** | Render `summarization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Translation** | Render `translation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Enrichment** | Render `enrichment` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Redaction** | Render `redaction` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Batch processing** | Render `batch processing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Classification**
+- **Extraction**
+- **Summarization**
+- **Translation**
+- **Enrichment**
+- **Redaction**
+- **Batch processing**
 
 ### Observed domain and transport source evidence
 

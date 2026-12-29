@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Regions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Grids:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Drag/drop composition:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Type defaults:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Per-record overrides:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Responsive settings:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Permissions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Regions`, `Grids`, `Sections`, `Drag/drop composition`, `Type defaults`, `Per-record overrides`, `Responsive settings`, `Permissions`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `regions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `grids`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sections`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `drag-drop-composition`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `type-defaults`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `per-record-overrides`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `responsive-settings`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `permissions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-layout-builder-vue-inertia`](https://github.com/liberusoftware/module-cms-layout-builder-vue-inertia) (`@liberusoftware/module-cms-layout-builder-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/layout-builder.md) · [Core plan](../core/layout-builder.md) · [API plan](../api/layout-builder.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Regions** | Render `regions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Grids** | Render `grids` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sections** | Render `sections` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Drag/drop composition** | Render `drag/drop composition` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Type defaults** | Render `type defaults` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Per-record overrides** | Render `per-record overrides` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Responsive settings** | Render `responsive settings` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Permissions** | Render `permissions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Regions**
+- **Grids**
+- **Sections**
+- **Drag/drop composition**
+- **Type defaults**
+- **Per-record overrides**
+- **Responsive settings**
+- **Permissions**
 
 ### Observed domain and transport source evidence
 

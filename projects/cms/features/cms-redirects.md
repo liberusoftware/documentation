@@ -88,19 +88,17 @@ The Cms Redirects module owns cms redirects domain behavior. It is the authorita
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Redirect records** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `redirect records`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Imports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `imports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Automatic slug-change redirects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `automatic slug-change redirects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Chains/loops** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chains/loops`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Hit counts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `hit counts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expiry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expiry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **404 suggestions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `404 suggestions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Redirect records**
+- **Imports**
+- **Automatic slug-change redirects**
+- **Chains/loops**
+- **Hit counts**
+- **Expiry**
+- **404 suggestions**
 
 ### Technology delivery matrix
 

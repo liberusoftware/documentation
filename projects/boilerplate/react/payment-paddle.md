@@ -19,11 +19,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Paddle Billing transactions and Merchant-of-Record checkout:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Paddle adjustments for full/partial refunds and credits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Customer saved payment methods and subscription bridge:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Paddle-Signature ts/h1 HMAC webhook verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tax, Merchant-of-Record fee, and payout reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Paddle Billing transactions and Merchant-of-Record checkout`, `Paddle adjustments for full/partial refunds and credits`, `Customer saved payment methods and subscription bridge`, `Paddle-Signature ts/h1 HMAC webhook verification`, `Tax, Merchant-of-Record fee, and payout reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,11 +30,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `paddle-billing-transactions-and-merchant-of-record-checkout`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paddle-adjustments-for-full-partial-refunds-and-credits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `customer-saved-payment-methods-and-subscription-bridge`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paddle-signature-ts-h1-hmac-webhook-verification`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `tax-merchant-of-record-fee-and-payout-reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -68,15 +60,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | `module-payment-paddle-react-inertia` (`@liberusoftware/module-payment-paddle-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/payment-paddle.md) · [Core plan](../core/payment-paddle.md) · [API plan](../api/payment-paddle.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Render `paddle billing transactions and merchant-of-record checkout` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Paddle adjustments for full/partial refunds and credits** | Render `paddle adjustments for full/partial refunds and credits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Customer saved payment methods and subscription bridge** | Render `customer saved payment methods and subscription bridge` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Paddle-Signature ts/h1 HMAC webhook verification** | Render `paddle-signature ts/h1 hmac webhook verification` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Tax, Merchant-of-Record fee, and payout reconciliation** | Render `tax, merchant-of-record fee, and payout reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Paddle adjustments for full/partial refunds and credits**
+- **Customer saved payment methods and subscription bridge**
+- **Paddle-Signature ts/h1 HMAC webhook verification**
+- **Tax, Merchant-of-Record fee, and payout reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Titles/descriptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Canonical URLs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Robots:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Structured data:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Social cards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Hreflang:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Index controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Content checks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Titles/descriptions`, `Canonical URLs`, `Robots`, `Structured data`, `Social cards`, `Hreflang`, `Index controls`, `Content checks`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `titles-descriptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `canonical-urls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `robots`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `structured-data`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `social-cards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hreflang`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `index-controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `content-checks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-seo.md) · [API plan](../api/module-cms-seo.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Titles/descriptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `titles/descriptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Canonical URLs** | Expose a focused Livewire 4 component and namespaced Blade default view for `canonical urls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Robots** | Expose a focused Livewire 4 component and namespaced Blade default view for `robots` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Structured data** | Expose a focused Livewire 4 component and namespaced Blade default view for `structured data` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Social cards** | Expose a focused Livewire 4 component and namespaced Blade default view for `social cards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Hreflang** | Expose a focused Livewire 4 component and namespaced Blade default view for `hreflang` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Index controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `index controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Content checks** | Expose a focused Livewire 4 component and namespaced Blade default view for `content checks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Titles/descriptions**
+- **Canonical URLs**
+- **Robots**
+- **Structured data**
+- **Social cards**
+- **Hreflang**
+- **Index controls**
+- **Content checks**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Admin/reseller/customer hierarchy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Packages:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quotas:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delegation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Branding:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suspension:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Admin/reseller/customer hierarchy`, `Packages`, `Quotas`, `Delegation`, `Branding`, `Suspension`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `admin-reseller-customer-hierarchy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `packages`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quotas`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delegation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `branding`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suspension`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-control-panel-laravel-api`](https://github.com/liberusoftware/project-control-panel-laravel-api) (or `/api/v1` parity on `project-control-panel-laravel-go` / `project-control-panel-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/control-panel-accounts.md)) |
 | Capability Nuxt module skeleton | [`module-control-panel-accounts-nuxt`](https://github.com/liberusoftware/module-control-panel-accounts-nuxt) (`@liberusoftware/module-control-panel-accounts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Admin/reseller/customer hierarchy** | Expose composable and Vue 3 component for `admin/reseller/customer hierarchy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Packages** | Expose composable and Vue 3 component for `packages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Quotas** | Expose composable and Vue 3 component for `quotas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Delegation** | Expose composable and Vue 3 component for `delegation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Branding** | Expose composable and Vue 3 component for `branding` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Suspension** | Expose composable and Vue 3 component for `suspension` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Admin/reseller/customer hierarchy**
+- **Packages**
+- **Quotas**
+- **Delegation**
+- **Branding**
+- **Suspension**
 
 ### Observed domain and transport source evidence
 

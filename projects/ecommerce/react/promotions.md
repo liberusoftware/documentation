@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Codes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Automatic discounts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Buy-X-get-Y:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bundles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Free shipping/gifts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Customer/product eligibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Limits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fraud controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Codes`, `Automatic discounts`, `Buy-X-get-Y`, `Bundles`, `Free shipping/gifts`, `Customer/product eligibility`, `Limits`, `Attribution`, `Fraud controls`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `codes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `automatic-discounts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `buy-x-get-y`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `bundles`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `free-shipping-gifts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `customer-product-eligibility`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `limits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `attribution`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fraud-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-promotions-react-inertia`](https://github.com/liberusoftware/module-ecommerce-promotions-react-inertia) (`@liberusoftware/module-ecommerce-promotions-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/promotions.md) · [Core plan](../core/promotions.md) · [API plan](../api/promotions.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Codes** | Render `codes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Automatic discounts** | Render `automatic discounts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Buy-X-get-Y** | Render `buy-x-get-y` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Bundles** | Render `bundles` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Free shipping/gifts** | Render `free shipping/gifts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Customer/product eligibility** | Render `customer/product eligibility` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Limits** | Render `limits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Attribution** | Render `attribution` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fraud controls** | Render `fraud controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Codes**
+- **Automatic discounts**
+- **Buy-X-get-Y**
+- **Bundles**
+- **Free shipping/gifts**
+- **Customer/product eligibility**
+- **Limits**
+- **Attribution**
+- **Fraud controls**
 
 ### Observed domain and transport source evidence
 

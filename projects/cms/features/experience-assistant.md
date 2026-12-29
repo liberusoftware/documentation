@@ -90,17 +90,15 @@ The Experience Assistant module owns Layout/block suggestions, brand/design cons
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Layout/block suggestions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `layout/block suggestions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Brand/design constraints** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `brand/design constraints`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Responsive/accessibility checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `responsive/accessibility checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preview** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preview`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Layout/block suggestions**
+- **Brand/design constraints**
+- **Responsive/accessibility checks**
+- **Preview**
+- **Approval**
 
 ### Technology delivery matrix
 

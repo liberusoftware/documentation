@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **OAuth authorization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Profile and balance access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Transfer synchronization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Single payments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bounded bulk payments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Token refresh:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `OAuth authorization`, `Profile and balance access`, `Transfer synchronization`, `Single payments`, `Bounded bulk payments`, `Token refresh`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `oauth-authorization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `profile-and-balance-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `transfer-synchronization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `single-payments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `bounded-bulk-payments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `token-refresh`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-wise-react-inertia`](https://github.com/liberusoftware/module-accounting-wise-react-inertia) (`@liberusoftware/module-accounting-wise-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-wise.md) · [Core plan](../core/accounting-wise.md) · [API plan](../api/accounting-wise.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **OAuth authorization** | Render `oauth authorization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Profile and balance access** | Render `profile and balance access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Transfer synchronization** | Render `transfer synchronization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Single payments** | Render `single payments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Bounded bulk payments** | Render `bounded bulk payments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Token refresh** | Render `token refresh` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **OAuth authorization**
+- **Profile and balance access**
+- **Transfer synchronization**
+- **Single payments**
+- **Bounded bulk payments**
+- **Token refresh**
 
 ### Observed domain and transport source evidence
 

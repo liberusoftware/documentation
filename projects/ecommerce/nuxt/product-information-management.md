@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Product masters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attributes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attribute sets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Completeness:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lifecycle:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Translations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Relationships:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provenance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bulk enrichment:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Product masters`, `Attributes`, `Attribute sets`, `Completeness`, `Lifecycle`, `Translations`, `Relationships`, `Provenance`, `Bulk enrichment`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `product-masters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attributes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attribute-sets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `completeness`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lifecycle`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `translations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `relationships`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provenance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bulk-enrichment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/product-information-management.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-product-information-management-nuxt`](https://github.com/liberusoftware/module-ecommerce-product-information-management-nuxt) (`@liberusoftware/module-ecommerce-product-information-management-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Product masters** | Expose composable and Vue 3 component for `product masters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Attributes** | Expose composable and Vue 3 component for `attributes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Attribute sets** | Expose composable and Vue 3 component for `attribute sets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Completeness** | Expose composable and Vue 3 component for `completeness` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Lifecycle** | Expose composable and Vue 3 component for `lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Translations** | Expose composable and Vue 3 component for `translations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Relationships** | Expose composable and Vue 3 component for `relationships` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Provenance** | Expose composable and Vue 3 component for `provenance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Bulk enrichment** | Expose composable and Vue 3 component for `bulk enrichment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-information-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Product masters**
+- **Attributes**
+- **Attribute sets**
+- **Completeness**
+- **Lifecycle**
+- **Translations**
+- **Relationships**
+- **Provenance**
+- **Bulk enrichment**
 
 ### Observed domain and transport source evidence
 

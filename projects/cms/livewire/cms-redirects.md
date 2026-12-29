@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Redirect records:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Imports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Automatic slug-change redirects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Chains/loops:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Hit counts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **404 suggestions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Redirect records`, `Imports`, `Automatic slug-change redirects`, `Chains/loops`, `Hit counts`, `Expiry`, `404 suggestions`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `redirect-records`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `imports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `automatic-slug-change-redirects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `chains-loops`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hit-counts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `404-suggestions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-redirects.md) · [API plan](../api/cms-redirects.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Redirect records** | Expose a focused Livewire 4 component and namespaced Blade default view for `redirect records` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Imports** | Expose a focused Livewire 4 component and namespaced Blade default view for `imports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Automatic slug-change redirects** | Expose a focused Livewire 4 component and namespaced Blade default view for `automatic slug-change redirects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Chains/loops** | Expose a focused Livewire 4 component and namespaced Blade default view for `chains/loops` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Hit counts** | Expose a focused Livewire 4 component and namespaced Blade default view for `hit counts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **404 suggestions** | Expose a focused Livewire 4 component and namespaced Blade default view for `404 suggestions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Redirect records**
+- **Imports**
+- **Automatic slug-change redirects**
+- **Chains/loops**
+- **Hit counts**
+- **Expiry**
+- **404 suggestions**
 
 ### Observed domain and transport source evidence
 

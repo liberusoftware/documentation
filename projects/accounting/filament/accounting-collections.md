@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Reminder schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statement runs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Promise-to-pay:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Late fees/interest policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Collection stages:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Write-offs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Agency adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reminder schedules`, `Statement runs`, `Promise-to-pay`, `Disputes`, `Late fees/interest policy`, `Collection stages`, `Write-offs`, `Agency adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `reminder-schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statement-runs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `promise-to-pay`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `late-fees-interest-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `collection-stages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `write-offs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `agency-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-collections-filament`](https://github.com/liberusoftware/module-accounting-collections-filament) (`liberusoftware/accounting-collections-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-collections.md) · [API plan](../api/accounting-collections.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Reminder schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reminder schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statement runs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statement runs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Promise-to-pay** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `promise-to-pay`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Late fees/interest policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `late fees/interest policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collection stages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collection stages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Write-offs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `write-offs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Agency adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agency adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reminder schedules**
+- **Statement runs**
+- **Promise-to-pay**
+- **Disputes**
+- **Late fees/interest policy**
+- **Collection stages**
+- **Write-offs**
+- **Agency adapters**
 
 ### Observed domain and transport source evidence
 

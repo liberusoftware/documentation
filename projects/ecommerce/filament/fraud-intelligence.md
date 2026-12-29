@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Risk features:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Model/provider scores:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Decision explanations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drift:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review quality:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Chargeback feedback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Risk features`, `Model/provider scores`, `Decision explanations`, `Drift`, `Review quality`, `Chargeback feedback`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `risk-features`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `model-provider-scores`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `decision-explanations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drift`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review-quality`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `chargeback-feedback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-fraud-intelligence-filament`](https://github.com/liberusoftware/module-ecommerce-fraud-intelligence-filament) (`liberusoftware/ecommerce-fraud-intelligence-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/fraud-intelligence.md) · [API plan](../api/fraud-intelligence.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Risk features** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `risk features`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Model/provider scores** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `model/provider scores`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Decision explanations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `decision explanations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drift** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drift`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review quality** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review quality`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Chargeback feedback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chargeback feedback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Risk features**
+- **Model/provider scores**
+- **Decision explanations**
+- **Drift**
+- **Review quality**
+- **Chargeback feedback**
 
 ### Observed domain and transport source evidence
 

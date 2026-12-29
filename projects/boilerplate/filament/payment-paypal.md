@@ -19,12 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **PayPal Orders v2 creation, approval, and authorization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PayPal Vault v3 setup tokens and recurring payment tokens:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Order capture, authorization reauthorization/void, and refunds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PayPal transmission-signature webhook verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PayPal Customer Disputes and chargeback lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PayPal transaction search and settlement reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `PayPal Orders v2 creation, approval, and authorization`, `PayPal Vault v3 setup tokens and recurring payment tokens`, `Order capture, authorization reauthorization/void, and refunds`, `PayPal transmission-signature webhook verification`, `PayPal Customer Disputes and chargeback lifecycle`, `PayPal transaction search and settlement reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,12 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `paypal-orders-v2-creation-approval-and-authorization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paypal-vault-v3-setup-tokens-and-recurring-payment-tokens`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `order-capture-authorization-reauthorization-void-and-refunds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paypal-transmission-signature-webhook-verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paypal-customer-disputes-and-chargeback-lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paypal-transaction-search-and-settlement-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -57,16 +47,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-payment-paypal-filament` (`liberusoftware/payment-paypal-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-paypal.md) · [API plan](../api/payment-paypal.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **PayPal Orders v2 creation, approval, and authorization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paypal orders v2 creation, approval, and authorization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PayPal Vault v3 setup tokens and recurring payment tokens** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paypal vault v3 setup tokens and recurring payment tokens`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Order capture, authorization reauthorization/void, and refunds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `order capture, authorization reauthorization/void, and refunds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PayPal transmission-signature webhook verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paypal transmission-signature webhook verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PayPal Customer Disputes and chargeback lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paypal customer disputes and chargeback lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PayPal transaction search and settlement reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paypal transaction search and settlement reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PayPal Orders v2 creation, approval, and authorization**
+- **PayPal Vault v3 setup tokens and recurring payment tokens**
+- **Order capture, authorization reauthorization/void, and refunds**
+- **PayPal transmission-signature webhook verification**
+- **PayPal Customer Disputes and chargeback lifecycle**
+- **PayPal transaction search and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

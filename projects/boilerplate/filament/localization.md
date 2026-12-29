@@ -31,16 +31,15 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-localization-core-filament`](https://github.com/liberusoftware/module-localization-core-filament) (`liberusoftware/localization-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/localization.md) · [API plan](../api/localization.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Locale negotiation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locale negotiation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Translations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `translations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pluralization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pluralization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rtl direction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rtl direction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Timezone** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `timezone`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Localized formatting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `localized formatting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Locale negotiation**
+- **Translations**
+- **Pluralization**
+- **Rtl direction**
+- **Timezone**
+- **Localized formatting**
 
 ### Observed domain and transport source evidence
 

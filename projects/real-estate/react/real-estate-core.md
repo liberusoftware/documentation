@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Agencies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Branches:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Teams:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Territories:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Terminology:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Statuses:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Numbering:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audit:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agencies`, `Branches`, `Teams`, `Territories`, `Terminology`, `Statuses`, `Numbering`, `Audit`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `agencies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `branches`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `teams`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `territories`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `terminology`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `statuses`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `numbering`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `audit`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-real-estate-core-react-inertia`](https://github.com/liberusoftware/module-real-estate-core-react-inertia) (`@liberusoftware/module-real-estate-core-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/real-estate-core.md) · [Core plan](../core/real-estate-core.md) · [API plan](../api/real-estate-core.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Agencies** | Render `agencies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Branches** | Render `branches` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Teams** | Render `teams` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Territories** | Render `territories` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Terminology** | Render `terminology` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Statuses** | Render `statuses` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Numbering** | Render `numbering` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Audit** | Render `audit` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agencies**
+- **Branches**
+- **Teams**
+- **Territories**
+- **Terminology**
+- **Statuses**
+- **Numbering**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

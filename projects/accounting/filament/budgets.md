@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Annual/rolling budgets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accounts/dimensions/projects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Imports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Phasing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Actual comparison:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Revisions:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Annual/rolling budgets`, `Accounts/dimensions/projects`, `Imports`, `Versions`, `Approvals`, `Phasing`, `Actual comparison`, `Revisions`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `annual-rolling-budgets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accounts-dimensions-projects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `imports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `phasing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `actual-comparison`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `revisions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-budgets-filament`](https://github.com/liberusoftware/module-accounting-budgets-filament) (`liberusoftware/accounting-budgets-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/budgets.md) · [API plan](../api/budgets.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Annual/rolling budgets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `annual/rolling budgets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accounts/dimensions/projects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accounts/dimensions/projects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Imports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `imports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Phasing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `phasing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Actual comparison** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `actual comparison`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revisions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revisions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Annual/rolling budgets**
+- **Accounts/dimensions/projects**
+- **Imports**
+- **Versions**
+- **Approvals**
+- **Phasing**
+- **Actual comparison**
+- **Revisions**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Replacement selection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Price/tax difference:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stock reservation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cross-shipment policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment/refund:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fulfillment:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Replacement selection`, `Price/tax difference`, `Stock reservation`, `Cross-shipment policy`, `Payment/refund`, `Fulfillment`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `replacement-selection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `price-tax-difference`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stock-reservation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cross-shipment-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-refund`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fulfillment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-exchanges-filament`](https://github.com/liberusoftware/module-ecommerce-exchanges-filament) (`liberusoftware/ecommerce-exchanges-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/exchanges.md) · [API plan](../api/exchanges.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Replacement selection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `replacement selection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Price/tax difference** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `price/tax difference`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stock reservation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stock reservation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cross-shipment policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cross-shipment policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment/refund** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment/refund`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fulfillment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fulfillment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Replacement selection**
+- **Price/tax difference**
+- **Stock reservation**
+- **Cross-shipment policy**
+- **Payment/refund**
+- **Fulfillment**
 
 ### Observed domain and transport source evidence
 

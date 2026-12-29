@@ -19,12 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **PayPal Orders v2 creation, approval, and authorization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PayPal Vault v3 setup tokens and recurring payment tokens:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order capture, authorization reauthorization/void, and refunds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PayPal transmission-signature webhook verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PayPal Customer Disputes and chargeback lifecycle:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PayPal transaction search and settlement reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `PayPal Orders v2 creation, approval, and authorization`, `PayPal Vault v3 setup tokens and recurring payment tokens`, `Order capture, authorization reauthorization/void, and refunds`, `PayPal transmission-signature webhook verification`, `PayPal Customer Disputes and chargeback lifecycle`, `PayPal transaction search and settlement reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,12 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `paypal-orders-v2-creation-approval-and-authorization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paypal-vault-v3-setup-tokens-and-recurring-payment-tokens`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-capture-authorization-reauthorization-void-and-refunds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paypal-transmission-signature-webhook-verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paypal-customer-disputes-and-chargeback-lifecycle`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paypal-transaction-search-and-settlement-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-paypal.md)) |
 | Capability Nuxt module skeleton | `module-payment-paypal-nuxt` (`@liberusoftware/module-payment-paypal-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **PayPal Orders v2 creation, approval, and authorization** | Expose composable and Vue 3 component for `paypal orders v2 creation, approval, and authorization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-paypal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PayPal Vault v3 setup tokens and recurring payment tokens** | Expose composable and Vue 3 component for `paypal vault v3 setup tokens and recurring payment tokens` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-paypal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Order capture, authorization reauthorization/void, and refunds** | Expose composable and Vue 3 component for `order capture, authorization reauthorization/void, and refunds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-paypal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PayPal transmission-signature webhook verification** | Expose composable and Vue 3 component for `paypal transmission-signature webhook verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-paypal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PayPal Customer Disputes and chargeback lifecycle** | Expose composable and Vue 3 component for `paypal customer disputes and chargeback lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-paypal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PayPal transaction search and settlement reconciliation** | Expose composable and Vue 3 component for `paypal transaction search and settlement reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-paypal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PayPal Orders v2 creation, approval, and authorization**
+- **PayPal Vault v3 setup tokens and recurring payment tokens**
+- **Order capture, authorization reauthorization/void, and refunds**
+- **PayPal transmission-signature webhook verification**
+- **PayPal Customer Disputes and chargeback lifecycle**
+- **PayPal transaction search and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

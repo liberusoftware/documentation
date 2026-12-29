@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Transaction/functional/reporting currencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Revaluation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Realized/unrealized gains:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Historical rates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Transaction/functional/reporting currencies`, `Rates`, `Revaluation`, `Realized/unrealized gains`, `Historical rates`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `transaction-functional-reporting-currencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `revaluation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `realized-unrealized-gains`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `historical-rates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-multi-currency-filament`](https://github.com/liberusoftware/module-accounting-multi-currency-filament) (`liberusoftware/accounting-multi-currency-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/multi-currency.md) · [API plan](../api/multi-currency.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Transaction/functional/reporting currencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transaction/functional/reporting currencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revaluation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revaluation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Realized/unrealized gains** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `realized/unrealized gains`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Historical rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `historical rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Transaction/functional/reporting currencies**
+- **Rates**
+- **Revaluation**
+- **Realized/unrealized gains**
+- **Historical rates**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

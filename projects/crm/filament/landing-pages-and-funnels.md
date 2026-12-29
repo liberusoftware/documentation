@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Multi-step funnels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Landing/thank-you pages:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Domains:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SEO metadata:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Personalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Forms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Order links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preview:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Publish:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion tracking:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Multi-step funnels`, `Landing/thank-you pages`, `Templates`, `Domains`, `SEO metadata`, `Personalization`, `Forms`, `Order links`, `Preview`, `Publish`, `Conversion tracking`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `multi-step-funnels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `landing-thank-you-pages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `domains`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `seo-metadata`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `personalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `forms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `order-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preview`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `publish`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion-tracking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-landing-pages-and-funnels-filament`](https://github.com/liberusoftware/module-crm-landing-pages-and-funnels-filament) (`liberusoftware/crm-landing-pages-and-funnels-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/landing-pages-and-funnels.md) · [API plan](../api/landing-pages-and-funnels.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Multi-step funnels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `multi-step funnels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Landing/thank-you pages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `landing/thank-you pages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Domains** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `domains`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SEO metadata** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `seo metadata`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Personalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `personalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Forms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Order links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `order links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preview** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preview`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Publish** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `publish`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion tracking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion tracking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Multi-step funnels**
+- **Landing/thank-you pages**
+- **Templates**
+- **Domains**
+- **SEO metadata**
+- **Personalization**
+- **Forms**
+- **Order links**
+- **Preview**
+- **Publish**
+- **Conversion tracking**
 
 ### Observed domain and transport source evidence
 

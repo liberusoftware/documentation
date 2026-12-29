@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Entity/bundle/field data:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Revisions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Moderation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Taxonomy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Media:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Menus:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Views mapping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Translations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Configuration evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Entity/bundle/field data`, `Revisions`, `Moderation`, `Taxonomy`, `Media`, `Menus`, `Views mapping`, `Translations`, `Configuration evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `entity-bundle-field-data`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `revisions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `moderation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `taxonomy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `media`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `menus`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `views-mapping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `translations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `configuration-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-drupal-migration-filament`](https://github.com/liberusoftware/module-cms-drupal-migration-filament) (`liberusoftware/cms-drupal-migration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-drupal-migration.md) · [API plan](../api/module-cms-drupal-migration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Entity/bundle/field data** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `entity/bundle/field data`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revisions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revisions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Moderation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `moderation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Taxonomy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `taxonomy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Media** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `media`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Menus** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `menus`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Views mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `views mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Translations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `translations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Configuration evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `configuration evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Entity/bundle/field data**
+- **Revisions**
+- **Moderation**
+- **Taxonomy**
+- **Media**
+- **Menus**
+- **Views mapping**
+- **Translations**
+- **Configuration evidence**
 
 ### Observed domain and transport source evidence
 

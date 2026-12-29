@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Engineer skills:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attendance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Time entries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Expenses:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Engineer skills`, `Attendance`, `Time entries`, `Rates`, `Expenses`, `Approval`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `engineer-skills`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attendance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `time-entries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `expenses`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) (or `/api/v1` parity on `project-maintenance-laravel-go` / `project-maintenance-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/labor-and-time.md)) |
 | Capability Nuxt module skeleton | [`module-maintenance-labor-and-time-nuxt`](https://github.com/liberusoftware/module-maintenance-labor-and-time-nuxt) (`@liberusoftware/module-maintenance-labor-and-time-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Engineer skills** | Expose composable and Vue 3 component for `engineer skills` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/labor-and-time.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Attendance** | Expose composable and Vue 3 component for `attendance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/labor-and-time.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Time entries** | Expose composable and Vue 3 component for `time entries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/labor-and-time.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Rates** | Expose composable and Vue 3 component for `rates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/labor-and-time.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Expenses** | Expose composable and Vue 3 component for `expenses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/labor-and-time.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/labor-and-time.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Engineer skills**
+- **Attendance**
+- **Time entries**
+- **Rates**
+- **Expenses**
+- **Approval**
 
 ### Observed domain and transport source evidence
 

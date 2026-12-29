@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Branded status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Instructions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Documents:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Product registration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Review/referral prompts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Support links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Relevant recommendations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Branded status`, `Instructions`, `Documents`, `Product registration`, `Review/referral prompts`, `Support links`, `Relevant recommendations`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `branded-status`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `instructions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `documents`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `product-registration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `review-referral-prompts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `support-links`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `relevant-recommendations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-post-purchase-experience-react-inertia`](https://github.com/liberusoftware/module-ecommerce-post-purchase-experience-react-inertia) (`@liberusoftware/module-ecommerce-post-purchase-experience-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/post-purchase-experience.md) · [Core plan](../core/post-purchase-experience.md) · [API plan](../api/post-purchase-experience.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Branded status** | Render `branded status` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Instructions** | Render `instructions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Documents** | Render `documents` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Product registration** | Render `product registration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Review/referral prompts** | Render `review/referral prompts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Support links** | Render `support links` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Relevant recommendations** | Render `relevant recommendations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Branded status**
+- **Instructions**
+- **Documents**
+- **Product registration**
+- **Review/referral prompts**
+- **Support links**
+- **Relevant recommendations**
 
 ### Observed domain and transport source evidence
 

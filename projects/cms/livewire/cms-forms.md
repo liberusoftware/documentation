@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Form schema builder:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Multi-step and conditional fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Spam and rate-limit protection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent and retention tracking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Submission inbox and exports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Form schema builder`, `Multi-step and conditional fields`, `Spam and rate-limit protection`, `Consent and retention tracking`, `Submission inbox and exports`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `form-schema-builder`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `multi-step-and-conditional-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `spam-and-rate-limit-protection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent-and-retention-tracking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `submission-inbox-and-exports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-forms.md) · [API plan](../api/cms-forms.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Form schema builder** | Expose a focused Livewire 4 component and namespaced Blade default view for `form schema builder` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Multi-step and conditional fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `multi-step and conditional fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Spam and rate-limit protection** | Expose a focused Livewire 4 component and namespaced Blade default view for `spam and rate-limit protection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent and retention tracking** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent and retention tracking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Submission inbox and exports** | Expose a focused Livewire 4 component and namespaced Blade default view for `submission inbox and exports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Form schema builder**
+- **Multi-step and conditional fields**
+- **Spam and rate-limit protection**
+- **Consent and retention tracking**
+- **Submission inbox and exports**
 
 ### Observed domain and transport source evidence
 

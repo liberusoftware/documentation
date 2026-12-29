@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Product feeds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Shops:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tagged products:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Checkout handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lead/order events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Policy status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Channel adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Product feeds`, `Shops`, `Tagged products`, `Checkout handoff`, `Lead/order events`, `Policy status`, `Channel adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `product-feeds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `shops`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tagged-products`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `checkout-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lead-order-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `policy-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `channel-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/social-commerce.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-social-commerce-nuxt`](https://github.com/liberusoftware/module-ecommerce-social-commerce-nuxt) (`@liberusoftware/module-ecommerce-social-commerce-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Product feeds** | Expose composable and Vue 3 component for `product feeds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-commerce.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Shops** | Expose composable and Vue 3 component for `shops` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-commerce.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Tagged products** | Expose composable and Vue 3 component for `tagged products` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-commerce.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Checkout handoff** | Expose composable and Vue 3 component for `checkout handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-commerce.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Lead/order events** | Expose composable and Vue 3 component for `lead/order events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-commerce.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Policy status** | Expose composable and Vue 3 component for `policy status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-commerce.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Channel adapters** | Expose composable and Vue 3 component for `channel adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-commerce.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Product feeds**
+- **Shops**
+- **Tagged products**
+- **Checkout handoff**
+- **Lead/order events**
+- **Policy status**
+- **Channel adapters**
 
 ### Observed domain and transport source evidence
 

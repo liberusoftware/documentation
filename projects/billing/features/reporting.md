@@ -98,21 +98,19 @@ The Reporting module owns MRR/ARR, churn, aging, revenue, tax, usage, provisioni
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **MRR/ARR** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mrr/arr`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Churn** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `churn`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Aging** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `aging`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Revenue** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `revenue`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Usage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `usage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provisioning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provisioning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Collection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `collection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider metrics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider metrics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **MRR/ARR**
+- **Churn**
+- **Aging**
+- **Revenue**
+- **Tax**
+- **Usage**
+- **Provisioning**
+- **Collection**
+- **Provider metrics**
 
 ### Technology delivery matrix
 

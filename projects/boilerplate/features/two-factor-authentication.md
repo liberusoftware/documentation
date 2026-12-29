@@ -87,18 +87,16 @@ The Two Factor Authentication module owns two factor authentication domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **TOTP enrollment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `totp enrollment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recovery codes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recovery codes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Enforcement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `enforcement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Trusted devices** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `trusted devices`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recovery** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recovery`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audit** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audit`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **TOTP enrollment**
+- **Recovery codes**
+- **Enforcement**
+- **Trusted devices**
+- **Recovery**
+- **Audit**
 
 ### Technology delivery matrix
 

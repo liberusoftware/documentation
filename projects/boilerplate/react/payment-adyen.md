@@ -19,11 +19,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Adyen Checkout sessions, /payments, and 3DS2 action handling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Asynchronous capture, technical cancel, and refund modifications:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tokenization and recurring storedPaymentMethod vaulting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Adyen HMAC-SHA256 webhook notification verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Omnichannel POS Terminal API and settlement batch reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Adyen Checkout sessions, /payments, and 3DS2 action handling`, `Asynchronous capture, technical cancel, and refund modifications`, `Tokenization and recurring storedPaymentMethod vaulting`, `Adyen HMAC-SHA256 webhook notification verification`, `Omnichannel POS Terminal API and settlement batch reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,11 +30,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `adyen-checkout-sessions-payments-and-3ds2-action-handling`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `asynchronous-capture-technical-cancel-and-refund-modifications`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `tokenization-and-recurring-storedpaymentmethod-vaulting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `adyen-hmac-sha256-webhook-notification-verification`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `omnichannel-pos-terminal-api-and-settlement-batch-reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -68,15 +60,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | `module-payment-adyen-react-inertia` (`@liberusoftware/module-payment-adyen-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/payment-adyen.md) · [Core plan](../core/payment-adyen.md) · [API plan](../api/payment-adyen.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Adyen Checkout sessions, /payments, and 3DS2 action handling** | Render `adyen checkout sessions, /payments, and 3ds2 action handling` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Asynchronous capture, technical cancel, and refund modifications** | Render `asynchronous capture, technical cancel, and refund modifications` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Tokenization and recurring storedPaymentMethod vaulting** | Render `tokenization and recurring storedpaymentmethod vaulting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Adyen HMAC-SHA256 webhook notification verification** | Render `adyen hmac-sha256 webhook notification verification` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Omnichannel POS Terminal API and settlement batch reconciliation** | Render `omnichannel pos terminal api and settlement batch reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Adyen Checkout sessions, /payments, and 3DS2 action handling**
+- **Asynchronous capture, technical cancel, and refund modifications**
+- **Tokenization and recurring storedPaymentMethod vaulting**
+- **Adyen HMAC-SHA256 webhook notification verification**
+- **Omnichannel POS Terminal API and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 

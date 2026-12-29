@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Items/services:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Codes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Purchase/sales descriptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax defaults:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Units:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Costs/prices:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ecommerce references:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Items/services`, `Codes`, `Purchase/sales descriptions`, `Accounts`, `Tax defaults`, `Units`, `Costs/prices`, `Ecommerce references`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `items-services`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `codes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `purchase-sales-descriptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax-defaults`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `units`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `costs-prices`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ecommerce-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-product-and-service-items-filament`](https://github.com/liberusoftware/module-accounting-product-and-service-items-filament) (`liberusoftware/accounting-product-and-service-items-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-product-and-service-items.md) · [API plan](../api/accounting-product-and-service-items.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Items/services** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `items/services`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Codes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `codes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Purchase/sales descriptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `purchase/sales descriptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax defaults** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax defaults`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Units** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `units`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Costs/prices** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `costs/prices`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ecommerce references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ecommerce references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Items/services**
+- **Codes**
+- **Purchase/sales descriptions**
+- **Accounts**
+- **Tax defaults**
+- **Units**
+- **Costs/prices**
+- **Ecommerce references**
 
 ### Observed domain and transport source evidence
 

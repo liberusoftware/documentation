@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Consent/connections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Institutions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Account mapping:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cursors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Imports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Duplicates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pending/posted state:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Health:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consent/connections`, `Institutions`, `Account mapping`, `Cursors`, `Imports`, `Duplicates`, `Pending/posted state`, `Health`, `Provider adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `consent-connections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `institutions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `account-mapping`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cursors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `imports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `duplicates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pending-posted-state`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `health`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-bank-feeds.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-bank-feeds-nuxt`](https://github.com/liberusoftware/module-accounting-bank-feeds-nuxt) (`@liberusoftware/module-accounting-bank-feeds-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Consent/connections** | Expose composable and Vue 3 component for `consent/connections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Institutions** | Expose composable and Vue 3 component for `institutions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Account mapping** | Expose composable and Vue 3 component for `account mapping` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Cursors** | Expose composable and Vue 3 component for `cursors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Imports** | Expose composable and Vue 3 component for `imports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Duplicates** | Expose composable and Vue 3 component for `duplicates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Pending/posted state** | Expose composable and Vue 3 component for `pending/posted state` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Health** | Expose composable and Vue 3 component for `health` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Provider adapters** | Expose composable and Vue 3 component for `provider adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-bank-feeds.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consent/connections**
+- **Institutions**
+- **Account mapping**
+- **Cursors**
+- **Imports**
+- **Duplicates**
+- **Pending/posted state**
+- **Health**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Dependencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Split/routing decisions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Holds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Releases:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Backorders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partial operations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fallout queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compensation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status aggregation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Dependencies`, `Split/routing decisions`, `Holds`, `Releases`, `Backorders`, `Partial operations`, `Fallout queues`, `Compensation`, `Status aggregation`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `dependencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `split-routing-decisions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `holds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `releases`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `backorders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partial-operations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fallout-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compensation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status-aggregation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-order-orchestration-filament`](https://github.com/liberusoftware/module-ecommerce-order-orchestration-filament) (`liberusoftware/ecommerce-order-orchestration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/order-orchestration.md) · [API plan](../api/order-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Dependencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Split/routing decisions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `split/routing decisions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Holds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `holds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Releases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `releases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Backorders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `backorders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partial operations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partial operations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fallout queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fallout queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compensation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compensation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status aggregation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status aggregation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Dependencies**
+- **Split/routing decisions**
+- **Holds**
+- **Releases**
+- **Backorders**
+- **Partial operations**
+- **Fallout queues**
+- **Compensation**
+- **Status aggregation**
 
 ### Observed domain and transport source evidence
 

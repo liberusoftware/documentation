@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Provider credentials:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capabilities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **OAuth callbacks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Secret rotation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Connection tests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sync:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider credentials`, `Capabilities`, `OAuth callbacks`, `Secret rotation`, `Connection tests`, `Sync`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `provider-credentials`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `capabilities`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `oauth-callbacks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `secret-rotation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `connection-tests`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `sync`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-integrations-react-inertia`](https://github.com/liberusoftware/module-integrations-react-inertia) (`@liberusoftware/module-integrations-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/integrations.md) · [Core plan](../core/integrations.md) · [API plan](../api/integrations.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Provider credentials** | Render `provider credentials` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Capabilities** | Render `capabilities` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **OAuth callbacks** | Render `oauth callbacks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Secret rotation** | Render `secret rotation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Connection tests** | Render `connection tests` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Sync** | Render `sync` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider credentials**
+- **Capabilities**
+- **OAuth callbacks**
+- **Secret rotation**
+- **Connection tests**
+- **Sync**
 
 ### Observed domain and transport source evidence
 

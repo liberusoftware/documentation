@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Fixed/configurable bundles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Component rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Availability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pricing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Inventory behavior:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Substitutions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fulfillment decomposition:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Fixed/configurable bundles`, `Component rules`, `Availability`, `Pricing`, `Inventory behavior`, `Substitutions`, `Fulfillment decomposition`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `fixed-configurable-bundles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `component-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `availability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pricing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `inventory-behavior`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `substitutions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fulfillment-decomposition`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/bundles-and-kits.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-bundles-and-kits-nuxt`](https://github.com/liberusoftware/module-ecommerce-bundles-and-kits-nuxt) (`@liberusoftware/module-ecommerce-bundles-and-kits-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Fixed/configurable bundles** | Expose composable and Vue 3 component for `fixed/configurable bundles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/bundles-and-kits.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Component rules** | Expose composable and Vue 3 component for `component rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/bundles-and-kits.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Availability** | Expose composable and Vue 3 component for `availability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/bundles-and-kits.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Pricing** | Expose composable and Vue 3 component for `pricing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/bundles-and-kits.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Inventory behavior** | Expose composable and Vue 3 component for `inventory behavior` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/bundles-and-kits.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Substitutions** | Expose composable and Vue 3 component for `substitutions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/bundles-and-kits.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fulfillment decomposition** | Expose composable and Vue 3 component for `fulfillment decomposition` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/bundles-and-kits.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Fixed/configurable bundles**
+- **Component rules**
+- **Availability**
+- **Pricing**
+- **Inventory behavior**
+- **Substitutions**
+- **Fulfillment decomposition**
 
 ### Observed domain and transport source evidence
 

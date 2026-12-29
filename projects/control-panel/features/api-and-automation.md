@@ -94,19 +94,17 @@ The API and Automation module owns Scoped API, webhooks, CLI, templates, schedul
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Scoped API** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scoped api`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Webhooks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `webhooks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CLI** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cli`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Orchestration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `orchestration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Billing/provisioning events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `billing/provisioning events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Scoped API**
+- **Webhooks**
+- **CLI**
+- **Templates**
+- **Schedules**
+- **Orchestration**
+- **Billing/provisioning events**
 
 ### Technology delivery matrix
 

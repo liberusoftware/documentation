@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Permission definitions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Assignments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Contextual scope:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Policies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Caches:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Safeguards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audit:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission definitions`, `Assignments`, `Contextual scope`, `Policies`, `Caches`, `Safeguards`, `Audit`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `permission-definitions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `assignments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `contextual-scope`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `policies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `caches`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `safeguards`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `audit`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-roles-permissions-react-inertia`](https://github.com/liberusoftware/module-roles-permissions-react-inertia) (`@liberusoftware/module-roles-permissions-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/roles-permissions.md) · [Core plan](../core/roles-permissions.md) · [API plan](../api/roles-permissions.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Permission definitions** | Render `permission definitions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Assignments** | Render `assignments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Contextual scope** | Render `contextual scope` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Policies** | Render `policies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Caches** | Render `caches` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Safeguards** | Render `safeguards` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Audit** | Render `audit` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission definitions**
+- **Assignments**
+- **Contextual scope**
+- **Policies**
+- **Caches**
+- **Safeguards**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

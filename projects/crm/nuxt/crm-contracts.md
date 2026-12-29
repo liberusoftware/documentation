@@ -18,19 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Parties:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Terms:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Clauses:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Obligations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Versions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Negotiation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Signatures:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Amendments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Renewals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Notices:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Repository links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compliance dates:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Parties`, `Terms`, `Clauses`, `Obligations`, `Versions`, `Negotiation`, `Approvals`, `Signatures`, `Amendments`, `Renewals`, `Notices`, `Repository links`, `Compliance dates`.
 
 ## 3. Nuxt 4 implementation
 
@@ -41,19 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `parties`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `terms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `clauses`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `obligations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `versions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `negotiation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `signatures`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `amendments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `renewals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `notices`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `repository-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compliance-dates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -84,23 +60,22 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-contracts.md)) |
 | Capability Nuxt module skeleton | [`module-crm-contracts-nuxt`](https://github.com/liberusoftware/module-crm-contracts-nuxt) (`@liberusoftware/module-crm-contracts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Parties** | Expose composable and Vue 3 component for `parties` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Terms** | Expose composable and Vue 3 component for `terms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Clauses** | Expose composable and Vue 3 component for `clauses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Obligations** | Expose composable and Vue 3 component for `obligations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Versions** | Expose composable and Vue 3 component for `versions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Negotiation** | Expose composable and Vue 3 component for `negotiation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Approvals** | Expose composable and Vue 3 component for `approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Signatures** | Expose composable and Vue 3 component for `signatures` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Amendments** | Expose composable and Vue 3 component for `amendments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Renewals** | Expose composable and Vue 3 component for `renewals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Notices** | Expose composable and Vue 3 component for `notices` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Repository links** | Expose composable and Vue 3 component for `repository links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Compliance dates** | Expose composable and Vue 3 component for `compliance dates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parties**
+- **Terms**
+- **Clauses**
+- **Obligations**
+- **Versions**
+- **Negotiation**
+- **Approvals**
+- **Signatures**
+- **Amendments**
+- **Renewals**
+- **Notices**
+- **Repository links**
+- **Compliance dates**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Agency agreements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership checks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disclosures:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Withdrawal:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agency agreements`, `Ownership checks`, `Terms`, `Disclosures`, `Approvals`, `Withdrawal`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `agency-agreements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership-checks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disclosures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `withdrawal`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-instructions-filament`](https://github.com/liberusoftware/module-real-estate-instructions-filament) (`liberusoftware/real-estate-instructions-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/real-estate-instructions.md) · [API plan](../api/real-estate-instructions.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Agency agreements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agency agreements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership checks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership checks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disclosures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disclosures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Withdrawal** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `withdrawal`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agency agreements**
+- **Ownership checks**
+- **Terms**
+- **Disclosures**
+- **Approvals**
+- **Withdrawal**
 
 ### Observed domain and transport source evidence
 

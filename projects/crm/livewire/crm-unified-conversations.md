@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Omnichannel threads:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Participants:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Identity matching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Assignments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Collision detection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Drafts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Internal notes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attachments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery/read state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Timeline:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Omnichannel threads`, `Participants`, `Identity matching`, `Assignments`, `Collision detection`, `Drafts`, `Internal notes`, `Attachments`, `Delivery/read state`, `Timeline`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `omnichannel-threads`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `participants`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `identity-matching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `assignments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `collision-detection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `drafts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `internal-notes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attachments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-read-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `timeline`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-unified-conversations.md) · [API plan](../api/crm-unified-conversations.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Omnichannel threads** | Expose a focused Livewire 4 component and namespaced Blade default view for `omnichannel threads` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Participants** | Expose a focused Livewire 4 component and namespaced Blade default view for `participants` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Identity matching** | Expose a focused Livewire 4 component and namespaced Blade default view for `identity matching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Assignments** | Expose a focused Livewire 4 component and namespaced Blade default view for `assignments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Collision detection** | Expose a focused Livewire 4 component and namespaced Blade default view for `collision detection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drafts** | Expose a focused Livewire 4 component and namespaced Blade default view for `drafts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Internal notes** | Expose a focused Livewire 4 component and namespaced Blade default view for `internal notes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attachments** | Expose a focused Livewire 4 component and namespaced Blade default view for `attachments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery/read state** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery/read state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Timeline** | Expose a focused Livewire 4 component and namespaced Blade default view for `timeline` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Omnichannel threads**
+- **Participants**
+- **Identity matching**
+- **Assignments**
+- **Collision detection**
+- **Drafts**
+- **Internal notes**
+- **Attachments**
+- **Delivery/read state**
+- **Timeline**
 
 ### Observed domain and transport source evidence
 

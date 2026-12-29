@@ -92,18 +92,16 @@ The Field Service Coordination module owns Work types, service appointments, dis
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Work types** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `work types`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Service appointments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `service appointments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dispatch references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dispatch references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Technician/contractor visibility** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `technician/contractor visibility`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Asset/service history** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `asset/service history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Maintenance module handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `maintenance module handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Work types**
+- **Service appointments**
+- **Dispatch references**
+- **Technician/contractor visibility**
+- **Asset/service history**
+- **Maintenance module handoff**
 
 ### Technology delivery matrix
 

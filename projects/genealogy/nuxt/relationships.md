@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Parent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Partner:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Household:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adoption:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Guardianship:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Uncertain links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Graph validation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Parent`, `Partner`, `Household`, `Adoption`, `Guardianship`, `Uncertain links`, `Graph validation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `parent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `partner`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `household`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adoption`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `guardianship`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `uncertain-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `graph-validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-genealogy-laravel-api`](https://github.com/liberusoftware/project-genealogy-laravel-api) (or `/api/v1` parity on `project-genealogy-laravel-go` / `project-genealogy-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/relationships.md)) |
 | Capability Nuxt module skeleton | [`module-genealogy-relationships-nuxt`](https://github.com/liberusoftware/module-genealogy-relationships-nuxt) (`@liberusoftware/module-genealogy-relationships-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Parent** | Expose composable and Vue 3 component for `parent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/relationships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Partner** | Expose composable and Vue 3 component for `partner` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/relationships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Household** | Expose composable and Vue 3 component for `household` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/relationships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Adoption** | Expose composable and Vue 3 component for `adoption` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/relationships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Guardianship** | Expose composable and Vue 3 component for `guardianship` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/relationships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Uncertain links** | Expose composable and Vue 3 component for `uncertain links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/relationships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Graph validation** | Expose composable and Vue 3 component for `graph validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/relationships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parent**
+- **Partner**
+- **Household**
+- **Adoption**
+- **Guardianship**
+- **Uncertain links**
+- **Graph validation**
 
 ### Observed domain and transport source evidence
 

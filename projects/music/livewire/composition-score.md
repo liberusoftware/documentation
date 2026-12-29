@@ -31,15 +31,14 @@ Check enharmonic spelling, meter layout and articulation fallback on unsupported
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/composition-score.md) · [API plan](../api/composition-score.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Chord tracks** | Expose a focused Livewire 4 component and namespaced Blade default view for `chord tracks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scales** | Expose a focused Livewire 4 component and namespaced Blade default view for `scales` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Voicings** | Expose a focused Livewire 4 component and namespaced Blade default view for `voicings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Articulation maps** | Expose a focused Livewire 4 component and namespaced Blade default view for `articulation maps` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Notation views with printable parts** | Expose a focused Livewire 4 component and namespaced Blade default view for `notation views with printable parts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chord tracks**
+- **Scales**
+- **Voicings**
+- **Articulation maps**
+- **Notation views with printable parts**
 
 ### Observed domain and transport source evidence
 

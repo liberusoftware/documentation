@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Audience/market/customer context:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Catalog/content/offer variants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Eligibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fallback:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Holdouts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Decision history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Audience/market/customer context`, `Catalog/content/offer variants`, `Eligibility`, `Consent`, `Fallback`, `Holdouts`, `Decision history`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `audience-market-customer-context`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `catalog-content-offer-variants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `eligibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fallback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `holdouts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `decision-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-personalization-filament`](https://github.com/liberusoftware/module-ecommerce-personalization-filament) (`liberusoftware/ecommerce-personalization-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/personalization.md) · [API plan](../api/personalization.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Audience/market/customer context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audience/market/customer context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Catalog/content/offer variants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `catalog/content/offer variants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Eligibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `eligibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fallback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fallback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Holdouts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `holdouts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Decision history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `decision history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Audience/market/customer context**
+- **Catalog/content/offer variants**
+- **Eligibility**
+- **Consent**
+- **Fallback**
+- **Holdouts**
+- **Decision history**
 
 ### Observed domain and transport source evidence
 

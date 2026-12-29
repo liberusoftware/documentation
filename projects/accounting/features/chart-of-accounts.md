@@ -98,21 +98,19 @@ The Chart of Accounts module owns Account types, codes, hierarchies, control acc
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Account types** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `account types`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Codes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `codes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Hierarchies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `hierarchies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Control accounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `control accounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Normal balances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `normal balances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Restrictions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `restrictions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Localization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `localization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Account types**
+- **Codes**
+- **Hierarchies**
+- **Control accounts**
+- **Normal balances**
+- **Templates**
+- **Restrictions**
+- **Localization**
+- **Lifecycle**
 
 ### Technology delivery matrix
 

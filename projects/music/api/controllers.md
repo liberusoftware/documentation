@@ -23,13 +23,15 @@ Check disconnect, MIDI feedback loops, clock jitter and reconnect mappings. Test
 <!-- layer-implementation-plan:start -->
 ## Product API backend and feature-to-operation plan
 
-This API contract is composed into [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-music-daw-laravel-go`) and Rust (`project-music-daw-laravel-rust`) backends ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)) to serve [`project-music-daw-next-react`](https://github.com/liberusoftware/project-music-daw-next-react), [`project-music-daw-nuxt-vue`](https://github.com/liberusoftware/project-music-daw-nuxt-vue), [`project-music-daw-mobile-react`](https://github.com/liberusoftware/project-music-daw-mobile-react), [`project-music-daw-mobile-flutter`](https://github.com/liberusoftware/project-music-daw-mobile-flutter), [`project-music-daw-dart-mobile`](https://github.com/liberusoftware/project-music-daw-dart-mobile), and [`project-music-daw-dart-desktop`](https://github.com/liberusoftware/project-music-daw-dart-desktop).
+This API contract is composed into [project-music-daw-laravel-api](https://github.com/liberusoftware/project-music-daw-laravel-api) (Laravel PHP), or served with /api/v1 parity by the compiled Go and Rust hosts ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)).
 
-| Feature / aspect | HTTP query and command contract | DTO projection, concurrency & error semantics |
-| --- | --- | --- |
-| **MIDI port mapping** | Expose workspace-scoped read query and explicit command endpoint for `midi port mapping` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Controller learn** | Expose workspace-scoped read query and explicit command endpoint for `controller learn` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Control surfaces** | Expose workspace-scoped read query and explicit command endpoint for `control surfaces` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Feedback** | Expose workspace-scoped read query and explicit command endpoint for `feedback` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **External clock synchronization** | Expose workspace-scoped read query and explicit command endpoint for `external clock synchronization` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
+### Declared API capability scope
+
+These labels are domain scope only. Define concrete operations, paths, DTO fields, permissions and concurrency behavior from observed source or a separately approved proposal.
+
+- MIDI port mapping
+- Controller learn
+- Control surfaces
+- Feedback
+- External clock synchronization
 <!-- layer-implementation-plan:end -->

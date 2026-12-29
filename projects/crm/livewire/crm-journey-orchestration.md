@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Triggered/scheduled journeys:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Branching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Waits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Goals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Re-entry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suppression:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Frequency caps:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Experiments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stop-on-response:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Versioned publication:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Triggered/scheduled journeys`, `Branching`, `Waits`, `Goals`, `Re-entry`, `Suppression`, `Frequency caps`, `Experiments`, `Stop-on-response`, `Versioned publication`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `triggered-scheduled-journeys`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `branching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `waits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `goals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `re-entry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suppression`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `frequency-caps`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `experiments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stop-on-response`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `versioned-publication`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-journey-orchestration.md) · [API plan](../api/crm-journey-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Triggered/scheduled journeys** | Expose a focused Livewire 4 component and namespaced Blade default view for `triggered/scheduled journeys` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Branching** | Expose a focused Livewire 4 component and namespaced Blade default view for `branching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Waits** | Expose a focused Livewire 4 component and namespaced Blade default view for `waits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Goals** | Expose a focused Livewire 4 component and namespaced Blade default view for `goals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Re-entry** | Expose a focused Livewire 4 component and namespaced Blade default view for `re-entry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suppression** | Expose a focused Livewire 4 component and namespaced Blade default view for `suppression` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Frequency caps** | Expose a focused Livewire 4 component and namespaced Blade default view for `frequency caps` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Experiments** | Expose a focused Livewire 4 component and namespaced Blade default view for `experiments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stop-on-response** | Expose a focused Livewire 4 component and namespaced Blade default view for `stop-on-response` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Versioned publication** | Expose a focused Livewire 4 component and namespaced Blade default view for `versioned publication` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Triggered/scheduled journeys**
+- **Branching**
+- **Waits**
+- **Goals**
+- **Re-entry**
+- **Suppression**
+- **Frequency caps**
+- **Experiments**
+- **Stop-on-response**
+- **Versioned publication**
 
 ### Observed domain and transport source evidence
 

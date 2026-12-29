@@ -94,19 +94,17 @@ The Security Operations module owns Update inventory, extension provenance, cont
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Update inventory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `update inventory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Extension provenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `extension provenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Content integrity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `content integrity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Upload scanning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `upload scanning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Security headers integration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `security headers integration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Advisories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `advisories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Incident aids** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `incident aids`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Update inventory**
+- **Extension provenance**
+- **Content integrity**
+- **Upload scanning**
+- **Security headers integration**
+- **Advisories**
+- **Incident aids**
 
 ### Technology delivery matrix
 

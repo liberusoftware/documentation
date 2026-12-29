@@ -92,18 +92,16 @@ The Marketing Agent module owns Audience/campaign/content assistance, variations
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Audience/campaign/content assistance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audience/campaign/content assistance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Variations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `variations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Journey recommendations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `journey recommendations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Brand/consent checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `brand/consent checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Experiments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `experiments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval workflow** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval workflow`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Audience/campaign/content assistance**
+- **Variations**
+- **Journey recommendations**
+- **Brand/consent checks**
+- **Experiments**
+- **Approval workflow**
 
 ### Technology delivery matrix
 

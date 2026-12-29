@@ -53,20 +53,22 @@ Do not persist card numbers, CVV, payment tokens or full checkout URLs. Store on
 Before calling this implemented, verify actual source ownership, schema constraints, consent semantics, dispatch provider contracts, idempotent retries, conversion attribution, tenant isolation, deletion/retention, and reconciliation of provider timeouts. Link concrete migrations, actions, policies, routes and tests when discovered.
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| Concern | Abandoned-checkout-specific design decision |
-| --- | --- |
-| Eligibility | A checkout enters the candidate workflow only after the configured inactivity window and eligibility checks pass. |
-| Consent | Consent and suppression are evaluated at capture, schedule and dispatch; the dispatch-time check is authoritative. |
-| Recovery token | Opaque, random, short-lived, single-purpose and revocable; never log or expose the raw token in analytics. |
-| Conversion | Attribute an order only within a declared window and versioned rule; prevent duplicate attribution. |
-| Expiry | Expired candidates and recovery tokens are not dispatchable; retain only records required by approved retention policy. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Cart/checkout state**
+- **Consent-aware reminders**
+- **Recovery links**
+- **Incentives**
+- **Suppression**
+- **Attribution**
+- **Expiry**
+- **Conversion reporting**
 ### Observed domain and transport source evidence
 
 No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.

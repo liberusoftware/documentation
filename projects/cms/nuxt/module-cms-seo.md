@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Titles/descriptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Canonical URLs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Robots:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Structured data:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Social cards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Hreflang:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Index controls:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Content checks:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Titles/descriptions`, `Canonical URLs`, `Robots`, `Structured data`, `Social cards`, `Hreflang`, `Index controls`, `Content checks`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `titles-descriptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `canonical-urls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `robots`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `structured-data`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `social-cards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `hreflang`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `index-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `content-checks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-cms-seo.md)) |
 | Capability Nuxt module skeleton | [`module-cms-seo-nuxt`](https://github.com/liberusoftware/module-cms-seo-nuxt) (`@liberusoftware/module-cms-seo-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Titles/descriptions** | Expose composable and Vue 3 component for `titles/descriptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Canonical URLs** | Expose composable and Vue 3 component for `canonical urls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Robots** | Expose composable and Vue 3 component for `robots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Structured data** | Expose composable and Vue 3 component for `structured data` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Social cards** | Expose composable and Vue 3 component for `social cards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Hreflang** | Expose composable and Vue 3 component for `hreflang` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Index controls** | Expose composable and Vue 3 component for `index controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Content checks** | Expose composable and Vue 3 component for `content checks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-seo.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Titles/descriptions**
+- **Canonical URLs**
+- **Robots**
+- **Structured data**
+- **Social cards**
+- **Hreflang**
+- **Index controls**
+- **Content checks**
 
 ### Observed domain and transport source evidence
 

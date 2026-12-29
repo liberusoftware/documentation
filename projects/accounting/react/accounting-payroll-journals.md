@@ -18,17 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Gross pay:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Taxes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deductions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Benefits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Employer costs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Net pay:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Liabilities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Allocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Posting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reversal:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Corrections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Gross pay`, `Taxes`, `Deductions`, `Benefits`, `Employer costs`, `Net pay`, `Liabilities`, `Allocation`, `Posting`, `Reversal`, `Corrections`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `gross-pay`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `taxes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `deductions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `benefits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `employer-costs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `net-pay`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `liabilities`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `allocation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `posting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reversal`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `corrections`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-payroll-journals-react-inertia`](https://github.com/liberusoftware/module-accounting-payroll-journals-react-inertia) (`@liberusoftware/module-accounting-payroll-journals-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-payroll-journals.md) · [Core plan](../core/accounting-payroll-journals.md) · [API plan](../api/accounting-payroll-journals.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Gross pay** | Render `gross pay` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Taxes** | Render `taxes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Deductions** | Render `deductions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Benefits** | Render `benefits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Employer costs** | Render `employer costs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Net pay** | Render `net pay` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Liabilities** | Render `liabilities` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Allocation** | Render `allocation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Posting** | Render `posting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reversal** | Render `reversal` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Corrections** | Render `corrections` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Gross pay**
+- **Taxes**
+- **Deductions**
+- **Benefits**
+- **Employer costs**
+- **Net pay**
+- **Liabilities**
+- **Allocation**
+- **Posting**
+- **Reversal**
+- **Corrections**
 
 ### Observed domain and transport source evidence
 

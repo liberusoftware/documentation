@@ -37,15 +37,14 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [PAYMENT
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-square.md)) |
 | Capability React Native module skeleton | `module-payment-square-react-native` (`@liberusoftware/module-payment-square-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Square Payments API and Web Payments SDK tokenization** | Progressive mobile list/detail/sheet flow for `square payments api and web payments sdk tokenization` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Delayed capture, CompletePayment, CancelPayment, and Refunds** | Progressive mobile list/detail/sheet flow for `delayed capture, completepayment, cancelpayment, and refunds` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Square Cards on File and customer vaulting** | Progressive mobile list/detail/sheet flow for `square cards on file and customer vaulting` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Square Terminal API and in-person POS hardware bridge** | Progressive mobile list/detail/sheet flow for `square terminal api and in-person pos hardware bridge` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **HMAC-SHA256 webhook verification, Disputes API, and Payouts** | Progressive mobile list/detail/sheet flow for `hmac-sha256 webhook verification, disputes api, and payouts` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Square Payments API and Web Payments SDK tokenization**
+- **Delayed capture, CompletePayment, CancelPayment, and Refunds**
+- **Square Cards on File and customer vaulting**
+- **Square Terminal API and in-person POS hardware bridge**
+- **HMAC-SHA256 webhook verification, Disputes API, and Payouts**
 
 ### Observed domain and transport source evidence
 

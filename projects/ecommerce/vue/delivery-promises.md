@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Cutoffs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Processing/transit calendars:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capacity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Inventory/source selection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Postcode coverage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Promise dates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recalculation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Cutoffs`, `Processing/transit calendars`, `Capacity`, `Inventory/source selection`, `Postcode coverage`, `Promise dates`, `Recalculation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `cutoffs`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `processing-transit-calendars`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `capacity`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `inventory-source-selection`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `postcode-coverage`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `promise-dates`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `recalculation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-delivery-promises-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-delivery-promises-vue-inertia) (`@liberusoftware/module-ecommerce-delivery-promises-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/delivery-promises.md) · [Core plan](../core/delivery-promises.md) · [API plan](../api/delivery-promises.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Cutoffs** | Render `cutoffs` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Processing/transit calendars** | Render `processing/transit calendars` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Capacity** | Render `capacity` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Inventory/source selection** | Render `inventory/source selection` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Postcode coverage** | Render `postcode coverage` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Promise dates** | Render `promise dates` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Recalculation** | Render `recalculation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cutoffs**
+- **Processing/transit calendars**
+- **Capacity**
+- **Inventory/source selection**
+- **Postcode coverage**
+- **Promise dates**
+- **Recalculation**
 
 ### Observed domain and transport source evidence
 

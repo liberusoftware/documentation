@@ -94,19 +94,17 @@ The Availability module owns In-stock/backorder/preorder policy, safety stock, l
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **In-stock/backorder/preorder policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `in-stock/backorder/preorder policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Safety stock** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `safety stock`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lead times** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lead times`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Incoming supply** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `incoming supply`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sellable-to-promise** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sellable-to-promise`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Channel buffers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channel buffers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability messages** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability messages`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **In-stock/backorder/preorder policy**
+- **Safety stock**
+- **Lead times**
+- **Incoming supply**
+- **Sellable-to-promise**
+- **Channel buffers**
+- **Availability messages**
 
 ### Technology delivery matrix
 

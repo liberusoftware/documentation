@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Campaigns:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Boards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Brochures:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Portals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Website:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Social/email:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Campaigns`, `Boards`, `Brochures`, `Portals`, `Website`, `Social/email`, `Attribution`, `Consent`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `campaigns`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `boards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `brochures`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `portals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `website`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `social-email`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/real-estate-marketing.md) · [API plan](../api/real-estate-marketing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Campaigns** | Expose a focused Livewire 4 component and namespaced Blade default view for `campaigns` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Boards** | Expose a focused Livewire 4 component and namespaced Blade default view for `boards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Brochures** | Expose a focused Livewire 4 component and namespaced Blade default view for `brochures` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Portals** | Expose a focused Livewire 4 component and namespaced Blade default view for `portals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Website** | Expose a focused Livewire 4 component and namespaced Blade default view for `website` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Social/email** | Expose a focused Livewire 4 component and namespaced Blade default view for `social/email` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Campaigns**
+- **Boards**
+- **Brochures**
+- **Portals**
+- **Website**
+- **Social/email**
+- **Attribution**
+- **Consent**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Partner opportunities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared pipelines:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Referrals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reseller pricing references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quotes/orders handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Commissions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Forecasts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Partner portal:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Partner opportunities`, `Shared pipelines`, `Referrals`, `Reseller pricing references`, `Quotes/orders handoff`, `Commissions`, `Forecasts`, `Partner portal`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `partner-opportunities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-pipelines`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `referrals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reseller-pricing-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quotes-orders-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `commissions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `forecasts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `partner-portal`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/channel-sales.md) · [API plan](../api/channel-sales.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Partner opportunities** | Expose a focused Livewire 4 component and namespaced Blade default view for `partner opportunities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared pipelines** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared pipelines` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Referrals** | Expose a focused Livewire 4 component and namespaced Blade default view for `referrals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reseller pricing references** | Expose a focused Livewire 4 component and namespaced Blade default view for `reseller pricing references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quotes/orders handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `quotes/orders handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Commissions** | Expose a focused Livewire 4 component and namespaced Blade default view for `commissions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Forecasts** | Expose a focused Livewire 4 component and namespaced Blade default view for `forecasts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Partner portal** | Expose a focused Livewire 4 component and namespaced Blade default view for `partner portal` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Partner opportunities**
+- **Shared pipelines**
+- **Referrals**
+- **Reseller pricing references**
+- **Quotes/orders handoff**
+- **Commissions**
+- **Forecasts**
+- **Partner portal**
 
 ### Observed domain and transport source evidence
 

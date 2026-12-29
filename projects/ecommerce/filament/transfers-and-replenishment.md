@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Transfer orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **In-transit stock:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Min/max/reorder:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Demand signals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Purchase references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Receiving:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discrepancies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alerts:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Transfer orders`, `In-transit stock`, `Min/max/reorder`, `Demand signals`, `Purchase references`, `Receiving`, `Discrepancies`, `Alerts`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `transfer-orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `in-transit-stock`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `min-max-reorder`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `demand-signals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `purchase-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `receiving`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discrepancies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alerts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-transfers-and-replenishment-filament`](https://github.com/liberusoftware/module-ecommerce-transfers-and-replenishment-filament) (`liberusoftware/ecommerce-transfers-and-replenishment-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/transfers-and-replenishment.md) · [API plan](../api/transfers-and-replenishment.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Transfer orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfer orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **In-transit stock** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `in-transit stock`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Min/max/reorder** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `min/max/reorder`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Demand signals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `demand signals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Purchase references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `purchase references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Receiving** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receiving`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discrepancies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discrepancies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alerts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alerts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Transfer orders**
+- **In-transit stock**
+- **Min/max/reorder**
+- **Demand signals**
+- **Purchase references**
+- **Receiving**
+- **Discrepancies**
+- **Alerts**
 
 ### Observed domain and transport source evidence
 

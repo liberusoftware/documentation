@@ -110,21 +110,19 @@ This profile works with [Sales Engagement](sales-engagement.md), [Consent and Pr
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Power/preview/progressive dialing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `power/preview/progressive dialing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Prioritized lists** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `prioritized lists`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scripts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scripts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Local-time policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `local-time policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Voicemail drop** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `voicemail drop`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Answer detection adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `answer detection adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Outcomes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `outcomes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compliance controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compliance controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Power/preview/progressive dialing**
+- **Prioritized lists**
+- **Scripts**
+- **Local-time policy**
+- **Retries**
+- **Voicemail drop**
+- **Answer detection adapters**
+- **Outcomes**
+- **Compliance controls**
 
 ### Technology delivery matrix
 

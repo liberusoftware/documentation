@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Parts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Warehouses/vans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stock ledger:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reservations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Issues/returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transfers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reorder:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Counts:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Parts`, `Warehouses/vans`, `Stock ledger`, `Reservations`, `Issues/returns`, `Transfers`, `Reorder`, `Counts`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `parts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `warehouses-vans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stock-ledger`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reservations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `issues-returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transfers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reorder`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `counts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-inventory-filament`](https://github.com/liberusoftware/module-maintenance-inventory-filament) (`liberusoftware/maintenance-inventory-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/inventory.md) · [API plan](../api/inventory.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Parts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `parts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Warehouses/vans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `warehouses/vans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stock ledger** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stock ledger`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reservations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reservations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Issues/returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `issues/returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transfers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reorder** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reorder`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Counts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `counts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parts**
+- **Warehouses/vans**
+- **Stock ledger**
+- **Reservations**
+- **Issues/returns**
+- **Transfers**
+- **Reorder**
+- **Counts**
 
 ### Observed domain and transport source evidence
 

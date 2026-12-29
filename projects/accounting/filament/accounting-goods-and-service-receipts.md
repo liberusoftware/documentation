@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Receipts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Service confirmation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quantities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Variance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attachments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory/project references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accrual events:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receipts`, `Service confirmation`, `Quantities`, `Variance`, `Returns`, `Attachments`, `Inventory/project references`, `Accrual events`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `receipts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `service-confirmation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quantities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `variance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attachments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory-project-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accrual-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-goods-and-service-receipts-filament`](https://github.com/liberusoftware/module-accounting-goods-and-service-receipts-filament) (`liberusoftware/accounting-goods-and-service-receipts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-goods-and-service-receipts.md) · [API plan](../api/accounting-goods-and-service-receipts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Receipts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Service confirmation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service confirmation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quantities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quantities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Variance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `variance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attachments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attachments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory/project references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory/project references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accrual events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accrual events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipts**
+- **Service confirmation**
+- **Quantities**
+- **Variance**
+- **Returns**
+- **Attachments**
+- **Inventory/project references**
+- **Accrual events**
 
 ### Observed domain and transport source evidence
 

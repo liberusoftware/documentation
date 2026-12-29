@@ -29,20 +29,21 @@ Expose only stable contracts, actions, queries, events, resource data, and capab
 - Release with Composer metadata, module manifest, service provider, changelog, migration notes, README, compatibility matrix, runbook, and safe install/enable/disable/upgrade/uninstall behavior. Disabling or removal never silently deletes user data.
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Referral programs extending AffiliateProgramContract** | Model `referral programs extending affiliateprogramcontract` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Links/codes via ReferralAttributionContract** | Model `links/codes via referralattributioncontract` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Advocates and referred prospects** | Model `advocates and referred prospects` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Qualification via ConversionRecorderContract** | Model `qualification via conversionrecordercontract` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Rewards via RewardFulfillmentContract** | Model `rewards via rewardfulfillmentcontract` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract** | Model `fraud/duplicate controls via fraudandselfreferralpolicycontract` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Status and multi-touch attribution** | Model `status and multi-touch attribution` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Referral programs extending AffiliateProgramContract**
+- **Links/codes via ReferralAttributionContract**
+- **Advocates and referred prospects**
+- **Qualification via ConversionRecorderContract**
+- **Rewards via RewardFulfillmentContract**
+- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract**
+- **Status and multi-touch attribution**
 ### Observed domain and transport source evidence
 
 **Observed migration files:** [2026_08_26_000000_create_crm_referrals_tables.php](https://github.com/liberusoftware/project-crm-laravel-filament/blob/63aad94e94c0f9a18038e301eb979138c657be64/modules/crm-referrals/database/migrations/2026_08_26_000000_create_crm_referrals_tables.php).

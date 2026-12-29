@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Recurring/one-time/usage/tiered pricing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Proration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Snapshots:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Recurring/one-time/usage/tiered pricing`, `Contracts`, `Discounts`, `Proration`, `Snapshots`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `recurring-one-time-usage-tiered-pricing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `proration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `snapshots`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-pricing-filament`](https://github.com/liberusoftware/module-billing-pricing-filament) (`liberusoftware/billing-pricing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-pricing.md) · [API plan](../api/module-billing-pricing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Recurring/one-time/usage/tiered pricing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recurring/one-time/usage/tiered pricing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Proration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `proration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Snapshots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `snapshots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Recurring/one-time/usage/tiered pricing**
+- **Contracts**
+- **Discounts**
+- **Proration**
+- **Snapshots**
 
 ### Observed domain and transport source evidence
 

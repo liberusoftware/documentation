@@ -97,19 +97,17 @@ The Affiliates and Partner Programs module owns reusable affiliate program admin
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Affiliate program and commission tier rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `affiliate program and commission tier rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partner applications, KYC/tax readiness, and approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partner applications, kyc/tax readiness, and approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tracking links, campaign parameters, and promo codes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tracking links, campaign parameters, and promo codes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Authoritative conversion ingestion and hold ledger** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `authoritative conversion ingestion and hold ledger`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Automated refund, cancellation, and dispute clawbacks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `automated refund, cancellation, and dispute clawbacks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Self-referral, velocity, and fraud screening** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `self-referral, velocity, and fraud screening`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payout approval batches and settlement handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payout approval batches and settlement handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Affiliate program and commission tier rules**
+- **Partner applications, KYC/tax readiness, and approval**
+- **Tracking links, campaign parameters, and promo codes**
+- **Authoritative conversion ingestion and hold ledger**
+- **Automated refund, cancellation, and dispute clawbacks**
+- **Self-referral, velocity, and fraud screening**
+- **Payout approval batches and settlement handoff**
 
 ### Technology delivery matrix
 

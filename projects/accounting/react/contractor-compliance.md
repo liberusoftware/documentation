@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Contractor records:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Status/evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Withholding schemes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **CIS/1099-style classifications:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deductions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Statements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Regional exports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Contractor records`, `Status/evidence`, `Withholding schemes`, `CIS/1099-style classifications`, `Deductions`, `Statements`, `Regional exports`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `contractor-records`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `status-evidence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `withholding-schemes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cis-1099-style-classifications`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `deductions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `statements`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `regional-exports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-contractor-compliance-react-inertia`](https://github.com/liberusoftware/module-accounting-contractor-compliance-react-inertia) (`@liberusoftware/module-accounting-contractor-compliance-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/contractor-compliance.md) · [Core plan](../core/contractor-compliance.md) · [API plan](../api/contractor-compliance.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Contractor records** | Render `contractor records` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Status/evidence** | Render `status/evidence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Withholding schemes** | Render `withholding schemes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **CIS/1099-style classifications** | Render `cis/1099-style classifications` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Deductions** | Render `deductions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Statements** | Render `statements` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Regional exports** | Render `regional exports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contractor records**
+- **Status/evidence**
+- **Withholding schemes**
+- **CIS/1099-style classifications**
+- **Deductions**
+- **Statements**
+- **Regional exports**
 
 ### Observed domain and transport source evidence
 

@@ -118,15 +118,7 @@ Every exposed operation must map to one audience, domain query/action, permissio
 
 ### Capability mapping
 
-- `product-masters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `attributes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `attribute-sets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `completeness`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `lifecycle`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `translations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `relationships`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `provenance`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `bulk-enrichment`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 

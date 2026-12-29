@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Asset register:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Categories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Acquisition:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Capitalization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Components:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locations/custodians:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Books:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Supporting documents:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Asset register`, `Categories`, `Acquisition`, `Capitalization`, `Components`, `Locations/custodians`, `Books`, `Supporting documents`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `asset-register`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `categories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `acquisition`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `capitalization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `components`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locations-custodians`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `books`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `supporting-documents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/fixed-assets.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-fixed-assets-nuxt`](https://github.com/liberusoftware/module-accounting-fixed-assets-nuxt) (`@liberusoftware/module-accounting-fixed-assets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Asset register** | Expose composable and Vue 3 component for `asset register` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Categories** | Expose composable and Vue 3 component for `categories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Acquisition** | Expose composable and Vue 3 component for `acquisition` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Capitalization** | Expose composable and Vue 3 component for `capitalization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Components** | Expose composable and Vue 3 component for `components` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Locations/custodians** | Expose composable and Vue 3 component for `locations/custodians` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Books** | Expose composable and Vue 3 component for `books` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Supporting documents** | Expose composable and Vue 3 component for `supporting documents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fixed-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Asset register**
+- **Categories**
+- **Acquisition**
+- **Capitalization**
+- **Components**
+- **Locations/custodians**
+- **Books**
+- **Supporting documents**
 
 ### Observed domain and transport source evidence
 

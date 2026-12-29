@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Target accounts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tiers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Buying committees:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Intent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Engagement rollups:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account audiences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Plays:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Coverage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pipeline influence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Measurement:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Target accounts`, `Tiers`, `Buying committees`, `Intent`, `Engagement rollups`, `Account audiences`, `Plays`, `Coverage`, `Pipeline influence`, `Measurement`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `target-accounts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `tiers`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `buying-committees`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `intent`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `engagement-rollups`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-audiences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `plays`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `coverage`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pipeline-influence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `measurement`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-account-based-marketing-react-inertia`](https://github.com/liberusoftware/module-crm-account-based-marketing-react-inertia) (`@liberusoftware/module-crm-account-based-marketing-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-account-based-marketing.md) · [Core plan](../core/crm-account-based-marketing.md) · [API plan](../api/crm-account-based-marketing.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Target accounts** | Render `target accounts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Tiers** | Render `tiers` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Buying committees** | Render `buying committees` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Intent** | Render `intent` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Engagement rollups** | Render `engagement rollups` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account audiences** | Render `account audiences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Plays** | Render `plays` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Coverage** | Render `coverage` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pipeline influence** | Render `pipeline influence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Measurement** | Render `measurement` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Target accounts**
+- **Tiers**
+- **Buying committees**
+- **Intent**
+- **Engagement rollups**
+- **Account audiences**
+- **Plays**
+- **Coverage**
+- **Pipeline influence**
+- **Measurement**
 
 ### Observed domain and transport source evidence
 

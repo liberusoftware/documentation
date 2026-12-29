@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Refund calculation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Original/alternative tender policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider execution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Store credit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Failure recovery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accounting events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Refund calculation`, `Original/alternative tender policy`, `Approval`, `Provider execution`, `Store credit`, `Failure recovery`, `Accounting events`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `refund-calculation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `original-alternative-tender-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-execution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `store-credit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `failure-recovery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accounting-events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/refunds.md) · [API plan](../api/refunds.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Refund calculation** | Expose a focused Livewire 4 component and namespaced Blade default view for `refund calculation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Original/alternative tender policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `original/alternative tender policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider execution** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider execution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Store credit** | Expose a focused Livewire 4 component and namespaced Blade default view for `store credit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Failure recovery** | Expose a focused Livewire 4 component and namespaced Blade default view for `failure recovery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accounting events** | Expose a focused Livewire 4 component and namespaced Blade default view for `accounting events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Refund calculation**
+- **Original/alternative tender policy**
+- **Approval**
+- **Provider execution**
+- **Store credit**
+- **Failure recovery**
+- **Accounting events**
 
 ### Observed domain and transport source evidence
 

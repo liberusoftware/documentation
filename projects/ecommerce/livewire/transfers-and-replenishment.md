@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Transfer orders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **In-transit stock:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Min/max/reorder:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Demand signals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Purchase references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Receiving:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Discrepancies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Alerts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Transfer orders`, `In-transit stock`, `Min/max/reorder`, `Demand signals`, `Purchase references`, `Receiving`, `Discrepancies`, `Alerts`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `transfer-orders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `in-transit-stock`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `min-max-reorder`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `demand-signals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `purchase-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `receiving`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `discrepancies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `alerts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/transfers-and-replenishment.md) · [API plan](../api/transfers-and-replenishment.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Transfer orders** | Expose a focused Livewire 4 component and namespaced Blade default view for `transfer orders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **In-transit stock** | Expose a focused Livewire 4 component and namespaced Blade default view for `in-transit stock` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Min/max/reorder** | Expose a focused Livewire 4 component and namespaced Blade default view for `min/max/reorder` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Demand signals** | Expose a focused Livewire 4 component and namespaced Blade default view for `demand signals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Purchase references** | Expose a focused Livewire 4 component and namespaced Blade default view for `purchase references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Receiving** | Expose a focused Livewire 4 component and namespaced Blade default view for `receiving` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Discrepancies** | Expose a focused Livewire 4 component and namespaced Blade default view for `discrepancies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Alerts** | Expose a focused Livewire 4 component and namespaced Blade default view for `alerts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Transfer orders**
+- **In-transit stock**
+- **Min/max/reorder**
+- **Demand signals**
+- **Purchase references**
+- **Receiving**
+- **Discrepancies**
+- **Alerts**
 
 ### Observed domain and transport source evidence
 

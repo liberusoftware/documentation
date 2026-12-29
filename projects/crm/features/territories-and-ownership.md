@@ -96,20 +96,18 @@ The Territories and Ownership module owns Territories, books of business, teams,
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Territories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `territories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Books of business** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `books of business`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Teams** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `teams`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assignment rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assignment rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Round-robin/capacity routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `round-robin/capacity routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Temporary coverage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `temporary coverage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ownership history** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ownership history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Territories**
+- **Books of business**
+- **Teams**
+- **Queues**
+- **Assignment rules**
+- **Round-robin/capacity routing**
+- **Temporary coverage**
+- **Ownership history**
 
 ### Technology delivery matrix
 

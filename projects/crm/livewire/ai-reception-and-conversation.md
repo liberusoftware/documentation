@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Governed chat/voice agents:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approved knowledge/tools:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Qualification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Booking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Summaries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Confidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Live handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Testing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Human-approval policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Governed chat/voice agents`, `Approved knowledge/tools`, `Qualification`, `Booking`, `Summaries`, `Confidence`, `Live handoff`, `Testing`, `Human-approval policy`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `governed-chat-voice-agents`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approved-knowledge-tools`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `qualification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `booking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `summaries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `confidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `live-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `testing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `human-approval-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/ai-reception-and-conversation.md) · [API plan](../api/ai-reception-and-conversation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Governed chat/voice agents** | Expose a focused Livewire 4 component and namespaced Blade default view for `governed chat/voice agents` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approved knowledge/tools** | Expose a focused Livewire 4 component and namespaced Blade default view for `approved knowledge/tools` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Qualification** | Expose a focused Livewire 4 component and namespaced Blade default view for `qualification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Booking** | Expose a focused Livewire 4 component and namespaced Blade default view for `booking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Summaries** | Expose a focused Livewire 4 component and namespaced Blade default view for `summaries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Confidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `confidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Live handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `live handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Testing** | Expose a focused Livewire 4 component and namespaced Blade default view for `testing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Human-approval policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `human-approval policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed chat/voice agents**
+- **Approved knowledge/tools**
+- **Qualification**
+- **Booking**
+- **Summaries**
+- **Confidence**
+- **Live handoff**
+- **Testing**
+- **Human-approval policy**
 
 ### Observed domain and transport source evidence
 

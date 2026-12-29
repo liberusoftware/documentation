@@ -92,18 +92,16 @@ The Voice module owns Speech-to-text, text-to-speech, streaming sessions, interr
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Speech-to-text** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `speech-to-text`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Text-to-speech** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `text-to-speech`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Streaming sessions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `streaming sessions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Interruption** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `interruption`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transcripts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transcripts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Speech-to-text**
+- **Text-to-speech**
+- **Streaming sessions**
+- **Interruption**
+- **Transcripts**
+- **Consent controls**
 
 ### Technology delivery matrix
 

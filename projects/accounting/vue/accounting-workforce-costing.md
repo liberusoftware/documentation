@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Time/payroll cost allocation to project:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Department:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Class/location:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capitalization rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Profitability reporting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Time/payroll cost allocation to project`, `Department`, `Class/location`, `Capitalization rules`, `Profitability reporting`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `time-payroll-cost-allocation-to-project`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `department`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `class-location`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `capitalization-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `profitability-reporting`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-workforce-costing-vue-inertia`](https://github.com/liberusoftware/module-accounting-workforce-costing-vue-inertia) (`@liberusoftware/module-accounting-workforce-costing-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-workforce-costing.md) · [Core plan](../core/accounting-workforce-costing.md) · [API plan](../api/accounting-workforce-costing.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Time/payroll cost allocation to project** | Render `time/payroll cost allocation to project` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Department** | Render `department` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Class/location** | Render `class/location` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Capitalization rules** | Render `capitalization rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Profitability reporting** | Render `profitability reporting` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Time/payroll cost allocation to project**
+- **Department**
+- **Class/location**
+- **Capitalization rules**
+- **Profitability reporting**
 
 ### Observed domain and transport source evidence
 

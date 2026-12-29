@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Hierarchies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Categories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Specifications:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Meters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Warranties:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Condition:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **QR/barcodes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **History:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hierarchies`, `Categories`, `Specifications`, `Meters`, `Warranties`, `Condition`, `QR/barcodes`, `History`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `hierarchies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `categories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `specifications`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `meters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `warranties`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `condition`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `qr-barcodes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) (or `/api/v1` parity on `project-maintenance-laravel-go` / `project-maintenance-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-maintenance-assets.md)) |
 | Capability Nuxt module skeleton | [`module-maintenance-assets-nuxt`](https://github.com/liberusoftware/module-maintenance-assets-nuxt) (`@liberusoftware/module-maintenance-assets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Hierarchies** | Expose composable and Vue 3 component for `hierarchies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Categories** | Expose composable and Vue 3 component for `categories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Specifications** | Expose composable and Vue 3 component for `specifications` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Meters** | Expose composable and Vue 3 component for `meters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Warranties** | Expose composable and Vue 3 component for `warranties` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Condition** | Expose composable and Vue 3 component for `condition` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **QR/barcodes** | Expose composable and Vue 3 component for `qr/barcodes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **History** | Expose composable and Vue 3 component for `history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-maintenance-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hierarchies**
+- **Categories**
+- **Specifications**
+- **Meters**
+- **Warranties**
+- **Condition**
+- **QR/barcodes**
+- **History**
 
 ### Observed domain and transport source evidence
 

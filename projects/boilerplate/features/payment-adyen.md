@@ -93,17 +93,15 @@ The Payment Adyen Adapter module owns Adyen global acquiring and omnichannel pro
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Adyen Checkout sessions, /payments, and 3DS2 action handling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adyen checkout sessions, /payments, and 3ds2 action handling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Asynchronous capture, technical cancel, and refund modifications** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `asynchronous capture, technical cancel, and refund modifications`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tokenization and recurring storedPaymentMethod vaulting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tokenization and recurring storedpaymentmethod vaulting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adyen HMAC-SHA256 webhook notification verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adyen hmac-sha256 webhook notification verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Omnichannel POS Terminal API and settlement batch reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `omnichannel pos terminal api and settlement batch reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Adyen Checkout sessions, /payments, and 3DS2 action handling**
+- **Asynchronous capture, technical cancel, and refund modifications**
+- **Tokenization and recurring storedPaymentMethod vaulting**
+- **Adyen HMAC-SHA256 webhook notification verification**
+- **Omnichannel POS Terminal API and settlement batch reconciliation**
 
 ### Technology delivery matrix
 

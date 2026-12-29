@@ -31,17 +31,16 @@ Recover an autosave and reopen a portable session without missing references. Ve
 | Capability Filament package | [`module-music-projects-filament`](https://github.com/liberusoftware/module-music-projects-filament) (`liberusoftware/music-projects-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/projects.md) · [API plan](../api/projects.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Project documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `project documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tracks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tracks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Folders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `folders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revision history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revision history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Autosave** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `autosave`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Portable session manifests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `portable session manifests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Project documents**
+- **Tracks**
+- **Folders**
+- **Templates**
+- **Revision history**
+- **Autosave**
+- **Portable session manifests**
 
 ### Observed domain and transport source evidence
 

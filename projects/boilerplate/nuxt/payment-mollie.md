@@ -19,11 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Mollie Payments API, Components, and APM redirects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mollie Customers and SEPA/card recurring Mandates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Authorized payment capture, release, and partial refunds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mollie webhook verification and authoritative state fetch:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Chargeback handling and Settlements API reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Mollie Payments API, Components, and APM redirects`, `Mollie Customers and SEPA/card recurring Mandates`, `Authorized payment capture, release, and partial refunds`, `Mollie webhook verification and authoritative state fetch`, `Chargeback handling and Settlements API reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,11 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `mollie-payments-api-components-and-apm-redirects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mollie-customers-and-sepa-card-recurring-mandates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `authorized-payment-capture-release-and-partial-refunds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mollie-webhook-verification-and-authoritative-state-fetch`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `chargeback-handling-and-settlements-api-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -54,15 +46,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-mollie.md)) |
 | Capability Nuxt module skeleton | `module-payment-mollie-nuxt` (`@liberusoftware/module-payment-mollie-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Mollie Payments API, Components, and APM redirects** | Expose composable and Vue 3 component for `mollie payments api, components, and apm redirects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-mollie.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Mollie Customers and SEPA/card recurring Mandates** | Expose composable and Vue 3 component for `mollie customers and sepa/card recurring mandates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-mollie.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Authorized payment capture, release, and partial refunds** | Expose composable and Vue 3 component for `authorized payment capture, release, and partial refunds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-mollie.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Mollie webhook verification and authoritative state fetch** | Expose composable and Vue 3 component for `mollie webhook verification and authoritative state fetch` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-mollie.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Chargeback handling and Settlements API reconciliation** | Expose composable and Vue 3 component for `chargeback handling and settlements api reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-mollie.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Mollie Payments API, Components, and APM redirects**
+- **Mollie Customers and SEPA/card recurring Mandates**
+- **Authorized payment capture, release, and partial refunds**
+- **Mollie webhook verification and authoritative state fetch**
+- **Chargeback handling and Settlements API reconciliation**
 
 ### Observed domain and transport source evidence
 

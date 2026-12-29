@@ -89,20 +89,18 @@ The Accounting Inventory Accounting module owns accounting inventory accounting 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Perpetual/periodic methods** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `perpetual/periodic methods`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Valuation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `valuation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost layers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost layers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost of sales** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost of sales`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Landed cost** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `landed cost`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Write-downs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `write-downs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Subledger reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `subledger reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Perpetual/periodic methods**
+- **Valuation**
+- **Cost layers**
+- **Cost of sales**
+- **Landed cost**
+- **Adjustments**
+- **Write-downs**
+- **Subledger reconciliation**
 
 ### Technology delivery matrix
 

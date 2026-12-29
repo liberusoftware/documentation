@@ -18,18 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Volume:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Backlog:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deflection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **First response:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Resolution:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reopen:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transfer:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SLA:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Satisfaction:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quality:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Staffing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cost-to-serve:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Volume`, `Backlog`, `Deflection`, `First response`, `Resolution`, `Reopen`, `Transfer`, `SLA`, `Satisfaction`, `Quality`, `Staffing`, `Cost-to-serve`.
 
 ## 3. Nuxt 4 implementation
 
@@ -40,18 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `volume`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `backlog`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deflection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `first-response`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `resolution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reopen`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transfer`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sla`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `satisfaction`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quality`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `staffing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cost-to-serve`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -82,22 +60,21 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/service-analytics.md)) |
 | Capability Nuxt module skeleton | [`module-crm-service-analytics-nuxt`](https://github.com/liberusoftware/module-crm-service-analytics-nuxt) (`@liberusoftware/module-crm-service-analytics-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Volume** | Expose composable and Vue 3 component for `volume` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Backlog** | Expose composable and Vue 3 component for `backlog` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Deflection** | Expose composable and Vue 3 component for `deflection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **First response** | Expose composable and Vue 3 component for `first response` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Resolution** | Expose composable and Vue 3 component for `resolution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reopen** | Expose composable and Vue 3 component for `reopen` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Transfer** | Expose composable and Vue 3 component for `transfer` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **SLA** | Expose composable and Vue 3 component for `sla` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Satisfaction** | Expose composable and Vue 3 component for `satisfaction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Quality** | Expose composable and Vue 3 component for `quality` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Staffing** | Expose composable and Vue 3 component for `staffing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Cost-to-serve** | Expose composable and Vue 3 component for `cost-to-serve` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/service-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Volume**
+- **Backlog**
+- **Deflection**
+- **First response**
+- **Resolution**
+- **Reopen**
+- **Transfer**
+- **SLA**
+- **Satisfaction**
+- **Quality**
+- **Staffing**
+- **Cost-to-serve**
 
 ### Observed domain and transport source evidence
 

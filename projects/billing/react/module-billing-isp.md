@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Access services:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Coverage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Installation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **RADIUS/AAA:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Usage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Equipment:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Network adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Access services`, `Coverage`, `Installation`, `RADIUS/AAA`, `Usage`, `Equipment`, `Network adapters`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `access-services`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `coverage`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `installation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `radius-aaa`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `usage`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `equipment`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `network-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-billing-isp-react-inertia`](https://github.com/liberusoftware/module-billing-isp-react-inertia) (`@liberusoftware/module-billing-isp-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-billing-isp.md) · [Core plan](../core/module-billing-isp.md) · [API plan](../api/module-billing-isp.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Access services** | Render `access services` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Coverage** | Render `coverage` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Installation** | Render `installation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **RADIUS/AAA** | Render `radius/aaa` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Usage** | Render `usage` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Equipment** | Render `equipment` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Network adapters** | Render `network adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Access services**
+- **Coverage**
+- **Installation**
+- **RADIUS/AAA**
+- **Usage**
+- **Equipment**
+- **Network adapters**
 
 ### Observed domain and transport source evidence
 

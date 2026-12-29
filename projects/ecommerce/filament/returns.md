@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Eligibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Self-service requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reasons:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Authorization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Labels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Receipts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inspection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disposition:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exchange:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Eligibility`, `Self-service requests`, `Reasons`, `Authorization`, `Labels`, `Receipts`, `Inspection`, `Disposition`, `Exchange`, `Status`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `eligibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `self-service-requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reasons`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `authorization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `labels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `receipts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inspection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disposition`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exchange`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-returns-filament`](https://github.com/liberusoftware/module-ecommerce-returns-filament) (`liberusoftware/ecommerce-returns-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/returns.md) · [API plan](../api/returns.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Eligibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `eligibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Self-service requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `self-service requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reasons** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reasons`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authorization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authorization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Labels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `labels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Receipts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inspection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inspection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disposition** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disposition`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exchange** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exchange`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Eligibility**
+- **Self-service requests**
+- **Reasons**
+- **Authorization**
+- **Labels**
+- **Receipts**
+- **Inspection**
+- **Disposition**
+- **Exchange**
+- **Status**
 
 ### Observed domain and transport source evidence
 

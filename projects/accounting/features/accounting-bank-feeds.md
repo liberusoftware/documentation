@@ -90,21 +90,19 @@ The Accounting Bank Feeds module owns accounting bank feeds domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Consent/connections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent/connections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Institutions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `institutions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Account mapping** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `account mapping`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cursors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cursors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Imports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `imports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Duplicates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `duplicates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pending/posted state** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pending/posted state`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Health** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `health`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Consent/connections**
+- **Institutions**
+- **Account mapping**
+- **Cursors**
+- **Imports**
+- **Duplicates**
+- **Pending/posted state**
+- **Health**
+- **Provider adapters**
 
 ### Technology delivery matrix
 

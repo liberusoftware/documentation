@@ -37,15 +37,14 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [PAYMENT
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-paddle.md)) |
 | Capability React Native module skeleton | `module-payment-paddle-react-native` (`@liberusoftware/module-payment-paddle-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Progressive mobile list/detail/sheet flow for `paddle billing transactions and merchant-of-record checkout` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Paddle adjustments for full/partial refunds and credits** | Progressive mobile list/detail/sheet flow for `paddle adjustments for full/partial refunds and credits` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Customer saved payment methods and subscription bridge** | Progressive mobile list/detail/sheet flow for `customer saved payment methods and subscription bridge` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Paddle-Signature ts/h1 HMAC webhook verification** | Progressive mobile list/detail/sheet flow for `paddle-signature ts/h1 hmac webhook verification` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Tax, Merchant-of-Record fee, and payout reconciliation** | Progressive mobile list/detail/sheet flow for `tax, merchant-of-record fee, and payout reconciliation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Paddle adjustments for full/partial refunds and credits**
+- **Customer saved payment methods and subscription bridge**
+- **Paddle-Signature ts/h1 HMAC webhook verification**
+- **Tax, Merchant-of-Record fee, and payout reconciliation**
 
 ### Observed domain and transport source evidence
 

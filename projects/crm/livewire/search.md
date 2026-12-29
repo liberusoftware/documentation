@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Permission-aware global search:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Saved views:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Related-record search:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recents:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suggestions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Index reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Permission-aware global search`, `Saved views`, `Filters`, `Related-record search`, `Recents`, `Suggestions`, `Index reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `permission-aware-global-search`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `saved-views`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `related-record-search`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recents`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suggestions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `index-reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/search.md) · [API plan](../api/search.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Permission-aware global search** | Expose a focused Livewire 4 component and namespaced Blade default view for `permission-aware global search` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Saved views** | Expose a focused Livewire 4 component and namespaced Blade default view for `saved views` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Related-record search** | Expose a focused Livewire 4 component and namespaced Blade default view for `related-record search` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recents** | Expose a focused Livewire 4 component and namespaced Blade default view for `recents` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suggestions** | Expose a focused Livewire 4 component and namespaced Blade default view for `suggestions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Index reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `index reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-aware global search**
+- **Saved views**
+- **Filters**
+- **Related-record search**
+- **Recents**
+- **Suggestions**
+- **Index reconciliation**
 
 ### Observed domain and transport source evidence
 

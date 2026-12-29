@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Agency/payee balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Due dates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agency/payee balances`, `Due dates`, `Payments`, `Allocations`, `Exceptions`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `agency-payee-balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `due-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-payroll-liabilities-filament`](https://github.com/liberusoftware/module-accounting-payroll-liabilities-filament) (`liberusoftware/accounting-payroll-liabilities-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payroll-liabilities.md) · [API plan](../api/payroll-liabilities.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Agency/payee balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agency/payee balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Due dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `due dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agency/payee balances**
+- **Due dates**
+- **Payments**
+- **Allocations**
+- **Exceptions**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

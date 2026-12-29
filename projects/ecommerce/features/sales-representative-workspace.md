@@ -94,19 +94,17 @@ The Sales Representative Workspace module owns Assigned companies, assisted orde
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Assigned companies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assigned companies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assisted orders/quotes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assisted orders/quotes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Account pricing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `account pricing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Activity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `activity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Order status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `order status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Territory permissions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `territory permissions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Assigned companies**
+- **Assisted orders/quotes**
+- **Account pricing**
+- **Activity**
+- **Approvals**
+- **Order status**
+- **Territory permissions**
 
 ### Technology delivery matrix
 

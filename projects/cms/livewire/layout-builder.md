@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Regions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Grids:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Drag/drop composition:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Type defaults:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Per-record overrides:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Responsive settings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Permissions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Regions`, `Grids`, `Sections`, `Drag/drop composition`, `Type defaults`, `Per-record overrides`, `Responsive settings`, `Permissions`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `regions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `grids`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `drag-drop-composition`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `type-defaults`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `per-record-overrides`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `responsive-settings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `permissions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/layout-builder.md) · [API plan](../api/layout-builder.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Regions** | Expose a focused Livewire 4 component and namespaced Blade default view for `regions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Grids** | Expose a focused Livewire 4 component and namespaced Blade default view for `grids` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sections** | Expose a focused Livewire 4 component and namespaced Blade default view for `sections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drag/drop composition** | Expose a focused Livewire 4 component and namespaced Blade default view for `drag/drop composition` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Type defaults** | Expose a focused Livewire 4 component and namespaced Blade default view for `type defaults` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Per-record overrides** | Expose a focused Livewire 4 component and namespaced Blade default view for `per-record overrides` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Responsive settings** | Expose a focused Livewire 4 component and namespaced Blade default view for `responsive settings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Permissions** | Expose a focused Livewire 4 component and namespaced Blade default view for `permissions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Regions**
+- **Grids**
+- **Sections**
+- **Drag/drop composition**
+- **Type defaults**
+- **Per-record overrides**
+- **Responsive settings**
+- **Permissions**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Duties/import taxes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Landed cost estimates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Restrictions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Harmonized codes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Origin:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Importer policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Customs documents:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Duties/import taxes`, `Landed cost estimates`, `Restrictions`, `Harmonized codes`, `Origin`, `Importer policy`, `Customs documents`, `Adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `duties-import-taxes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `landed-cost-estimates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `restrictions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `harmonized-codes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `origin`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `importer-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `customs-documents`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cross-border.md) · [API plan](../api/cross-border.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Duties/import taxes** | Expose a focused Livewire 4 component and namespaced Blade default view for `duties/import taxes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Landed cost estimates** | Expose a focused Livewire 4 component and namespaced Blade default view for `landed cost estimates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Restrictions** | Expose a focused Livewire 4 component and namespaced Blade default view for `restrictions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Harmonized codes** | Expose a focused Livewire 4 component and namespaced Blade default view for `harmonized codes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Origin** | Expose a focused Livewire 4 component and namespaced Blade default view for `origin` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Importer policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `importer policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Customs documents** | Expose a focused Livewire 4 component and namespaced Blade default view for `customs documents` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Duties/import taxes**
+- **Landed cost estimates**
+- **Restrictions**
+- **Harmonized codes**
+- **Origin**
+- **Importer policy**
+- **Customs documents**
+- **Adapters**
 
 ### Observed domain and transport source evidence
 

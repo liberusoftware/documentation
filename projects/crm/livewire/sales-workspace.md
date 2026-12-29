@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Prioritized seller feed:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Leads/deals inbox:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Overdue/risk indicators:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Next best action:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Daily agenda:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quick updates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Contextual customer history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Prioritized seller feed`, `Leads/deals inbox`, `Overdue/risk indicators`, `Next best action`, `Daily agenda`, `Quick updates`, `Contextual customer history`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `prioritized-seller-feed`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `leads-deals-inbox`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `overdue-risk-indicators`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `next-best-action`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `daily-agenda`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quick-updates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `contextual-customer-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/sales-workspace.md) · [API plan](../api/sales-workspace.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Prioritized seller feed** | Expose a focused Livewire 4 component and namespaced Blade default view for `prioritized seller feed` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Leads/deals inbox** | Expose a focused Livewire 4 component and namespaced Blade default view for `leads/deals inbox` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Overdue/risk indicators** | Expose a focused Livewire 4 component and namespaced Blade default view for `overdue/risk indicators` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Next best action** | Expose a focused Livewire 4 component and namespaced Blade default view for `next best action` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Daily agenda** | Expose a focused Livewire 4 component and namespaced Blade default view for `daily agenda` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quick updates** | Expose a focused Livewire 4 component and namespaced Blade default view for `quick updates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Contextual customer history** | Expose a focused Livewire 4 component and namespaced Blade default view for `contextual customer history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Prioritized seller feed**
+- **Leads/deals inbox**
+- **Overdue/risk indicators**
+- **Next best action**
+- **Daily agenda**
+- **Quick updates**
+- **Contextual customer history**
 
 ### Observed domain and transport source evidence
 

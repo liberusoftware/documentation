@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Plans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Triggers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Frequencies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Meter rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Forecasts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Generation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Optimization:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Plans`, `Triggers`, `Frequencies`, `Meter rules`, `Forecasts`, `Generation`, `Optimization`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `plans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `triggers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `frequencies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `meter-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `forecasts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `generation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `optimization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) (or `/api/v1` parity on `project-maintenance-laravel-go` / `project-maintenance-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/preventative-maintenance.md)) |
 | Capability Nuxt module skeleton | [`module-maintenance-preventative-maintenance-nuxt`](https://github.com/liberusoftware/module-maintenance-preventative-maintenance-nuxt) (`@liberusoftware/module-maintenance-preventative-maintenance-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Plans** | Expose composable and Vue 3 component for `plans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/preventative-maintenance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Triggers** | Expose composable and Vue 3 component for `triggers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/preventative-maintenance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Frequencies** | Expose composable and Vue 3 component for `frequencies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/preventative-maintenance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Meter rules** | Expose composable and Vue 3 component for `meter rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/preventative-maintenance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Forecasts** | Expose composable and Vue 3 component for `forecasts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/preventative-maintenance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Generation** | Expose composable and Vue 3 component for `generation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/preventative-maintenance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Optimization** | Expose composable and Vue 3 component for `optimization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/preventative-maintenance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Plans**
+- **Triggers**
+- **Frequencies**
+- **Meter rules**
+- **Forecasts**
+- **Generation**
+- **Optimization**
 
 ### Observed domain and transport source evidence
 

@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Agent presence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capacity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Skills:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Supervisor views:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Whisper/barge policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quality review:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Workforce demand:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Queue SLA:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Overflow:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agent presence`, `Capacity`, `Skills`, `Routing`, `Supervisor views`, `Whisper/barge policy`, `Quality review`, `Workforce demand`, `Queue SLA`, `Overflow`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `agent-presence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `capacity`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `skills`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `routing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `supervisor-views`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `whisper-barge-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `quality-review`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `workforce-demand`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `queue-sla`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `overflow`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-contact-center-react-inertia`](https://github.com/liberusoftware/module-crm-contact-center-react-inertia) (`@liberusoftware/module-crm-contact-center-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-contact-center.md) · [Core plan](../core/crm-contact-center.md) · [API plan](../api/crm-contact-center.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Agent presence** | Render `agent presence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Capacity** | Render `capacity` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Skills** | Render `skills` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Routing** | Render `routing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Supervisor views** | Render `supervisor views` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Whisper/barge policy** | Render `whisper/barge policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Quality review** | Render `quality review` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Workforce demand** | Render `workforce demand` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Queue SLA** | Render `queue sla` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Overflow** | Render `overflow` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agent presence**
+- **Capacity**
+- **Skills**
+- **Routing**
+- **Supervisor views**
+- **Whisper/barge policy**
+- **Quality review**
+- **Workforce demand**
+- **Queue SLA**
+- **Overflow**
 
 ### Observed domain and transport source evidence
 

@@ -31,16 +31,15 @@ Test impulses, silence, finite outputs, parameter smoothing and CPU limits. Veri
 | Capability Filament package | [`module-music-effects-filament`](https://github.com/liberusoftware/module-music-effects-filament) (`liberusoftware/music-effects-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/effects.md) · [API plan](../api/effects.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **EQ** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `eq`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dynamics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dynamics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delay** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delay`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reverb** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reverb`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Modulation effects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `modulation effects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Independently designed amp/cabinet processing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `independently designed amp/cabinet processing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **EQ**
+- **Dynamics**
+- **Delay**
+- **Reverb**
+- **Modulation effects**
+- **Independently designed amp/cabinet processing**
 
 ### Observed domain and transport source evidence
 

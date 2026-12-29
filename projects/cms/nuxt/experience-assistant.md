@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Layout/block suggestions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Brand/design constraints:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Responsive/accessibility checks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preview:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Layout/block suggestions`, `Brand/design constraints`, `Responsive/accessibility checks`, `Preview`, `Approval`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `layout-block-suggestions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `brand-design-constraints`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `responsive-accessibility-checks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preview`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/experience-assistant.md)) |
 | Capability Nuxt module skeleton | [`module-cms-experience-assistant-nuxt`](https://github.com/liberusoftware/module-cms-experience-assistant-nuxt) (`@liberusoftware/module-cms-experience-assistant-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Layout/block suggestions** | Expose composable and Vue 3 component for `layout/block suggestions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/experience-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Brand/design constraints** | Expose composable and Vue 3 component for `brand/design constraints` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/experience-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Responsive/accessibility checks** | Expose composable and Vue 3 component for `responsive/accessibility checks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/experience-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Preview** | Expose composable and Vue 3 component for `preview` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/experience-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/experience-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Layout/block suggestions**
+- **Brand/design constraints**
+- **Responsive/accessibility checks**
+- **Preview**
+- **Approval**
 
 ### Observed domain and transport source evidence
 

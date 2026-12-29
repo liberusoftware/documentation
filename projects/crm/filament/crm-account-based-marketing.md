@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Target accounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tiers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Buying committees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Intent:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Engagement rollups:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Account audiences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Plays:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Coverage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pipeline influence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Measurement:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Target accounts`, `Tiers`, `Buying committees`, `Intent`, `Engagement rollups`, `Account audiences`, `Plays`, `Coverage`, `Pipeline influence`, `Measurement`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `target-accounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tiers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `buying-committees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `intent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `engagement-rollups`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `account-audiences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `plays`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `coverage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pipeline-influence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `measurement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-account-based-marketing-filament`](https://github.com/liberusoftware/module-crm-account-based-marketing-filament) (`liberusoftware/crm-account-based-marketing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-account-based-marketing.md) · [API plan](../api/crm-account-based-marketing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Target accounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `target accounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tiers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tiers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Buying committees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `buying committees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Intent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `intent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Engagement rollups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `engagement rollups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Account audiences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account audiences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Plays** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `plays`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Coverage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `coverage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pipeline influence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pipeline influence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Measurement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `measurement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Target accounts**
+- **Tiers**
+- **Buying committees**
+- **Intent**
+- **Engagement rollups**
+- **Account audiences**
+- **Plays**
+- **Coverage**
+- **Pipeline influence**
+- **Measurement**
 
 ### Observed domain and transport source evidence
 

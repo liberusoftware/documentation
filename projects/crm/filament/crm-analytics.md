@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Governed datasets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dashboards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pivots:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Funnels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cohorts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Goals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Row-level access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Metric lineage:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed datasets`, `Dashboards`, `Reports`, `Pivots`, `Funnels`, `Cohorts`, `Goals`, `Schedules`, `Exports`, `Row-level access`, `Metric lineage`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `governed-datasets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dashboards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pivots`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `funnels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cohorts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `goals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `row-level-access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `metric-lineage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-analytics-filament`](https://github.com/liberusoftware/module-crm-analytics-filament) (`liberusoftware/crm-analytics-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-analytics.md) · [API plan](../api/crm-analytics.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Governed datasets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `governed datasets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dashboards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dashboards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pivots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pivots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Funnels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `funnels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cohorts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cohorts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Goals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `goals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Row-level access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `row-level access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Metric lineage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `metric lineage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed datasets**
+- **Dashboards**
+- **Reports**
+- **Pivots**
+- **Funnels**
+- **Cohorts**
+- **Goals**
+- **Schedules**
+- **Exports**
+- **Row-level access**
+- **Metric lineage**
 
 ### Observed domain and transport source evidence
 

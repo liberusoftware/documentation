@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **First/last/multi-touch models:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Campaign members:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Source normalization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **UTM/click IDs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Offline conversions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Influence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cost allocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Model comparison:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `First/last/multi-touch models`, `Campaign members`, `Source normalization`, `UTM/click IDs`, `Offline conversions`, `Influence`, `Cost allocation`, `Model comparison`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `first-last-multi-touch-models`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `campaign-members`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `source-normalization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `utm-click-ids`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `offline-conversions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `influence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cost-allocation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `model-comparison`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-attribution-vue-inertia`](https://github.com/liberusoftware/module-crm-attribution-vue-inertia) (`@liberusoftware/module-crm-attribution-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/attribution.md) · [Core plan](../core/attribution.md) · [API plan](../api/attribution.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **First/last/multi-touch models** | Render `first/last/multi-touch models` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Campaign members** | Render `campaign members` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Source normalization** | Render `source normalization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **UTM/click IDs** | Render `utm/click ids` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Offline conversions** | Render `offline conversions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Influence** | Render `influence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cost allocation** | Render `cost allocation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Model comparison** | Render `model comparison` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **First/last/multi-touch models**
+- **Campaign members**
+- **Source normalization**
+- **UTM/click IDs**
+- **Offline conversions**
+- **Influence**
+- **Cost allocation**
+- **Model comparison**
 
 ### Observed domain and transport source evidence
 

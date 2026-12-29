@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Redirect records:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Imports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Automatic slug-change redirects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Chains/loops:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hit counts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **404 suggestions:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Redirect records`, `Imports`, `Automatic slug-change redirects`, `Chains/loops`, `Hit counts`, `Expiry`, `404 suggestions`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `redirect-records`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `imports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `automatic-slug-change-redirects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `chains-loops`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hit-counts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `404-suggestions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-redirects-filament`](https://github.com/liberusoftware/module-cms-redirects-filament) (`liberusoftware/cms-redirects-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/redirects.md) · [API plan](../api/redirects.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Redirect records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redirect records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Imports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `imports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Automatic slug-change redirects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `automatic slug-change redirects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Chains/loops** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chains/loops`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hit counts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hit counts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **404 suggestions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `404 suggestions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Redirect records**
+- **Imports**
+- **Automatic slug-change redirects**
+- **Chains/loops**
+- **Hit counts**
+- **Expiry**
+- **404 suggestions**
 
 ### Observed domain and transport source evidence
 

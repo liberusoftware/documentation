@@ -19,13 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Affiliate program and commission tier rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Partner applications, KYC/tax readiness, and approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tracking links, campaign parameters, and promo codes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Authoritative conversion ingestion and hold ledger:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Automated refund, cancellation, and dispute clawbacks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Self-referral, velocity, and fraud screening:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payout approval batches and settlement handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Affiliate program and commission tier rules`, `Partner applications, KYC/tax readiness, and approval`, `Tracking links, campaign parameters, and promo codes`, `Authoritative conversion ingestion and hold ledger`, `Automated refund, cancellation, and dispute clawbacks`, `Self-referral, velocity, and fraud screening`, `Payout approval batches and settlement handoff`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,13 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `affiliate-program-and-commission-tier-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `partner-applications-kyc-tax-readiness-and-approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tracking-links-campaign-parameters-and-promo-codes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `authoritative-conversion-ingestion-and-hold-ledger`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `automated-refund-cancellation-and-dispute-clawbacks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `self-referral-velocity-and-fraud-screening`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payout-approval-batches-and-settlement-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -58,17 +46,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/affiliates.md)) |
 | Capability Nuxt module skeleton | `module-affiliates-nuxt` (`@liberusoftware/module-affiliates-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Affiliate program and commission tier rules** | Expose composable and Vue 3 component for `affiliate program and commission tier rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliates.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Partner applications, KYC/tax readiness, and approval** | Expose composable and Vue 3 component for `partner applications, kyc/tax readiness, and approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliates.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Tracking links, campaign parameters, and promo codes** | Expose composable and Vue 3 component for `tracking links, campaign parameters, and promo codes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliates.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Authoritative conversion ingestion and hold ledger** | Expose composable and Vue 3 component for `authoritative conversion ingestion and hold ledger` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliates.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Automated refund, cancellation, and dispute clawbacks** | Expose composable and Vue 3 component for `automated refund, cancellation, and dispute clawbacks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliates.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Self-referral, velocity, and fraud screening** | Expose composable and Vue 3 component for `self-referral, velocity, and fraud screening` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliates.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Payout approval batches and settlement handoff** | Expose composable and Vue 3 component for `payout approval batches and settlement handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliates.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliate program and commission tier rules**
+- **Partner applications, KYC/tax readiness, and approval**
+- **Tracking links, campaign parameters, and promo codes**
+- **Authoritative conversion ingestion and hold ledger**
+- **Automated refund, cancellation, and dispute clawbacks**
+- **Self-referral, velocity, and fraud screening**
+- **Payout approval batches and settlement handoff**
 
 ### Observed domain and transport source evidence
 

@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Contact:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Addresses:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery/pickup:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Discounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gift/store credit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Review:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Idempotency:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order placement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Contact`, `Addresses`, `Delivery/pickup`, `Tax`, `Discounts`, `Gift/store credit`, `Payment`, `Consent`, `Review`, `Idempotency`, `Order placement`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `contact`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `addresses`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-pickup`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `discounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gift-store-credit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `review`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `idempotency`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-placement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/checkout.md) · [API plan](../api/checkout.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Contact** | Expose a focused Livewire 4 component and namespaced Blade default view for `contact` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Addresses** | Expose a focused Livewire 4 component and namespaced Blade default view for `addresses` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery/pickup** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery/pickup` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Discounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `discounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gift/store credit** | Expose a focused Livewire 4 component and namespaced Blade default view for `gift/store credit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payment** | Expose a focused Livewire 4 component and namespaced Blade default view for `payment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Review** | Expose a focused Livewire 4 component and namespaced Blade default view for `review` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Idempotency** | Expose a focused Livewire 4 component and namespaced Blade default view for `idempotency` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order placement** | Expose a focused Livewire 4 component and namespaced Blade default view for `order placement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contact**
+- **Addresses**
+- **Delivery/pickup**
+- **Tax**
+- **Discounts**
+- **Gift/store credit**
+- **Payment**
+- **Consent**
+- **Review**
+- **Idempotency**
+- **Order placement**
 
 ### Observed domain and transport source evidence
 

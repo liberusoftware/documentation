@@ -100,20 +100,18 @@ The Affiliate Management module owns Affiliates, applications, links, campaigns,
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Affiliates and partner profiles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `affiliates and partner profiles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Applications and onboarding approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `applications and onboarding approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Links, promo codes, and campaigns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `links, promo codes, and campaigns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Clicks and first-party touch attribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `clicks and first-party touch attribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conversions and cross-product clawback ledger** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conversions and cross-product clawback ledger`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Commission rules and tiered calculation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commission rules and tiered calculation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payout approvals/exports via PayoutSettlementContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payout approvals/exports via payoutsettlementcontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Disputes, fraud controls, assets, and partner portal** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disputes, fraud controls, assets, and partner portal`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Affiliates and partner profiles**
+- **Applications and onboarding approval**
+- **Links, promo codes, and campaigns**
+- **Clicks and first-party touch attribution**
+- **Conversions and cross-product clawback ledger**
+- **Commission rules and tiered calculation**
+- **Payout approvals/exports via PayoutSettlementContract**
+- **Disputes, fraud controls, assets, and partner portal**
 
 ### Technology delivery matrix
 

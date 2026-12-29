@@ -88,19 +88,17 @@ The Module Cms Regions And Widgets module owns module cms regions and widgets do
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Theme regions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `theme regions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reusable widgets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reusable widgets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Placement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `placement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ordering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ordering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Visibility by route/context/audience** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `visibility by route/context/audience`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Caching** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `caching`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Theme regions**
+- **Reusable widgets**
+- **Placement**
+- **Ordering**
+- **Visibility by route/context/audience**
+- **Schedules**
+- **Caching**
 
 ### Technology delivery matrix
 

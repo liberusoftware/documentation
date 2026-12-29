@@ -88,19 +88,17 @@ The Accounting E Invoicing module owns accounting e invoicing domain behavior. I
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Structured invoice/credit formats** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `structured invoice/credit formats`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax-ID validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax-id validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Network/provider routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `network/provider routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Signatures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `signatures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery/receipt status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery/receipt status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Archival** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `archival`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Structured invoice/credit formats**
+- **Tax-ID validation**
+- **Network/provider routing**
+- **Signatures**
+- **Delivery/receipt status**
+- **Archival**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

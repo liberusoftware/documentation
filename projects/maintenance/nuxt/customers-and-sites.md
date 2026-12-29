@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Customers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contacts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sites:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Access details:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Hazards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Service windows:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Customers`, `Contacts`, `Sites`, `Locations`, `Access details`, `Hazards`, `Service windows`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `customers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contacts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sites`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `access-details`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `hazards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `service-windows`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) (or `/api/v1` parity on `project-maintenance-laravel-go` / `project-maintenance-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/customers-and-sites.md)) |
 | Capability Nuxt module skeleton | [`module-maintenance-customers-and-sites-nuxt`](https://github.com/liberusoftware/module-maintenance-customers-and-sites-nuxt) (`@liberusoftware/module-maintenance-customers-and-sites-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Customers** | Expose composable and Vue 3 component for `customers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customers-and-sites.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Contacts** | Expose composable and Vue 3 component for `contacts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customers-and-sites.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Sites** | Expose composable and Vue 3 component for `sites` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customers-and-sites.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Locations** | Expose composable and Vue 3 component for `locations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customers-and-sites.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Access details** | Expose composable and Vue 3 component for `access details` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customers-and-sites.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Hazards** | Expose composable and Vue 3 component for `hazards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customers-and-sites.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Service windows** | Expose composable and Vue 3 component for `service windows` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customers-and-sites.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customers**
+- **Contacts**
+- **Sites**
+- **Locations**
+- **Access details**
+- **Hazards**
+- **Service windows**
 
 ### Observed domain and transport source evidence
 

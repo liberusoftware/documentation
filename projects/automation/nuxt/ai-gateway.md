@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Provider contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Model catalog:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fallback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Structured output:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tool policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Usage metering:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider contracts`, `Model catalog`, `Routing`, `Fallback`, `Structured output`, `Tool policy`, `Usage metering`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `provider-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `model-catalog`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fallback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `structured-output`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tool-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `usage-metering`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-automation-laravel-api`](https://github.com/liberusoftware/project-automation-laravel-api) (or `/api/v1` parity on `project-automation-laravel-go` / `project-automation-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/ai-gateway.md)) |
 | Capability Nuxt module skeleton | [`module-automation-ai-gateway-nuxt`](https://github.com/liberusoftware/module-automation-ai-gateway-nuxt) (`@liberusoftware/module-automation-ai-gateway-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Provider contracts** | Expose composable and Vue 3 component for `provider contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Model catalog** | Expose composable and Vue 3 component for `model catalog` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Routing** | Expose composable and Vue 3 component for `routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Fallback** | Expose composable and Vue 3 component for `fallback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Structured output** | Expose composable and Vue 3 component for `structured output` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Tool policy** | Expose composable and Vue 3 component for `tool policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Usage metering** | Expose composable and Vue 3 component for `usage metering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider contracts**
+- **Model catalog**
+- **Routing**
+- **Fallback**
+- **Structured output**
+- **Tool policy**
+- **Usage metering**
 
 ### Observed domain and transport source evidence
 

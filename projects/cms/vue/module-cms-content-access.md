@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Per-site/type/record/field visibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audience rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scheduled access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Private links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Content partitioning:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preview authorization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Per-site/type/record/field visibility`, `Audience rules`, `Scheduled access`, `Private links`, `Content partitioning`, `Preview authorization`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `per-site-type-record-field-visibility`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `audience-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `scheduled-access`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `private-links`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `content-partitioning`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `preview-authorization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-content-access-vue-inertia`](https://github.com/liberusoftware/module-cms-content-access-vue-inertia) (`@liberusoftware/module-cms-content-access-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-cms-content-access.md) · [Core plan](../core/module-cms-content-access.md) · [API plan](../api/module-cms-content-access.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Per-site/type/record/field visibility** | Render `per-site/type/record/field visibility` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Audience rules** | Render `audience rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Scheduled access** | Render `scheduled access` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Private links** | Render `private links` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Content partitioning** | Render `content partitioning` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Preview authorization** | Render `preview authorization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Per-site/type/record/field visibility**
+- **Audience rules**
+- **Scheduled access**
+- **Private links**
+- **Content partitioning**
+- **Preview authorization**
 
 ### Observed domain and transport source evidence
 

@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Internal/public articles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Categories:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Versions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Review/approval:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Localization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Search:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Feedback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Case linking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Suggested answers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Stale-content controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Internal/public articles`, `Categories`, `Versions`, `Review/approval`, `Localization`, `Search`, `Feedback`, `Case linking`, `Suggested answers`, `Stale-content controls`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `internal-public-articles`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `categories`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `versions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `review-approval`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `localization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `search`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `feedback`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `case-linking`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `suggested-answers`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `stale-content-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-knowledge-react-inertia`](https://github.com/liberusoftware/module-crm-knowledge-react-inertia) (`@liberusoftware/module-crm-knowledge-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-knowledge.md) · [Core plan](../core/crm-knowledge.md) · [API plan](../api/crm-knowledge.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Internal/public articles** | Render `internal/public articles` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Categories** | Render `categories` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Versions** | Render `versions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Review/approval** | Render `review/approval` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Localization** | Render `localization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Search** | Render `search` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Feedback** | Render `feedback` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Case linking** | Render `case linking` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Suggested answers** | Render `suggested answers` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Stale-content controls** | Render `stale-content controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Internal/public articles**
+- **Categories**
+- **Versions**
+- **Review/approval**
+- **Localization**
+- **Search**
+- **Feedback**
+- **Case linking**
+- **Suggested answers**
+- **Stale-content controls**
 
 ### Observed domain and transport source evidence
 

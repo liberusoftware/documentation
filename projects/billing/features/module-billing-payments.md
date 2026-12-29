@@ -89,19 +89,17 @@ The Module Billing Payments module owns module billing payments domain behavior.
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Unified payment-contracts and payment-core integration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `unified payment-contracts and payment-core integration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Methods and vaulted payment instruments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `methods and vaulted payment instruments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mandates and Direct Debit lifecycles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mandates and direct debit lifecycles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Gateway drivers and capability discovery** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gateway drivers and capability discovery`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Capture and allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capture and allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Refunds and disputes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `refunds and disputes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Unified payment-contracts and payment-core integration**
+- **Methods and vaulted payment instruments**
+- **Mandates and Direct Debit lifecycles**
+- **Gateway drivers and capability discovery**
+- **Capture and allocation**
+- **Refunds and disputes**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Provider allowlists:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Normalized embed records:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Privacy modes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Responsive rendering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fallback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Provider allowlists`, `Normalized embed records`, `Privacy modes`, `Consent`, `Responsive rendering`, `Fallback`, `Provider adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `provider-allowlists`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `normalized-embed-records`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `privacy-modes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `responsive-rendering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fallback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-embeds.md) · [API plan](../api/module-cms-embeds.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Provider allowlists** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider allowlists` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Normalized embed records** | Expose a focused Livewire 4 component and namespaced Blade default view for `normalized embed records` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Privacy modes** | Expose a focused Livewire 4 component and namespaced Blade default view for `privacy modes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Responsive rendering** | Expose a focused Livewire 4 component and namespaced Blade default view for `responsive rendering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fallback** | Expose a focused Livewire 4 component and namespaced Blade default view for `fallback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider allowlists**
+- **Normalized embed records**
+- **Privacy modes**
+- **Consent**
+- **Responsive rendering**
+- **Fallback**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

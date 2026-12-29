@@ -91,22 +91,20 @@ The Crm Contact Center module owns crm contact center domain behavior. It is the
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Agent presence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `agent presence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Capacity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capacity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Skills** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `skills`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Supervisor views** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `supervisor views`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Whisper/barge policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `whisper/barge policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quality review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quality review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Workforce demand** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workforce demand`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Queue SLA** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `queue sla`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Overflow** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `overflow`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Agent presence**
+- **Capacity**
+- **Skills**
+- **Routing**
+- **Supervisor views**
+- **Whisper/barge policy**
+- **Quality review**
+- **Workforce demand**
+- **Queue SLA**
+- **Overflow**
 
 ### Technology delivery matrix
 

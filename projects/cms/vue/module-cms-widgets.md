@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Reusable widget areas:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dynamic query and callout widgets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Placement and visibility rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cache tags and invalidation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Theme-safe widget templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reusable widget areas`, `Dynamic query and callout widgets`, `Placement and visibility rules`, `Cache tags and invalidation`, `Theme-safe widget templates`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `reusable-widget-areas`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `dynamic-query-and-callout-widgets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `placement-and-visibility-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cache-tags-and-invalidation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `theme-safe-widget-templates`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-widgets-vue-inertia`](https://github.com/liberusoftware/module-cms-widgets-vue-inertia) (`@liberusoftware/module-cms-widgets-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-cms-widgets.md) · [Core plan](../core/module-cms-widgets.md) · [API plan](../api/module-cms-widgets.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Reusable widget areas** | Render `reusable widget areas` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Dynamic query and callout widgets** | Render `dynamic query and callout widgets` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Placement and visibility rules** | Render `placement and visibility rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cache tags and invalidation** | Render `cache tags and invalidation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Theme-safe widget templates** | Render `theme-safe widget templates` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reusable widget areas**
+- **Dynamic query and callout widgets**
+- **Placement and visibility rules**
+- **Cache tags and invalidation**
+- **Theme-safe widget templates**
 
 ### Observed domain and transport source evidence
 

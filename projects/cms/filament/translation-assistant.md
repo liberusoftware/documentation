@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Draft translations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Glossary/style enforcement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider/model provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft translations`, `Glossary/style enforcement`, `Confidence`, `Review`, `Provider/model provenance`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `draft-translations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `glossary-style-enforcement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-model-provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-translation-assistant-filament`](https://github.com/liberusoftware/module-cms-translation-assistant-filament) (`liberusoftware/cms-translation-assistant-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/translation-assistant.md) · [API plan](../api/translation-assistant.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Draft translations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `draft translations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Glossary/style enforcement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `glossary/style enforcement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider/model provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider/model provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft translations**
+- **Glossary/style enforcement**
+- **Confidence**
+- **Review**
+- **Provider/model provenance**
 
 ### Observed domain and transport source evidence
 

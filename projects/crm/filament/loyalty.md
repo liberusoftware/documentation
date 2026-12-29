@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Programs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tiers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Points ledger:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Earning/redemption rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rewards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partner activity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Liabilities export:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fraud controls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Member statements:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Programs`, `Tiers`, `Points ledger`, `Earning/redemption rules`, `Rewards`, `Expiry`, `Partner activity`, `Liabilities export`, `Fraud controls`, `Member statements`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `programs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tiers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `points-ledger`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `earning-redemption-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rewards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partner-activity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `liabilities-export`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fraud-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `member-statements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-loyalty-filament`](https://github.com/liberusoftware/module-crm-loyalty-filament) (`liberusoftware/crm-loyalty-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/loyalty.md) · [API plan](../api/loyalty.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Programs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `programs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tiers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tiers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Points ledger** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `points ledger`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Earning/redemption rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `earning/redemption rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rewards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rewards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partner activity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partner activity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Liabilities export** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `liabilities export`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fraud controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fraud controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Member statements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `member statements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Programs**
+- **Tiers**
+- **Points ledger**
+- **Earning/redemption rules**
+- **Rewards**
+- **Expiry**
+- **Partner activity**
+- **Liabilities export**
+- **Fraud controls**
+- **Member statements**
 
 ### Observed domain and transport source evidence
 

@@ -19,12 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **WebAuthn registration ceremonies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discoverable credentials and passwordless sign-in:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cryptographic step-up authentication:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attestation and signature-counter clone detection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Passkey lifecycle, naming, and revocation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Account recovery and security audit evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `WebAuthn registration ceremonies`, `Discoverable credentials and passwordless sign-in`, `Cryptographic step-up authentication`, `Attestation and signature-counter clone detection`, `Passkey lifecycle, naming, and revocation`, `Account recovery and security audit evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -35,12 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `webauthn-registration-ceremonies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discoverable-credentials-and-passwordless-sign-in`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cryptographic-step-up-authentication`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attestation-and-signature-counter-clone-detection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `passkey-lifecycle-naming-and-revocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `account-recovery-and-security-audit-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -57,16 +47,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-passkeys-filament` (`liberusoftware/passkeys-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/passkeys.md) · [API plan](../api/passkeys.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **WebAuthn registration ceremonies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `webauthn registration ceremonies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discoverable credentials and passwordless sign-in** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discoverable credentials and passwordless sign-in`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cryptographic step-up authentication** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cryptographic step-up authentication`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attestation and signature-counter clone detection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attestation and signature-counter clone detection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Passkey lifecycle, naming, and revocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `passkey lifecycle, naming, and revocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Account recovery and security audit evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account recovery and security audit evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WebAuthn registration ceremonies**
+- **Discoverable credentials and passwordless sign-in**
+- **Cryptographic step-up authentication**
+- **Attestation and signature-counter clone detection**
+- **Passkey lifecycle, naming, and revocation**
+- **Account recovery and security audit evidence**
 
 ### Observed domain and transport source evidence
 

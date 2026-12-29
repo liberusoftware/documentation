@@ -55,15 +55,14 @@ This optional Filament 5 package presents exactly one new Liberu cross-product m
 | Capability Filament package | [`module-planned-liberu-executive-insights-0532ffee-filament`](https://github.com/liberusoftware/module-planned-liberu-executive-insights-0532ffee-filament) (`liberusoftware/planned-liberu-executive-insights-0532ffee-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/executive-insights.md) · [API plan](../api/executive-insights.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Metric registry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `metric registry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cross-product projections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cross-product projections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence drill-through** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence drill-through`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Decision snapshots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `decision snapshots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Data-quality operations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `data-quality operations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Metric registry**
+- **Cross-product projections**
+- **Evidence drill-through**
+- **Decision snapshots**
+- **Data-quality operations**
 
 ### Observed domain and transport source evidence
 

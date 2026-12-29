@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Posts/articles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Authors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Excerpts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Series:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Categories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tags:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Featured content:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Related content:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Archives:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Posts/articles`, `Authors`, `Excerpts`, `Series`, `Categories`, `Tags`, `Featured content`, `Related content`, `Archives`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `posts-articles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `authors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `excerpts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `series`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `categories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tags`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `featured-content`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `related-content`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `archives`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/editorial-content.md)) |
 | Capability Nuxt module skeleton | [`module-cms-editorial-content-nuxt`](https://github.com/liberusoftware/module-cms-editorial-content-nuxt) (`@liberusoftware/module-cms-editorial-content-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Posts/articles** | Expose composable and Vue 3 component for `posts/articles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Authors** | Expose composable and Vue 3 component for `authors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Excerpts** | Expose composable and Vue 3 component for `excerpts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Series** | Expose composable and Vue 3 component for `series` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Categories** | Expose composable and Vue 3 component for `categories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Tags** | Expose composable and Vue 3 component for `tags` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Featured content** | Expose composable and Vue 3 component for `featured content` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Related content** | Expose composable and Vue 3 component for `related content` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Archives** | Expose composable and Vue 3 component for `archives` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/editorial-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Posts/articles**
+- **Authors**
+- **Excerpts**
+- **Series**
+- **Categories**
+- **Tags**
+- **Featured content**
+- **Related content**
+- **Archives**
 
 ### Observed domain and transport source evidence
 

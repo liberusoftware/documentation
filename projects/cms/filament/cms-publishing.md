@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Immediate/scheduled publishing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Embargo:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Unpublish/archive:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recurring review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Atomic release:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cache/index events:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Immediate/scheduled publishing`, `Embargo`, `Expiry`, `Unpublish/archive`, `Recurring review`, `Atomic release`, `Cache/index events`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `immediate-scheduled-publishing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `embargo`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `unpublish-archive`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recurring-review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `atomic-release`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cache-index-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-publishing-filament`](https://github.com/liberusoftware/module-cms-publishing-filament) (`liberusoftware/cms-publishing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-publishing.md) · [API plan](../api/cms-publishing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Immediate/scheduled publishing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `immediate/scheduled publishing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Embargo** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `embargo`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unpublish/archive** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unpublish/archive`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recurring review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recurring review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Atomic release** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `atomic release`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cache/index events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cache/index events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Immediate/scheduled publishing**
+- **Embargo**
+- **Expiry**
+- **Unpublish/archive**
+- **Recurring review**
+- **Atomic release**
+- **Cache/index events**
 
 ### Observed domain and transport source evidence
 

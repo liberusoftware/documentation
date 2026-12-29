@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Posts/pages/custom types:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Taxonomies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Metadata:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Users/authors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Comments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Media:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Menus:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redirects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Source identifiers:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Posts/pages/custom types`, `Taxonomies`, `Metadata`, `Users/authors`, `Comments`, `Media`, `Menus`, `Redirects`, `Source identifiers`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `posts-pages-custom-types`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `taxonomies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `metadata`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `users-authors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `comments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `media`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `menus`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redirects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `source-identifiers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-cms-wordpress-migration.md)) |
 | Capability Nuxt module skeleton | [`module-cms-wordpress-migration-nuxt`](https://github.com/liberusoftware/module-cms-wordpress-migration-nuxt) (`@liberusoftware/module-cms-wordpress-migration-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Posts/pages/custom types** | Expose composable and Vue 3 component for `posts/pages/custom types` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Taxonomies** | Expose composable and Vue 3 component for `taxonomies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Metadata** | Expose composable and Vue 3 component for `metadata` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Users/authors** | Expose composable and Vue 3 component for `users/authors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Comments** | Expose composable and Vue 3 component for `comments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Media** | Expose composable and Vue 3 component for `media` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Menus** | Expose composable and Vue 3 component for `menus` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Redirects** | Expose composable and Vue 3 component for `redirects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Source identifiers** | Expose composable and Vue 3 component for `source identifiers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-wordpress-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Posts/pages/custom types**
+- **Taxonomies**
+- **Metadata**
+- **Users/authors**
+- **Comments**
+- **Media**
+- **Menus**
+- **Redirects**
+- **Source identifiers**
 
 ### Observed domain and transport source evidence
 

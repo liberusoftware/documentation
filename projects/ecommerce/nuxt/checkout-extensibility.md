@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Validated extension points:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **UI blocks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery/payment customization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Business rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scopes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compatibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Failure fallback:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Validated extension points`, `UI blocks`, `Delivery/payment customization`, `Business rules`, `Scopes`, `Compatibility`, `Failure fallback`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `validated-extension-points`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ui-blocks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-payment-customization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `business-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scopes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compatibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `failure-fallback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/checkout-extensibility.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-checkout-extensibility-nuxt`](https://github.com/liberusoftware/module-ecommerce-checkout-extensibility-nuxt) (`@liberusoftware/module-ecommerce-checkout-extensibility-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Validated extension points** | Expose composable and Vue 3 component for `validated extension points` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout-extensibility.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **UI blocks** | Expose composable and Vue 3 component for `ui blocks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout-extensibility.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Delivery/payment customization** | Expose composable and Vue 3 component for `delivery/payment customization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout-extensibility.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Business rules** | Expose composable and Vue 3 component for `business rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout-extensibility.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Scopes** | Expose composable and Vue 3 component for `scopes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout-extensibility.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Compatibility** | Expose composable and Vue 3 component for `compatibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout-extensibility.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Failure fallback** | Expose composable and Vue 3 component for `failure fallback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout-extensibility.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Validated extension points**
+- **UI blocks**
+- **Delivery/payment customization**
+- **Business rules**
+- **Scopes**
+- **Compatibility**
+- **Failure fallback**
 
 ### Observed domain and transport source evidence
 

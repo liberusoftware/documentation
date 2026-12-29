@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Store hierarchy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hours:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Market:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stock source:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pickup:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Registers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Staff assignments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fulfillment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Location reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Store hierarchy`, `Hours`, `Market`, `Stock source`, `Pickup`, `Registers`, `Staff assignments`, `Fulfillment`, `Location reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `store-hierarchy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hours`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `market`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stock-source`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pickup`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `registers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `staff-assignments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fulfillment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `location-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-retail-locations-filament`](https://github.com/liberusoftware/module-ecommerce-retail-locations-filament) (`liberusoftware/ecommerce-retail-locations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/retail-locations.md) · [API plan](../api/retail-locations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Store hierarchy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `store hierarchy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hours** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hours`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Market** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `market`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stock source** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stock source`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pickup** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pickup`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Registers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `registers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Staff assignments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `staff assignments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fulfillment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fulfillment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Location reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `location reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Store hierarchy**
+- **Hours**
+- **Market**
+- **Stock source**
+- **Pickup**
+- **Registers**
+- **Staff assignments**
+- **Fulfillment**
+- **Location reporting**
 
 ### Observed domain and transport source evidence
 

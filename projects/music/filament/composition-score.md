@@ -31,15 +31,14 @@ Check enharmonic spelling, meter layout and articulation fallback on unsupported
 | Capability Filament package | [`module-music-composition-score-filament`](https://github.com/liberusoftware/module-music-composition-score-filament) (`liberusoftware/music-composition-score-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/composition-score.md) · [API plan](../api/composition-score.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Chord tracks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chord tracks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scales** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scales`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Voicings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `voicings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Articulation maps** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `articulation maps`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notation views with printable parts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notation views with printable parts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chord tracks**
+- **Scales**
+- **Voicings**
+- **Articulation maps**
+- **Notation views with printable parts**
 
 ### Observed domain and transport source evidence
 

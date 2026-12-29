@@ -31,18 +31,17 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-developer-experience-filament`](https://github.com/liberusoftware/module-developer-experience-filament) (`liberusoftware/developer-experience-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/developer-experience.md) · [API plan](../api/developer-experience.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Local setup** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `local setup`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fixtures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fixtures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Factories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `factories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quality scripts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quality scripts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CI** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ci`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Architecture tests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `architecture tests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Docs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `docs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Upgrade automation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `upgrade automation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local setup**
+- **Fixtures**
+- **Factories**
+- **Quality scripts**
+- **CI**
+- **Architecture tests**
+- **Docs**
+- **Upgrade automation**
 
 ### Observed domain and transport source evidence
 

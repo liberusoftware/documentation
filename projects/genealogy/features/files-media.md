@@ -89,20 +89,18 @@ The Files Media module owns files media domain behavior. It is the authoritative
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Storage contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `storage contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Uploads** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `uploads`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scanning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scanning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Access** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `access`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transformations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transformations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Storage contracts**
+- **Uploads**
+- **Validation**
+- **Scanning**
+- **Metadata**
+- **Access**
+- **Transformations**
+- **Retention**
 
 ### Technology delivery matrix
 

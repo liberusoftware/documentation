@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Provider/period/run identity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Employee/contractor references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Import validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dimensions/projects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider/period/run identity`, `Employee/contractor references`, `Import validation`, `Dimensions/projects`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `provider-period-run-identity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `employee-contractor-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `import-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dimensions-projects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-payroll-integration-filament`](https://github.com/liberusoftware/module-accounting-payroll-integration-filament) (`liberusoftware/accounting-payroll-integration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-payroll-integration.md) · [API plan](../api/accounting-payroll-integration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Provider/period/run identity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider/period/run identity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Employee/contractor references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `employee/contractor references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Import validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `import validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dimensions/projects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dimensions/projects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider/period/run identity**
+- **Employee/contractor references**
+- **Import validation**
+- **Dimensions/projects**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

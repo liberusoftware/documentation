@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Referral programs extending AffiliateProgramContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Links/codes via ReferralAttributionContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Advocates and referred prospects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Qualification via ConversionRecorderContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rewards via RewardFulfillmentContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status and multi-touch attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Referral programs extending AffiliateProgramContract`, `Links/codes via ReferralAttributionContract`, `Advocates and referred prospects`, `Qualification via ConversionRecorderContract`, `Rewards via RewardFulfillmentContract`, `Fraud/duplicate controls via FraudAndSelfReferralPolicyContract`, `Status and multi-touch attribution`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `referral-programs-extending-affiliateprogramcontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `links-codes-via-referralattributioncontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `advocates-and-referred-prospects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qualification-via-conversionrecordercontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rewards-via-rewardfulfillmentcontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fraud-duplicate-controls-via-fraudandselfreferralpolicycontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status-and-multi-touch-attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-referrals-filament`](https://github.com/liberusoftware/module-crm-referrals-filament) (`liberusoftware/crm-referrals-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Referral programs extending AffiliateProgramContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `referral programs extending affiliateprogramcontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Links/codes via ReferralAttributionContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `links/codes via referralattributioncontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Advocates and referred prospects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `advocates and referred prospects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Qualification via ConversionRecorderContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qualification via conversionrecordercontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rewards via RewardFulfillmentContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rewards via rewardfulfillmentcontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fraud/duplicate controls via fraudandselfreferralpolicycontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status and multi-touch attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status and multi-touch attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs extending AffiliateProgramContract**
+- **Links/codes via ReferralAttributionContract**
+- **Advocates and referred prospects**
+- **Qualification via ConversionRecorderContract**
+- **Rewards via RewardFulfillmentContract**
+- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract**
+- **Status and multi-touch attribution**
 
 ### Observed domain and transport source evidence
 

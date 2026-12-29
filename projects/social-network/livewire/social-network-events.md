@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Invitations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attendance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Capacity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Locations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reminders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Updates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Events`, `Invitations`, `Attendance`, `Capacity`, `Schedules`, `Locations`, `Reminders`, `Updates`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `invitations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attendance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `capacity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `locations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reminders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `updates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/social-network-events.md) · [API plan](../api/social-network-events.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Events** | Expose a focused Livewire 4 component and namespaced Blade default view for `events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Invitations** | Expose a focused Livewire 4 component and namespaced Blade default view for `invitations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attendance** | Expose a focused Livewire 4 component and namespaced Blade default view for `attendance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capacity** | Expose a focused Livewire 4 component and namespaced Blade default view for `capacity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Locations** | Expose a focused Livewire 4 component and namespaced Blade default view for `locations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reminders** | Expose a focused Livewire 4 component and namespaced Blade default view for `reminders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Updates** | Expose a focused Livewire 4 component and namespaced Blade default view for `updates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Events**
+- **Invitations**
+- **Attendance**
+- **Capacity**
+- **Schedules**
+- **Locations**
+- **Reminders**
+- **Updates**
 
 ### Observed domain and transport source evidence
 

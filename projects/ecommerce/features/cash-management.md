@@ -100,22 +100,20 @@ The Cash Management module owns Tills, opening float, movements, paid-in/out, co
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Tills** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tills`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Opening float** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `opening float`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Movements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `movements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Paid-in/out** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paid-in/out`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Counts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `counts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Discrepancies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `discrepancies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Close** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `close`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deposits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deposits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audit** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audit`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Tills**
+- **Opening float**
+- **Movements**
+- **Paid-in/out**
+- **Counts**
+- **Discrepancies**
+- **Close**
+- **Deposits**
+- **Approvals**
+- **Audit**
 
 ### Technology delivery matrix
 

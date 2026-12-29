@@ -88,19 +88,17 @@ The Accounting Supplier Portal module owns accounting supplier portal domain beh
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Profile/bank-change requests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `profile/bank-change requests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Purchase orders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `purchase orders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Invoices** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invoices`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Statements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `statements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Disputes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disputes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Secure documents** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `secure documents`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Profile/bank-change requests**
+- **Purchase orders**
+- **Invoices**
+- **Statements**
+- **Disputes**
+- **Payment status**
+- **Secure documents**
 
 ### Technology delivery matrix
 

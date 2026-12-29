@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Client/entity portfolio:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deadlines:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Alerts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Access:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Notes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Requests:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recent changes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drill-through:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Client/entity portfolio`, `Status`, `Deadlines`, `Alerts`, `Access`, `Notes`, `Requests`, `Recent changes`, `Drill-through`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `client-entity-portfolio`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deadlines`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `alerts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `access`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `notes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `requests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recent-changes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drill-through`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accountant-workspace.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-accountant-workspace-nuxt`](https://github.com/liberusoftware/module-accounting-accountant-workspace-nuxt) (`@liberusoftware/module-accounting-accountant-workspace-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Client/entity portfolio** | Expose composable and Vue 3 component for `client/entity portfolio` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Status** | Expose composable and Vue 3 component for `status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Deadlines** | Expose composable and Vue 3 component for `deadlines` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Alerts** | Expose composable and Vue 3 component for `alerts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Access** | Expose composable and Vue 3 component for `access` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Notes** | Expose composable and Vue 3 component for `notes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Requests** | Expose composable and Vue 3 component for `requests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Recent changes** | Expose composable and Vue 3 component for `recent changes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Drill-through** | Expose composable and Vue 3 component for `drill-through` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accountant-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Client/entity portfolio**
+- **Status**
+- **Deadlines**
+- **Alerts**
+- **Access**
+- **Notes**
+- **Requests**
+- **Recent changes**
+- **Drill-through**
 
 ### Observed domain and transport source evidence
 

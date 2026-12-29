@@ -92,18 +92,16 @@ The Product Comparison module owns Comparable attributes, saved comparisons, dif
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Comparable attributes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `comparable attributes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Saved comparisons** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `saved comparisons`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Difference highlighting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `difference highlighting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Share links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `share links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Channel rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channel rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Accessibility** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accessibility`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Comparable attributes**
+- **Saved comparisons**
+- **Difference highlighting**
+- **Share links**
+- **Channel rules**
+- **Accessibility**
 
 ### Technology delivery matrix
 

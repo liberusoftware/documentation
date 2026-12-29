@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Broken links/embeds/media:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Orphan detection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schema validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Duplicate content:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scheduled scans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Repair queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Broken links/embeds/media`, `Orphan detection`, `Schema validation`, `Duplicate content`, `Scheduled scans`, `Repair queues`, `Reports`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `broken-links-embeds-media`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `orphan-detection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schema-validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `duplicate-content`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scheduled-scans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `repair-queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/content-integrity.md) · [API plan](../api/content-integrity.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Broken links/embeds/media** | Expose a focused Livewire 4 component and namespaced Blade default view for `broken links/embeds/media` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Orphan detection** | Expose a focused Livewire 4 component and namespaced Blade default view for `orphan detection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schema validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `schema validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Duplicate content** | Expose a focused Livewire 4 component and namespaced Blade default view for `duplicate content` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scheduled scans** | Expose a focused Livewire 4 component and namespaced Blade default view for `scheduled scans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Repair queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `repair queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reports** | Expose a focused Livewire 4 component and namespaced Blade default view for `reports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Broken links/embeds/media**
+- **Orphan detection**
+- **Schema validation**
+- **Duplicate content**
+- **Scheduled scans**
+- **Repair queues**
+- **Reports**
 
 ### Observed domain and transport source evidence
 

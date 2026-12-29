@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Parent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Partner:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Household:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Adoption:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Guardianship:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Uncertain links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Graph validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Parent`, `Partner`, `Household`, `Adoption`, `Guardianship`, `Uncertain links`, `Graph validation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `parent`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `partner`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `household`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `adoption`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `guardianship`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `uncertain-links`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `graph-validation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-genealogy-relationships-vue-inertia`](https://github.com/liberusoftware/module-genealogy-relationships-vue-inertia) (`@liberusoftware/module-genealogy-relationships-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/relationships.md) · [Core plan](../core/relationships.md) · [API plan](../api/relationships.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Parent** | Render `parent` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Partner** | Render `partner` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Household** | Render `household` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Adoption** | Render `adoption` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Guardianship** | Render `guardianship` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Uncertain links** | Render `uncertain links` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Graph validation** | Render `graph validation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parent**
+- **Partner**
+- **Household**
+- **Adoption**
+- **Guardianship**
+- **Uncertain links**
+- **Graph validation**
 
 ### Observed domain and transport source evidence
 

@@ -31,15 +31,14 @@ Measure transition gaps and peak memory; rehearse missing-media and device-failu
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/live-performance.md)) |
 | Capability Nuxt module skeleton | [`module-music-live-performance-nuxt`](https://github.com/liberusoftware/module-music-live-performance-nuxt) (`@liberusoftware/module-music-live-performance-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Setlists** | Expose composable and Vue 3 component for `setlists` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Cue preparation** | Expose composable and Vue 3 component for `cue preparation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Preloaded projects** | Expose composable and Vue 3 component for `preloaded projects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Scene transitions** | Expose composable and Vue 3 component for `scene transitions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Performance recovery** | Expose composable and Vue 3 component for `performance recovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/live-performance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Setlists**
+- **Cue preparation**
+- **Preloaded projects**
+- **Scene transitions**
+- **Performance recovery**
 
 ### Observed domain and transport source evidence
 

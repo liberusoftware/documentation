@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Vocabularies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Hierarchical terms:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Synonyms:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Relationships:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ordering:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Permissions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Localization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Term merging:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Vocabularies`, `Hierarchical terms`, `Synonyms`, `Relationships`, `Ordering`, `Permissions`, `Localization`, `Term merging`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `vocabularies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `hierarchical-terms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `synonyms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `relationships`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ordering`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `permissions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `localization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `term-merging`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cms-taxonomy.md)) |
 | Capability Nuxt module skeleton | [`module-cms-taxonomy-nuxt`](https://github.com/liberusoftware/module-cms-taxonomy-nuxt) (`@liberusoftware/module-cms-taxonomy-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Vocabularies** | Expose composable and Vue 3 component for `vocabularies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Hierarchical terms** | Expose composable and Vue 3 component for `hierarchical terms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Synonyms** | Expose composable and Vue 3 component for `synonyms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Relationships** | Expose composable and Vue 3 component for `relationships` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Ordering** | Expose composable and Vue 3 component for `ordering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Permissions** | Expose composable and Vue 3 component for `permissions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Localization** | Expose composable and Vue 3 component for `localization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Term merging** | Expose composable and Vue 3 component for `term merging` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-taxonomy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Vocabularies**
+- **Hierarchical terms**
+- **Synonyms**
+- **Relationships**
+- **Ordering**
+- **Permissions**
+- **Localization**
+- **Term merging**
 
 ### Observed domain and transport source evidence
 

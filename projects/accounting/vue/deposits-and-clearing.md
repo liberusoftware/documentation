@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Undeposited funds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Grouped deposits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment-provider clearing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fees:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payouts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Timing differences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Undeposited funds`, `Grouped deposits`, `Payment-provider clearing`, `Fees`, `Payouts`, `Timing differences`, `Reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `undeposited-funds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `grouped-deposits`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payment-provider-clearing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `fees`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payouts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `timing-differences`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-deposits-and-clearing-vue-inertia`](https://github.com/liberusoftware/module-accounting-deposits-and-clearing-vue-inertia) (`@liberusoftware/module-accounting-deposits-and-clearing-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/deposits-and-clearing.md) · [Core plan](../core/deposits-and-clearing.md) · [API plan](../api/deposits-and-clearing.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Undeposited funds** | Render `undeposited funds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Grouped deposits** | Render `grouped deposits` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payment-provider clearing** | Render `payment-provider clearing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Fees** | Render `fees` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payouts** | Render `payouts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Timing differences** | Render `timing differences` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reconciliation** | Render `reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Undeposited funds**
+- **Grouped deposits**
+- **Payment-provider clearing**
+- **Fees**
+- **Payouts**
+- **Timing differences**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

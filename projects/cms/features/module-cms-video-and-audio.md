@@ -89,20 +89,18 @@ The Module Cms Video And Audio module owns module cms video and audio domain beh
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Upload/remote media** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `upload/remote media`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transcoding adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transcoding adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Posters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `posters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Chapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Captions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `captions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transcripts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transcripts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Streaming** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `streaming`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Playback metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `playback metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Upload/remote media**
+- **Transcoding adapters**
+- **Posters**
+- **Chapters**
+- **Captions**
+- **Transcripts**
+- **Streaming**
+- **Playback metadata**
 
 ### Technology delivery matrix
 

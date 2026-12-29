@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Manual/rule/search-driven relationships:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Similarity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recency:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Taxonomy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exclusions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Explainability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fallback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Manual/rule/search-driven relationships`, `Similarity`, `Recency`, `Taxonomy`, `Exclusions`, `Explainability`, `Fallback`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `manual-rule-search-driven-relationships`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `similarity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recency`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `taxonomy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exclusions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `explainability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fallback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-related-content.md) · [API plan](../api/module-cms-related-content.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Manual/rule/search-driven relationships** | Expose a focused Livewire 4 component and namespaced Blade default view for `manual/rule/search-driven relationships` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Similarity** | Expose a focused Livewire 4 component and namespaced Blade default view for `similarity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recency** | Expose a focused Livewire 4 component and namespaced Blade default view for `recency` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Taxonomy** | Expose a focused Livewire 4 component and namespaced Blade default view for `taxonomy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exclusions** | Expose a focused Livewire 4 component and namespaced Blade default view for `exclusions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Explainability** | Expose a focused Livewire 4 component and namespaced Blade default view for `explainability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fallback** | Expose a focused Livewire 4 component and namespaced Blade default view for `fallback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Manual/rule/search-driven relationships**
+- **Similarity**
+- **Recency**
+- **Taxonomy**
+- **Exclusions**
+- **Explainability**
+- **Fallback**
 
 ### Observed domain and transport source evidence
 

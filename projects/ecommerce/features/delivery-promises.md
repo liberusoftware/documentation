@@ -94,19 +94,17 @@ The Delivery Promises module owns Cutoffs, processing/transit calendars, capacit
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Cutoffs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cutoffs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Processing/transit calendars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `processing/transit calendars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Capacity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capacity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inventory/source selection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inventory/source selection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Postcode coverage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `postcode coverage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Promise dates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `promise dates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recalculation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recalculation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Cutoffs**
+- **Processing/transit calendars**
+- **Capacity**
+- **Inventory/source selection**
+- **Postcode coverage**
+- **Promise dates**
+- **Recalculation**
 
 ### Technology delivery matrix
 

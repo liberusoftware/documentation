@@ -96,20 +96,18 @@ The Rentals module owns Inventory units, availability, reservation periods, depo
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Inventory units** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inventory units`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reservation periods** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reservation periods`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deposits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deposits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pickup/return** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pickup/return`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Late/damage charges** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `late/damage charges`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inspection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inspection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Maintenance blocks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `maintenance blocks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Inventory units**
+- **Availability**
+- **Reservation periods**
+- **Deposits**
+- **Pickup/return**
+- **Late/damage charges**
+- **Inspection**
+- **Maintenance blocks**
 
 ### Technology delivery matrix
 

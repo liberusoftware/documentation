@@ -38,16 +38,14 @@ See the [core plan](../core/clip-launcher.md), [API plan](../api/clip-launcher.m
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Quantized clip launch** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quantized clip launch`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scenes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scenes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Follow actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `follow actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recording performances into the arrangement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recording performances into the arrangement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Quantized clip launch**
+- **Scenes**
+- **Follow actions**
+- **Recording performances into the arrangement**
 
 ### Technology delivery matrix
 

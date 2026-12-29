@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Search/ad/affiliate product feeds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Field mappings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Destination errors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Diagnostics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Search/ad/affiliate product feeds`, `Field mappings`, `Rules`, `Schedules`, `Validation`, `Destination errors`, `Diagnostics`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `search-ad-affiliate-product-feeds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `field-mappings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `destination-errors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `diagnostics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-feed-management-filament`](https://github.com/liberusoftware/module-ecommerce-feed-management-filament) (`liberusoftware/ecommerce-feed-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/feed-management.md) · [API plan](../api/feed-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Search/ad/affiliate product feeds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `search/ad/affiliate product feeds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Field mappings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `field mappings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Destination errors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `destination errors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Search/ad/affiliate product feeds**
+- **Field mappings**
+- **Rules**
+- **Schedules**
+- **Validation**
+- **Destination errors**
+- **Diagnostics**
 
 ### Observed domain and transport source evidence
 

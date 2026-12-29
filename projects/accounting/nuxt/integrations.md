@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Provider credentials:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Capabilities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **OAuth callbacks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Secret rotation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Connection tests:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sync:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider credentials`, `Capabilities`, `OAuth callbacks`, `Secret rotation`, `Connection tests`, `Sync`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `provider-credentials`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `capabilities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `oauth-callbacks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `secret-rotation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `connection-tests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sync`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/integrations.md)) |
 | Capability Nuxt module skeleton | [`module-integrations-nuxt`](https://github.com/liberusoftware/module-integrations-nuxt) (`@liberusoftware/module-integrations-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Provider credentials** | Expose composable and Vue 3 component for `provider credentials` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/integrations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Capabilities** | Expose composable and Vue 3 component for `capabilities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/integrations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **OAuth callbacks** | Expose composable and Vue 3 component for `oauth callbacks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/integrations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Secret rotation** | Expose composable and Vue 3 component for `secret rotation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/integrations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Connection tests** | Expose composable and Vue 3 component for `connection tests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/integrations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Sync** | Expose composable and Vue 3 component for `sync` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/integrations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider credentials**
+- **Capabilities**
+- **OAuth callbacks**
+- **Secret rotation**
+- **Connection tests**
+- **Sync**
 
 ### Observed domain and transport source evidence
 

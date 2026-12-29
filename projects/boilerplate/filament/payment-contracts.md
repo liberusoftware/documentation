@@ -19,12 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **PaymentGatewayAdapterContract and capability descriptors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PaymentIntentServiceContract and 3DS/SCA client actions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PaymentCaptureAndRefundContract with idempotency:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SavedPaymentMethodVaultContract and mandates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **MerchantWebhookVerifierContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `PaymentGatewayAdapterContract and capability descriptors`, `PaymentIntentServiceContract and 3DS/SCA client actions`, `PaymentCaptureAndRefundContract with idempotency`, `SavedPaymentMethodVaultContract and mandates`, `MerchantWebhookVerifierContract`, `DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract`.
 
 ## 3. Filament 5 implementation
 
@@ -35,12 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `paymentgatewayadaptercontract-and-capability-descriptors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paymentintentservicecontract-and-3ds-sca-client-actions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paymentcaptureandrefundcontract-with-idempotency`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `savedpaymentmethodvaultcontract-and-mandates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `merchantwebhookverifiercontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputeandchargebackhandlercontract-and-payoutandsettlementreconcilercontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -57,16 +47,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-payment-contracts-filament` (`liberusoftware/payment-contracts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-contracts.md) · [API plan](../api/payment-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **PaymentGatewayAdapterContract and capability descriptors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paymentgatewayadaptercontract and capability descriptors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PaymentIntentServiceContract and 3DS/SCA client actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paymentintentservicecontract and 3ds/sca client actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PaymentCaptureAndRefundContract with idempotency** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paymentcaptureandrefundcontract with idempotency`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SavedPaymentMethodVaultContract and mandates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `savedpaymentmethodvaultcontract and mandates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **MerchantWebhookVerifierContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `merchantwebhookverifiercontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputeandchargebackhandlercontract and payoutandsettlementreconcilercontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PaymentGatewayAdapterContract and capability descriptors**
+- **PaymentIntentServiceContract and 3DS/SCA client actions**
+- **PaymentCaptureAndRefundContract with idempotency**
+- **SavedPaymentMethodVaultContract and mandates**
+- **MerchantWebhookVerifierContract**
+- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract**
 
 ### Observed domain and transport source evidence
 

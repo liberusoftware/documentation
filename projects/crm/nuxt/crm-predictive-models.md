@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Lead/opportunity scoring:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Churn/renewal risk:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Next action/product:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Forecast:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Model registry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Evaluation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drift:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Explanations:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lead/opportunity scoring`, `Churn/renewal risk`, `Next action/product`, `Forecast`, `Routing`, `Model registry`, `Evaluation`, `Drift`, `Explanations`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `lead-opportunity-scoring`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `churn-renewal-risk`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `next-action-product`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `forecast`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `model-registry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `evaluation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drift`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `explanations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-predictive-models.md)) |
 | Capability Nuxt module skeleton | [`module-crm-predictive-models-nuxt`](https://github.com/liberusoftware/module-crm-predictive-models-nuxt) (`@liberusoftware/module-crm-predictive-models-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Lead/opportunity scoring** | Expose composable and Vue 3 component for `lead/opportunity scoring` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Churn/renewal risk** | Expose composable and Vue 3 component for `churn/renewal risk` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Next action/product** | Expose composable and Vue 3 component for `next action/product` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Forecast** | Expose composable and Vue 3 component for `forecast` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Routing** | Expose composable and Vue 3 component for `routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Model registry** | Expose composable and Vue 3 component for `model registry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Evaluation** | Expose composable and Vue 3 component for `evaluation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Drift** | Expose composable and Vue 3 component for `drift` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Explanations** | Expose composable and Vue 3 component for `explanations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-predictive-models.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lead/opportunity scoring**
+- **Churn/renewal risk**
+- **Next action/product**
+- **Forecast**
+- **Routing**
+- **Model registry**
+- **Evaluation**
+- **Drift**
+- **Explanations**
 
 ### Observed domain and transport source evidence
 

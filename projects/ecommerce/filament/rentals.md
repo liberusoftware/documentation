@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Inventory units:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Availability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reservation periods:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deposits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pickup/return:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Late/damage charges:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inspection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Maintenance blocks:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Inventory units`, `Availability`, `Reservation periods`, `Deposits`, `Pickup/return`, `Late/damage charges`, `Inspection`, `Maintenance blocks`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `inventory-units`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `availability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reservation-periods`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deposits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pickup-return`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `late-damage-charges`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inspection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `maintenance-blocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-rentals-filament`](https://github.com/liberusoftware/module-ecommerce-rentals-filament) (`liberusoftware/ecommerce-rentals-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/rentals.md) · [API plan](../api/rentals.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Inventory units** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory units`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reservation periods** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reservation periods`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deposits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deposits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pickup/return** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pickup/return`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Late/damage charges** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `late/damage charges`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inspection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inspection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Maintenance blocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `maintenance blocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Inventory units**
+- **Availability**
+- **Reservation periods**
+- **Deposits**
+- **Pickup/return**
+- **Late/damage charges**
+- **Inspection**
+- **Maintenance blocks**
 
 ### Observed domain and transport source evidence
 

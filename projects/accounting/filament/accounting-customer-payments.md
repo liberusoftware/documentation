@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Receipts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gateway/bank references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deposits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Undeposited funds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partial/overpayments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refunds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receipts`, `Payment links`, `Gateway/bank references`, `Deposits`, `Undeposited funds`, `Allocations`, `Partial/overpayments`, `Refunds`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `receipts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gateway-bank-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deposits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `undeposited-funds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partial-overpayments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refunds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-customer-payments-filament`](https://github.com/liberusoftware/module-accounting-customer-payments-filament) (`liberusoftware/accounting-customer-payments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-customer-payments.md) · [API plan](../api/accounting-customer-payments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Receipts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gateway/bank references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gateway/bank references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deposits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deposits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Undeposited funds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `undeposited funds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partial/overpayments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partial/overpayments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refunds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refunds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipts**
+- **Payment links**
+- **Gateway/bank references**
+- **Deposits**
+- **Undeposited funds**
+- **Allocations**
+- **Partial/overpayments**
+- **Refunds**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -55,15 +55,14 @@ This optional Nuxt 4 package presents exactly one new Liberu cross-product modul
 | Shared product API backend | [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) (or `/api/v1` parity on `project-liberu-official-laravel-go` / `project-liberu-official-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/platform-orchestration.md)) |
 | Capability Nuxt module skeleton | [`module-planned-liberu-platform-orchestration-081c1f70-nuxt`](https://github.com/liberusoftware/module-planned-liberu-platform-orchestration-081c1f70-nuxt) (`@liberusoftware/module-planned-liberu-platform-orchestration-081c1f70-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Composition manifest** | Expose composable and Vue 3 component for `composition manifest` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/platform-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Capability graph** | Expose composable and Vue 3 component for `capability graph` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/platform-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Lifecycle coordination** | Expose composable and Vue 3 component for `lifecycle coordination` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/platform-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Release gates** | Expose composable and Vue 3 component for `release gates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/platform-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Ownership registry** | Expose composable and Vue 3 component for `ownership registry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/platform-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Composition manifest**
+- **Capability graph**
+- **Lifecycle coordination**
+- **Release gates**
+- **Ownership registry**
 
 ### Observed domain and transport source evidence
 

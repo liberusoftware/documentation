@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Drag-and-drop and code templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Personalization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dynamic content:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Test sends:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Inbox previews:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deliverability controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scheduling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Throttling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Analytics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Drag-and-drop and code templates`, `Personalization`, `Dynamic content`, `Test sends`, `Inbox previews`, `Deliverability controls`, `Scheduling`, `Throttling`, `Analytics`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `drag-and-drop-and-code-templates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `personalization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dynamic-content`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `test-sends`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `inbox-previews`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `deliverability-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scheduling`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `throttling`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `analytics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-email-marketing-react-inertia`](https://github.com/liberusoftware/module-crm-email-marketing-react-inertia) (`@liberusoftware/module-crm-email-marketing-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-email-marketing.md) · [Core plan](../core/crm-email-marketing.md) · [API plan](../api/crm-email-marketing.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Drag-and-drop and code templates** | Render `drag-and-drop and code templates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Personalization** | Render `personalization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dynamic content** | Render `dynamic content` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Test sends** | Render `test sends` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Inbox previews** | Render `inbox previews` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Deliverability controls** | Render `deliverability controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scheduling** | Render `scheduling` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Throttling** | Render `throttling` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Analytics** | Render `analytics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Drag-and-drop and code templates**
+- **Personalization**
+- **Dynamic content**
+- **Test sends**
+- **Inbox previews**
+- **Deliverability controls**
+- **Scheduling**
+- **Throttling**
+- **Analytics**
 
 ### Observed domain and transport source evidence
 

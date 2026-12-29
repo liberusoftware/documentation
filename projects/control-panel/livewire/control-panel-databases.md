@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Engines:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Databases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Users:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Privileges:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Backups:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Upgrades:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Remote access:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Engines`, `Databases`, `Users`, `Privileges`, `Backups`, `Upgrades`, `Health`, `Remote access`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `engines`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `databases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `users`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `privileges`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `backups`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `upgrades`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `remote-access`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/control-panel-databases.md) · [API plan](../api/control-panel-databases.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Engines** | Expose a focused Livewire 4 component and namespaced Blade default view for `engines` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Databases** | Expose a focused Livewire 4 component and namespaced Blade default view for `databases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Users** | Expose a focused Livewire 4 component and namespaced Blade default view for `users` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Privileges** | Expose a focused Livewire 4 component and namespaced Blade default view for `privileges` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Backups** | Expose a focused Livewire 4 component and namespaced Blade default view for `backups` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Upgrades** | Expose a focused Livewire 4 component and namespaced Blade default view for `upgrades` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health** | Expose a focused Livewire 4 component and namespaced Blade default view for `health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Remote access** | Expose a focused Livewire 4 component and namespaced Blade default view for `remote access` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Engines**
+- **Databases**
+- **Users**
+- **Privileges**
+- **Backups**
+- **Upgrades**
+- **Health**
+- **Remote access**
 
 ### Observed domain and transport source evidence
 

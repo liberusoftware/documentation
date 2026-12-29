@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Replacement selection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Price/tax difference:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Stock reservation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cross-shipment policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment/refund:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fulfillment:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Replacement selection`, `Price/tax difference`, `Stock reservation`, `Cross-shipment policy`, `Payment/refund`, `Fulfillment`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `replacement-selection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `price-tax-difference`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `stock-reservation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cross-shipment-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payment-refund`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fulfillment`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-exchanges-react-inertia`](https://github.com/liberusoftware/module-ecommerce-exchanges-react-inertia) (`@liberusoftware/module-ecommerce-exchanges-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/exchanges.md) · [Core plan](../core/exchanges.md) · [API plan](../api/exchanges.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Replacement selection** | Render `replacement selection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Price/tax difference** | Render `price/tax difference` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Stock reservation** | Render `stock reservation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cross-shipment policy** | Render `cross-shipment policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payment/refund** | Render `payment/refund` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fulfillment** | Render `fulfillment` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Replacement selection**
+- **Price/tax difference**
+- **Stock reservation**
+- **Cross-shipment policy**
+- **Payment/refund**
+- **Fulfillment**
 
 ### Observed domain and transport source evidence
 

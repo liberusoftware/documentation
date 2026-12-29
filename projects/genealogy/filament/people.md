@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Names:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Identities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attributes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Life events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Living/deceased status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Merge candidates:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Names`, `Identities`, `Attributes`, `Life events`, `Living/deceased status`, `Merge candidates`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `names`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `identities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attributes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `life-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `living-deceased-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `merge-candidates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-genealogy-people-filament`](https://github.com/liberusoftware/module-genealogy-people-filament) (`liberusoftware/genealogy-people-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/people.md) · [API plan](../api/people.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Names** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `names`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Identities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `identities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attributes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attributes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Life events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `life events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Living/deceased status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `living/deceased status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Merge candidates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `merge candidates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Names**
+- **Identities**
+- **Attributes**
+- **Life events**
+- **Living/deceased status**
+- **Merge candidates**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Immutable product/price/tax/discount/address/terms snapshots:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **State machine:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **History:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Notes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Documents:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Holds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audit:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Immutable product/price/tax/discount/address/terms snapshots`, `State machine`, `History`, `Notes`, `Documents`, `Holds`, `Audit`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `immutable-product-price-tax-discount-address-terms-snapshots`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `state-machine`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `notes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `documents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `holds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/orders.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-orders-nuxt`](https://github.com/liberusoftware/module-ecommerce-orders-nuxt) (`@liberusoftware/module-ecommerce-orders-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Immutable product/price/tax/discount/address/terms snapshots** | Expose composable and Vue 3 component for `immutable product/price/tax/discount/address/terms snapshots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **State machine** | Expose composable and Vue 3 component for `state machine` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **History** | Expose composable and Vue 3 component for `history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Notes** | Expose composable and Vue 3 component for `notes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Documents** | Expose composable and Vue 3 component for `documents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Holds** | Expose composable and Vue 3 component for `holds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Audit** | Expose composable and Vue 3 component for `audit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Immutable product/price/tax/discount/address/terms snapshots**
+- **State machine**
+- **History**
+- **Notes**
+- **Documents**
+- **Holds**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

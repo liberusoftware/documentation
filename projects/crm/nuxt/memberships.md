@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Membership plans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Gated resources:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lifecycle:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Access grants:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Renewal references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Community/course bundles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Member portal:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Membership plans`, `Gated resources`, `Lifecycle`, `Access grants`, `Renewal references`, `Community/course bundles`, `Member portal`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `membership-plans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gated-resources`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lifecycle`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `access-grants`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `renewal-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `community-course-bundles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `member-portal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/memberships.md)) |
 | Capability Nuxt module skeleton | [`module-crm-memberships-nuxt`](https://github.com/liberusoftware/module-crm-memberships-nuxt) (`@liberusoftware/module-crm-memberships-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Membership plans** | Expose composable and Vue 3 component for `membership plans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/memberships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Gated resources** | Expose composable and Vue 3 component for `gated resources` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/memberships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Lifecycle** | Expose composable and Vue 3 component for `lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/memberships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Access grants** | Expose composable and Vue 3 component for `access grants` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/memberships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Renewal references** | Expose composable and Vue 3 component for `renewal references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/memberships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Community/course bundles** | Expose composable and Vue 3 component for `community/course bundles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/memberships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Member portal** | Expose composable and Vue 3 component for `member portal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/memberships.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Membership plans**
+- **Gated resources**
+- **Lifecycle**
+- **Access grants**
+- **Renewal references**
+- **Community/course bundles**
+- **Member portal**
 
 ### Observed domain and transport source evidence
 

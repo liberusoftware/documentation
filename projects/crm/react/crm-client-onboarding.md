@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Intake:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Domain/provider connections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Data import:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Snapshot application:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Launch checklist:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Training:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Handoff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Health:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Intake`, `Domain/provider connections`, `Data import`, `Snapshot application`, `Verification`, `Launch checklist`, `Training`, `Handoff`, `Health`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `intake`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `domain-provider-connections`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `data-import`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `snapshot-application`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `verification`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `launch-checklist`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `training`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `handoff`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `health`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-client-onboarding-react-inertia`](https://github.com/liberusoftware/module-crm-client-onboarding-react-inertia) (`@liberusoftware/module-crm-client-onboarding-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-client-onboarding.md) · [Core plan](../core/crm-client-onboarding.md) · [API plan](../api/crm-client-onboarding.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Intake** | Render `intake` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Domain/provider connections** | Render `domain/provider connections` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Data import** | Render `data import` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Snapshot application** | Render `snapshot application` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Verification** | Render `verification` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Launch checklist** | Render `launch checklist` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Training** | Render `training` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Handoff** | Render `handoff` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Health** | Render `health` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Intake**
+- **Domain/provider connections**
+- **Data import**
+- **Snapshot application**
+- **Verification**
+- **Launch checklist**
+- **Training**
+- **Handoff**
+- **Health**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **GL account templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Source balances:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Supporting items:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preparer/reviewer:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Aging:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Certification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Carry-forward:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `GL account templates`, `Source balances`, `Supporting items`, `Preparer/reviewer`, `Aging`, `Certification`, `Carry-forward`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `gl-account-templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `source-balances`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `supporting-items`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preparer-reviewer`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `aging`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `certification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `carry-forward`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/account-reconciliations.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-account-reconciliations-nuxt`](https://github.com/liberusoftware/module-accounting-account-reconciliations-nuxt) (`@liberusoftware/module-accounting-account-reconciliations-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **GL account templates** | Expose composable and Vue 3 component for `gl account templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-reconciliations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Source balances** | Expose composable and Vue 3 component for `source balances` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-reconciliations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Supporting items** | Expose composable and Vue 3 component for `supporting items` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-reconciliations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Preparer/reviewer** | Expose composable and Vue 3 component for `preparer/reviewer` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-reconciliations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Aging** | Expose composable and Vue 3 component for `aging` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-reconciliations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Certification** | Expose composable and Vue 3 component for `certification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-reconciliations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Carry-forward** | Expose composable and Vue 3 component for `carry-forward` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-reconciliations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GL account templates**
+- **Source balances**
+- **Supporting items**
+- **Preparer/reviewer**
+- **Aging**
+- **Certification**
+- **Carry-forward**
 
 ### Observed domain and transport source evidence
 

@@ -30,15 +30,17 @@ Test actual OpenAPI request/response examples, unauthorized and cross-store acce
 <!-- layer-implementation-plan:start -->
 ## Product API backend and feature-to-operation plan
 
-This API contract is composed into [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-ecommerce-laravel-go`) and Rust (`project-ecommerce-laravel-rust`) backends ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)) to serve [`project-ecommerce-next-react`](https://github.com/liberusoftware/project-ecommerce-next-react), [`project-ecommerce-nuxt-vue`](https://github.com/liberusoftware/project-ecommerce-nuxt-vue), [`project-ecommerce-mobile-react`](https://github.com/liberusoftware/project-ecommerce-mobile-react), [`project-ecommerce-mobile-flutter`](https://github.com/liberusoftware/project-ecommerce-mobile-flutter), [`project-ecommerce-dart-mobile`](https://github.com/liberusoftware/project-ecommerce-dart-mobile), and [`project-ecommerce-dart-desktop`](https://github.com/liberusoftware/project-ecommerce-dart-desktop).
+This API contract is composed into [project-ecommerce-laravel-api](https://github.com/liberusoftware/project-ecommerce-laravel-api) (Laravel PHP), or served with /api/v1 parity by the compiled Go and Rust hosts ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)).
 
-| Feature / aspect | HTTP query and command contract | DTO projection, concurrency & error semantics |
-| --- | --- | --- |
-| **Meals and ingredient composition** | Expose workspace-scoped read query and explicit command endpoint for `meals and ingredient composition` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Recipes and preparation yields** | Expose workspace-scoped read query and explicit command endpoint for `recipes and preparation yields` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Staff-managed catering packages** | Expose workspace-scoped read query and explicit command endpoint for `staff-managed catering packages` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Event requirements and venue context** | Expose workspace-scoped read query and explicit command endpoint for `event requirements and venue context` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Immutable menu revisions** | Expose workspace-scoped read query and explicit command endpoint for `immutable menu revisions` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Reproducible quotation context** | Expose workspace-scoped read query and explicit command endpoint for `reproducible quotation context` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
-| **Availability confirmation and order conversion** | Expose workspace-scoped read query and explicit command endpoint for `availability confirmation and order conversion` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |
+### Declared API capability scope
+
+These labels are domain scope only. Define concrete operations, paths, DTO fields, permissions and concurrency behavior from observed source or a separately approved proposal.
+
+- Meals and ingredient composition
+- Recipes and preparation yields
+- Staff-managed catering packages
+- Event requirements and venue context
+- Immutable menu revisions
+- Reproducible quotation context
+- Availability confirmation and order conversion
 <!-- layer-implementation-plan:end -->

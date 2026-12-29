@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Regions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Locations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Maps:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Travel:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Encounters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **NPCs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Resources:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Weather:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Unlocks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Regions`, `Locations`, `Maps`, `Travel`, `Encounters`, `NPCs`, `Resources`, `Weather`, `Unlocks`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `regions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `locations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `maps`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `travel`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `encounters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `npcs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `resources`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `weather`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `unlocks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-browser-game-world-react-inertia`](https://github.com/liberusoftware/module-browser-game-world-react-inertia) (`@liberusoftware/module-browser-game-world-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/world.md) · [Core plan](../core/world.md) · [API plan](../api/world.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Regions** | Render `regions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Locations** | Render `locations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Maps** | Render `maps` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Travel** | Render `travel` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Encounters** | Render `encounters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **NPCs** | Render `npcs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Resources** | Render `resources` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Weather** | Render `weather` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Unlocks** | Render `unlocks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Regions**
+- **Locations**
+- **Maps**
+- **Travel**
+- **Encounters**
+- **NPCs**
+- **Resources**
+- **Weather**
+- **Unlocks**
 
 ### Observed domain and transport source evidence
 

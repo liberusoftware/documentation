@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Configuration snapshots:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Test data policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Change sets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Validation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dependency analysis:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Promotion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rollback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Environment comparison:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Configuration snapshots`, `Test data policy`, `Change sets`, `Validation`, `Dependency analysis`, `Promotion`, `Rollback`, `Environment comparison`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `configuration-snapshots`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `test-data-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `change-sets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dependency-analysis`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `promotion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rollback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `environment-comparison`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sandbox-and-release-management.md)) |
 | Capability Nuxt module skeleton | [`module-crm-sandbox-and-release-management-nuxt`](https://github.com/liberusoftware/module-crm-sandbox-and-release-management-nuxt) (`@liberusoftware/module-crm-sandbox-and-release-management-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Configuration snapshots** | Expose composable and Vue 3 component for `configuration snapshots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Test data policy** | Expose composable and Vue 3 component for `test data policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Change sets** | Expose composable and Vue 3 component for `change sets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Validation** | Expose composable and Vue 3 component for `validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Dependency analysis** | Expose composable and Vue 3 component for `dependency analysis` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Promotion** | Expose composable and Vue 3 component for `promotion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Rollback** | Expose composable and Vue 3 component for `rollback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Environment comparison** | Expose composable and Vue 3 component for `environment comparison` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Configuration snapshots**
+- **Test data policy**
+- **Change sets**
+- **Validation**
+- **Dependency analysis**
+- **Promotion**
+- **Rollback**
+- **Environment comparison**
 
 ### Observed domain and transport source evidence
 

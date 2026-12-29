@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Destination adapter interface contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Versioned analytics event envelope DTOs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Actor and consent context value objects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery status and retry result contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redaction and field-minimization rules:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Destination adapter interface contracts`, `Versioned analytics event envelope DTOs`, `Actor and consent context value objects`, `Delivery status and retry result contracts`, `Redaction and field-minimization rules`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `destination-adapter-interface-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `versioned-analytics-event-envelope-dtos`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `actor-and-consent-context-value-objects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-status-and-retry-result-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redaction-and-field-minimization-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/analytics-contracts.md)) |
 | Capability Nuxt module skeleton | [`module-analytics-contracts-nuxt`](https://github.com/liberusoftware/module-analytics-contracts-nuxt) (`@liberusoftware/module-analytics-contracts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Destination adapter interface contracts** | Expose composable and Vue 3 component for `destination adapter interface contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Versioned analytics event envelope DTOs** | Expose composable and Vue 3 component for `versioned analytics event envelope dtos` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Actor and consent context value objects** | Expose composable and Vue 3 component for `actor and consent context value objects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Delivery status and retry result contracts** | Expose composable and Vue 3 component for `delivery status and retry result contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Redaction and field-minimization rules** | Expose composable and Vue 3 component for `redaction and field-minimization rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Destination adapter interface contracts**
+- **Versioned analytics event envelope DTOs**
+- **Actor and consent context value objects**
+- **Delivery status and retry result contracts**
+- **Redaction and field-minimization rules**
 
 ### Observed domain and transport source evidence
 

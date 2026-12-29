@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Effective-dated recognition:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Capitalization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Depreciation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **FX:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rounding:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Write-off:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Materiality:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Effective-dated recognition`, `Capitalization`, `Depreciation`, `FX`, `Tax`, `Rounding`, `Write-off`, `Materiality`, `Approval rules`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `effective-dated-recognition`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `capitalization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `depreciation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fx`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rounding`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `write-off`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `materiality`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-policies.md) · [API plan](../api/accounting-policies.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Effective-dated recognition** | Expose a focused Livewire 4 component and namespaced Blade default view for `effective-dated recognition` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capitalization** | Expose a focused Livewire 4 component and namespaced Blade default view for `capitalization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Depreciation** | Expose a focused Livewire 4 component and namespaced Blade default view for `depreciation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **FX** | Expose a focused Livewire 4 component and namespaced Blade default view for `fx` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rounding** | Expose a focused Livewire 4 component and namespaced Blade default view for `rounding` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Write-off** | Expose a focused Livewire 4 component and namespaced Blade default view for `write-off` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Materiality** | Expose a focused Livewire 4 component and namespaced Blade default view for `materiality` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Effective-dated recognition**
+- **Capitalization**
+- **Depreciation**
+- **FX**
+- **Tax**
+- **Rounding**
+- **Write-off**
+- **Materiality**
+- **Approval rules**
 
 ### Observed domain and transport source evidence
 

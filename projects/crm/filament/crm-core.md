@@ -18,18 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Contacts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Organizations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Households:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Relationships:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Owners:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Teams:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attachments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Favorites:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Record lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Unified timeline:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Contacts`, `Organizations`, `Households`, `Relationships`, `Owners`, `Teams`, `Tags`, `Notes`, `Attachments`, `Favorites`, `Record lifecycle`, `Unified timeline`.
 
 ## 3. Filament 5 implementation
 
@@ -40,18 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `contacts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `organizations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `households`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `relationships`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `owners`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `teams`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attachments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `favorites`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `record-lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `unified-timeline`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-core-filament`](https://github.com/liberusoftware/module-crm-core-filament) (`liberusoftware/crm-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-core.md) · [API plan](../api/crm-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Contacts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contacts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Organizations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `organizations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Households** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `households`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Relationships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `relationships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Owners** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `owners`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Teams** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `teams`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attachments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attachments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Favorites** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `favorites`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Record lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `record lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unified timeline** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unified timeline`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contacts**
+- **Organizations**
+- **Households**
+- **Relationships**
+- **Owners**
+- **Teams**
+- **Tags**
+- **Notes**
+- **Attachments**
+- **Favorites**
+- **Record lifecycle**
+- **Unified timeline**
 
 ### Observed domain and transport source evidence
 

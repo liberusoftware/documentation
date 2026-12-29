@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Update inventory:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Extension provenance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Content integrity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Upload scanning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Security headers integration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Advisories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Incident aids:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Update inventory`, `Extension provenance`, `Content integrity`, `Upload scanning`, `Security headers integration`, `Advisories`, `Incident aids`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `update-inventory`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `extension-provenance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `content-integrity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `upload-scanning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `security-headers-integration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `advisories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `incident-aids`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-security-operations.md) · [API plan](../api/module-cms-security-operations.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Update inventory** | Expose a focused Livewire 4 component and namespaced Blade default view for `update inventory` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Extension provenance** | Expose a focused Livewire 4 component and namespaced Blade default view for `extension provenance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Content integrity** | Expose a focused Livewire 4 component and namespaced Blade default view for `content integrity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Upload scanning** | Expose a focused Livewire 4 component and namespaced Blade default view for `upload scanning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Security headers integration** | Expose a focused Livewire 4 component and namespaced Blade default view for `security headers integration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Advisories** | Expose a focused Livewire 4 component and namespaced Blade default view for `advisories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Incident aids** | Expose a focused Livewire 4 component and namespaced Blade default view for `incident aids` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Update inventory**
+- **Extension provenance**
+- **Content integrity**
+- **Upload scanning**
+- **Security headers integration**
+- **Advisories**
+- **Incident aids**
 
 ### Observed domain and transport source evidence
 

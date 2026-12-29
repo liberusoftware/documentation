@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **CRM triggers/actions/conditions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recipes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Enrollment history:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versioning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Simulation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval gates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Generic Automation module adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `CRM triggers/actions/conditions`, `Recipes`, `Enrollment history`, `Versioning`, `Simulation`, `Approval gates`, `Generic Automation module adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `crm-triggers-actions-conditions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recipes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `enrollment-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `simulation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval-gates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `generic-automation-module-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-automation-pack-filament`](https://github.com/liberusoftware/module-crm-automation-pack-filament) (`liberusoftware/crm-automation-pack-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-automation-pack.md) · [API plan](../api/crm-automation-pack.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **CRM triggers/actions/conditions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crm triggers/actions/conditions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recipes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recipes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Enrollment history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `enrollment history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Simulation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `simulation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval gates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval gates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Generic Automation module adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `generic automation module adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **CRM triggers/actions/conditions**
+- **Recipes**
+- **Enrollment history**
+- **Versioning**
+- **Simulation**
+- **Approval gates**
+- **Generic Automation module adapters**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Governed chat/voice agents:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approved knowledge/tools:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Qualification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Booking:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Summaries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Confidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Live handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Testing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Human-approval policy:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed chat/voice agents`, `Approved knowledge/tools`, `Qualification`, `Booking`, `Summaries`, `Confidence`, `Live handoff`, `Testing`, `Human-approval policy`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `governed-chat-voice-agents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approved-knowledge-tools`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `qualification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `booking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `summaries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `confidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `live-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `testing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `human-approval-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/ai-reception-and-conversation.md)) |
 | Capability Nuxt module skeleton | [`module-crm-ai-reception-and-conversation-nuxt`](https://github.com/liberusoftware/module-crm-ai-reception-and-conversation-nuxt) (`@liberusoftware/module-crm-ai-reception-and-conversation-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Governed chat/voice agents** | Expose composable and Vue 3 component for `governed chat/voice agents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Approved knowledge/tools** | Expose composable and Vue 3 component for `approved knowledge/tools` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Qualification** | Expose composable and Vue 3 component for `qualification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Booking** | Expose composable and Vue 3 component for `booking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Summaries** | Expose composable and Vue 3 component for `summaries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Confidence** | Expose composable and Vue 3 component for `confidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Live handoff** | Expose composable and Vue 3 component for `live handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Testing** | Expose composable and Vue 3 component for `testing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Human-approval policy** | Expose composable and Vue 3 component for `human-approval policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/ai-reception-and-conversation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed chat/voice agents**
+- **Approved knowledge/tools**
+- **Qualification**
+- **Booking**
+- **Summaries**
+- **Confidence**
+- **Live handoff**
+- **Testing**
+- **Human-approval policy**
 
 ### Observed domain and transport source evidence
 

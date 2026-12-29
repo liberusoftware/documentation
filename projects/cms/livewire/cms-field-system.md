@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Reusable typed fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cardinality:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Defaults:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Computed fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conditional fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Field groups:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schema migrations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Reusable typed fields`, `Cardinality`, `Defaults`, `Validation`, `Computed fields`, `Conditional fields`, `Field groups`, `Schema migrations`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `reusable-typed-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cardinality`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `defaults`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `computed-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conditional-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `field-groups`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schema-migrations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-field-system.md) · [API plan](../api/cms-field-system.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Reusable typed fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `reusable typed fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cardinality** | Expose a focused Livewire 4 component and namespaced Blade default view for `cardinality` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Defaults** | Expose a focused Livewire 4 component and namespaced Blade default view for `defaults` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Computed fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `computed fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conditional fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `conditional fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Field groups** | Expose a focused Livewire 4 component and namespaced Blade default view for `field groups` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schema migrations** | Expose a focused Livewire 4 component and namespaced Blade default view for `schema migrations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reusable typed fields**
+- **Cardinality**
+- **Defaults**
+- **Validation**
+- **Computed fields**
+- **Conditional fields**
+- **Field groups**
+- **Schema migrations**
 
 ### Observed domain and transport source evidence
 

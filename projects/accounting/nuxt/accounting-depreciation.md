@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Methods:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Conventions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Useful life:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Residual value:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Runs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Journals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax books:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Forecast:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Methods`, `Conventions`, `Useful life`, `Residual value`, `Schedules`, `Runs`, `Journals`, `Tax books`, `Forecast`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `methods`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conventions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `useful-life`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `residual-value`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `runs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `journals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax-books`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `forecast`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-depreciation.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-depreciation-nuxt`](https://github.com/liberusoftware/module-accounting-depreciation-nuxt) (`@liberusoftware/module-accounting-depreciation-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Methods** | Expose composable and Vue 3 component for `methods` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Conventions** | Expose composable and Vue 3 component for `conventions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Useful life** | Expose composable and Vue 3 component for `useful life` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Residual value** | Expose composable and Vue 3 component for `residual value` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Schedules** | Expose composable and Vue 3 component for `schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Runs** | Expose composable and Vue 3 component for `runs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Journals** | Expose composable and Vue 3 component for `journals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Tax books** | Expose composable and Vue 3 component for `tax books` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Forecast** | Expose composable and Vue 3 component for `forecast` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-depreciation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Methods**
+- **Conventions**
+- **Useful life**
+- **Residual value**
+- **Schedules**
+- **Runs**
+- **Journals**
+- **Tax books**
+- **Forecast**
 
 ### Observed domain and transport source evidence
 

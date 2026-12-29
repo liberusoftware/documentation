@@ -31,16 +31,15 @@ Compare realtime/offline output within declared tolerances and test clipping, ta
 | Capability Filament package | [`module-music-export-mastering-filament`](https://github.com/liberusoftware/module-music-export-mastering-filament) (`liberusoftware/music-export-mastering-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/export-mastering.md) · [API plan](../api/export-mastering.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Offline bounce** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `offline bounce`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stems** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stems`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Freeze/flatten** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `freeze/flatten`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dithering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dithering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Loudness/true-peak analysis** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `loudness/true-peak analysis`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery manifests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery manifests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Offline bounce**
+- **Stems**
+- **Freeze/flatten**
+- **Dithering**
+- **Loudness/true-peak analysis**
+- **Delivery manifests**
 
 ### Observed domain and transport source evidence
 

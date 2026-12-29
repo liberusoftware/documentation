@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Payment proposals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Due-date/discount optimization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bank details validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Maker-checker approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Files/APIs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Remittances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment proposals`, `Due-date/discount optimization`, `Bank details validation`, `Maker-checker approval`, `Files/APIs`, `Remittances`, `Status`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `payment-proposals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `due-date-discount-optimization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bank-details-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `maker-checker-approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `files-apis`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `remittances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-bill-payments-filament`](https://github.com/liberusoftware/module-accounting-bill-payments-filament) (`liberusoftware/accounting-bill-payments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/bill-payments.md) · [API plan](../api/bill-payments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Payment proposals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment proposals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Due-date/discount optimization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `due-date/discount optimization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bank details validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bank details validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Maker-checker approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `maker-checker approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Files/APIs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `files/apis`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Remittances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `remittances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment proposals**
+- **Due-date/discount optimization**
+- **Bank details validation**
+- **Maker-checker approval**
+- **Files/APIs**
+- **Remittances**
+- **Status**
 
 ### Observed domain and transport source evidence
 

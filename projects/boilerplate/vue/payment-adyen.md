@@ -19,11 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Adyen Checkout sessions, /payments, and 3DS2 action handling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Asynchronous capture, technical cancel, and refund modifications:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tokenization and recurring storedPaymentMethod vaulting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Adyen HMAC-SHA256 webhook notification verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Omnichannel POS Terminal API and settlement batch reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Adyen Checkout sessions, /payments, and 3DS2 action handling`, `Asynchronous capture, technical cancel, and refund modifications`, `Tokenization and recurring storedPaymentMethod vaulting`, `Adyen HMAC-SHA256 webhook notification verification`, `Omnichannel POS Terminal API and settlement batch reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,11 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `adyen-checkout-sessions-payments-and-3ds2-action-handling`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `asynchronous-capture-technical-cancel-and-refund-modifications`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tokenization-and-recurring-storedpaymentmethod-vaulting`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `adyen-hmac-sha256-webhook-notification-verification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `omnichannel-pos-terminal-api-and-settlement-batch-reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -68,15 +60,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-payment-adyen-vue-inertia` (`@liberusoftware/module-payment-adyen-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/payment-adyen.md) · [Core plan](../core/payment-adyen.md) · [API plan](../api/payment-adyen.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Adyen Checkout sessions, /payments, and 3DS2 action handling** | Render `adyen checkout sessions, /payments, and 3ds2 action handling` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Asynchronous capture, technical cancel, and refund modifications** | Render `asynchronous capture, technical cancel, and refund modifications` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tokenization and recurring storedPaymentMethod vaulting** | Render `tokenization and recurring storedpaymentmethod vaulting` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Adyen HMAC-SHA256 webhook notification verification** | Render `adyen hmac-sha256 webhook notification verification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Omnichannel POS Terminal API and settlement batch reconciliation** | Render `omnichannel pos terminal api and settlement batch reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Adyen Checkout sessions, /payments, and 3DS2 action handling**
+- **Asynchronous capture, technical cancel, and refund modifications**
+- **Tokenization and recurring storedPaymentMethod vaulting**
+- **Adyen HMAC-SHA256 webhook notification verification**
+- **Omnichannel POS Terminal API and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 

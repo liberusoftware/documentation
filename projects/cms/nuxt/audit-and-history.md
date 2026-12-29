@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Content/configuration change history:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Publication evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Privileged reads/actions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tamper-aware retention:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content/configuration change history`, `Publication evidence`, `Privileged reads/actions`, `Exports`, `Tamper-aware retention`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `content-configuration-change-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `publication-evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `privileged-reads-actions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tamper-aware-retention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/audit-and-history.md)) |
 | Capability Nuxt module skeleton | [`module-cms-audit-and-history-nuxt`](https://github.com/liberusoftware/module-cms-audit-and-history-nuxt) (`@liberusoftware/module-cms-audit-and-history-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Content/configuration change history** | Expose composable and Vue 3 component for `content/configuration change history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit-and-history.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Publication evidence** | Expose composable and Vue 3 component for `publication evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit-and-history.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Privileged reads/actions** | Expose composable and Vue 3 component for `privileged reads/actions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit-and-history.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Exports** | Expose composable and Vue 3 component for `exports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit-and-history.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Tamper-aware retention** | Expose composable and Vue 3 component for `tamper-aware retention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit-and-history.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content/configuration change history**
+- **Publication evidence**
+- **Privileged reads/actions**
+- **Exports**
+- **Tamper-aware retention**
 
 ### Observed domain and transport source evidence
 

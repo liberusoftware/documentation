@@ -89,20 +89,18 @@ The Control Panel Mail module owns control panel mail domain behavior. It is the
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Domains** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `domains`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mailboxes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mailboxes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Aliases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `aliases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quotas** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quotas`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Spam/virus controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `spam/virus controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **DKIM** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dkim`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery diagnostics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery diagnostics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Domains**
+- **Mailboxes**
+- **Aliases**
+- **Routing**
+- **Quotas**
+- **Spam/virus controls**
+- **DKIM**
+- **Delivery diagnostics**
 
 ### Technology delivery matrix
 

@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Email/chat/social/phone intake:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Agent workspace:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Macros:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suggested replies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Swarming:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Collision control:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Complete interaction history:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Email/chat/social/phone intake`, `Routing`, `Agent workspace`, `Macros`, `Suggested replies`, `Swarming`, `Collision control`, `Complete interaction history`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `email-chat-social-phone-intake`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `agent-workspace`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `macros`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suggested-replies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `swarming`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `collision-control`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `complete-interaction-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-omnichannel-service.md)) |
 | Capability Nuxt module skeleton | [`module-crm-omnichannel-service-nuxt`](https://github.com/liberusoftware/module-crm-omnichannel-service-nuxt) (`@liberusoftware/module-crm-omnichannel-service-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Email/chat/social/phone intake** | Expose composable and Vue 3 component for `email/chat/social/phone intake` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Routing** | Expose composable and Vue 3 component for `routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Agent workspace** | Expose composable and Vue 3 component for `agent workspace` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Macros** | Expose composable and Vue 3 component for `macros` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Suggested replies** | Expose composable and Vue 3 component for `suggested replies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Swarming** | Expose composable and Vue 3 component for `swarming` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Collision control** | Expose composable and Vue 3 component for `collision control` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Complete interaction history** | Expose composable and Vue 3 component for `complete interaction history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-omnichannel-service.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Email/chat/social/phone intake**
+- **Routing**
+- **Agent workspace**
+- **Macros**
+- **Suggested replies**
+- **Swarming**
+- **Collision control**
+- **Complete interaction history**
 
 ### Observed domain and transport source evidence
 

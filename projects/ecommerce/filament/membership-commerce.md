@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Membership products:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access grants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tiers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bundles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renewal references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Member pricing/content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Portal integration:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Membership products`, `Access grants`, `Tiers`, `Bundles`, `Renewal references`, `Member pricing/content`, `Portal integration`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `membership-products`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access-grants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tiers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bundles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renewal-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `member-pricing-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `portal-integration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-membership-commerce-filament`](https://github.com/liberusoftware/module-ecommerce-membership-commerce-filament) (`liberusoftware/ecommerce-membership-commerce-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/membership-commerce.md) · [API plan](../api/membership-commerce.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Membership products** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `membership products`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access grants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access grants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tiers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tiers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bundles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bundles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renewal references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renewal references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Member pricing/content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `member pricing/content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Portal integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `portal integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Membership products**
+- **Access grants**
+- **Tiers**
+- **Bundles**
+- **Renewal references**
+- **Member pricing/content**
+- **Portal integration**
 
 ### Observed domain and transport source evidence
 

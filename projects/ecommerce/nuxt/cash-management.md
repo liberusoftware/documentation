@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Tills:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Opening float:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Movements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Paid-in/out:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Counts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Discrepancies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Close:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deposits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audit:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Tills`, `Opening float`, `Movements`, `Paid-in/out`, `Counts`, `Discrepancies`, `Close`, `Deposits`, `Approvals`, `Audit`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `tills`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `opening-float`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `movements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paid-in-out`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `counts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `discrepancies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `close`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deposits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cash-management.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-cash-management-nuxt`](https://github.com/liberusoftware/module-ecommerce-cash-management-nuxt) (`@liberusoftware/module-ecommerce-cash-management-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Tills** | Expose composable and Vue 3 component for `tills` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Opening float** | Expose composable and Vue 3 component for `opening float` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Movements** | Expose composable and Vue 3 component for `movements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Paid-in/out** | Expose composable and Vue 3 component for `paid-in/out` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Counts** | Expose composable and Vue 3 component for `counts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Discrepancies** | Expose composable and Vue 3 component for `discrepancies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Close** | Expose composable and Vue 3 component for `close` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Deposits** | Expose composable and Vue 3 component for `deposits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Approvals** | Expose composable and Vue 3 component for `approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Audit** | Expose composable and Vue 3 component for `audit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tills**
+- **Opening float**
+- **Movements**
+- **Paid-in/out**
+- **Counts**
+- **Discrepancies**
+- **Close**
+- **Deposits**
+- **Approvals**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

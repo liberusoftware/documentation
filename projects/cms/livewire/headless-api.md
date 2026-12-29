@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Versioned REST/GraphQL-style delivery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sparse fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Includes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pagination:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Locales:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Previews:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Persisted queries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rate limits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Versioned REST/GraphQL-style delivery`, `Sparse fields`, `Includes`, `Filters`, `Pagination`, `Locales`, `Previews`, `Persisted queries`, `Rate limits`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `versioned-rest-graphql-style-delivery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sparse-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `includes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pagination`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `locales`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `previews`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `persisted-queries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rate-limits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/headless-api.md) · [API plan](../api/headless-api.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Versioned REST/GraphQL-style delivery** | Expose a focused Livewire 4 component and namespaced Blade default view for `versioned rest/graphql-style delivery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sparse fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `sparse fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Includes** | Expose a focused Livewire 4 component and namespaced Blade default view for `includes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pagination** | Expose a focused Livewire 4 component and namespaced Blade default view for `pagination` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Locales** | Expose a focused Livewire 4 component and namespaced Blade default view for `locales` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Previews** | Expose a focused Livewire 4 component and namespaced Blade default view for `previews` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Persisted queries** | Expose a focused Livewire 4 component and namespaced Blade default view for `persisted queries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rate limits** | Expose a focused Livewire 4 component and namespaced Blade default view for `rate limits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned REST/GraphQL-style delivery**
+- **Sparse fields**
+- **Includes**
+- **Filters**
+- **Pagination**
+- **Locales**
+- **Previews**
+- **Persisted queries**
+- **Rate limits**
 
 ### Observed domain and transport source evidence
 

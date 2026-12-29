@@ -41,19 +41,17 @@ See the [core plan](../core/midi-sequencing.md), [API plan](../api/midi-sequenci
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Piano roll** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `piano roll`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drum editor** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drum editor`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Step entry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `step entry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Controller lanes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `controller lanes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Note expression** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `note expression`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **MPE** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mpe`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **MIDI import/export** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `midi import/export`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Piano roll**
+- **Drum editor**
+- **Step entry**
+- **Controller lanes**
+- **Note expression**
+- **MPE**
+- **MIDI import/export**
 
 ### Technology delivery matrix
 

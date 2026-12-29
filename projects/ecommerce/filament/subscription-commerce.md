@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Storefront plans/options:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Signup:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Trial:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Prepaid terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Add-ons:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer changes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cancellation/retention:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Billing handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Storefront plans/options`, `Signup`, `Trial`, `Prepaid terms`, `Add-ons`, `Customer changes`, `Cancellation/retention`, `Billing handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `storefront-plans-options`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `signup`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `trial`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `prepaid-terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `add-ons`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer-changes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cancellation-retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `billing-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-subscription-commerce-filament`](https://github.com/liberusoftware/module-ecommerce-subscription-commerce-filament) (`liberusoftware/ecommerce-subscription-commerce-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/subscription-commerce.md) · [API plan](../api/subscription-commerce.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Storefront plans/options** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `storefront plans/options`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Signup** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `signup`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Trial** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trial`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Prepaid terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `prepaid terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Add-ons** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `add-ons`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cancellation/retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cancellation/retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Billing handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `billing handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Storefront plans/options**
+- **Signup**
+- **Trial**
+- **Prepaid terms**
+- **Add-ons**
+- **Customer changes**
+- **Cancellation/retention**
+- **Billing handoff**
 
 ### Observed domain and transport source evidence
 

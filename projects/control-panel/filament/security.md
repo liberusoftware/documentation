@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Hardening:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Patching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **MFA/RBAC:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Secrets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Malware:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Intrusion controls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Vulnerability and compliance status:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hardening`, `Patching`, `MFA/RBAC`, `Secrets`, `Malware`, `Intrusion controls`, `Vulnerability and compliance status`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `hardening`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `patching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mfa-rbac`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `secrets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `malware`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `intrusion-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `vulnerability-and-compliance-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-security-filament`](https://github.com/liberusoftware/module-control-panel-security-filament) (`liberusoftware/control-panel-security-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/security.md) · [API plan](../api/security.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Hardening** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hardening`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Patching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `patching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **MFA/RBAC** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mfa/rbac`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Secrets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `secrets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Malware** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `malware`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Intrusion controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `intrusion controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Vulnerability and compliance status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `vulnerability and compliance status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hardening**
+- **Patching**
+- **MFA/RBAC**
+- **Secrets**
+- **Malware**
+- **Intrusion controls**
+- **Vulnerability and compliance status**
 
 ### Observed domain and transport source evidence
 

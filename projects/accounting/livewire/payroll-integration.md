@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Provider/period/run identity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Employee/contractor references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Import validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dimensions/projects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Provider/period/run identity`, `Employee/contractor references`, `Import validation`, `Dimensions/projects`, `Provider adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `provider-period-run-identity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `employee-contractor-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `import-validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dimensions-projects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/payroll-integration.md) · [API plan](../api/payroll-integration.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Provider/period/run identity** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider/period/run identity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Employee/contractor references** | Expose a focused Livewire 4 component and namespaced Blade default view for `employee/contractor references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Import validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `import validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dimensions/projects** | Expose a focused Livewire 4 component and namespaced Blade default view for `dimensions/projects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider/period/run identity**
+- **Employee/contractor references**
+- **Import validation**
+- **Dimensions/projects**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

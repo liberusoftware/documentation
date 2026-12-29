@@ -18,18 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Contacts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Organizations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Households:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Relationships:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Owners:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Teams:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tags:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Notes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Attachments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Favorites:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Record lifecycle:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Unified timeline:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Contacts`, `Organizations`, `Households`, `Relationships`, `Owners`, `Teams`, `Tags`, `Notes`, `Attachments`, `Favorites`, `Record lifecycle`, `Unified timeline`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -40,18 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `contacts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `organizations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `households`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `relationships`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `owners`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `teams`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `tags`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `notes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `attachments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `favorites`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `record-lifecycle`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `unified-timeline`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -94,22 +72,21 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-core-react-inertia`](https://github.com/liberusoftware/module-crm-core-react-inertia) (`@liberusoftware/module-crm-core-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-core.md) · [Core plan](../core/crm-core.md) · [API plan](../api/crm-core.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Contacts** | Render `contacts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Organizations** | Render `organizations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Households** | Render `households` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Relationships** | Render `relationships` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Owners** | Render `owners` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Teams** | Render `teams` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Tags** | Render `tags` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Notes** | Render `notes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Attachments** | Render `attachments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Favorites** | Render `favorites` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Record lifecycle** | Render `record lifecycle` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Unified timeline** | Render `unified timeline` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contacts**
+- **Organizations**
+- **Households**
+- **Relationships**
+- **Owners**
+- **Teams**
+- **Tags**
+- **Notes**
+- **Attachments**
+- **Favorites**
+- **Record lifecycle**
+- **Unified timeline**
 
 ### Observed domain and transport source evidence
 

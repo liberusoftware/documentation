@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Active sessions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Device metadata:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Revocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Timeout policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Suspicious access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Retention:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Active sessions`, `Device metadata`, `Revocation`, `Timeout policy`, `Suspicious access`, `Retention`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `active-sessions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `device-metadata`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `revocation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `timeout-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `suspicious-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `retention`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-sessions-devices-react-inertia`](https://github.com/liberusoftware/module-sessions-devices-react-inertia) (`@liberusoftware/module-sessions-devices-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/sessions-devices.md) · [Core plan](../core/sessions-devices.md) · [API plan](../api/sessions-devices.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Active sessions** | Render `active sessions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Device metadata** | Render `device metadata` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Revocation** | Render `revocation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Timeout policy** | Render `timeout policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Suspicious access** | Render `suspicious access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Retention** | Render `retention` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Active sessions**
+- **Device metadata**
+- **Revocation**
+- **Timeout policy**
+- **Suspicious access**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

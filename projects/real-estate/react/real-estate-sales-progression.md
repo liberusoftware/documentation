@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Chain:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Milestones:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Memoranda:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Legal/finance contacts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dependencies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Risks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Completion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Chain`, `Milestones`, `Memoranda`, `Legal/finance contacts`, `Dependencies`, `Risks`, `Completion`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `chain`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `milestones`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `memoranda`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `legal-finance-contacts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dependencies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `risks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `completion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-real-estate-sales-progression-react-inertia`](https://github.com/liberusoftware/module-real-estate-sales-progression-react-inertia) (`@liberusoftware/module-real-estate-sales-progression-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/real-estate-sales-progression.md) · [Core plan](../core/real-estate-sales-progression.md) · [API plan](../api/real-estate-sales-progression.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Chain** | Render `chain` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Milestones** | Render `milestones` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Memoranda** | Render `memoranda` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Legal/finance contacts** | Render `legal/finance contacts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dependencies** | Render `dependencies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Risks** | Render `risks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Completion** | Render `completion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chain**
+- **Milestones**
+- **Memoranda**
+- **Legal/finance contacts**
+- **Dependencies**
+- **Risks**
+- **Completion**
 
 ### Observed domain and transport source evidence
 

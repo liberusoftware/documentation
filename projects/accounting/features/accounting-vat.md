@@ -90,21 +90,19 @@ The Accounting Vat module owns accounting vat domain behavior. It is the authori
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Input/output VAT** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `input/output vat`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reverse charge** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reverse charge`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partial exemption hooks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partial exemption hooks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Import/export** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `import/export`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schemes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schemes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Boxes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `boxes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Digital records** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `digital records`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audit trail** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audit trail`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Input/output VAT**
+- **Reverse charge**
+- **Partial exemption hooks**
+- **Import/export**
+- **Schemes**
+- **Boxes**
+- **Adjustments**
+- **Digital records**
+- **Audit trail**
 
 ### Technology delivery matrix
 

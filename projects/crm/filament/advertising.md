@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Ad-account connections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Campaign visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lead-ad ingestion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CRM audiences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Offline/server conversions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Spend/performance sync:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Ad-account connections`, `Campaign visibility`, `Lead-ad ingestion`, `CRM audiences`, `Offline/server conversions`, `Spend/performance sync`, `Attribution`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `ad-account-connections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `campaign-visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lead-ad-ingestion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `crm-audiences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `offline-server-conversions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `spend-performance-sync`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-advertising-filament`](https://github.com/liberusoftware/module-crm-advertising-filament) (`liberusoftware/crm-advertising-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/advertising.md) · [API plan](../api/advertising.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Ad-account connections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ad-account connections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Campaign visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `campaign visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lead-ad ingestion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lead-ad ingestion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CRM audiences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crm audiences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Offline/server conversions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `offline/server conversions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Spend/performance sync** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `spend/performance sync`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Ad-account connections**
+- **Campaign visibility**
+- **Lead-ad ingestion**
+- **CRM audiences**
+- **Offline/server conversions**
+- **Spend/performance sync**
+- **Attribution**
 
 ### Observed domain and transport source evidence
 

@@ -87,18 +87,16 @@ The Accounting Multi Currency module owns accounting multi currency domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Transaction/functional/reporting currencies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transaction/functional/reporting currencies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Revaluation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `revaluation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Realized/unrealized gains** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `realized/unrealized gains`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Historical rates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `historical rates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Transaction/functional/reporting currencies**
+- **Rates**
+- **Revaluation**
+- **Realized/unrealized gains**
+- **Historical rates**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

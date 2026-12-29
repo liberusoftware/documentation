@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Activity timelines:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mentions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Subscriptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Internal comments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attachments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Activity timelines`, `Mentions`, `Subscriptions`, `Internal comments`, `Attachments`, `Visibility`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `activity-timelines`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mentions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `subscriptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `internal-comments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attachments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-activity-comments-filament`](https://github.com/liberusoftware/module-activity-comments-filament) (`liberusoftware/activity-comments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/activity-comments.md) · [API plan](../api/activity-comments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Activity timelines** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `activity timelines`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mentions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mentions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Subscriptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `subscriptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Internal comments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `internal comments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attachments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attachments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Activity timelines**
+- **Mentions**
+- **Subscriptions**
+- **Internal comments**
+- **Attachments**
+- **Visibility**
 
 ### Observed domain and transport source evidence
 

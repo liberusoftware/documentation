@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Lot/batch/serial identity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Traceability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocation policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recall:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Warranty links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fulfillment/return capture:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lot/batch/serial identity`, `Expiry`, `Traceability`, `Allocation policy`, `Recall`, `Warranty links`, `Fulfillment/return capture`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `lot-batch-serial-identity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `traceability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocation-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recall`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `warranty-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fulfillment-return-capture`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-lots-and-serials-filament`](https://github.com/liberusoftware/module-ecommerce-lots-and-serials-filament) (`liberusoftware/ecommerce-lots-and-serials-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/lots-and-serials.md) · [API plan](../api/lots-and-serials.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Lot/batch/serial identity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lot/batch/serial identity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Traceability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `traceability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocation policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocation policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recall** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recall`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Warranty links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `warranty links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fulfillment/return capture** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fulfillment/return capture`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lot/batch/serial identity**
+- **Expiry**
+- **Traceability**
+- **Allocation policy**
+- **Recall**
+- **Warranty links**
+- **Fulfillment/return capture**
 
 ### Observed domain and transport source evidence
 

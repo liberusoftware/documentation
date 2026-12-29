@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Audience/campaign/content assistance:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Variations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Journey recommendations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Brand/consent checks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Experiments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Approval workflow:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Audience/campaign/content assistance`, `Variations`, `Journey recommendations`, `Brand/consent checks`, `Experiments`, `Approval workflow`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `audience-campaign-content-assistance`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `variations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `journey-recommendations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `brand-consent-checks`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `experiments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `approval-workflow`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-marketing-agent-vue-inertia`](https://github.com/liberusoftware/module-crm-marketing-agent-vue-inertia) (`@liberusoftware/module-crm-marketing-agent-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/marketing-agent.md) · [Core plan](../core/marketing-agent.md) · [API plan](../api/marketing-agent.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Audience/campaign/content assistance** | Render `audience/campaign/content assistance` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Variations** | Render `variations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Journey recommendations** | Render `journey recommendations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Brand/consent checks** | Render `brand/consent checks` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Experiments** | Render `experiments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Approval workflow** | Render `approval workflow` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Audience/campaign/content assistance**
+- **Variations**
+- **Journey recommendations**
+- **Brand/consent checks**
+- **Experiments**
+- **Approval workflow**
 
 ### Observed domain and transport source evidence
 

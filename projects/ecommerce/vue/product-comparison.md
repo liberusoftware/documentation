@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Comparable attributes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Saved comparisons:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Difference highlighting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Share links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Accessibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Comparable attributes`, `Saved comparisons`, `Difference highlighting`, `Share links`, `Channel rules`, `Accessibility`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `comparable-attributes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `saved-comparisons`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `difference-highlighting`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `share-links`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `channel-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `accessibility`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-product-comparison-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-product-comparison-vue-inertia) (`@liberusoftware/module-ecommerce-product-comparison-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/product-comparison.md) · [Core plan](../core/product-comparison.md) · [API plan](../api/product-comparison.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Comparable attributes** | Render `comparable attributes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Saved comparisons** | Render `saved comparisons` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Difference highlighting** | Render `difference highlighting` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Share links** | Render `share links` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Channel rules** | Render `channel rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Accessibility** | Render `accessibility` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Comparable attributes**
+- **Saved comparisons**
+- **Difference highlighting**
+- **Share links**
+- **Channel rules**
+- **Accessibility**
 
 ### Observed domain and transport source evidence
 

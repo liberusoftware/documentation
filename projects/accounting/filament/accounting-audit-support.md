@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Read-only auditor access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Samples:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Immutable exports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source drill-through:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access logs:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Read-only auditor access`, `Samples`, `Evidence requests`, `Immutable exports`, `Source drill-through`, `Access logs`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `read-only-auditor-access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `samples`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence-requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `immutable-exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source-drill-through`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access-logs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-audit-support-filament`](https://github.com/liberusoftware/module-accounting-audit-support-filament) (`liberusoftware/accounting-audit-support-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-audit-support.md) · [API plan](../api/accounting-audit-support.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Read-only auditor access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `read-only auditor access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Samples** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `samples`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Immutable exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `immutable exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source drill-through** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source drill-through`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access logs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access logs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Read-only auditor access**
+- **Samples**
+- **Evidence requests**
+- **Immutable exports**
+- **Source drill-through**
+- **Access logs**
 
 ### Observed domain and transport source evidence
 

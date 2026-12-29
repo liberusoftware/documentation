@@ -31,17 +31,16 @@ Recover an autosave and reopen a portable session without missing references. Ve
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/projects.md)) |
 | Capability Nuxt module skeleton | [`module-music-projects-nuxt`](https://github.com/liberusoftware/module-music-projects-nuxt) (`@liberusoftware/module-music-projects-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Project documents** | Expose composable and Vue 3 component for `project documents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Tracks** | Expose composable and Vue 3 component for `tracks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Folders** | Expose composable and Vue 3 component for `folders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Revision history** | Expose composable and Vue 3 component for `revision history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Autosave** | Expose composable and Vue 3 component for `autosave` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Portable session manifests** | Expose composable and Vue 3 component for `portable session manifests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Project documents**
+- **Tracks**
+- **Folders**
+- **Templates**
+- **Revision history**
+- **Autosave**
+- **Portable session manifests**
 
 ### Observed domain and transport source evidence
 

@@ -19,11 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Adyen Checkout sessions, /payments, and 3DS2 action handling:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Asynchronous capture, technical cancel, and refund modifications:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tokenization and recurring storedPaymentMethod vaulting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adyen HMAC-SHA256 webhook notification verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Omnichannel POS Terminal API and settlement batch reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Adyen Checkout sessions, /payments, and 3DS2 action handling`, `Asynchronous capture, technical cancel, and refund modifications`, `Tokenization and recurring storedPaymentMethod vaulting`, `Adyen HMAC-SHA256 webhook notification verification`, `Omnichannel POS Terminal API and settlement batch reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,11 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `adyen-checkout-sessions-payments-and-3ds2-action-handling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `asynchronous-capture-technical-cancel-and-refund-modifications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tokenization-and-recurring-storedpaymentmethod-vaulting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adyen-hmac-sha256-webhook-notification-verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `omnichannel-pos-terminal-api-and-settlement-batch-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -55,15 +47,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-payment-adyen-filament` (`liberusoftware/payment-adyen-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-adyen.md) · [API plan](../api/payment-adyen.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Adyen Checkout sessions, /payments, and 3DS2 action handling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adyen checkout sessions, /payments, and 3ds2 action handling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Asynchronous capture, technical cancel, and refund modifications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `asynchronous capture, technical cancel, and refund modifications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tokenization and recurring storedPaymentMethod vaulting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tokenization and recurring storedpaymentmethod vaulting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adyen HMAC-SHA256 webhook notification verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adyen hmac-sha256 webhook notification verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Omnichannel POS Terminal API and settlement batch reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `omnichannel pos terminal api and settlement batch reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Adyen Checkout sessions, /payments, and 3DS2 action handling**
+- **Asynchronous capture, technical cancel, and refund modifications**
+- **Tokenization and recurring storedPaymentMethod vaulting**
+- **Adyen HMAC-SHA256 webhook notification verification**
+- **Omnichannel POS Terminal API and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 

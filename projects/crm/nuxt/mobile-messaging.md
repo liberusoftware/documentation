@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Consent-aware SMS/MMS/WhatsApp/push campaigns:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Short links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Keywords:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Opt-in/out:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quiet hours:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sender governance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery/reply handling:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consent-aware SMS/MMS/WhatsApp/push campaigns`, `Templates`, `Short links`, `Keywords`, `Opt-in/out`, `Quiet hours`, `Sender governance`, `Delivery/reply handling`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `consent-aware-sms-mms-whatsapp-push-campaigns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `short-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `keywords`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `opt-in-out`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quiet-hours`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sender-governance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-reply-handling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/mobile-messaging.md)) |
 | Capability Nuxt module skeleton | [`module-crm-mobile-messaging-nuxt`](https://github.com/liberusoftware/module-crm-mobile-messaging-nuxt) (`@liberusoftware/module-crm-mobile-messaging-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Consent-aware SMS/MMS/WhatsApp/push campaigns** | Expose composable and Vue 3 component for `consent-aware sms/mms/whatsapp/push campaigns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Short links** | Expose composable and Vue 3 component for `short links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Keywords** | Expose composable and Vue 3 component for `keywords` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Opt-in/out** | Expose composable and Vue 3 component for `opt-in/out` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Quiet hours** | Expose composable and Vue 3 component for `quiet hours` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Sender governance** | Expose composable and Vue 3 component for `sender governance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Delivery/reply handling** | Expose composable and Vue 3 component for `delivery/reply handling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mobile-messaging.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consent-aware SMS/MMS/WhatsApp/push campaigns**
+- **Templates**
+- **Short links**
+- **Keywords**
+- **Opt-in/out**
+- **Quiet hours**
+- **Sender governance**
+- **Delivery/reply handling**
 
 ### Observed domain and transport source evidence
 

@@ -31,18 +31,17 @@ Verify sample boundaries, crossfade continuity and undo/redo across tempo change
 | Capability Filament package | [`module-music-arrangement-filament`](https://github.com/liberusoftware/module-music-arrangement-filament) (`liberusoftware/music-arrangement-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/arrangement.md) · [API plan](../api/arrangement.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Timeline clips** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `timeline clips`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fades** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fades`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Splits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `splits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Slip edits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `slip edits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Crossfades** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crossfades`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Markers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `markers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Warp anchors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `warp anchors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Nondestructive pitch/time changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nondestructive pitch/time changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Timeline clips**
+- **Fades**
+- **Splits**
+- **Slip edits**
+- **Crossfades**
+- **Markers**
+- **Warp anchors**
+- **Nondestructive pitch/time changes**
 
 ### Observed domain and transport source evidence
 

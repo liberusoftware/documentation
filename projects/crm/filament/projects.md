@@ -18,18 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Post-sale projects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Milestones:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tasks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dependencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Owners:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Time:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Files:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Risks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Client visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Opportunity handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Post-sale projects`, `Templates`, `Milestones`, `Tasks`, `Dependencies`, `Owners`, `Time`, `Files`, `Status`, `Risks`, `Client visibility`, `Opportunity handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -40,18 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `post-sale-projects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `milestones`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tasks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dependencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `owners`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `time`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `files`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `risks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `client-visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `opportunity-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-projects-filament`](https://github.com/liberusoftware/module-crm-projects-filament) (`liberusoftware/crm-projects-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/projects.md) · [API plan](../api/projects.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Post-sale projects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `post-sale projects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Milestones** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `milestones`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tasks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tasks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dependencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Owners** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `owners`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Time** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `time`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Files** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `files`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Risks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `risks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Client visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `client visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Opportunity handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `opportunity handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Post-sale projects**
+- **Templates**
+- **Milestones**
+- **Tasks**
+- **Dependencies**
+- **Owners**
+- **Time**
+- **Files**
+- **Status**
+- **Risks**
+- **Client visibility**
+- **Opportunity handoff**
 
 ### Observed domain and transport source evidence
 

@@ -31,17 +31,16 @@ Capture sustained multitrack audio and recover complete blocks after a forced pr
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/recording.md) · [API plan](../api/recording.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Track arming** | Expose a focused Livewire 4 component and namespaced Blade default view for `track arming` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Count-in** | Expose a focused Livewire 4 component and namespaced Blade default view for `count-in` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Punch** | Expose a focused Livewire 4 component and namespaced Blade default view for `punch` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Loop recording** | Expose a focused Livewire 4 component and namespaced Blade default view for `loop recording` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Take lanes** | Expose a focused Livewire 4 component and namespaced Blade default view for `take lanes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Comp segments** | Expose a focused Livewire 4 component and namespaced Blade default view for `comp segments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recoverable disk writes** | Expose a focused Livewire 4 component and namespaced Blade default view for `recoverable disk writes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Track arming**
+- **Count-in**
+- **Punch**
+- **Loop recording**
+- **Take lanes**
+- **Comp segments**
+- **Recoverable disk writes**
 
 ### Observed domain and transport source evidence
 

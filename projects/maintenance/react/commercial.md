@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Quotes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Covered assets/services:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Renewals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **SLA:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Billable lines:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Quotes`, `Contracts`, `Covered assets/services`, `Rates`, `Renewals`, `SLA`, `Billable lines`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `quotes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `contracts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `covered-assets-services`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `rates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `renewals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `sla`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `billable-lines`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-maintenance-commercial-react-inertia`](https://github.com/liberusoftware/module-maintenance-commercial-react-inertia) (`@liberusoftware/module-maintenance-commercial-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/commercial.md) · [Core plan](../core/commercial.md) · [API plan](../api/commercial.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Quotes** | Render `quotes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Contracts** | Render `contracts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Covered assets/services** | Render `covered assets/services` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Rates** | Render `rates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Renewals** | Render `renewals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **SLA** | Render `sla` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Billable lines** | Render `billable lines` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quotes**
+- **Contracts**
+- **Covered assets/services**
+- **Rates**
+- **Renewals**
+- **SLA**
+- **Billable lines**
 
 ### Observed domain and transport source evidence
 

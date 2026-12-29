@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Payment proposals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Due-date/discount optimization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bank details validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Maker-checker approval:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Files/APIs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Remittances:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment proposals`, `Due-date/discount optimization`, `Bank details validation`, `Maker-checker approval`, `Files/APIs`, `Remittances`, `Status`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `payment-proposals`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `due-date-discount-optimization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `bank-details-validation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `maker-checker-approval`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `files-apis`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `remittances`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `status`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-bill-payments-vue-inertia`](https://github.com/liberusoftware/module-accounting-bill-payments-vue-inertia) (`@liberusoftware/module-accounting-bill-payments-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-bill-payments.md) · [Core plan](../core/accounting-bill-payments.md) · [API plan](../api/accounting-bill-payments.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Payment proposals** | Render `payment proposals` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Due-date/discount optimization** | Render `due-date/discount optimization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Bank details validation** | Render `bank details validation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Maker-checker approval** | Render `maker-checker approval` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Files/APIs** | Render `files/apis` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Remittances** | Render `remittances` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Status** | Render `status` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment proposals**
+- **Due-date/discount optimization**
+- **Bank details validation**
+- **Maker-checker approval**
+- **Files/APIs**
+- **Remittances**
+- **Status**
 
 ### Observed domain and transport source evidence
 

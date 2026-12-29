@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **GL account templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Supporting items:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preparer/reviewer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Aging:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Certification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Carry-forward:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `GL account templates`, `Source balances`, `Supporting items`, `Preparer/reviewer`, `Aging`, `Certification`, `Carry-forward`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `gl-account-templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source-balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `supporting-items`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preparer-reviewer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `aging`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `certification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `carry-forward`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-account-reconciliations-filament`](https://github.com/liberusoftware/module-accounting-account-reconciliations-filament) (`liberusoftware/accounting-account-reconciliations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/account-reconciliations.md) · [API plan](../api/account-reconciliations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **GL account templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gl account templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Supporting items** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `supporting items`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preparer/reviewer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preparer/reviewer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Aging** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `aging`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Certification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `certification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Carry-forward** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `carry-forward`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GL account templates**
+- **Source balances**
+- **Supporting items**
+- **Preparer/reviewer**
+- **Aging**
+- **Certification**
+- **Carry-forward**
 
 ### Observed domain and transport source evidence
 

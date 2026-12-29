@@ -89,20 +89,18 @@ The Module Ecommerce Warehouse Operations module owns module ecommerce warehouse
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Waves/batches** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `waves/batches`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pick paths** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pick paths`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Packing stations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `packing stations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scans** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scans`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Labels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `labels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Manifests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `manifests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exceptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exceptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Warehouse-system adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `warehouse-system adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Waves/batches**
+- **Pick paths**
+- **Packing stations**
+- **Scans**
+- **Labels**
+- **Manifests**
+- **Exceptions**
+- **Warehouse-system adapters**
 
 ### Technology delivery matrix
 

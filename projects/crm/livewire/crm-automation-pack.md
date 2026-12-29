@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **CRM triggers/actions/conditions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recipes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Enrollment history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Versioning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Simulation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval gates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Generic Automation module adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `CRM triggers/actions/conditions`, `Recipes`, `Enrollment history`, `Versioning`, `Simulation`, `Approval gates`, `Generic Automation module adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `crm-triggers-actions-conditions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recipes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `enrollment-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `versioning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `simulation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval-gates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `generic-automation-module-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-automation-pack.md) · [API plan](../api/crm-automation-pack.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **CRM triggers/actions/conditions** | Expose a focused Livewire 4 component and namespaced Blade default view for `crm triggers/actions/conditions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recipes** | Expose a focused Livewire 4 component and namespaced Blade default view for `recipes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Enrollment history** | Expose a focused Livewire 4 component and namespaced Blade default view for `enrollment history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Versioning** | Expose a focused Livewire 4 component and namespaced Blade default view for `versioning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Simulation** | Expose a focused Livewire 4 component and namespaced Blade default view for `simulation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval gates** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval gates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Generic Automation module adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `generic automation module adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **CRM triggers/actions/conditions**
+- **Recipes**
+- **Enrollment history**
+- **Versioning**
+- **Simulation**
+- **Approval gates**
+- **Generic Automation module adapters**
 
 ### Observed domain and transport source evidence
 

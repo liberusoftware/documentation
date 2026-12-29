@@ -92,18 +92,16 @@ The Prospecting Agent module owns Approved research, target selection, personali
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Approved research** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approved research`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Target selection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `target selection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Personalization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `personalization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sequence preparation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sequence preparation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Engagement monitoring** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `engagement monitoring`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Policy-based review/dispatch** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `policy-based review/dispatch`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Approved research**
+- **Target selection**
+- **Personalization**
+- **Sequence preparation**
+- **Engagement monitoring**
+- **Policy-based review/dispatch**
 
 ### Technology delivery matrix
 

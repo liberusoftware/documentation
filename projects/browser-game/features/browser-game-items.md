@@ -89,20 +89,18 @@ The Browser Game Items module owns browser game items domain behavior. It is the
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Definitions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `definitions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inventory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inventory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Equipment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `equipment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Durability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `durability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Binding** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `binding`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Containers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `containers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stack rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stack rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Definitions**
+- **Inventory**
+- **Equipment**
+- **Durability**
+- **Binding**
+- **Containers**
+- **Stack rules**
+- **Provenance**
 
 ### Technology delivery matrix
 

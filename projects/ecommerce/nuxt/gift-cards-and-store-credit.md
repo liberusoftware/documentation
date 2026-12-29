@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Issue:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Activate:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Send:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redeem:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Partial use:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Balances:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Expiry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Refund:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transfer policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Liabilities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Immutable ledger:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Issue`, `Activate`, `Send`, `Redeem`, `Partial use`, `Balances`, `Expiry`, `Refund`, `Transfer policy`, `Liabilities`, `Immutable ledger`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `issue`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `activate`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `send`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redeem`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `partial-use`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `balances`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `expiry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `refund`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transfer-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `liabilities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `immutable-ledger`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/gift-cards-and-store-credit.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-gift-cards-and-store-credit-nuxt`](https://github.com/liberusoftware/module-ecommerce-gift-cards-and-store-credit-nuxt) (`@liberusoftware/module-ecommerce-gift-cards-and-store-credit-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Issue** | Expose composable and Vue 3 component for `issue` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Activate** | Expose composable and Vue 3 component for `activate` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Send** | Expose composable and Vue 3 component for `send` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Redeem** | Expose composable and Vue 3 component for `redeem` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Partial use** | Expose composable and Vue 3 component for `partial use` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Balances** | Expose composable and Vue 3 component for `balances` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Expiry** | Expose composable and Vue 3 component for `expiry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Refund** | Expose composable and Vue 3 component for `refund` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Transfer policy** | Expose composable and Vue 3 component for `transfer policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Liabilities** | Expose composable and Vue 3 component for `liabilities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Immutable ledger** | Expose composable and Vue 3 component for `immutable ledger` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/gift-cards-and-store-credit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Issue**
+- **Activate**
+- **Send**
+- **Redeem**
+- **Partial use**
+- **Balances**
+- **Expiry**
+- **Refund**
+- **Transfer policy**
+- **Liabilities**
+- **Immutable ledger**
 
 ### Observed domain and transport source evidence
 

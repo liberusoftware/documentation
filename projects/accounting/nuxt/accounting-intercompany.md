@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Counterparties:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Trading rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Paired transactions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Confirmations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Settlement:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Differences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transfer-pricing evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Counterparties`, `Trading rules`, `Paired transactions`, `Confirmations`, `Settlement`, `Differences`, `Transfer-pricing evidence`, `Reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `counterparties`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `trading-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paired-transactions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `confirmations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `settlement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `differences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transfer-pricing-evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-intercompany.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-intercompany-nuxt`](https://github.com/liberusoftware/module-accounting-intercompany-nuxt) (`@liberusoftware/module-accounting-intercompany-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Counterparties** | Expose composable and Vue 3 component for `counterparties` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Trading rules** | Expose composable and Vue 3 component for `trading rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Paired transactions** | Expose composable and Vue 3 component for `paired transactions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Confirmations** | Expose composable and Vue 3 component for `confirmations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Settlement** | Expose composable and Vue 3 component for `settlement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Differences** | Expose composable and Vue 3 component for `differences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Transfer-pricing evidence** | Expose composable and Vue 3 component for `transfer-pricing evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-intercompany.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Counterparties**
+- **Trading rules**
+- **Paired transactions**
+- **Confirmations**
+- **Settlement**
+- **Differences**
+- **Transfer-pricing evidence**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

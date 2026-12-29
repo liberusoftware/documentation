@@ -94,19 +94,17 @@ The Forecasts module owns Driver/manual forecasts, scenarios, rolling periods, a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Driver/manual forecasts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `driver/manual forecasts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scenarios** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scenarios`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rolling periods** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rolling periods`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Actual replacement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `actual replacement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assumptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assumptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Variance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `variance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Driver/manual forecasts**
+- **Scenarios**
+- **Rolling periods**
+- **Actual replacement**
+- **Assumptions**
+- **Approvals**
+- **Variance**
 
 ### Technology delivery matrix
 

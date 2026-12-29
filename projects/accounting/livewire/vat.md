@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Input/output VAT:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reverse charge:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Partial exemption hooks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Import/export:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schemes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Boxes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Digital records:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audit trail:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Input/output VAT`, `Reverse charge`, `Partial exemption hooks`, `Import/export`, `Schemes`, `Boxes`, `Adjustments`, `Digital records`, `Audit trail`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `input-output-vat`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reverse-charge`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `partial-exemption-hooks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `import-export`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schemes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `boxes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `digital-records`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audit-trail`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/vat.md) · [API plan](../api/vat.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Input/output VAT** | Expose a focused Livewire 4 component and namespaced Blade default view for `input/output vat` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reverse charge** | Expose a focused Livewire 4 component and namespaced Blade default view for `reverse charge` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Partial exemption hooks** | Expose a focused Livewire 4 component and namespaced Blade default view for `partial exemption hooks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Import/export** | Expose a focused Livewire 4 component and namespaced Blade default view for `import/export` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schemes** | Expose a focused Livewire 4 component and namespaced Blade default view for `schemes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Boxes** | Expose a focused Livewire 4 component and namespaced Blade default view for `boxes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Digital records** | Expose a focused Livewire 4 component and namespaced Blade default view for `digital records` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audit trail** | Expose a focused Livewire 4 component and namespaced Blade default view for `audit trail` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Input/output VAT**
+- **Reverse charge**
+- **Partial exemption hooks**
+- **Import/export**
+- **Schemes**
+- **Boxes**
+- **Adjustments**
+- **Digital records**
+- **Audit trail**
 
 ### Observed domain and transport source evidence
 

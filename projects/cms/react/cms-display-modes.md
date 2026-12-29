@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Named view/form modes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Field formatters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Per-type display configuration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Responsive variants:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **API projections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Named view/form modes`, `Field formatters`, `Per-type display configuration`, `Responsive variants`, `API projections`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `named-view-form-modes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `field-formatters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `per-type-display-configuration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `responsive-variants`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `api-projections`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-display-modes-react-inertia`](https://github.com/liberusoftware/module-cms-display-modes-react-inertia) (`@liberusoftware/module-cms-display-modes-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/cms-display-modes.md) · [Core plan](../core/cms-display-modes.md) · [API plan](../api/cms-display-modes.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Named view/form modes** | Render `named view/form modes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Field formatters** | Render `field formatters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Per-type display configuration** | Render `per-type display configuration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Responsive variants** | Render `responsive variants` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **API projections** | Render `api projections` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Named view/form modes**
+- **Field formatters**
+- **Per-type display configuration**
+- **Responsive variants**
+- **API projections**
 
 ### Observed domain and transport source evidence
 

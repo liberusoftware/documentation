@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Mailbox sync:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Send/log:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Snippets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scheduling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Open/click/reply tracking policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Shared/team inbox:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Signatures:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sidebars:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Gmail/Outlook adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Mailbox sync`, `Send/log`, `Templates`, `Snippets`, `Scheduling`, `Open/click/reply tracking policy`, `Shared/team inbox`, `Signatures`, `Sidebars`, `Gmail/Outlook adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `mailbox-sync`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `send-log`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `snippets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scheduling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `open-click-reply-tracking-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `shared-team-inbox`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `signatures`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sidebars`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gmail-outlook-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/email-productivity.md)) |
 | Capability Nuxt module skeleton | [`module-crm-email-productivity-nuxt`](https://github.com/liberusoftware/module-crm-email-productivity-nuxt) (`@liberusoftware/module-crm-email-productivity-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Mailbox sync** | Expose composable and Vue 3 component for `mailbox sync` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Send/log** | Expose composable and Vue 3 component for `send/log` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Snippets** | Expose composable and Vue 3 component for `snippets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Scheduling** | Expose composable and Vue 3 component for `scheduling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Open/click/reply tracking policy** | Expose composable and Vue 3 component for `open/click/reply tracking policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Shared/team inbox** | Expose composable and Vue 3 component for `shared/team inbox` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Signatures** | Expose composable and Vue 3 component for `signatures` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Sidebars** | Expose composable and Vue 3 component for `sidebars` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Gmail/Outlook adapters** | Expose composable and Vue 3 component for `gmail/outlook adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/email-productivity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Mailbox sync**
+- **Send/log**
+- **Templates**
+- **Snippets**
+- **Scheduling**
+- **Open/click/reply tracking policy**
+- **Shared/team inbox**
+- **Signatures**
+- **Sidebars**
+- **Gmail/Outlook adapters**
 
 ### Observed domain and transport source evidence
 

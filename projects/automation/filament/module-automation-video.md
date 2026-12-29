@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Generation/editing jobs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scripts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Captions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audio:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Moderation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Generation/editing jobs`, `Scripts`, `Captions`, `Audio`, `Moderation`, `Provenance`, `Delivery`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `generation-editing-jobs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scripts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `captions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audio`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `moderation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-automation-video-filament`](https://github.com/liberusoftware/module-automation-video-filament) (`liberusoftware/automation-video-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-automation-video.md) · [API plan](../api/module-automation-video.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Generation/editing jobs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `generation/editing jobs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scripts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scripts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Captions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `captions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audio** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audio`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Moderation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `moderation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Generation/editing jobs**
+- **Scripts**
+- **Captions**
+- **Audio**
+- **Moderation**
+- **Provenance**
+- **Delivery**
 
 ### Observed domain and transport source evidence
 

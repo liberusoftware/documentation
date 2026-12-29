@@ -96,20 +96,18 @@ The Unified Commerce module owns Shared customer, loyalty, gift/store credit, or
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Shared customer** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shared customer`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Loyalty** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `loyalty`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Gift/store credit** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gift/store credit`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Orders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `orders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Returns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `returns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inventory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inventory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Promotions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `promotions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fulfillment across online/POS channels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fulfillment across online/pos channels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Shared customer**
+- **Loyalty**
+- **Gift/store credit**
+- **Orders**
+- **Returns**
+- **Inventory**
+- **Promotions**
+- **Fulfillment across online/POS channels**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Governed pre/post-fulfillment changes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recalculation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payment difference:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stock impact:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Customer notice:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Complete history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Governed pre/post-fulfillment changes`, `Recalculation`, `Payment difference`, `Stock impact`, `Approvals`, `Customer notice`, `Complete history`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `governed-pre-post-fulfillment-changes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recalculation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payment-difference`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stock-impact`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `customer-notice`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `complete-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/order-editing.md) · [API plan](../api/order-editing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Governed pre/post-fulfillment changes** | Expose a focused Livewire 4 component and namespaced Blade default view for `governed pre/post-fulfillment changes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recalculation** | Expose a focused Livewire 4 component and namespaced Blade default view for `recalculation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payment difference** | Expose a focused Livewire 4 component and namespaced Blade default view for `payment difference` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stock impact** | Expose a focused Livewire 4 component and namespaced Blade default view for `stock impact` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Customer notice** | Expose a focused Livewire 4 component and namespaced Blade default view for `customer notice` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Complete history** | Expose a focused Livewire 4 component and namespaced Blade default view for `complete history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed pre/post-fulfillment changes**
+- **Recalculation**
+- **Payment difference**
+- **Stock impact**
+- **Approvals**
+- **Customer notice**
+- **Complete history**
 
 ### Observed domain and transport source evidence
 

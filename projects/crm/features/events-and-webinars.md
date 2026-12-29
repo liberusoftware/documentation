@@ -102,23 +102,21 @@ The Events and Webinars module owns Physical/virtual events, registration, capac
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Physical/virtual events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `physical/virtual events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Registration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `registration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Capacity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capacity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tickets/attendance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tickets/attendance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sessions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sessions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Speakers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `speakers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reminders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reminders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Check-in** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `check-in`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recording links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recording links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Follow-up** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `follow-up`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Physical/virtual events**
+- **Registration**
+- **Capacity**
+- **Tickets/attendance**
+- **Sessions**
+- **Speakers**
+- **Reminders**
+- **Check-in**
+- **Recording links**
+- **Follow-up**
+- **Provider adapters**
 
 ### Technology delivery matrix
 

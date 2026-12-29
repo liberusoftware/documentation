@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Home directories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Permissions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SFTP:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **File operations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quotas:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scanning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retention:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Home directories`, `Permissions`, `SFTP`, `File operations`, `Quotas`, `Scanning`, `Retention`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `home-directories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `permissions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sftp`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `file-operations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quotas`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scanning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-files-filament`](https://github.com/liberusoftware/module-control-panel-files-filament) (`liberusoftware/control-panel-files-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/control-panel-files.md) · [API plan](../api/control-panel-files.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Home directories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `home directories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Permissions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permissions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SFTP** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sftp`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **File operations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `file operations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quotas** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quotas`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scanning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scanning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Home directories**
+- **Permissions**
+- **SFTP**
+- **File operations**
+- **Quotas**
+- **Scanning**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

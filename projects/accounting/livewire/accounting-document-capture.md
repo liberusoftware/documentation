@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Mobile/web/email upload:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **OCR/extraction adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Supplier matching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Line/tax capture:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Confidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Duplicate checks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Review:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Source retention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Mobile/web/email upload`, `OCR/extraction adapters`, `Supplier matching`, `Line/tax capture`, `Confidence`, `Duplicate checks`, `Review`, `Source retention`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `mobile-web-email-upload`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ocr-extraction-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `supplier-matching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `line-tax-capture`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `confidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `duplicate-checks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `review`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `source-retention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-document-capture.md) · [API plan](../api/accounting-document-capture.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Mobile/web/email upload** | Expose a focused Livewire 4 component and namespaced Blade default view for `mobile/web/email upload` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **OCR/extraction adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `ocr/extraction adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Supplier matching** | Expose a focused Livewire 4 component and namespaced Blade default view for `supplier matching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Line/tax capture** | Expose a focused Livewire 4 component and namespaced Blade default view for `line/tax capture` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Confidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `confidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Duplicate checks** | Expose a focused Livewire 4 component and namespaced Blade default view for `duplicate checks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Review** | Expose a focused Livewire 4 component and namespaced Blade default view for `review` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Source retention** | Expose a focused Livewire 4 component and namespaced Blade default view for `source retention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Mobile/web/email upload**
+- **OCR/extraction adapters**
+- **Supplier matching**
+- **Line/tax capture**
+- **Confidence**
+- **Duplicate checks**
+- **Review**
+- **Source retention**
 
 ### Observed domain and transport source evidence
 

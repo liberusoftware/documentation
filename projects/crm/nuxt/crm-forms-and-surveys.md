@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Drag-and-drop schemas:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Conditional fields:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Progressive profiling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Validation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Spam controls:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Consent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Hidden attribution:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Embedding:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Submissions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Follow-up:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Drag-and-drop schemas`, `Conditional fields`, `Progressive profiling`, `Validation`, `Spam controls`, `Consent`, `Hidden attribution`, `Embedding`, `Submissions`, `Follow-up`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `drag-and-drop-schemas`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conditional-fields`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `progressive-profiling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `spam-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `consent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `hidden-attribution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `embedding`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `submissions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `follow-up`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-forms-and-surveys.md)) |
 | Capability Nuxt module skeleton | [`module-crm-forms-and-surveys-nuxt`](https://github.com/liberusoftware/module-crm-forms-and-surveys-nuxt) (`@liberusoftware/module-crm-forms-and-surveys-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Drag-and-drop schemas** | Expose composable and Vue 3 component for `drag-and-drop schemas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Conditional fields** | Expose composable and Vue 3 component for `conditional fields` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Progressive profiling** | Expose composable and Vue 3 component for `progressive profiling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Validation** | Expose composable and Vue 3 component for `validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Spam controls** | Expose composable and Vue 3 component for `spam controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Consent** | Expose composable and Vue 3 component for `consent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Hidden attribution** | Expose composable and Vue 3 component for `hidden attribution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Embedding** | Expose composable and Vue 3 component for `embedding` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Submissions** | Expose composable and Vue 3 component for `submissions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Follow-up** | Expose composable and Vue 3 component for `follow-up` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-forms-and-surveys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Drag-and-drop schemas**
+- **Conditional fields**
+- **Progressive profiling**
+- **Validation**
+- **Spam controls**
+- **Consent**
+- **Hidden attribution**
+- **Embedding**
+- **Submissions**
+- **Follow-up**
 
 ### Observed domain and transport source evidence
 

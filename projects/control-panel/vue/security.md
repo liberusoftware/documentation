@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Hardening:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Patching:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **MFA/RBAC:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Secrets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Malware:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Intrusion controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Vulnerability and compliance status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hardening`, `Patching`, `MFA/RBAC`, `Secrets`, `Malware`, `Intrusion controls`, `Vulnerability and compliance status`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `hardening`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `patching`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `mfa-rbac`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `secrets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `malware`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `intrusion-controls`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `vulnerability-and-compliance-status`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-control-panel-security-vue-inertia`](https://github.com/liberusoftware/module-control-panel-security-vue-inertia) (`@liberusoftware/module-control-panel-security-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/security.md) · [Core plan](../core/security.md) · [API plan](../api/security.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Hardening** | Render `hardening` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Patching** | Render `patching` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **MFA/RBAC** | Render `mfa/rbac` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Secrets** | Render `secrets` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Malware** | Render `malware` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Intrusion controls** | Render `intrusion controls` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Vulnerability and compliance status** | Render `vulnerability and compliance status` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hardening**
+- **Patching**
+- **MFA/RBAC**
+- **Secrets**
+- **Malware**
+- **Intrusion controls**
+- **Vulnerability and compliance status**
 
 ### Observed domain and transport source evidence
 

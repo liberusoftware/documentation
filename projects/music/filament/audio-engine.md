@@ -31,16 +31,15 @@ Measure callback deadlines, underruns, seek accuracy and latency compensation on
 | Capability Filament package | [`module-music-audio-engine-filament`](https://github.com/liberusoftware/module-music-audio-engine-filament) (`liberusoftware/music-audio-engine-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/audio-engine.md) · [API plan](../api/audio-engine.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Native audio graph** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `native audio graph`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sample clock** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sample clock`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Play/stop/seek** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `play/stop/seek`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Buffers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `buffers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Latency compensation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `latency compensation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Offline graph rendering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `offline graph rendering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Native audio graph**
+- **Sample clock**
+- **Play/stop/seek**
+- **Buffers**
+- **Latency compensation**
+- **Offline graph rendering**
 
 ### Observed domain and transport source evidence
 

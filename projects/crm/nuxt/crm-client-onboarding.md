@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Intake:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Domain/provider connections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Data import:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Snapshot application:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Launch checklist:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Training:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Health:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Intake`, `Domain/provider connections`, `Data import`, `Snapshot application`, `Verification`, `Launch checklist`, `Training`, `Handoff`, `Health`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `intake`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `domain-provider-connections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `data-import`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `snapshot-application`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `launch-checklist`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `training`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `health`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-client-onboarding.md)) |
 | Capability Nuxt module skeleton | [`module-crm-client-onboarding-nuxt`](https://github.com/liberusoftware/module-crm-client-onboarding-nuxt) (`@liberusoftware/module-crm-client-onboarding-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Intake** | Expose composable and Vue 3 component for `intake` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Domain/provider connections** | Expose composable and Vue 3 component for `domain/provider connections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Data import** | Expose composable and Vue 3 component for `data import` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Snapshot application** | Expose composable and Vue 3 component for `snapshot application` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Verification** | Expose composable and Vue 3 component for `verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Launch checklist** | Expose composable and Vue 3 component for `launch checklist` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Training** | Expose composable and Vue 3 component for `training` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Handoff** | Expose composable and Vue 3 component for `handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Health** | Expose composable and Vue 3 component for `health` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-client-onboarding.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Intake**
+- **Domain/provider connections**
+- **Data import**
+- **Snapshot application**
+- **Verification**
+- **Launch checklist**
+- **Training**
+- **Handoff**
+- **Health**
 
 ### Observed domain and transport source evidence
 

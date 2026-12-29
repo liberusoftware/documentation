@@ -98,21 +98,19 @@ The Reputation Management module owns Review requests, review-site connections, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Review requests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review requests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review-site connections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review-site connections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Monitoring** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `monitoring`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Response workflow** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `response workflow`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Escalation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `escalation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sentiment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sentiment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Location rollups** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `location rollups`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reputation reporting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reputation reporting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Review requests**
+- **Review-site connections**
+- **Monitoring**
+- **Response workflow**
+- **Templates**
+- **Escalation**
+- **Sentiment**
+- **Location rollups**
+- **Reputation reporting**
 
 ### Technology delivery matrix
 

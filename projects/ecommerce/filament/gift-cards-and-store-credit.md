@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Issue:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Activate:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Send:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redeem:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partial use:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refund:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transfer policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Liabilities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Immutable ledger:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Issue`, `Activate`, `Send`, `Redeem`, `Partial use`, `Balances`, `Expiry`, `Refund`, `Transfer policy`, `Liabilities`, `Immutable ledger`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `issue`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `activate`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `send`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redeem`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partial-use`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refund`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transfer-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `liabilities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `immutable-ledger`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-gift-cards-and-store-credit-filament`](https://github.com/liberusoftware/module-ecommerce-gift-cards-and-store-credit-filament) (`liberusoftware/ecommerce-gift-cards-and-store-credit-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/gift-cards-and-store-credit.md) · [API plan](../api/gift-cards-and-store-credit.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Issue** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `issue`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Activate** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `activate`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Send** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `send`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redeem** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redeem`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partial use** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partial use`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refund** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refund`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transfer policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfer policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Liabilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `liabilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Immutable ledger** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `immutable ledger`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Issue**
+- **Activate**
+- **Send**
+- **Redeem**
+- **Partial use**
+- **Balances**
+- **Expiry**
+- **Refund**
+- **Transfer policy**
+- **Liabilities**
+- **Immutable ledger**
 
 ### Observed domain and transport source evidence
 

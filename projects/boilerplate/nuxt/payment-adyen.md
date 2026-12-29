@@ -19,11 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Adyen Checkout sessions, /payments, and 3DS2 action handling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Asynchronous capture, technical cancel, and refund modifications:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tokenization and recurring storedPaymentMethod vaulting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adyen HMAC-SHA256 webhook notification verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Omnichannel POS Terminal API and settlement batch reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Adyen Checkout sessions, /payments, and 3DS2 action handling`, `Asynchronous capture, technical cancel, and refund modifications`, `Tokenization and recurring storedPaymentMethod vaulting`, `Adyen HMAC-SHA256 webhook notification verification`, `Omnichannel POS Terminal API and settlement batch reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,11 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `adyen-checkout-sessions-payments-and-3ds2-action-handling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `asynchronous-capture-technical-cancel-and-refund-modifications`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tokenization-and-recurring-storedpaymentmethod-vaulting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adyen-hmac-sha256-webhook-notification-verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `omnichannel-pos-terminal-api-and-settlement-batch-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -54,15 +46,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-adyen.md)) |
 | Capability Nuxt module skeleton | `module-payment-adyen-nuxt` (`@liberusoftware/module-payment-adyen-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Adyen Checkout sessions, /payments, and 3DS2 action handling** | Expose composable and Vue 3 component for `adyen checkout sessions, /payments, and 3ds2 action handling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-adyen.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Asynchronous capture, technical cancel, and refund modifications** | Expose composable and Vue 3 component for `asynchronous capture, technical cancel, and refund modifications` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-adyen.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Tokenization and recurring storedPaymentMethod vaulting** | Expose composable and Vue 3 component for `tokenization and recurring storedpaymentmethod vaulting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-adyen.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Adyen HMAC-SHA256 webhook notification verification** | Expose composable and Vue 3 component for `adyen hmac-sha256 webhook notification verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-adyen.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Omnichannel POS Terminal API and settlement batch reconciliation** | Expose composable and Vue 3 component for `omnichannel pos terminal api and settlement batch reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-adyen.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Adyen Checkout sessions, /payments, and 3DS2 action handling**
+- **Asynchronous capture, technical cancel, and refund modifications**
+- **Tokenization and recurring storedPaymentMethod vaulting**
+- **Adyen HMAC-SHA256 webhook notification verification**
+- **Omnichannel POS Terminal API and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 

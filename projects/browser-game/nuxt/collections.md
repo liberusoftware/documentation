@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Achievements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Titles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reputation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mounts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Housing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cosmetics:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Collection progress:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Achievements`, `Titles`, `Reputation`, `Pets`, `Mounts`, `Housing`, `Cosmetics`, `Collection progress`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `achievements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `titles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reputation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mounts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `housing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cosmetics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `collection-progress`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/collections.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-collections-nuxt`](https://github.com/liberusoftware/module-browser-game-collections-nuxt) (`@liberusoftware/module-browser-game-collections-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Achievements** | Expose composable and Vue 3 component for `achievements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Titles** | Expose composable and Vue 3 component for `titles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Reputation** | Expose composable and Vue 3 component for `reputation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Pets** | Expose composable and Vue 3 component for `pets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Mounts** | Expose composable and Vue 3 component for `mounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Housing** | Expose composable and Vue 3 component for `housing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Cosmetics** | Expose composable and Vue 3 component for `cosmetics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Collection progress** | Expose composable and Vue 3 component for `collection progress` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/collections.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Achievements**
+- **Titles**
+- **Reputation**
+- **Pets**
+- **Mounts**
+- **Housing**
+- **Cosmetics**
+- **Collection progress**
 
 ### Observed domain and transport source evidence
 

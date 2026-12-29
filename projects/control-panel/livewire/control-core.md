@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Nodes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Capabilities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Credentials:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Task engine:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Inventory:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Desired state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Locks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Nodes`, `Capabilities`, `Credentials`, `Task engine`, `Inventory`, `Desired state`, `Locks`, `Audit`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `nodes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `capabilities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `credentials`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `task-engine`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `inventory`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `desired-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `locks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/control-core.md) · [API plan](../api/control-core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Nodes** | Expose a focused Livewire 4 component and namespaced Blade default view for `nodes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capabilities** | Expose a focused Livewire 4 component and namespaced Blade default view for `capabilities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Credentials** | Expose a focused Livewire 4 component and namespaced Blade default view for `credentials` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Task engine** | Expose a focused Livewire 4 component and namespaced Blade default view for `task engine` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Inventory** | Expose a focused Livewire 4 component and namespaced Blade default view for `inventory` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Desired state** | Expose a focused Livewire 4 component and namespaced Blade default view for `desired state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Locks** | Expose a focused Livewire 4 component and namespaced Blade default view for `locks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audit** | Expose a focused Livewire 4 component and namespaced Blade default view for `audit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Nodes**
+- **Capabilities**
+- **Credentials**
+- **Task engine**
+- **Inventory**
+- **Desired state**
+- **Locks**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Channel registry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Assortment/pricing/inventory/order mappings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Publication:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sync cursors:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conflicts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Channel registry`, `Assortment/pricing/inventory/order mappings`, `Publication`, `Sync cursors`, `Conflicts`, `Health`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `channel-registry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `assortment-pricing-inventory-order-mappings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `publication`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sync-cursors`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conflicts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/sales-channels.md) · [API plan](../api/sales-channels.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Channel registry** | Expose a focused Livewire 4 component and namespaced Blade default view for `channel registry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Assortment/pricing/inventory/order mappings** | Expose a focused Livewire 4 component and namespaced Blade default view for `assortment/pricing/inventory/order mappings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Publication** | Expose a focused Livewire 4 component and namespaced Blade default view for `publication` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sync cursors** | Expose a focused Livewire 4 component and namespaced Blade default view for `sync cursors` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conflicts** | Expose a focused Livewire 4 component and namespaced Blade default view for `conflicts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health** | Expose a focused Livewire 4 component and namespaced Blade default view for `health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Channel registry**
+- **Assortment/pricing/inventory/order mappings**
+- **Publication**
+- **Sync cursors**
+- **Conflicts**
+- **Health**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

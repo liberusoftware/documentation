@@ -31,17 +31,16 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-audit-filament`](https://github.com/liberusoftware/module-audit-filament) (`liberusoftware/audit-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/audit.md) · [API plan](../api/audit.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Actor** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `actor`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tenant** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tenant`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Request context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `request context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Material changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `material changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privileged actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privileged actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tamper evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tamper evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Actor**
+- **Tenant**
+- **Request context**
+- **Material changes**
+- **Privileged actions**
+- **Retention**
+- **Tamper evidence**
 
 ### Observed domain and transport source evidence
 

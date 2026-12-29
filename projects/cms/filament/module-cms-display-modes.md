@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Named view/form modes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Field formatters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Per-type display configuration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Responsive variants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **API projections:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Named view/form modes`, `Field formatters`, `Per-type display configuration`, `Responsive variants`, `API projections`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `named-view-form-modes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `field-formatters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `per-type-display-configuration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `responsive-variants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `api-projections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-display-modes-filament`](https://github.com/liberusoftware/module-cms-display-modes-filament) (`liberusoftware/cms-display-modes-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-display-modes.md) · [API plan](../api/module-cms-display-modes.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Named view/form modes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `named view/form modes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Field formatters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `field formatters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Per-type display configuration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `per-type display configuration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Responsive variants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `responsive variants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **API projections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `api projections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Named view/form modes**
+- **Field formatters**
+- **Per-type display configuration**
+- **Responsive variants**
+- **API projections**
 
 ### Observed domain and transport source evidence
 

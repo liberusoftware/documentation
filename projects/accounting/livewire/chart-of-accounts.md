@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Account types:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Codes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Hierarchies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Control accounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Normal balances:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Restrictions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Localization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Account types`, `Codes`, `Hierarchies`, `Control accounts`, `Normal balances`, `Templates`, `Restrictions`, `Localization`, `Lifecycle`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `account-types`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `codes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hierarchies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `control-accounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `normal-balances`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `restrictions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `localization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/chart-of-accounts.md) · [API plan](../api/chart-of-accounts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Account types** | Expose a focused Livewire 4 component and namespaced Blade default view for `account types` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Codes** | Expose a focused Livewire 4 component and namespaced Blade default view for `codes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Hierarchies** | Expose a focused Livewire 4 component and namespaced Blade default view for `hierarchies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Control accounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `control accounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Normal balances** | Expose a focused Livewire 4 component and namespaced Blade default view for `normal balances` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Restrictions** | Expose a focused Livewire 4 component and namespaced Blade default view for `restrictions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Localization** | Expose a focused Livewire 4 component and namespaced Blade default view for `localization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account types**
+- **Codes**
+- **Hierarchies**
+- **Control accounts**
+- **Normal balances**
+- **Templates**
+- **Restrictions**
+- **Localization**
+- **Lifecycle**
 
 ### Observed domain and transport source evidence
 

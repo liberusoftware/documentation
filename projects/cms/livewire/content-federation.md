@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Content APIs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Remote-source adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Normalized references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cache/revalidation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Source health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Failure fallbacks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Content APIs`, `Remote-source adapters`, `Normalized references`, `Cache/revalidation`, `Source health`, `Failure fallbacks`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `content-apis`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `remote-source-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `normalized-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cache-revalidation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `source-health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `failure-fallbacks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/content-federation.md) · [API plan](../api/content-federation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Content APIs** | Expose a focused Livewire 4 component and namespaced Blade default view for `content apis` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Remote-source adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `remote-source adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Normalized references** | Expose a focused Livewire 4 component and namespaced Blade default view for `normalized references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cache/revalidation** | Expose a focused Livewire 4 component and namespaced Blade default view for `cache/revalidation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Source health** | Expose a focused Livewire 4 component and namespaced Blade default view for `source health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Failure fallbacks** | Expose a focused Livewire 4 component and namespaced Blade default view for `failure fallbacks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content APIs**
+- **Remote-source adapters**
+- **Normalized references**
+- **Cache/revalidation**
+- **Source health**
+- **Failure fallbacks**
 
 ### Observed domain and transport source evidence
 

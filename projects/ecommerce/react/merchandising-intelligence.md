@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Search gaps:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Zero results:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conversion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Affinity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Trends:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recommendations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Inventory-aware ranking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Experiment analysis:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Search gaps`, `Zero results`, `Conversion`, `Affinity`, `Trends`, `Recommendations`, `Inventory-aware ranking`, `Experiment analysis`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `search-gaps`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `zero-results`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conversion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `affinity`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `trends`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recommendations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `inventory-aware-ranking`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `experiment-analysis`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-merchandising-intelligence-react-inertia`](https://github.com/liberusoftware/module-ecommerce-merchandising-intelligence-react-inertia) (`@liberusoftware/module-ecommerce-merchandising-intelligence-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/merchandising-intelligence.md) · [Core plan](../core/merchandising-intelligence.md) · [API plan](../api/merchandising-intelligence.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Search gaps** | Render `search gaps` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Zero results** | Render `zero results` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conversion** | Render `conversion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Affinity** | Render `affinity` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Trends** | Render `trends` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recommendations** | Render `recommendations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Inventory-aware ranking** | Render `inventory-aware ranking` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Experiment analysis** | Render `experiment analysis` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Search gaps**
+- **Zero results**
+- **Conversion**
+- **Affinity**
+- **Trends**
+- **Recommendations**
+- **Inventory-aware ranking**
+- **Experiment analysis**
 
 ### Observed domain and transport source evidence
 

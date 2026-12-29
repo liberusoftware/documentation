@@ -19,12 +19,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **PayPal Orders v2 creation, approval, and authorization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PayPal Vault v3 setup tokens and recurring payment tokens:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Order capture, authorization reauthorization/void, and refunds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PayPal transmission-signature webhook verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PayPal Customer Disputes and chargeback lifecycle:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PayPal transaction search and settlement reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `PayPal Orders v2 creation, approval, and authorization`, `PayPal Vault v3 setup tokens and recurring payment tokens`, `Order capture, authorization reauthorization/void, and refunds`, `PayPal transmission-signature webhook verification`, `PayPal Customer Disputes and chargeback lifecycle`, `PayPal transaction search and settlement reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,12 +30,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `paypal-orders-v2-creation-approval-and-authorization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paypal-vault-v3-setup-tokens-and-recurring-payment-tokens`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `order-capture-authorization-reauthorization-void-and-refunds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paypal-transmission-signature-webhook-verification`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paypal-customer-disputes-and-chargeback-lifecycle`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `paypal-transaction-search-and-settlement-reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -70,16 +60,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | `module-payment-paypal-react-inertia` (`@liberusoftware/module-payment-paypal-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/payment-paypal.md) · [Core plan](../core/payment-paypal.md) · [API plan](../api/payment-paypal.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **PayPal Orders v2 creation, approval, and authorization** | Render `paypal orders v2 creation, approval, and authorization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PayPal Vault v3 setup tokens and recurring payment tokens** | Render `paypal vault v3 setup tokens and recurring payment tokens` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Order capture, authorization reauthorization/void, and refunds** | Render `order capture, authorization reauthorization/void, and refunds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PayPal transmission-signature webhook verification** | Render `paypal transmission-signature webhook verification` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PayPal Customer Disputes and chargeback lifecycle** | Render `paypal customer disputes and chargeback lifecycle` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **PayPal transaction search and settlement reconciliation** | Render `paypal transaction search and settlement reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PayPal Orders v2 creation, approval, and authorization**
+- **PayPal Vault v3 setup tokens and recurring payment tokens**
+- **Order capture, authorization reauthorization/void, and refunds**
+- **PayPal transmission-signature webhook verification**
+- **PayPal Customer Disputes and chargeback lifecycle**
+- **PayPal transaction search and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

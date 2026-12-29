@@ -96,20 +96,18 @@ The Commissions and Settlements module owns Commission rules, fees, split refere
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Commission rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commission rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fees** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fees`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Split references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `split references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reserves** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reserves`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Seller statements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `seller statements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payout approval/export** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payout approval/export`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Commission rules**
+- **Fees**
+- **Split references**
+- **Reserves**
+- **Adjustments**
+- **Seller statements**
+- **Payout approval/export**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

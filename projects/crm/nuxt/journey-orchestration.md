@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Triggered/scheduled journeys:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Branching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Waits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Goals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Re-entry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suppression:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Frequency caps:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Experiments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stop-on-response:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Versioned publication:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Triggered/scheduled journeys`, `Branching`, `Waits`, `Goals`, `Re-entry`, `Suppression`, `Frequency caps`, `Experiments`, `Stop-on-response`, `Versioned publication`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `triggered-scheduled-journeys`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `branching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `waits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `goals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `re-entry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suppression`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `frequency-caps`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `experiments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stop-on-response`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `versioned-publication`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/journey-orchestration.md)) |
 | Capability Nuxt module skeleton | [`module-crm-journey-orchestration-nuxt`](https://github.com/liberusoftware/module-crm-journey-orchestration-nuxt) (`@liberusoftware/module-crm-journey-orchestration-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Triggered/scheduled journeys** | Expose composable and Vue 3 component for `triggered/scheduled journeys` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Branching** | Expose composable and Vue 3 component for `branching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Waits** | Expose composable and Vue 3 component for `waits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Goals** | Expose composable and Vue 3 component for `goals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Re-entry** | Expose composable and Vue 3 component for `re-entry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Suppression** | Expose composable and Vue 3 component for `suppression` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Frequency caps** | Expose composable and Vue 3 component for `frequency caps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Experiments** | Expose composable and Vue 3 component for `experiments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Stop-on-response** | Expose composable and Vue 3 component for `stop-on-response` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Versioned publication** | Expose composable and Vue 3 component for `versioned publication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journey-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Triggered/scheduled journeys**
+- **Branching**
+- **Waits**
+- **Goals**
+- **Re-entry**
+- **Suppression**
+- **Frequency caps**
+- **Experiments**
+- **Stop-on-response**
+- **Versioned publication**
 
 ### Observed domain and transport source evidence
 

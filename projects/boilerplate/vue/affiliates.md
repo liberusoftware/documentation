@@ -19,13 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Affiliate program and commission tier rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Partner applications, KYC/tax readiness, and approval:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tracking links, campaign parameters, and promo codes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Authoritative conversion ingestion and hold ledger:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Automated refund, cancellation, and dispute clawbacks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Self-referral, velocity, and fraud screening:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payout approval batches and settlement handoff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Affiliate program and commission tier rules`, `Partner applications, KYC/tax readiness, and approval`, `Tracking links, campaign parameters, and promo codes`, `Authoritative conversion ingestion and hold ledger`, `Automated refund, cancellation, and dispute clawbacks`, `Self-referral, velocity, and fraud screening`, `Payout approval batches and settlement handoff`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,13 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `affiliate-program-and-commission-tier-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `partner-applications-kyc-tax-readiness-and-approval`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tracking-links-campaign-parameters-and-promo-codes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `authoritative-conversion-ingestion-and-hold-ledger`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `automated-refund-cancellation-and-dispute-clawbacks`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `self-referral-velocity-and-fraud-screening`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payout-approval-batches-and-settlement-handoff`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -72,17 +60,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-affiliates-vue-inertia` (`@liberusoftware/module-affiliates-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/affiliates.md) · [Core plan](../core/affiliates.md) · [API plan](../api/affiliates.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Affiliate program and commission tier rules** | Render `affiliate program and commission tier rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Partner applications, KYC/tax readiness, and approval** | Render `partner applications, kyc/tax readiness, and approval` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tracking links, campaign parameters, and promo codes** | Render `tracking links, campaign parameters, and promo codes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Authoritative conversion ingestion and hold ledger** | Render `authoritative conversion ingestion and hold ledger` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Automated refund, cancellation, and dispute clawbacks** | Render `automated refund, cancellation, and dispute clawbacks` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Self-referral, velocity, and fraud screening** | Render `self-referral, velocity, and fraud screening` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payout approval batches and settlement handoff** | Render `payout approval batches and settlement handoff` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliate program and commission tier rules**
+- **Partner applications, KYC/tax readiness, and approval**
+- **Tracking links, campaign parameters, and promo codes**
+- **Authoritative conversion ingestion and hold ledger**
+- **Automated refund, cancellation, and dispute clawbacks**
+- **Self-referral, velocity, and fraud screening**
+- **Payout approval batches and settlement handoff**
 
 ### Observed domain and transport source evidence
 

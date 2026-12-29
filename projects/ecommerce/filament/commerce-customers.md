@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Commerce profiles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Addresses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preferences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer groups:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CRM identity references:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Commerce profiles`, `Addresses`, `Preferences`, `Tax status`, `Customer groups`, `Tags`, `Lifecycle`, `CRM identity references`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `commerce-profiles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `addresses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preferences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer-groups`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `crm-identity-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-commerce-customers-filament`](https://github.com/liberusoftware/module-ecommerce-commerce-customers-filament) (`liberusoftware/ecommerce-commerce-customers-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/commerce-customers.md) · [API plan](../api/commerce-customers.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Commerce profiles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `commerce profiles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Addresses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `addresses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preferences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preferences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer groups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer groups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CRM identity references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crm identity references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commerce profiles**
+- **Addresses**
+- **Preferences**
+- **Tax status**
+- **Customer groups**
+- **Tags**
+- **Lifecycle**
+- **CRM identity references**
 
 ### Observed domain and transport source evidence
 

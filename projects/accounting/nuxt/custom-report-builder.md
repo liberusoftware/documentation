@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Governed measures/dimensions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Filters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Grouping:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Formulas:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Comparisons:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Layouts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Permissions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Saved variants:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exports:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed measures/dimensions`, `Filters`, `Grouping`, `Formulas`, `Comparisons`, `Layouts`, `Permissions`, `Saved variants`, `Exports`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `governed-measures-dimensions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `filters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `grouping`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `formulas`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `comparisons`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `layouts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `permissions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `saved-variants`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/custom-report-builder.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-custom-report-builder-nuxt`](https://github.com/liberusoftware/module-accounting-custom-report-builder-nuxt) (`@liberusoftware/module-accounting-custom-report-builder-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Governed measures/dimensions** | Expose composable and Vue 3 component for `governed measures/dimensions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Filters** | Expose composable and Vue 3 component for `filters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Grouping** | Expose composable and Vue 3 component for `grouping` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Formulas** | Expose composable and Vue 3 component for `formulas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Comparisons** | Expose composable and Vue 3 component for `comparisons` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Layouts** | Expose composable and Vue 3 component for `layouts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Permissions** | Expose composable and Vue 3 component for `permissions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Saved variants** | Expose composable and Vue 3 component for `saved variants` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Exports** | Expose composable and Vue 3 component for `exports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/custom-report-builder.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed measures/dimensions**
+- **Filters**
+- **Grouping**
+- **Formulas**
+- **Comparisons**
+- **Layouts**
+- **Permissions**
+- **Saved variants**
+- **Exports**
 
 ### Observed domain and transport source evidence
 

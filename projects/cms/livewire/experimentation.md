@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **A/B/multivariate content tests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Allocation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Goals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Guardrails:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Analysis policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Winner promotion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **History:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `A/B/multivariate content tests`, `Allocation`, `Goals`, `Guardrails`, `Analysis policy`, `Winner promotion`, `History`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `a-b-multivariate-content-tests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `allocation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `goals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `guardrails`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `analysis-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `winner-promotion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/experimentation.md) · [API plan](../api/experimentation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **A/B/multivariate content tests** | Expose a focused Livewire 4 component and namespaced Blade default view for `a/b/multivariate content tests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Allocation** | Expose a focused Livewire 4 component and namespaced Blade default view for `allocation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Goals** | Expose a focused Livewire 4 component and namespaced Blade default view for `goals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Guardrails** | Expose a focused Livewire 4 component and namespaced Blade default view for `guardrails` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Analysis policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `analysis policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Winner promotion** | Expose a focused Livewire 4 component and namespaced Blade default view for `winner promotion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **History** | Expose a focused Livewire 4 component and namespaced Blade default view for `history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **A/B/multivariate content tests**
+- **Allocation**
+- **Goals**
+- **Guardrails**
+- **Analysis policy**
+- **Winner promotion**
+- **History**
 
 ### Observed domain and transport source evidence
 

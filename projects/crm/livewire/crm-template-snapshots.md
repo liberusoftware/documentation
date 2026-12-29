@@ -18,19 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Versioned bundles of fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pipelines:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Workflows:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Forms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Funnels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calendars:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dashboards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Settings with preview:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Protected sharing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Install:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Update:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rollback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Versioned bundles of fields`, `Pipelines`, `Workflows`, `Forms`, `Funnels`, `Calendars`, `Templates`, `Dashboards`, `Settings with preview`, `Protected sharing`, `Install`, `Update`, `Rollback`.
 
 ## 3. Livewire 4 implementation
 
@@ -41,19 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `versioned-bundles-of-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pipelines`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `workflows`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `forms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `funnels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calendars`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dashboards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `settings-with-preview`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `protected-sharing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `install`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `update`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rollback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -76,23 +52,22 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-template-snapshots.md) · [API plan](../api/crm-template-snapshots.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Versioned bundles of fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `versioned bundles of fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pipelines** | Expose a focused Livewire 4 component and namespaced Blade default view for `pipelines` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Workflows** | Expose a focused Livewire 4 component and namespaced Blade default view for `workflows` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Forms** | Expose a focused Livewire 4 component and namespaced Blade default view for `forms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Funnels** | Expose a focused Livewire 4 component and namespaced Blade default view for `funnels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calendars** | Expose a focused Livewire 4 component and namespaced Blade default view for `calendars` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dashboards** | Expose a focused Livewire 4 component and namespaced Blade default view for `dashboards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Settings with preview** | Expose a focused Livewire 4 component and namespaced Blade default view for `settings with preview` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Protected sharing** | Expose a focused Livewire 4 component and namespaced Blade default view for `protected sharing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Install** | Expose a focused Livewire 4 component and namespaced Blade default view for `install` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Update** | Expose a focused Livewire 4 component and namespaced Blade default view for `update` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rollback** | Expose a focused Livewire 4 component and namespaced Blade default view for `rollback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned bundles of fields**
+- **Pipelines**
+- **Workflows**
+- **Forms**
+- **Funnels**
+- **Calendars**
+- **Templates**
+- **Dashboards**
+- **Settings with preview**
+- **Protected sharing**
+- **Install**
+- **Update**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

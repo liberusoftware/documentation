@@ -29,17 +29,16 @@ Test customer and staff journeys, keyboard/screen-reader or native semantics, ti
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/catering.md) · [API plan](../api/catering.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Meals and ingredient composition** | Expose a focused Livewire 4 component and namespaced Blade default view for `meals and ingredient composition` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recipes and preparation yields** | Expose a focused Livewire 4 component and namespaced Blade default view for `recipes and preparation yields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Staff-managed catering packages** | Expose a focused Livewire 4 component and namespaced Blade default view for `staff-managed catering packages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Event requirements and venue context** | Expose a focused Livewire 4 component and namespaced Blade default view for `event requirements and venue context` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Immutable menu revisions** | Expose a focused Livewire 4 component and namespaced Blade default view for `immutable menu revisions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reproducible quotation context** | Expose a focused Livewire 4 component and namespaced Blade default view for `reproducible quotation context` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Availability confirmation and order conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `availability confirmation and order conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Meals and ingredient composition**
+- **Recipes and preparation yields**
+- **Staff-managed catering packages**
+- **Event requirements and venue context**
+- **Immutable menu revisions**
+- **Reproducible quotation context**
+- **Availability confirmation and order conversion**
 
 ### Observed domain and transport source evidence
 

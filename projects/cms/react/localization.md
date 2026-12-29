@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Content/configuration/menu/taxonomy translation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Locale variants:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fallback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Localized slugs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Direction:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Completeness:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content/configuration/menu/taxonomy translation`, `Locale variants`, `Fallback`, `Localized slugs`, `Direction`, `Completeness`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `content-configuration-menu-taxonomy-translation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `locale-variants`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fallback`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `localized-slugs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `direction`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `completeness`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-localization-react-inertia`](https://github.com/liberusoftware/module-cms-localization-react-inertia) (`@liberusoftware/module-cms-localization-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/localization.md) · [Core plan](../core/localization.md) · [API plan](../api/localization.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Content/configuration/menu/taxonomy translation** | Render `content/configuration/menu/taxonomy translation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Locale variants** | Render `locale variants` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fallback** | Render `fallback` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Localized slugs** | Render `localized slugs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Direction** | Render `direction` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Completeness** | Render `completeness` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content/configuration/menu/taxonomy translation**
+- **Locale variants**
+- **Fallback**
+- **Localized slugs**
+- **Direction**
+- **Completeness**
 
 ### Observed domain and transport source evidence
 

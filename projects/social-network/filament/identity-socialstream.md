@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Social provider redirects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Callbacks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Identity linking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Protected credentials:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Account synchronization:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Social provider redirects`, `Callbacks`, `Identity linking`, `Protected credentials`, `Account synchronization`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `social-provider-redirects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `callbacks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `identity-linking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `protected-credentials`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `account-synchronization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-identity-socialstream-filament`](https://github.com/liberusoftware/module-identity-socialstream-filament) (`liberusoftware/identity-socialstream-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/identity-socialstream.md) · [API plan](../api/identity-socialstream.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Social provider redirects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `social provider redirects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Callbacks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `callbacks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Identity linking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `identity linking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Protected credentials** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `protected credentials`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Account synchronization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account synchronization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Social provider redirects**
+- **Callbacks**
+- **Identity linking**
+- **Protected credentials**
+- **Account synchronization**
 
 ### Observed domain and transport source evidence
 

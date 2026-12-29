@@ -100,21 +100,19 @@ The People module owns Workforce records, recruitment, onboarding, skills, absen
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Workforce records** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workforce records`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recruitment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recruitment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Onboarding** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `onboarding`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Skills** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `skills`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Absence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `absence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Performance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `performance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Learning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `learning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compensation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compensation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payroll interfaces** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payroll interfaces`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Workforce records**
+- **Recruitment**
+- **Onboarding**
+- **Skills**
+- **Absence**
+- **Performance**
+- **Learning**
+- **Compensation**
+- **Payroll interfaces**
 
 ### Technology delivery matrix
 

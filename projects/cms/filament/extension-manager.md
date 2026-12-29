@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Install/enable/disable/update/uninstall:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dependencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compatibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Permissions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Configuration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Migrations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Health:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rollback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Install/enable/disable/update/uninstall`, `Dependencies`, `Compatibility`, `Permissions`, `Configuration`, `Migrations`, `Health`, `Rollback`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `install-enable-disable-update-uninstall`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dependencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compatibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `permissions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `configuration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `migrations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `health`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rollback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-extension-manager-filament`](https://github.com/liberusoftware/module-cms-extension-manager-filament) (`liberusoftware/cms-extension-manager-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/extension-manager.md) · [API plan](../api/extension-manager.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Install/enable/disable/update/uninstall** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `install/enable/disable/update/uninstall`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dependencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compatibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compatibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Permissions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permissions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Configuration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `configuration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Migrations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `migrations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Health** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `health`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rollback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rollback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Install/enable/disable/update/uninstall**
+- **Dependencies**
+- **Compatibility**
+- **Permissions**
+- **Configuration**
+- **Migrations**
+- **Health**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

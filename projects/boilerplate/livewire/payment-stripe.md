@@ -19,12 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Latest Stripe SDK client and pinned API version:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **SetupIntents and PaymentMethod vaulting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Full/partial capture, cancellation, and idempotent refunds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stripe-Signature webhook verification and normalization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Latest Stripe SDK client and pinned API version`, `PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation`, `SetupIntents and PaymentMethod vaulting`, `Full/partial capture, cancellation, and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Stripe disputes, Terminal POS, and BalanceTransaction reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,12 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `latest-stripe-sdk-client-and-pinned-api-version`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `paymentintents-checkout-sessions-and-3ds2-sca-confirmation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `setupintents-and-paymentmethod-vaulting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `full-partial-capture-cancellation-and-idempotent-refunds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stripe-signature-webhook-verification-and-normalization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stripe-disputes-terminal-pos-and-balancetransaction-reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/payment-stripe.md) · [API plan](../api/payment-stripe.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Latest Stripe SDK client and pinned API version** | Expose a focused Livewire 4 component and namespaced Blade default view for `latest stripe sdk client and pinned api version` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation** | Expose a focused Livewire 4 component and namespaced Blade default view for `paymentintents, checkout sessions, and 3ds2/sca confirmation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **SetupIntents and PaymentMethod vaulting** | Expose a focused Livewire 4 component and namespaced Blade default view for `setupintents and paymentmethod vaulting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Full/partial capture, cancellation, and idempotent refunds** | Expose a focused Livewire 4 component and namespaced Blade default view for `full/partial capture, cancellation, and idempotent refunds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stripe-Signature webhook verification and normalization** | Expose a focused Livewire 4 component and namespaced Blade default view for `stripe-signature webhook verification and normalization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `stripe disputes, terminal pos, and balancetransaction reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Latest Stripe SDK client and pinned API version**
+- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation**
+- **SetupIntents and PaymentMethod vaulting**
+- **Full/partial capture, cancellation, and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation**
 
 ### Observed domain and transport source evidence
 

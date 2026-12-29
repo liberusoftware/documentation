@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Entity books:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared master-data policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Entity switching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Separate periods/tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Standardized mappings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Entity books`, `Shared master-data policy`, `Access`, `Entity switching`, `Separate periods/tax`, `Standardized mappings`, `Reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `entity-books`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-master-data-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `entity-switching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `separate-periods-tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `standardized-mappings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-multi-entity-filament`](https://github.com/liberusoftware/module-accounting-multi-entity-filament) (`liberusoftware/accounting-multi-entity-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/multi-entity.md) · [API plan](../api/multi-entity.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Entity books** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `entity books`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared master-data policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared master-data policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Entity switching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `entity switching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Separate periods/tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `separate periods/tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Standardized mappings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `standardized mappings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Entity books**
+- **Shared master-data policy**
+- **Access**
+- **Entity switching**
+- **Separate periods/tax**
+- **Standardized mappings**
+- **Reporting**
 
 ### Observed domain and transport source evidence
 

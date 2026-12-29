@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Currency metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preferences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Precision:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Formatting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exchange-rate contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Context:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Currency metadata`, `Preferences`, `Precision`, `Formatting`, `Exchange-rate contracts`, `Context`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `currency-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preferences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `precision`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `formatting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exchange-rate-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `context`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/currency-context.md) · [API plan](../api/currency-context.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Currency metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `currency metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preferences** | Expose a focused Livewire 4 component and namespaced Blade default view for `preferences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Precision** | Expose a focused Livewire 4 component and namespaced Blade default view for `precision` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Formatting** | Expose a focused Livewire 4 component and namespaced Blade default view for `formatting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exchange-rate contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `exchange-rate contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Context** | Expose a focused Livewire 4 component and namespaced Blade default view for `context` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Currency metadata**
+- **Preferences**
+- **Precision**
+- **Formatting**
+- **Exchange-rate contracts**
+- **Context**
 
 ### Observed domain and transport source evidence
 

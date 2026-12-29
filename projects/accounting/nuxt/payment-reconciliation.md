@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Gateway/merchant settlement imports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Gross-to-net fees/refunds/disputes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Matching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Missing items:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider drift:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Gateway/merchant settlement imports`, `Gross-to-net fees/refunds/disputes`, `Matching`, `Missing items`, `Provider drift`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `gateway-merchant-settlement-imports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gross-to-net-fees-refunds-disputes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `matching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `missing-items`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-drift`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-reconciliation.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-payment-reconciliation-nuxt`](https://github.com/liberusoftware/module-accounting-payment-reconciliation-nuxt) (`@liberusoftware/module-accounting-payment-reconciliation-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Gateway/merchant settlement imports** | Expose composable and Vue 3 component for `gateway/merchant settlement imports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Gross-to-net fees/refunds/disputes** | Expose composable and Vue 3 component for `gross-to-net fees/refunds/disputes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Matching** | Expose composable and Vue 3 component for `matching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Missing items** | Expose composable and Vue 3 component for `missing items` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Provider drift** | Expose composable and Vue 3 component for `provider drift` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Gateway/merchant settlement imports**
+- **Gross-to-net fees/refunds/disputes**
+- **Matching**
+- **Missing items**
+- **Provider drift**
 
 ### Observed domain and transport source evidence
 

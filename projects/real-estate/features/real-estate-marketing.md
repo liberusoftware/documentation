@@ -89,20 +89,18 @@ The Real Estate Marketing module owns real estate marketing domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Campaigns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `campaigns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Boards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `boards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Brochures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `brochures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Portals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `portals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Website** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `website`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Social/email** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `social/email`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Campaigns**
+- **Boards**
+- **Brochures**
+- **Portals**
+- **Website**
+- **Social/email**
+- **Attribution**
+- **Consent**
 
 ### Technology delivery matrix
 

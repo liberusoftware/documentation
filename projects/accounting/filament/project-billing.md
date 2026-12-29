@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Fixed fee:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Time/material:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Milestone:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Progress:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retainer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Billable time/expense:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Write-up/down:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invoice handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Fixed fee`, `Time/material`, `Milestone`, `Progress`, `Retainer`, `Billable time/expense`, `Write-up/down`, `Invoice handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `fixed-fee`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `time-material`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `milestone`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `progress`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retainer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `billable-time-expense`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `write-up-down`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invoice-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-project-billing-filament`](https://github.com/liberusoftware/module-accounting-project-billing-filament) (`liberusoftware/accounting-project-billing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/project-billing.md) · [API plan](../api/project-billing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Fixed fee** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fixed fee`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Time/material** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `time/material`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Milestone** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `milestone`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Progress** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `progress`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retainer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retainer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Billable time/expense** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `billable time/expense`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Write-up/down** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `write-up/down`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invoice handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invoice handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Fixed fee**
+- **Time/material**
+- **Milestone**
+- **Progress**
+- **Retainer**
+- **Billable time/expense**
+- **Write-up/down**
+- **Invoice handoff**
 
 ### Observed domain and transport source evidence
 

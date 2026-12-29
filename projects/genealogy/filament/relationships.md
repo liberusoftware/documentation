@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Parent:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partner:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Household:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adoption:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Guardianship:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Uncertain links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Graph validation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Parent`, `Partner`, `Household`, `Adoption`, `Guardianship`, `Uncertain links`, `Graph validation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `parent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partner`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `household`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adoption`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `guardianship`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `uncertain-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `graph-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-genealogy-relationships-filament`](https://github.com/liberusoftware/module-genealogy-relationships-filament) (`liberusoftware/genealogy-relationships-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/relationships.md) · [API plan](../api/relationships.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Parent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `parent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partner** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partner`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Household** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `household`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adoption** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adoption`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Guardianship** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `guardianship`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Uncertain links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `uncertain links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Graph validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `graph validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parent**
+- **Partner**
+- **Household**
+- **Adoption**
+- **Guardianship**
+- **Uncertain links**
+- **Graph validation**
 
 ### Observed domain and transport source evidence
 

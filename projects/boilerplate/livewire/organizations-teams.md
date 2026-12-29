@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Organizations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Teams:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Memberships:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Invitations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ownership:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Switching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transfer:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Organizations`, `Teams`, `Memberships`, `Invitations`, `Ownership`, `Switching`, `Transfer`, `Lifecycle`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `organizations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `teams`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `memberships`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `invitations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ownership`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `switching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transfer`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/organizations-teams.md) · [API plan](../api/organizations-teams.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Organizations** | Expose a focused Livewire 4 component and namespaced Blade default view for `organizations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Teams** | Expose a focused Livewire 4 component and namespaced Blade default view for `teams` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Memberships** | Expose a focused Livewire 4 component and namespaced Blade default view for `memberships` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Invitations** | Expose a focused Livewire 4 component and namespaced Blade default view for `invitations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ownership** | Expose a focused Livewire 4 component and namespaced Blade default view for `ownership` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Switching** | Expose a focused Livewire 4 component and namespaced Blade default view for `switching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transfer** | Expose a focused Livewire 4 component and namespaced Blade default view for `transfer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Organizations**
+- **Teams**
+- **Memberships**
+- **Invitations**
+- **Ownership**
+- **Switching**
+- **Transfer**
+- **Lifecycle**
 
 ### Observed domain and transport source evidence
 

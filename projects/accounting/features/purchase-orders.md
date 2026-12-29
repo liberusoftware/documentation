@@ -102,23 +102,21 @@ The Purchase Orders module owns Supplier items, prices, quantities, delivery, ap
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Supplier items** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `supplier items`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Prices** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `prices`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quantities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quantities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Issue** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `issue`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Receipts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receipts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partials** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partials`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Changes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `changes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Closure** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `closure`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Commitments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commitments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Supplier items**
+- **Prices**
+- **Quantities**
+- **Delivery**
+- **Approval**
+- **Issue**
+- **Receipts**
+- **Partials**
+- **Changes**
+- **Closure**
+- **Commitments**
 
 ### Technology delivery matrix
 

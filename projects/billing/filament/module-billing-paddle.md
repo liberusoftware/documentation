@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Paddle Billing transactions and Merchant-of-Record checkout:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transaction capture and full/partial refund adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Saved payment methods and subscription renewal bridge:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Paddle-Signature webhook verification and normalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider references, MoR tax/fee breakdown, and settlement reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Paddle Billing transactions and Merchant-of-Record checkout`, `Transaction capture and full/partial refund adjustments`, `Saved payment methods and subscription renewal bridge`, `Paddle-Signature webhook verification and normalization`, `Provider references, MoR tax/fee breakdown, and settlement reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `paddle-billing-transactions-and-merchant-of-record-checkout`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transaction-capture-and-full-partial-refund-adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `saved-payment-methods-and-subscription-renewal-bridge`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paddle-signature-webhook-verification-and-normalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-references-mor-tax-fee-breakdown-and-settlement-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-paddle-filament`](https://github.com/liberusoftware/module-billing-paddle-filament) (`liberusoftware/billing-paddle-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-paddle.md) · [API plan](../api/module-billing-paddle.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paddle billing transactions and merchant-of-record checkout`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transaction capture and full/partial refund adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transaction capture and full/partial refund adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Saved payment methods and subscription renewal bridge** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `saved payment methods and subscription renewal bridge`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Paddle-Signature webhook verification and normalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paddle-signature webhook verification and normalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider references, MoR tax/fee breakdown, and settlement reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider references, mor tax/fee breakdown, and settlement reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Transaction capture and full/partial refund adjustments**
+- **Saved payment methods and subscription renewal bridge**
+- **Paddle-Signature webhook verification and normalization**
+- **Provider references, MoR tax/fee breakdown, and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

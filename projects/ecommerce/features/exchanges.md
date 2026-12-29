@@ -92,18 +92,16 @@ The Exchanges module owns Replacement selection, price/tax difference, stock res
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Replacement selection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `replacement selection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Price/tax difference** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `price/tax difference`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stock reservation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stock reservation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cross-shipment policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cross-shipment policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment/refund** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment/refund`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fulfillment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fulfillment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Replacement selection**
+- **Price/tax difference**
+- **Stock reservation**
+- **Cross-shipment policy**
+- **Payment/refund**
+- **Fulfillment**
 
 ### Technology delivery matrix
 

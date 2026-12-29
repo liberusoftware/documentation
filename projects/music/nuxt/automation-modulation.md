@@ -31,15 +31,14 @@ Verify sample scheduling, seek/chase state and smoothing under dense automation.
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/automation-modulation.md)) |
 | Capability Nuxt module skeleton | [`module-music-automation-modulation-nuxt`](https://github.com/liberusoftware/module-music-automation-modulation-nuxt) (`@liberusoftware/module-music-automation-modulation-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Parameter automation lanes** | Expose composable and Vue 3 component for `parameter automation lanes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-modulation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Read/write/touch/latch modes** | Expose composable and Vue 3 component for `read/write/touch/latch modes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-modulation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Envelopes** | Expose composable and Vue 3 component for `envelopes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-modulation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **LFOs** | Expose composable and Vue 3 component for `lfos` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-modulation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Modulation mappings** | Expose composable and Vue 3 component for `modulation mappings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-modulation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parameter automation lanes**
+- **Read/write/touch/latch modes**
+- **Envelopes**
+- **LFOs**
+- **Modulation mappings**
 
 ### Observed domain and transport source evidence
 

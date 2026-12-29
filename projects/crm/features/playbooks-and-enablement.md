@@ -96,20 +96,18 @@ The Playbooks and Enablement module owns Guided scripts, qualification cards, ba
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Guided scripts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `guided scripts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Qualification cards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `qualification cards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Battlecards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `battlecards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Onboarding content** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `onboarding content`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Required evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `required evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Coaching checklists** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `coaching checklists`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Document/content recommendations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `document/content recommendations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Usage analytics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `usage analytics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Guided scripts**
+- **Qualification cards**
+- **Battlecards**
+- **Onboarding content**
+- **Required evidence**
+- **Coaching checklists**
+- **Document/content recommendations**
+- **Usage analytics**
 
 ### Technology delivery matrix
 

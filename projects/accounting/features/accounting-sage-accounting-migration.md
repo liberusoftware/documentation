@@ -92,23 +92,21 @@ The Accounting Sage Accounting Migration module owns accounting sage accounting 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Chart/analysis types** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chart/analysis types`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Contacts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `contacts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Products** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `products`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sales/purchases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sales/purchases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bank** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **VAT/CIS evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `vat/cis evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Currencies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `currencies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Budgets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `budgets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attachments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attachments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source IDs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source ids`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Chart/analysis types**
+- **Contacts**
+- **Products**
+- **Sales/purchases**
+- **Payments**
+- **Bank**
+- **VAT/CIS evidence**
+- **Currencies**
+- **Budgets**
+- **Attachments**
+- **Source IDs**
 
 ### Technology delivery matrix
 

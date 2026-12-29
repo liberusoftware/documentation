@@ -19,11 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Paddle Billing transactions and Merchant-of-Record checkout:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Paddle adjustments for full/partial refunds and credits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Customer saved payment methods and subscription bridge:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Paddle-Signature ts/h1 HMAC webhook verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tax, Merchant-of-Record fee, and payout reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Paddle Billing transactions and Merchant-of-Record checkout`, `Paddle adjustments for full/partial refunds and credits`, `Customer saved payment methods and subscription bridge`, `Paddle-Signature ts/h1 HMAC webhook verification`, `Tax, Merchant-of-Record fee, and payout reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,11 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `paddle-billing-transactions-and-merchant-of-record-checkout`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `paddle-adjustments-for-full-partial-refunds-and-credits`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `customer-saved-payment-methods-and-subscription-bridge`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `paddle-signature-ts-h1-hmac-webhook-verification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tax-merchant-of-record-fee-and-payout-reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -68,15 +60,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-payment-paddle-vue-inertia` (`@liberusoftware/module-payment-paddle-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/payment-paddle.md) · [Core plan](../core/payment-paddle.md) · [API plan](../api/payment-paddle.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Render `paddle billing transactions and merchant-of-record checkout` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Paddle adjustments for full/partial refunds and credits** | Render `paddle adjustments for full/partial refunds and credits` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Customer saved payment methods and subscription bridge** | Render `customer saved payment methods and subscription bridge` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Paddle-Signature ts/h1 HMAC webhook verification** | Render `paddle-signature ts/h1 hmac webhook verification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tax, Merchant-of-Record fee, and payout reconciliation** | Render `tax, merchant-of-record fee, and payout reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Paddle adjustments for full/partial refunds and credits**
+- **Customer saved payment methods and subscription bridge**
+- **Paddle-Signature ts/h1 HMAC webhook verification**
+- **Tax, Merchant-of-Record fee, and payout reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -94,19 +94,17 @@ The Withholding Tax module owns Rules, certificates, supplier/customer deduction
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Certificates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `certificates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Supplier/customer deductions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `supplier/customer deductions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Liabilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `liabilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Remittance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `remittance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Statements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `statements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Regional filing adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `regional filing adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Rules**
+- **Certificates**
+- **Supplier/customer deductions**
+- **Liabilities**
+- **Remittance**
+- **Statements**
+- **Regional filing adapters**
 
 ### Technology delivery matrix
 

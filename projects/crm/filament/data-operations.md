@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Imports/exports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Field mapping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Normalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Enrichment orchestration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Duplicate detection/merge:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Formatting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quality rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exception queues:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Imports/exports`, `Field mapping`, `Normalization`, `Enrichment orchestration`, `Duplicate detection/merge`, `Formatting`, `Quality rules`, `Schedules`, `Exception queues`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `imports-exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `field-mapping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `normalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `enrichment-orchestration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `duplicate-detection-merge`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `formatting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quality-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exception-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-data-operations-filament`](https://github.com/liberusoftware/module-crm-data-operations-filament) (`liberusoftware/crm-data-operations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/data-operations.md) · [API plan](../api/data-operations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Imports/exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `imports/exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Field mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `field mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Normalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `normalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Enrichment orchestration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `enrichment orchestration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Duplicate detection/merge** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duplicate detection/merge`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Formatting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `formatting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quality rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quality rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exception queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exception queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Imports/exports**
+- **Field mapping**
+- **Normalization**
+- **Enrichment orchestration**
+- **Duplicate detection/merge**
+- **Formatting**
+- **Quality rules**
+- **Schedules**
+- **Exception queues**
 
 ### Observed domain and transport source evidence
 

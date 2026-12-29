@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Customer/partner groups:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Spaces:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Memberships:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Posts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Comments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Moderation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gamification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Knowledge links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CRM profile activity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Customer/partner groups`, `Spaces`, `Memberships`, `Posts`, `Comments`, `Events`, `Moderation`, `Gamification`, `Knowledge links`, `CRM profile activity`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `customer-partner-groups`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `spaces`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `memberships`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `posts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `comments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `moderation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gamification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `knowledge-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `crm-profile-activity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/communities.md) · [API plan](../api/communities.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Customer/partner groups** | Expose a focused Livewire 4 component and namespaced Blade default view for `customer/partner groups` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Spaces** | Expose a focused Livewire 4 component and namespaced Blade default view for `spaces` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Memberships** | Expose a focused Livewire 4 component and namespaced Blade default view for `memberships` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Posts** | Expose a focused Livewire 4 component and namespaced Blade default view for `posts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Comments** | Expose a focused Livewire 4 component and namespaced Blade default view for `comments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Events** | Expose a focused Livewire 4 component and namespaced Blade default view for `events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Moderation** | Expose a focused Livewire 4 component and namespaced Blade default view for `moderation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gamification** | Expose a focused Livewire 4 component and namespaced Blade default view for `gamification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Knowledge links** | Expose a focused Livewire 4 component and namespaced Blade default view for `knowledge links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CRM profile activity** | Expose a focused Livewire 4 component and namespaced Blade default view for `crm profile activity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer/partner groups**
+- **Spaces**
+- **Memberships**
+- **Posts**
+- **Comments**
+- **Events**
+- **Moderation**
+- **Gamification**
+- **Knowledge links**
+- **CRM profile activity**
 
 ### Observed domain and transport source evidence
 

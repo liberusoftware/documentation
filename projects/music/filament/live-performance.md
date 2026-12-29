@@ -31,15 +31,14 @@ Measure transition gaps and peak memory; rehearse missing-media and device-failu
 | Capability Filament package | [`module-music-live-performance-filament`](https://github.com/liberusoftware/module-music-live-performance-filament) (`liberusoftware/music-live-performance-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/live-performance.md) · [API plan](../api/live-performance.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Setlists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `setlists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cue preparation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cue preparation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preloaded projects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preloaded projects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scene transitions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scene transitions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Performance recovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `performance recovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Setlists**
+- **Cue preparation**
+- **Preloaded projects**
+- **Scene transitions**
+- **Performance recovery**
 
 ### Observed domain and transport source evidence
 

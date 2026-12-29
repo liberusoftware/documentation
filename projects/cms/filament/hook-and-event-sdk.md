@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Stable content/editor/render/admin/CLI events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Typed extension points:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Priorities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Isolation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Diagnostics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deprecation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Stable content/editor/render/admin/CLI events`, `Typed extension points`, `Priorities`, `Isolation`, `Diagnostics`, `Deprecation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `stable-content-editor-render-admin-cli-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `typed-extension-points`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `priorities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `isolation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `diagnostics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deprecation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-hook-and-event-sdk-filament`](https://github.com/liberusoftware/module-cms-hook-and-event-sdk-filament) (`liberusoftware/cms-hook-and-event-sdk-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/hook-and-event-sdk.md) · [API plan](../api/hook-and-event-sdk.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Stable content/editor/render/admin/CLI events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stable content/editor/render/admin/cli events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Typed extension points** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed extension points`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Priorities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `priorities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Isolation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `isolation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deprecation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deprecation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Stable content/editor/render/admin/CLI events**
+- **Typed extension points**
+- **Priorities**
+- **Isolation**
+- **Diagnostics**
+- **Deprecation**
 
 ### Observed domain and transport source evidence
 

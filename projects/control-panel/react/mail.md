@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Domains:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Mailboxes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Aliases:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quotas:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Spam/virus controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **DKIM:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery diagnostics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Domains`, `Mailboxes`, `Aliases`, `Routing`, `Quotas`, `Spam/virus controls`, `DKIM`, `Delivery diagnostics`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `domains`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `mailboxes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `aliases`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `routing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `quotas`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `spam-virus-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dkim`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delivery-diagnostics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-control-panel-mail-react-inertia`](https://github.com/liberusoftware/module-control-panel-mail-react-inertia) (`@liberusoftware/module-control-panel-mail-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/mail.md) · [Core plan](../core/mail.md) · [API plan](../api/mail.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Domains** | Render `domains` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Mailboxes** | Render `mailboxes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Aliases** | Render `aliases` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Routing** | Render `routing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Quotas** | Render `quotas` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Spam/virus controls** | Render `spam/virus controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **DKIM** | Render `dkim` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delivery diagnostics** | Render `delivery diagnostics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Domains**
+- **Mailboxes**
+- **Aliases**
+- **Routing**
+- **Quotas**
+- **Spam/virus controls**
+- **DKIM**
+- **Delivery diagnostics**
 
 ### Observed domain and transport source evidence
 

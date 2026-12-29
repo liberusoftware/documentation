@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Activity-data imports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Factors:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scopes/categories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calculations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Estimates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dashboards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Export (optional):** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Activity-data imports`, `Factors`, `Scopes/categories`, `Calculations`, `Evidence`, `Estimates`, `Dashboards`, `Export (optional)`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `activity-data-imports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `factors`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scopes-categories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calculations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `estimates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dashboards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `export-optional`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/carbon-accounting.md) · [API plan](../api/carbon-accounting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Activity-data imports** | Expose a focused Livewire 4 component and namespaced Blade default view for `activity-data imports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Factors** | Expose a focused Livewire 4 component and namespaced Blade default view for `factors` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scopes/categories** | Expose a focused Livewire 4 component and namespaced Blade default view for `scopes/categories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calculations** | Expose a focused Livewire 4 component and namespaced Blade default view for `calculations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Estimates** | Expose a focused Livewire 4 component and namespaced Blade default view for `estimates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dashboards** | Expose a focused Livewire 4 component and namespaced Blade default view for `dashboards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Export (optional)** | Expose a focused Livewire 4 component and namespaced Blade default view for `export (optional)` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Activity-data imports**
+- **Factors**
+- **Scopes/categories**
+- **Calculations**
+- **Evidence**
+- **Estimates**
+- **Dashboards**
+- **Export (optional)**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Final adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retained earnings/roll-forward:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Opening balances:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statutory/tax handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lock:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Archive:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Final adjustments`, `Retained earnings/roll-forward`, `Opening balances`, `Statutory/tax handoff`, `Lock`, `Archive`, `Evidence`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `final-adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retained-earnings-roll-forward`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `opening-balances`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statutory-tax-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lock`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `archive`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/year-end.md) · [API plan](../api/year-end.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Final adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `final adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retained earnings/roll-forward** | Expose a focused Livewire 4 component and namespaced Blade default view for `retained earnings/roll-forward` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Opening balances** | Expose a focused Livewire 4 component and namespaced Blade default view for `opening balances` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statutory/tax handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `statutory/tax handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lock** | Expose a focused Livewire 4 component and namespaced Blade default view for `lock` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Archive** | Expose a focused Livewire 4 component and namespaced Blade default view for `archive` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Final adjustments**
+- **Retained earnings/roll-forward**
+- **Opening balances**
+- **Statutory/tax handoff**
+- **Lock**
+- **Archive**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

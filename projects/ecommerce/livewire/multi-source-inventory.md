@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Sources/warehouses/stores/drop shippers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stocks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Channel assignment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Aggregated salable quantity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Priority/distance rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Source health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Sources/warehouses/stores/drop shippers`, `Stocks`, `Channel assignment`, `Aggregated salable quantity`, `Priority/distance rules`, `Source health`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `sources-warehouses-stores-drop-shippers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stocks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `channel-assignment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `aggregated-salable-quantity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `priority-distance-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `source-health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/multi-source-inventory.md) · [API plan](../api/multi-source-inventory.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Sources/warehouses/stores/drop shippers** | Expose a focused Livewire 4 component and namespaced Blade default view for `sources/warehouses/stores/drop shippers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stocks** | Expose a focused Livewire 4 component and namespaced Blade default view for `stocks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Channel assignment** | Expose a focused Livewire 4 component and namespaced Blade default view for `channel assignment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Aggregated salable quantity** | Expose a focused Livewire 4 component and namespaced Blade default view for `aggregated salable quantity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Priority/distance rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `priority/distance rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Source health** | Expose a focused Livewire 4 component and namespaced Blade default view for `source health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sources/warehouses/stores/drop shippers**
+- **Stocks**
+- **Channel assignment**
+- **Aggregated salable quantity**
+- **Priority/distance rules**
+- **Source health**
 
 ### Observed domain and transport source evidence
 

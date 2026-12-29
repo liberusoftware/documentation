@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Legal entities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Books:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accounting basis:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fiscal calendars:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Currencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Numbering:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Defaults:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Domain events:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Legal entities`, `Books`, `Accounting basis`, `Fiscal calendars`, `Currencies`, `Numbering`, `Defaults`, `Policies`, `Domain events`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `legal-entities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `books`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accounting-basis`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fiscal-calendars`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `currencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `numbering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `defaults`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `domain-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-core-filament`](https://github.com/liberusoftware/module-accounting-core-filament) (`liberusoftware/accounting-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-core.md) · [API plan](../api/accounting-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Legal entities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `legal entities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Books** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `books`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accounting basis** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accounting basis`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fiscal calendars** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fiscal calendars`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Currencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `currencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Numbering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `numbering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Defaults** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `defaults`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Domain events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `domain events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Legal entities**
+- **Books**
+- **Accounting basis**
+- **Fiscal calendars**
+- **Currencies**
+- **Numbering**
+- **Defaults**
+- **Policies**
+- **Domain events**
 
 ### Observed domain and transport source evidence
 

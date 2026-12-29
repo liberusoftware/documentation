@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Destination adapter interface contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Versioned analytics event envelope DTOs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Actor and consent context value objects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery status and retry result contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Redaction and field-minimization rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Destination adapter interface contracts`, `Versioned analytics event envelope DTOs`, `Actor and consent context value objects`, `Delivery status and retry result contracts`, `Redaction and field-minimization rules`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `destination-adapter-interface-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `versioned-analytics-event-envelope-dtos`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `actor-and-consent-context-value-objects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-status-and-retry-result-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `redaction-and-field-minimization-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/analytics-contracts.md) · [API plan](../api/analytics-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Destination adapter interface contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `destination adapter interface contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Versioned analytics event envelope DTOs** | Expose a focused Livewire 4 component and namespaced Blade default view for `versioned analytics event envelope dtos` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Actor and consent context value objects** | Expose a focused Livewire 4 component and namespaced Blade default view for `actor and consent context value objects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery status and retry result contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery status and retry result contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Redaction and field-minimization rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `redaction and field-minimization rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Destination adapter interface contracts**
+- **Versioned analytics event envelope DTOs**
+- **Actor and consent context value objects**
+- **Delivery status and retry result contracts**
+- **Redaction and field-minimization rules**
 
 ### Observed domain and transport source evidence
 

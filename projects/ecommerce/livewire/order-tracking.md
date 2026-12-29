@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Unified fulfillment/tracking timeline:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery estimates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exceptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Subscriptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Guest access:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Carrier fallback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Unified fulfillment/tracking timeline`, `Delivery estimates`, `Exceptions`, `Subscriptions`, `Guest access`, `Carrier fallback`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `unified-fulfillment-tracking-timeline`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-estimates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exceptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `subscriptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `guest-access`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `carrier-fallback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/order-tracking.md) · [API plan](../api/order-tracking.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Unified fulfillment/tracking timeline** | Expose a focused Livewire 4 component and namespaced Blade default view for `unified fulfillment/tracking timeline` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery estimates** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery estimates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exceptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `exceptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Subscriptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `subscriptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Guest access** | Expose a focused Livewire 4 component and namespaced Blade default view for `guest access` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Carrier fallback** | Expose a focused Livewire 4 component and namespaced Blade default view for `carrier fallback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unified fulfillment/tracking timeline**
+- **Delivery estimates**
+- **Exceptions**
+- **Subscriptions**
+- **Guest access**
+- **Carrier fallback**
 
 ### Observed domain and transport source evidence
 

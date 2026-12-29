@@ -94,19 +94,17 @@ The Attribution and Analytics module owns Canonical commerce events, sessions, f
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Canonical commerce events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `canonical commerce events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sessions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sessions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Funnels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `funnels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Campaign/source mapping** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `campaign/source mapping`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Server-side conversion adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `server-side conversion adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Canonical commerce events**
+- **Sessions**
+- **Funnels**
+- **Campaign/source mapping**
+- **Server-side conversion adapters**
+- **Consent**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

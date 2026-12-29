@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **GEDCOM and GRAMPS mapping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dry run:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Duplicate detection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Round trip:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `GEDCOM and GRAMPS mapping`, `Validation`, `Dry run`, `Duplicate detection`, `Reports`, `Round trip`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `gedcom-and-gramps-mapping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dry-run`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `duplicate-detection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `round-trip`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-import-export-filament`](https://github.com/liberusoftware/module-import-export-filament) (`liberusoftware/import-export-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/import-export.md) · [API plan](../api/import-export.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **GEDCOM and GRAMPS mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gedcom and gramps mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dry run** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dry run`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Duplicate detection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duplicate detection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Round trip** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `round trip`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GEDCOM and GRAMPS mapping**
+- **Validation**
+- **Dry run**
+- **Duplicate detection**
+- **Reports**
+- **Round trip**
 
 ### Observed domain and transport source evidence
 

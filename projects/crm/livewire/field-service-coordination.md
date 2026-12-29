@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Work types:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Service appointments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dispatch references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Technician/contractor visibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Asset/service history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maintenance module handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Work types`, `Service appointments`, `Dispatch references`, `Technician/contractor visibility`, `Asset/service history`, `Maintenance module handoff`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `work-types`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `service-appointments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dispatch-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `technician-contractor-visibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `asset-service-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maintenance-module-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/field-service-coordination.md) · [API plan](../api/field-service-coordination.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Work types** | Expose a focused Livewire 4 component and namespaced Blade default view for `work types` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Service appointments** | Expose a focused Livewire 4 component and namespaced Blade default view for `service appointments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dispatch references** | Expose a focused Livewire 4 component and namespaced Blade default view for `dispatch references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Technician/contractor visibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `technician/contractor visibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Asset/service history** | Expose a focused Livewire 4 component and namespaced Blade default view for `asset/service history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maintenance module handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `maintenance module handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Work types**
+- **Service appointments**
+- **Dispatch references**
+- **Technician/contractor visibility**
+- **Asset/service history**
+- **Maintenance module handoff**
 
 ### Observed domain and transport source evidence
 

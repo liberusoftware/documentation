@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Creation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Race/class/background:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statistics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Skills:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Experience:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Level:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Health:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Respec:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Creation`, `Race/class/background`, `Statistics`, `Skills`, `Experience`, `Level`, `Health`, `Respec`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `creation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `race-class-background`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statistics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `skills`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `experience`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `level`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `health`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `respec`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-characters-filament`](https://github.com/liberusoftware/module-browser-game-characters-filament) (`liberusoftware/browser-game-characters-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/characters.md) · [API plan](../api/characters.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Creation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `creation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Race/class/background** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `race/class/background`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statistics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statistics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Skills** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `skills`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Experience** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `experience`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Level** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `level`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Health** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `health`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Respec** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `respec`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Creation**
+- **Race/class/background**
+- **Statistics**
+- **Skills**
+- **Experience**
+- **Level**
+- **Health**
+- **Respec**
 
 ### Observed domain and transport source evidence
 

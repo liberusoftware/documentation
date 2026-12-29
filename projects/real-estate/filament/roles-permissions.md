@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Permission definitions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assignments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contextual scope:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Caches:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Safeguards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission definitions`, `Assignments`, `Contextual scope`, `Policies`, `Caches`, `Safeguards`, `Audit`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `permission-definitions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assignments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contextual-scope`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `caches`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `safeguards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-roles-permissions-filament`](https://github.com/liberusoftware/module-roles-permissions-filament) (`liberusoftware/roles-permissions-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/roles-permissions.md) · [API plan](../api/roles-permissions.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Permission definitions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permission definitions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assignments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assignments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contextual scope** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contextual scope`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Caches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `caches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Safeguards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `safeguards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission definitions**
+- **Assignments**
+- **Contextual scope**
+- **Policies**
+- **Caches**
+- **Safeguards**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Typed content blocks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Nesting rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Patterns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reusable/global blocks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transforms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Previews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Revision-safe data:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Typed content blocks`, `Nesting rules`, `Patterns`, `Reusable/global blocks`, `Locking`, `Transforms`, `Previews`, `Revision-safe data`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `typed-content-blocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `nesting-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `patterns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reusable-global-blocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transforms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `previews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `revision-safe-data`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-blocks-filament`](https://github.com/liberusoftware/module-cms-blocks-filament) (`liberusoftware/cms-blocks-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-blocks.md) · [API plan](../api/cms-blocks.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Typed content blocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed content blocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Nesting rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nesting rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Patterns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `patterns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reusable/global blocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reusable/global blocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transforms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transforms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Previews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `previews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revision-safe data** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revision-safe data`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Typed content blocks**
+- **Nesting rules**
+- **Patterns**
+- **Reusable/global blocks**
+- **Locking**
+- **Transforms**
+- **Previews**
+- **Revision-safe data**
 
 ### Observed domain and transport source evidence
 

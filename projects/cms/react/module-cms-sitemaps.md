@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Site/type/locale-aware indexes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exclusions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Images/video/news extensions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Chunking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cache:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Search-engine notification adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Site/type/locale-aware indexes`, `Exclusions`, `Images/video/news extensions`, `Chunking`, `Cache`, `Search-engine notification adapters`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `site-type-locale-aware-indexes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exclusions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `images-video-news-extensions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `chunking`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cache`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `search-engine-notification-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-sitemaps-react-inertia`](https://github.com/liberusoftware/module-cms-sitemaps-react-inertia) (`@liberusoftware/module-cms-sitemaps-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-sitemaps.md) · [Core plan](../core/module-cms-sitemaps.md) · [API plan](../api/module-cms-sitemaps.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Site/type/locale-aware indexes** | Render `site/type/locale-aware indexes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exclusions** | Render `exclusions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Images/video/news extensions** | Render `images/video/news extensions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Chunking** | Render `chunking` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cache** | Render `cache` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Search-engine notification adapters** | Render `search-engine notification adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site/type/locale-aware indexes**
+- **Exclusions**
+- **Images/video/news extensions**
+- **Chunking**
+- **Cache**
+- **Search-engine notification adapters**
 
 ### Observed domain and transport source evidence
 

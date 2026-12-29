@@ -137,15 +137,7 @@ Every exposed operation must map to one audience, domain query/action, permissio
 
 ### Capability mapping
 
-- `source-adapters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `inventories`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `mapping`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `dry-run`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `transforms`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `identity-media-link-resolution`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `batches`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `resume`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 

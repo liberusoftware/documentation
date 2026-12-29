@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Chart:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Classes/locations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Contacts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Items:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Invoices/bills/credits/payments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Journals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bank data:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Projects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attachments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Source IDs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Chart`, `Classes/locations`, `Contacts`, `Items`, `Invoices/bills/credits/payments`, `Journals`, `Bank data`, `Projects`, `Tax`, `Attachments`, `Source IDs`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `chart`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `classes-locations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `contacts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `items`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `invoices-bills-credits-payments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `journals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bank-data`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `projects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attachments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `source-ids`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-quickbooks-online-migration.md) · [API plan](../api/accounting-quickbooks-online-migration.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Chart** | Expose a focused Livewire 4 component and namespaced Blade default view for `chart` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Classes/locations** | Expose a focused Livewire 4 component and namespaced Blade default view for `classes/locations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Contacts** | Expose a focused Livewire 4 component and namespaced Blade default view for `contacts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Items** | Expose a focused Livewire 4 component and namespaced Blade default view for `items` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Invoices/bills/credits/payments** | Expose a focused Livewire 4 component and namespaced Blade default view for `invoices/bills/credits/payments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Journals** | Expose a focused Livewire 4 component and namespaced Blade default view for `journals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bank data** | Expose a focused Livewire 4 component and namespaced Blade default view for `bank data` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Projects** | Expose a focused Livewire 4 component and namespaced Blade default view for `projects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attachments** | Expose a focused Livewire 4 component and namespaced Blade default view for `attachments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Source IDs** | Expose a focused Livewire 4 component and namespaced Blade default view for `source ids` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chart**
+- **Classes/locations**
+- **Contacts**
+- **Items**
+- **Invoices/bills/credits/payments**
+- **Journals**
+- **Bank data**
+- **Projects**
+- **Tax**
+- **Attachments**
+- **Source IDs**
 
 ### Observed domain and transport source evidence
 

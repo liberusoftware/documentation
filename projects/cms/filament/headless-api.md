@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Versioned REST/GraphQL-style delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sparse fields:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Includes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Filters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pagination:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locales:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Previews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Persisted queries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rate limits:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Versioned REST/GraphQL-style delivery`, `Sparse fields`, `Includes`, `Filters`, `Pagination`, `Locales`, `Previews`, `Persisted queries`, `Rate limits`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `versioned-rest-graphql-style-delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sparse-fields`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `includes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `filters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pagination`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locales`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `previews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `persisted-queries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rate-limits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-headless-api-filament`](https://github.com/liberusoftware/module-cms-headless-api-filament) (`liberusoftware/cms-headless-api-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/headless-api.md) · [API plan](../api/headless-api.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Versioned REST/GraphQL-style delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versioned rest/graphql-style delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sparse fields** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sparse fields`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Includes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `includes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Filters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `filters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pagination** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pagination`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locales** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locales`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Previews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `previews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Persisted queries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `persisted queries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rate limits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rate limits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned REST/GraphQL-style delivery**
+- **Sparse fields**
+- **Includes**
+- **Filters**
+- **Pagination**
+- **Locales**
+- **Previews**
+- **Persisted queries**
+- **Rate limits**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Achievements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Titles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reputation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Housing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cosmetics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Collection progress:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Achievements`, `Titles`, `Reputation`, `Pets`, `Mounts`, `Housing`, `Cosmetics`, `Collection progress`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `achievements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `titles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reputation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `housing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cosmetics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `collection-progress`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-collections-filament`](https://github.com/liberusoftware/module-browser-game-collections-filament) (`liberusoftware/browser-game-collections-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/browser-game-collections.md) · [API plan](../api/browser-game-collections.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Achievements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `achievements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Titles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `titles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reputation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reputation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Housing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `housing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cosmetics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cosmetics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collection progress** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collection progress`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Achievements**
+- **Titles**
+- **Reputation**
+- **Pets**
+- **Mounts**
+- **Housing**
+- **Cosmetics**
+- **Collection progress**
 
 ### Observed domain and transport source evidence
 

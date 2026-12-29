@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Arbitrary governed metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Definitions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Inheritance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provenance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Indexing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **API exposure:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Arbitrary governed metadata`, `Definitions`, `Inheritance`, `Validation`, `Provenance`, `Indexing`, `API exposure`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `arbitrary-governed-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `definitions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `inheritance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provenance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `indexing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `api-exposure`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-metadata.md) · [API plan](../api/module-cms-metadata.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Arbitrary governed metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `arbitrary governed metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Definitions** | Expose a focused Livewire 4 component and namespaced Blade default view for `definitions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Inheritance** | Expose a focused Livewire 4 component and namespaced Blade default view for `inheritance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provenance** | Expose a focused Livewire 4 component and namespaced Blade default view for `provenance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Indexing** | Expose a focused Livewire 4 component and namespaced Blade default view for `indexing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **API exposure** | Expose a focused Livewire 4 component and namespaced Blade default view for `api exposure` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Arbitrary governed metadata**
+- **Definitions**
+- **Inheritance**
+- **Validation**
+- **Provenance**
+- **Indexing**
+- **API exposure**
 
 ### Observed domain and transport source evidence
 

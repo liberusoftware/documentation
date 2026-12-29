@@ -19,11 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Referral programs and two-sided reward rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Advocate share links and referral codes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Referred signup and subscription qualification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Duplicate, household, and self-referral prevention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Automated reward fulfillment and clawback handling:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Referral programs and two-sided reward rules`, `Advocate share links and referral codes`, `Referred signup and subscription qualification`, `Duplicate, household, and self-referral prevention`, `Automated reward fulfillment and clawback handling`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,11 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `referral-programs-and-two-sided-reward-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `advocate-share-links-and-referral-codes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `referred-signup-and-subscription-qualification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `duplicate-household-and-self-referral-prevention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `automated-reward-fulfillment-and-clawback-handling`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -54,15 +46,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Referral programs and two-sided reward rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `referral programs and two-sided reward rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Advocate share links and referral codes** | Expose a focused Livewire 4 component and namespaced Blade default view for `advocate share links and referral codes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Referred signup and subscription qualification** | Expose a focused Livewire 4 component and namespaced Blade default view for `referred signup and subscription qualification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Duplicate, household, and self-referral prevention** | Expose a focused Livewire 4 component and namespaced Blade default view for `duplicate, household, and self-referral prevention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Automated reward fulfillment and clawback handling** | Expose a focused Livewire 4 component and namespaced Blade default view for `automated reward fulfillment and clawback handling` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and two-sided reward rules**
+- **Advocate share links and referral codes**
+- **Referred signup and subscription qualification**
+- **Duplicate, household, and self-referral prevention**
+- **Automated reward fulfillment and clawback handling**
 
 ### Observed domain and transport source evidence
 

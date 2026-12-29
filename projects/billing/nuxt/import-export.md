@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Schemas:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mapping:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dry runs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Validation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Queued execution:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Progress:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Errors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Authorization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retention:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Schemas`, `Mapping`, `Dry runs`, `Validation`, `Queued execution`, `Progress`, `Errors`, `Authorization`, `Retention`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `schemas`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mapping`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dry-runs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `queued-execution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `progress`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `errors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `authorization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/import-export.md)) |
 | Capability Nuxt module skeleton | [`module-import-export-nuxt`](https://github.com/liberusoftware/module-import-export-nuxt) (`@liberusoftware/module-import-export-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Schemas** | Expose composable and Vue 3 component for `schemas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Mapping** | Expose composable and Vue 3 component for `mapping` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Dry runs** | Expose composable and Vue 3 component for `dry runs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Validation** | Expose composable and Vue 3 component for `validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Queued execution** | Expose composable and Vue 3 component for `queued execution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Progress** | Expose composable and Vue 3 component for `progress` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Errors** | Expose composable and Vue 3 component for `errors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Authorization** | Expose composable and Vue 3 component for `authorization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Retention** | Expose composable and Vue 3 component for `retention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/import-export.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Schemas**
+- **Mapping**
+- **Dry runs**
+- **Validation**
+- **Queued execution**
+- **Progress**
+- **Errors**
+- **Authorization**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Drag-and-drop schemas:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conditional fields:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Progressive profiling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Spam controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Consent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Hidden attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Embedding:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Submissions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Follow-up:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Drag-and-drop schemas`, `Conditional fields`, `Progressive profiling`, `Validation`, `Spam controls`, `Consent`, `Hidden attribution`, `Embedding`, `Submissions`, `Follow-up`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `drag-and-drop-schemas`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conditional-fields`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `progressive-profiling`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `validation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `spam-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `consent`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `hidden-attribution`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `embedding`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `submissions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `follow-up`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-forms-and-surveys-react-inertia`](https://github.com/liberusoftware/module-crm-forms-and-surveys-react-inertia) (`@liberusoftware/module-crm-forms-and-surveys-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-forms-and-surveys.md) · [Core plan](../core/crm-forms-and-surveys.md) · [API plan](../api/crm-forms-and-surveys.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Drag-and-drop schemas** | Render `drag-and-drop schemas` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conditional fields** | Render `conditional fields` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Progressive profiling** | Render `progressive profiling` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Validation** | Render `validation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Spam controls** | Render `spam controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Consent** | Render `consent` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Hidden attribution** | Render `hidden attribution` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Embedding** | Render `embedding` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Submissions** | Render `submissions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Follow-up** | Render `follow-up` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Drag-and-drop schemas**
+- **Conditional fields**
+- **Progressive profiling**
+- **Validation**
+- **Spam controls**
+- **Consent**
+- **Hidden attribution**
+- **Embedding**
+- **Submissions**
+- **Follow-up**
 
 ### Observed domain and transport source evidence
 

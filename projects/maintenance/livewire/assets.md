@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Hierarchies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Categories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Specifications:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Meters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Warranties:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Condition:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **QR/barcodes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **History:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Hierarchies`, `Categories`, `Specifications`, `Meters`, `Warranties`, `Condition`, `QR/barcodes`, `History`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `hierarchies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `categories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `specifications`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `meters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `warranties`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `condition`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `qr-barcodes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/assets.md) · [API plan](../api/assets.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Hierarchies** | Expose a focused Livewire 4 component and namespaced Blade default view for `hierarchies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Categories** | Expose a focused Livewire 4 component and namespaced Blade default view for `categories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Specifications** | Expose a focused Livewire 4 component and namespaced Blade default view for `specifications` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Meters** | Expose a focused Livewire 4 component and namespaced Blade default view for `meters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Warranties** | Expose a focused Livewire 4 component and namespaced Blade default view for `warranties` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Condition** | Expose a focused Livewire 4 component and namespaced Blade default view for `condition` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **QR/barcodes** | Expose a focused Livewire 4 component and namespaced Blade default view for `qr/barcodes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **History** | Expose a focused Livewire 4 component and namespaced Blade default view for `history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hierarchies**
+- **Categories**
+- **Specifications**
+- **Meters**
+- **Warranties**
+- **Condition**
+- **QR/barcodes**
+- **History**
 
 ### Observed domain and transport source evidence
 

@@ -88,19 +88,17 @@ The Webhooks module owns webhooks domain behavior. It is the authoritative bound
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Endpoint registration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `endpoint registration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Signing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `signing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery attempts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery attempts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Replay** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `replay`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Event filtering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `event filtering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Logs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `logs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Endpoint registration**
+- **Signing**
+- **Delivery attempts**
+- **Retries**
+- **Replay**
+- **Event filtering**
+- **Logs**
 
 ### Technology delivery matrix
 

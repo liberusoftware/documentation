@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Hardening:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Patching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **MFA/RBAC:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Secrets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Malware:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Intrusion controls:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Vulnerability and compliance status:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hardening`, `Patching`, `MFA/RBAC`, `Secrets`, `Malware`, `Intrusion controls`, `Vulnerability and compliance status`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `hardening`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `patching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mfa-rbac`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `secrets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `malware`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `intrusion-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `vulnerability-and-compliance-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-control-panel-laravel-api`](https://github.com/liberusoftware/project-control-panel-laravel-api) (or `/api/v1` parity on `project-control-panel-laravel-go` / `project-control-panel-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/control-panel-security.md)) |
 | Capability Nuxt module skeleton | [`module-control-panel-security-nuxt`](https://github.com/liberusoftware/module-control-panel-security-nuxt) (`@liberusoftware/module-control-panel-security-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Hardening** | Expose composable and Vue 3 component for `hardening` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-security.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Patching** | Expose composable and Vue 3 component for `patching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-security.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **MFA/RBAC** | Expose composable and Vue 3 component for `mfa/rbac` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-security.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Secrets** | Expose composable and Vue 3 component for `secrets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-security.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Malware** | Expose composable and Vue 3 component for `malware` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-security.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Intrusion controls** | Expose composable and Vue 3 component for `intrusion controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-security.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Vulnerability and compliance status** | Expose composable and Vue 3 component for `vulnerability and compliance status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-security.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hardening**
+- **Patching**
+- **MFA/RBAC**
+- **Secrets**
+- **Malware**
+- **Intrusion controls**
+- **Vulnerability and compliance status**
 
 ### Observed domain and transport source evidence
 

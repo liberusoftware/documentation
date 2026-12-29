@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Triage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Jobs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tasks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status machine:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dependencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Completion:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Requests`, `Triage`, `Jobs`, `Tasks`, `Status machine`, `Dependencies`, `Notes`, `Evidence`, `Completion`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `triage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `jobs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tasks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status-machine`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dependencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `completion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-work-orders-filament`](https://github.com/liberusoftware/module-maintenance-work-orders-filament) (`liberusoftware/maintenance-work-orders-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-maintenance-work-orders.md) · [API plan](../api/module-maintenance-work-orders.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Triage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `triage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Jobs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `jobs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tasks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tasks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status machine** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status machine`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dependencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Completion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `completion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Requests**
+- **Triage**
+- **Jobs**
+- **Tasks**
+- **Status machine**
+- **Dependencies**
+- **Notes**
+- **Evidence**
+- **Completion**
 
 ### Observed domain and transport source evidence
 

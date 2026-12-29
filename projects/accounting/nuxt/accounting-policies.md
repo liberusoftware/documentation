@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Effective-dated recognition:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Capitalization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Depreciation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **FX:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rounding:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Write-off:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Materiality:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval rules:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Effective-dated recognition`, `Capitalization`, `Depreciation`, `FX`, `Tax`, `Rounding`, `Write-off`, `Materiality`, `Approval rules`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `effective-dated-recognition`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `capitalization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `depreciation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fx`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rounding`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `write-off`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `materiality`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-policies.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-policies-nuxt`](https://github.com/liberusoftware/module-accounting-policies-nuxt) (`@liberusoftware/module-accounting-policies-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Effective-dated recognition** | Expose composable and Vue 3 component for `effective-dated recognition` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Capitalization** | Expose composable and Vue 3 component for `capitalization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Depreciation** | Expose composable and Vue 3 component for `depreciation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **FX** | Expose composable and Vue 3 component for `fx` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Tax** | Expose composable and Vue 3 component for `tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Rounding** | Expose composable and Vue 3 component for `rounding` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Write-off** | Expose composable and Vue 3 component for `write-off` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Materiality** | Expose composable and Vue 3 component for `materiality` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approval rules** | Expose composable and Vue 3 component for `approval rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-policies.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Effective-dated recognition**
+- **Capitalization**
+- **Depreciation**
+- **FX**
+- **Tax**
+- **Rounding**
+- **Write-off**
+- **Materiality**
+- **Approval rules**
 
 ### Observed domain and transport source evidence
 

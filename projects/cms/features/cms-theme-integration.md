@@ -88,19 +88,17 @@ The Cms Theme Integration module owns cms theme integration domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Theme selection by site/channel** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `theme selection by site/channel`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Regions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `regions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **View contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `view contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Component registry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `component registry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inheritance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inheritance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preview** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preview`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Safe fallback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `safe fallback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Theme selection by site/channel**
+- **Regions**
+- **View contracts**
+- **Component registry**
+- **Inheritance**
+- **Preview**
+- **Safe fallback**
 
 ### Technology delivery matrix
 

@@ -98,21 +98,19 @@ The Form Operations module owns Spam/rate controls, consent, submissions, encryp
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Spam/rate controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `spam/rate controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Submissions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `submissions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Encryption** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `encryption`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Notifications** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `notifications`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Workflow actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workflow actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CRM adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `crm adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Spam/rate controls**
+- **Consent**
+- **Submissions**
+- **Encryption**
+- **Retention**
+- **Notifications**
+- **Exports**
+- **Workflow actions**
+- **CRM adapters**
 
 ### Technology delivery matrix
 

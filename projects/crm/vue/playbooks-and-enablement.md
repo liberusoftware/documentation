@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Guided scripts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Qualification cards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Battlecards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Onboarding content:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Required evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Coaching checklists:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Document/content recommendations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Usage analytics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guided scripts`, `Qualification cards`, `Battlecards`, `Onboarding content`, `Required evidence`, `Coaching checklists`, `Document/content recommendations`, `Usage analytics`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `guided-scripts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `qualification-cards`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `battlecards`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `onboarding-content`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `required-evidence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `coaching-checklists`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `document-content-recommendations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `usage-analytics`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-playbooks-and-enablement-vue-inertia`](https://github.com/liberusoftware/module-crm-playbooks-and-enablement-vue-inertia) (`@liberusoftware/module-crm-playbooks-and-enablement-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/playbooks-and-enablement.md) · [Core plan](../core/playbooks-and-enablement.md) · [API plan](../api/playbooks-and-enablement.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Guided scripts** | Render `guided scripts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Qualification cards** | Render `qualification cards` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Battlecards** | Render `battlecards` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Onboarding content** | Render `onboarding content` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Required evidence** | Render `required evidence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Coaching checklists** | Render `coaching checklists` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Document/content recommendations** | Render `document/content recommendations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Usage analytics** | Render `usage analytics` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided scripts**
+- **Qualification cards**
+- **Battlecards**
+- **Onboarding content**
+- **Required evidence**
+- **Coaching checklists**
+- **Document/content recommendations**
+- **Usage analytics**
 
 ### Observed domain and transport source evidence
 

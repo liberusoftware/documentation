@@ -18,17 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Gross pay:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Taxes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deductions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Benefits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Employer costs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Net pay:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Liabilities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Allocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Posting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reversal:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Corrections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Gross pay`, `Taxes`, `Deductions`, `Benefits`, `Employer costs`, `Net pay`, `Liabilities`, `Allocation`, `Posting`, `Reversal`, `Corrections`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `gross-pay`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `taxes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `deductions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `benefits`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `employer-costs`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `net-pay`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `liabilities`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `allocation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `posting`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reversal`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `corrections`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-payroll-journals-vue-inertia`](https://github.com/liberusoftware/module-accounting-payroll-journals-vue-inertia) (`@liberusoftware/module-accounting-payroll-journals-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-payroll-journals.md) · [Core plan](../core/accounting-payroll-journals.md) · [API plan](../api/accounting-payroll-journals.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Gross pay** | Render `gross pay` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Taxes** | Render `taxes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Deductions** | Render `deductions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Benefits** | Render `benefits` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Employer costs** | Render `employer costs` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Net pay** | Render `net pay` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Liabilities** | Render `liabilities` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Allocation** | Render `allocation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Posting** | Render `posting` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reversal** | Render `reversal` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Corrections** | Render `corrections` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Gross pay**
+- **Taxes**
+- **Deductions**
+- **Benefits**
+- **Employer costs**
+- **Net pay**
+- **Liabilities**
+- **Allocation**
+- **Posting**
+- **Reversal**
+- **Corrections**
 
 ### Observed domain and transport source evidence
 

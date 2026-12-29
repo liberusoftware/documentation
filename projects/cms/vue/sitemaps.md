@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Site/type/locale-aware indexes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exclusions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Images/video/news extensions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Chunking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cache:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Search-engine notification adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Site/type/locale-aware indexes`, `Exclusions`, `Images/video/news extensions`, `Chunking`, `Cache`, `Search-engine notification adapters`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `site-type-locale-aware-indexes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `exclusions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `images-video-news-extensions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `chunking`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cache`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `search-engine-notification-adapters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-sitemaps-vue-inertia`](https://github.com/liberusoftware/module-cms-sitemaps-vue-inertia) (`@liberusoftware/module-cms-sitemaps-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/sitemaps.md) · [Core plan](../core/sitemaps.md) · [API plan](../api/sitemaps.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Site/type/locale-aware indexes** | Render `site/type/locale-aware indexes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Exclusions** | Render `exclusions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Images/video/news extensions** | Render `images/video/news extensions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Chunking** | Render `chunking` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cache** | Render `cache` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Search-engine notification adapters** | Render `search-engine notification adapters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site/type/locale-aware indexes**
+- **Exclusions**
+- **Images/video/news extensions**
+- **Chunking**
+- **Cache**
+- **Search-engine notification adapters**
 
 ### Observed domain and transport source evidence
 

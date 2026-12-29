@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **First/last/multi-touch models:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Campaign members:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source normalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **UTM/click IDs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Offline conversions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Influence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost allocation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Model comparison:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `First/last/multi-touch models`, `Campaign members`, `Source normalization`, `UTM/click IDs`, `Offline conversions`, `Influence`, `Cost allocation`, `Model comparison`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `first-last-multi-touch-models`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `campaign-members`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source-normalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `utm-click-ids`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `offline-conversions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `influence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-allocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `model-comparison`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-attribution-filament`](https://github.com/liberusoftware/module-crm-attribution-filament) (`liberusoftware/crm-attribution-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-attribution.md) · [API plan](../api/crm-attribution.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **First/last/multi-touch models** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `first/last/multi-touch models`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Campaign members** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `campaign members`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source normalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source normalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **UTM/click IDs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `utm/click ids`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Offline conversions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `offline conversions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Influence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `influence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Model comparison** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `model comparison`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **First/last/multi-touch models**
+- **Campaign members**
+- **Source normalization**
+- **UTM/click IDs**
+- **Offline conversions**
+- **Influence**
+- **Cost allocation**
+- **Model comparison**
 
 ### Observed domain and transport source evidence
 

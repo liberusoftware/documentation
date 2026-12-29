@@ -92,23 +92,21 @@ The Module Cms Extension Marketplace module owns module cms extension marketplac
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Publishers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `publishers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Listings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `listings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Categories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `categories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Signing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `signing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reviews** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reviews`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Licensing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `licensing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Trials** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `trials`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Security status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `security status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Support** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `support`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Distribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `distribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Publishers**
+- **Listings**
+- **Categories**
+- **Versions**
+- **Signing**
+- **Reviews**
+- **Licensing**
+- **Trials**
+- **Security status**
+- **Support**
+- **Distribution**
 
 ### Technology delivery matrix
 

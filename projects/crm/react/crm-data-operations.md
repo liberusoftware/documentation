@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Imports/exports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Field mapping:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Normalization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Enrichment orchestration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Duplicate detection/merge:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Formatting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quality rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Schedules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exception queues:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Imports/exports`, `Field mapping`, `Normalization`, `Enrichment orchestration`, `Duplicate detection/merge`, `Formatting`, `Quality rules`, `Schedules`, `Exception queues`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `imports-exports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `field-mapping`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `normalization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `enrichment-orchestration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `duplicate-detection-merge`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `formatting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `quality-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `schedules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exception-queues`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-data-operations-react-inertia`](https://github.com/liberusoftware/module-crm-data-operations-react-inertia) (`@liberusoftware/module-crm-data-operations-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-data-operations.md) · [Core plan](../core/crm-data-operations.md) · [API plan](../api/crm-data-operations.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Imports/exports** | Render `imports/exports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Field mapping** | Render `field mapping` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Normalization** | Render `normalization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Enrichment orchestration** | Render `enrichment orchestration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Duplicate detection/merge** | Render `duplicate detection/merge` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Formatting** | Render `formatting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Quality rules** | Render `quality rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Schedules** | Render `schedules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exception queues** | Render `exception queues` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Imports/exports**
+- **Field mapping**
+- **Normalization**
+- **Enrichment orchestration**
+- **Duplicate detection/merge**
+- **Formatting**
+- **Quality rules**
+- **Schedules**
+- **Exception queues**
 
 ### Observed domain and transport source evidence
 

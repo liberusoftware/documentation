@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Shared customer:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Loyalty:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Gift/store credit:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Orders:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Returns:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Inventory:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Promotions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fulfillment across online/POS channels:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Shared customer`, `Loyalty`, `Gift/store credit`, `Orders`, `Returns`, `Inventory`, `Promotions`, `Fulfillment across online/POS channels`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `shared-customer`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `loyalty`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `gift-store-credit`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `orders`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `returns`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `inventory`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `promotions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `fulfillment-across-online-pos-channels`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-unified-commerce-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-unified-commerce-vue-inertia) (`@liberusoftware/module-ecommerce-unified-commerce-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/unified-commerce.md) · [Core plan](../core/unified-commerce.md) · [API plan](../api/unified-commerce.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Shared customer** | Render `shared customer` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Loyalty** | Render `loyalty` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Gift/store credit** | Render `gift/store credit` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Orders** | Render `orders` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Returns** | Render `returns` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Inventory** | Render `inventory` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Promotions** | Render `promotions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Fulfillment across online/POS channels** | Render `fulfillment across online/pos channels` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Shared customer**
+- **Loyalty**
+- **Gift/store credit**
+- **Orders**
+- **Returns**
+- **Inventory**
+- **Promotions**
+- **Fulfillment across online/POS channels**
 
 ### Observed domain and transport source evidence
 

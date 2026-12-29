@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Zones:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Methods:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Packages:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Restrictions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Free shipping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Table rates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Carrier adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery estimates:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Zones`, `Methods`, `Rates`, `Packages`, `Restrictions`, `Free shipping`, `Table rates`, `Carrier adapters`, `Delivery estimates`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `zones`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `methods`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `packages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `restrictions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `free-shipping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `table-rates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `carrier-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-estimates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-shipping-filament`](https://github.com/liberusoftware/module-ecommerce-shipping-filament) (`liberusoftware/ecommerce-shipping-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/shipping.md) · [API plan](../api/shipping.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Zones** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `zones`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Methods** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `methods`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Packages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `packages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Restrictions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `restrictions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Free shipping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `free shipping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Table rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `table rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Carrier adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `carrier adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery estimates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery estimates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Zones**
+- **Methods**
+- **Rates**
+- **Packages**
+- **Restrictions**
+- **Free shipping**
+- **Table rates**
+- **Carrier adapters**
+- **Delivery estimates**
 
 ### Observed domain and transport source evidence
 

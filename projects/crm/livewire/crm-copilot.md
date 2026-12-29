@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Permission-bounded search:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Summaries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preparation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Drafting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Record updates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Task creation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Action confirmation using the Automation AI Gateway:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Permission-bounded search`, `Summaries`, `Preparation`, `Drafting`, `Record updates`, `Task creation`, `Action confirmation using the Automation AI Gateway`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `permission-bounded-search`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `summaries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preparation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `drafting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `record-updates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `task-creation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `action-confirmation-using-the-automation-ai-gateway`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-copilot.md) · [API plan](../api/crm-copilot.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Permission-bounded search** | Expose a focused Livewire 4 component and namespaced Blade default view for `permission-bounded search` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Summaries** | Expose a focused Livewire 4 component and namespaced Blade default view for `summaries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preparation** | Expose a focused Livewire 4 component and namespaced Blade default view for `preparation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drafting** | Expose a focused Livewire 4 component and namespaced Blade default view for `drafting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Record updates** | Expose a focused Livewire 4 component and namespaced Blade default view for `record updates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Task creation** | Expose a focused Livewire 4 component and namespaced Blade default view for `task creation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Action confirmation using the Automation AI Gateway** | Expose a focused Livewire 4 component and namespaced Blade default view for `action confirmation using the automation ai gateway` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded search**
+- **Summaries**
+- **Preparation**
+- **Drafting**
+- **Record updates**
+- **Task creation**
+- **Action confirmation using the Automation AI Gateway**
 
 ### Observed domain and transport source evidence
 

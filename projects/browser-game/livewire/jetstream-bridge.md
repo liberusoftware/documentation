@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Jetstream-compatible profile:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Security:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Team:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Token:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Session:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Account-deletion action contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Jetstream-compatible profile`, `Security`, `Team`, `Token`, `Session`, `Account-deletion action contracts`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `jetstream-compatible-profile`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `security`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `team`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `token`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `session`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `account-deletion-action-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/jetstream-bridge.md) · [API plan](../api/jetstream-bridge.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Jetstream-compatible profile** | Expose a focused Livewire 4 component and namespaced Blade default view for `jetstream-compatible profile` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Security** | Expose a focused Livewire 4 component and namespaced Blade default view for `security` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Team** | Expose a focused Livewire 4 component and namespaced Blade default view for `team` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Token** | Expose a focused Livewire 4 component and namespaced Blade default view for `token` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Session** | Expose a focused Livewire 4 component and namespaced Blade default view for `session` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Account-deletion action contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `account-deletion action contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Jetstream-compatible profile**
+- **Security**
+- **Team**
+- **Token**
+- **Session**
+- **Account-deletion action contracts**
 
 ### Observed domain and transport source evidence
 

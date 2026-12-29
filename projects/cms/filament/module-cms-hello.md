@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Starter module manifest verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Service provider and route registration check:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sample authorized query and action boundary:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Theme default view resolution smoke check:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Package testbench verification:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Starter module manifest verification`, `Service provider and route registration check`, `Sample authorized query and action boundary`, `Theme default view resolution smoke check`, `Package testbench verification`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `starter-module-manifest-verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `service-provider-and-route-registration-check`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sample-authorized-query-and-action-boundary`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `theme-default-view-resolution-smoke-check`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `package-testbench-verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-hello-filament`](https://github.com/liberusoftware/module-cms-hello-filament) (`liberusoftware/cms-hello-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-hello.md) · [API plan](../api/module-cms-hello.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Starter module manifest verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `starter module manifest verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Service provider and route registration check** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service provider and route registration check`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sample authorized query and action boundary** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sample authorized query and action boundary`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Theme default view resolution smoke check** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `theme default view resolution smoke check`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Package testbench verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `package testbench verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Starter module manifest verification**
+- **Service provider and route registration check**
+- **Sample authorized query and action boundary**
+- **Theme default view resolution smoke check**
+- **Package testbench verification**
 
 ### Observed domain and transport source evidence
 

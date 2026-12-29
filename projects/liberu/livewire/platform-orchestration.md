@@ -55,15 +55,14 @@ This optional Livewire 4 package presents exactly one new Liberu cross-product m
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/platform-orchestration.md) · [API plan](../api/platform-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Composition manifest** | Expose a focused Livewire 4 component and namespaced Blade default view for `composition manifest` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capability graph** | Expose a focused Livewire 4 component and namespaced Blade default view for `capability graph` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle coordination** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle coordination` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Release gates** | Expose a focused Livewire 4 component and namespaced Blade default view for `release gates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ownership registry** | Expose a focused Livewire 4 component and namespaced Blade default view for `ownership registry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Composition manifest**
+- **Capability graph**
+- **Lifecycle coordination**
+- **Release gates**
+- **Ownership registry**
 
 ### Observed domain and transport source evidence
 

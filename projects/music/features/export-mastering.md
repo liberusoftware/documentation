@@ -40,18 +40,16 @@ See the [core plan](../core/export-mastering.md), [API plan](../api/export-maste
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Offline bounce** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `offline bounce`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stems** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stems`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Freeze/flatten** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `freeze/flatten`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dithering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dithering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Loudness/true-peak analysis** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `loudness/true-peak analysis`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery manifests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery manifests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Offline bounce**
+- **Stems**
+- **Freeze/flatten**
+- **Dithering**
+- **Loudness/true-peak analysis**
+- **Delivery manifests**
 
 ### Technology delivery matrix
 

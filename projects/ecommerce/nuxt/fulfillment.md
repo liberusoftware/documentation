@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Allocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pick/pack/ship:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Partial shipments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Digital/service fulfillment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Substitutions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Proof:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Customer notification:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Allocation`, `Pick/pack/ship`, `Partial shipments`, `Digital/service fulfillment`, `Substitutions`, `Proof`, `Status`, `Customer notification`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `allocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pick-pack-ship`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `partial-shipments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `digital-service-fulfillment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `substitutions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `proof`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `customer-notification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/fulfillment.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-fulfillment-nuxt`](https://github.com/liberusoftware/module-ecommerce-fulfillment-nuxt) (`@liberusoftware/module-ecommerce-fulfillment-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Allocation** | Expose composable and Vue 3 component for `allocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Pick/pack/ship** | Expose composable and Vue 3 component for `pick/pack/ship` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Partial shipments** | Expose composable and Vue 3 component for `partial shipments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Digital/service fulfillment** | Expose composable and Vue 3 component for `digital/service fulfillment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Substitutions** | Expose composable and Vue 3 component for `substitutions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Proof** | Expose composable and Vue 3 component for `proof` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Status** | Expose composable and Vue 3 component for `status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Customer notification** | Expose composable and Vue 3 component for `customer notification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/fulfillment.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Allocation**
+- **Pick/pack/ship**
+- **Partial shipments**
+- **Digital/service fulfillment**
+- **Substitutions**
+- **Proof**
+- **Status**
+- **Customer notification**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Driver/manual forecasts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scenarios:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rolling periods:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Actual replacement:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assumptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Variance:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Driver/manual forecasts`, `Scenarios`, `Rolling periods`, `Actual replacement`, `Assumptions`, `Approvals`, `Variance`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `driver-manual-forecasts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scenarios`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rolling-periods`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `actual-replacement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assumptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `variance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/forecasts.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-forecasts-nuxt`](https://github.com/liberusoftware/module-accounting-forecasts-nuxt) (`@liberusoftware/module-accounting-forecasts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Driver/manual forecasts** | Expose composable and Vue 3 component for `driver/manual forecasts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/forecasts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Scenarios** | Expose composable and Vue 3 component for `scenarios` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/forecasts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Rolling periods** | Expose composable and Vue 3 component for `rolling periods` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/forecasts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Actual replacement** | Expose composable and Vue 3 component for `actual replacement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/forecasts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Assumptions** | Expose composable and Vue 3 component for `assumptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/forecasts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approvals** | Expose composable and Vue 3 component for `approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/forecasts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Variance** | Expose composable and Vue 3 component for `variance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/forecasts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Driver/manual forecasts**
+- **Scenarios**
+- **Rolling periods**
+- **Actual replacement**
+- **Assumptions**
+- **Approvals**
+- **Variance**
 
 ### Observed domain and transport source evidence
 

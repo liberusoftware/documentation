@@ -96,20 +96,18 @@ The Cross-Border module owns Duties/import taxes, landed cost estimates, restric
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Duties/import taxes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `duties/import taxes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Landed cost estimates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `landed cost estimates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Restrictions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `restrictions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Harmonized codes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `harmonized codes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Origin** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `origin`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Importer policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `importer policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customs documents** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customs documents`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Duties/import taxes**
+- **Landed cost estimates**
+- **Restrictions**
+- **Harmonized codes**
+- **Origin**
+- **Importer policy**
+- **Customs documents**
+- **Adapters**
 
 ### Technology delivery matrix
 

@@ -96,20 +96,18 @@ The Segmentation module owns Static/dynamic audiences, nested conditions, behavi
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Static/dynamic audiences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `static/dynamic audiences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Nested conditions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `nested conditions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Behavioral events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `behavioral events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calculated attributes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calculated attributes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exclusions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exclusions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Estimated counts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `estimated counts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Refresh** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `refresh`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lineage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lineage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Static/dynamic audiences**
+- **Nested conditions**
+- **Behavioral events**
+- **Calculated attributes**
+- **Exclusions**
+- **Estimated counts**
+- **Refresh**
+- **Lineage**
 
 ### Technology delivery matrix
 

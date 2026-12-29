@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Role-specific KPIs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Widgets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Periods:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dimensions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Targets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drill-through:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refresh status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sharing:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Role-specific KPIs`, `Widgets`, `Periods`, `Dimensions`, `Targets`, `Drill-through`, `Refresh status`, `Sharing`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `role-specific-kpis`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `widgets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `periods`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dimensions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `targets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drill-through`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refresh-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sharing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-dashboards-filament`](https://github.com/liberusoftware/module-accounting-dashboards-filament) (`liberusoftware/accounting-dashboards-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-dashboards.md) · [API plan](../api/accounting-dashboards.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Role-specific KPIs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `role-specific kpis`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Widgets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `widgets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Periods** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `periods`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dimensions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dimensions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Targets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `targets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drill-through** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drill-through`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refresh status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refresh status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sharing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sharing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Role-specific KPIs**
+- **Widgets**
+- **Periods**
+- **Dimensions**
+- **Targets**
+- **Drill-through**
+- **Refresh status**
+- **Sharing**
 
 ### Observed domain and transport source evidence
 

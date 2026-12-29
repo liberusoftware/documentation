@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Read-only auditor access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Samples:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Evidence requests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Immutable exports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Source drill-through:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Access logs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Read-only auditor access`, `Samples`, `Evidence requests`, `Immutable exports`, `Source drill-through`, `Access logs`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `read-only-auditor-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `samples`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `evidence-requests`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `immutable-exports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `source-drill-through`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `access-logs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-audit-support-react-inertia`](https://github.com/liberusoftware/module-accounting-audit-support-react-inertia) (`@liberusoftware/module-accounting-audit-support-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-audit-support.md) · [Core plan](../core/accounting-audit-support.md) · [API plan](../api/accounting-audit-support.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Read-only auditor access** | Render `read-only auditor access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Samples** | Render `samples` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Evidence requests** | Render `evidence requests` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Immutable exports** | Render `immutable exports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Source drill-through** | Render `source drill-through` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Access logs** | Render `access logs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Read-only auditor access**
+- **Samples**
+- **Evidence requests**
+- **Immutable exports**
+- **Source drill-through**
+- **Access logs**
 
 ### Observed domain and transport source evidence
 

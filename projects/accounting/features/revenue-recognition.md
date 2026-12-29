@@ -92,18 +92,16 @@ The Revenue Recognition module owns Obligations/schedules, allocation references
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Obligations/schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `obligations/schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocation references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocation references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deferred/accrued revenue** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deferred/accrued revenue`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recognition runs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recognition runs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Modifications** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `modifications`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation (optional)** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation (optional)`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Obligations/schedules**
+- **Allocation references**
+- **Deferred/accrued revenue**
+- **Recognition runs**
+- **Modifications**
+- **Reconciliation (optional)**
 
 ### Technology delivery matrix
 

@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Articles/categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Custom fields:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contacts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Menus:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Modules/positions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Media:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Users/authors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Languages:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redirects:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Articles/categories`, `Custom fields`, `Contacts`, `Menus`, `Modules/positions`, `Media`, `Users/authors`, `Tags`, `Languages`, `Redirects`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `articles-categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `custom-fields`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contacts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `menus`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `modules-positions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `media`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `users-authors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `languages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redirects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-joomla-migration-filament`](https://github.com/liberusoftware/module-cms-joomla-migration-filament) (`liberusoftware/cms-joomla-migration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-joomla-migration.md) · [API plan](../api/module-cms-joomla-migration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Articles/categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `articles/categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Custom fields** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `custom fields`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contacts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contacts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Menus** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `menus`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Modules/positions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `modules/positions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Media** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `media`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Users/authors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `users/authors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Languages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `languages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redirects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redirects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Articles/categories**
+- **Custom fields**
+- **Contacts**
+- **Menus**
+- **Modules/positions**
+- **Media**
+- **Users/authors**
+- **Tags**
+- **Languages**
+- **Redirects**
 
 ### Observed domain and transport source evidence
 

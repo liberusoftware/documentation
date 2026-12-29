@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Site network:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shared/isolated content:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Domains:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Site admins:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quotas:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Site lifecycle:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Network operations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Safe cross-site references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Site network`, `Shared/isolated content`, `Domains`, `Site admins`, `Quotas`, `Site lifecycle`, `Network operations`, `Safe cross-site references`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `site-network`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `shared-isolated-content`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `domains`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `site-admins`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `quotas`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `site-lifecycle`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `network-operations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `safe-cross-site-references`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-multisite-vue-inertia`](https://github.com/liberusoftware/module-cms-multisite-vue-inertia) (`@liberusoftware/module-cms-multisite-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-cms-multisite.md) · [Core plan](../core/module-cms-multisite.md) · [API plan](../api/module-cms-multisite.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Site network** | Render `site network` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Shared/isolated content** | Render `shared/isolated content` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Domains** | Render `domains` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Site admins** | Render `site admins` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Quotas** | Render `quotas` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Site lifecycle** | Render `site lifecycle` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Network operations** | Render `network operations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Safe cross-site references** | Render `safe cross-site references` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site network**
+- **Shared/isolated content**
+- **Domains**
+- **Site admins**
+- **Quotas**
+- **Site lifecycle**
+- **Network operations**
+- **Safe cross-site references**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Bank/current/savings/credit/loan/cash accounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Currency:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Opening data:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Feeds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Restricted details:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Bank/current/savings/credit/loan/cash accounts`, `Ownership`, `Currency`, `Opening data`, `Feeds`, `Lifecycle`, `Restricted details`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `bank-current-savings-credit-loan-cash-accounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `currency`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `opening-data`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `feeds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `restricted-details`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-bank-accounts-filament`](https://github.com/liberusoftware/module-accounting-bank-accounts-filament) (`liberusoftware/accounting-bank-accounts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/bank-accounts.md) · [API plan](../api/bank-accounts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Bank/current/savings/credit/loan/cash accounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bank/current/savings/credit/loan/cash accounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Currency** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `currency`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Opening data** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `opening data`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Feeds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `feeds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Restricted details** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `restricted details`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Bank/current/savings/credit/loan/cash accounts**
+- **Ownership**
+- **Currency**
+- **Opening data**
+- **Feeds**
+- **Lifecycle**
+- **Restricted details**
 
 ### Observed domain and transport source evidence
 

@@ -102,23 +102,21 @@ The Landing Pages and Funnels module owns Multi-step funnels, landing/thank-you 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Multi-step funnels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `multi-step funnels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Landing/thank-you pages** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `landing/thank-you pages`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Domains** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `domains`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SEO metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `seo metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Personalization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `personalization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Forms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `forms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Order links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `order links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preview** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preview`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Publish** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `publish`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conversion tracking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conversion tracking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Multi-step funnels**
+- **Landing/thank-you pages**
+- **Templates**
+- **Domains**
+- **SEO metadata**
+- **Personalization**
+- **Forms**
+- **Order links**
+- **Preview**
+- **Publish**
+- **Conversion tracking**
 
 ### Technology delivery matrix
 

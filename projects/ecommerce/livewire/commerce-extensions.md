@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Extension manifests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Install/update/uninstall:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scopes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Webhooks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Functions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **UI extensions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compatibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rollback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Extension manifests`, `Install/update/uninstall`, `Scopes`, `Webhooks`, `Functions`, `UI extensions`, `Compatibility`, `Health`, `Rollback`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `extension-manifests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `install-update-uninstall`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scopes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `webhooks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `functions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ui-extensions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compatibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rollback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/commerce-extensions.md) · [API plan](../api/commerce-extensions.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Extension manifests** | Expose a focused Livewire 4 component and namespaced Blade default view for `extension manifests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Install/update/uninstall** | Expose a focused Livewire 4 component and namespaced Blade default view for `install/update/uninstall` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scopes** | Expose a focused Livewire 4 component and namespaced Blade default view for `scopes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Webhooks** | Expose a focused Livewire 4 component and namespaced Blade default view for `webhooks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Functions** | Expose a focused Livewire 4 component and namespaced Blade default view for `functions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **UI extensions** | Expose a focused Livewire 4 component and namespaced Blade default view for `ui extensions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compatibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `compatibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health** | Expose a focused Livewire 4 component and namespaced Blade default view for `health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rollback** | Expose a focused Livewire 4 component and namespaced Blade default view for `rollback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Extension manifests**
+- **Install/update/uninstall**
+- **Scopes**
+- **Webhooks**
+- **Functions**
+- **UI extensions**
+- **Compatibility**
+- **Health**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

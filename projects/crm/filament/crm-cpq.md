@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Guided configuration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compatibility rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Price books:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tiers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Margin guardrails:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Amendments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renewals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Authoritative pricing adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guided configuration`, `Compatibility rules`, `Price books`, `Tiers`, `Discounts`, `Approvals`, `Margin guardrails`, `Amendments`, `Renewals`, `Authoritative pricing adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `guided-configuration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compatibility-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `price-books`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tiers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `margin-guardrails`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `amendments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renewals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `authoritative-pricing-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-cpq-filament`](https://github.com/liberusoftware/module-crm-cpq-filament) (`liberusoftware/crm-cpq-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-cpq.md) · [API plan](../api/crm-cpq.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Guided configuration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `guided configuration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compatibility rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compatibility rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Price books** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `price books`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tiers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tiers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Margin guardrails** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `margin guardrails`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Amendments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `amendments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renewals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renewals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authoritative pricing adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authoritative pricing adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided configuration**
+- **Compatibility rules**
+- **Price books**
+- **Tiers**
+- **Discounts**
+- **Approvals**
+- **Margin guardrails**
+- **Amendments**
+- **Renewals**
+- **Authoritative pricing adapters**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shipments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer timeline:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Safe actions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Macros:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CRM/Support handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Orders`, `Payments`, `Shipments`, `Returns`, `Customer timeline`, `Safe actions`, `Notes`, `Macros`, `CRM/Support handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shipments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer-timeline`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `safe-actions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `macros`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `crm-support-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-customer-service-workspace-filament`](https://github.com/liberusoftware/module-ecommerce-customer-service-workspace-filament) (`liberusoftware/ecommerce-customer-service-workspace-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/customer-service-workspace.md) · [API plan](../api/customer-service-workspace.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shipments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shipments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer timeline** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer timeline`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Safe actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `safe actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Macros** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `macros`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CRM/Support handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crm/support handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Orders**
+- **Payments**
+- **Shipments**
+- **Returns**
+- **Customer timeline**
+- **Safe actions**
+- **Notes**
+- **Macros**
+- **CRM/Support handoff**
 
 ### Observed domain and transport source evidence
 

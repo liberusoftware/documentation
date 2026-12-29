@@ -100,22 +100,20 @@ The Unified Conversations module owns Omnichannel threads, participants, identit
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Omnichannel threads** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `omnichannel threads`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Participants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `participants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Identity matching** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `identity matching`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assignments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assignments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Collision detection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `collision detection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drafts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drafts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Internal notes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `internal notes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attachments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attachments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery/read state** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery/read state`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Timeline** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `timeline`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Omnichannel threads**
+- **Participants**
+- **Identity matching**
+- **Assignments**
+- **Collision detection**
+- **Drafts**
+- **Internal notes**
+- **Attachments**
+- **Delivery/read state**
+- **Timeline**
 
 ### Technology delivery matrix
 

@@ -92,18 +92,16 @@ The Bank Rules module owns Payee/text/amount/account conditions, split/category/
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Payee/text/amount/account conditions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payee/text/amount/account conditions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Split/category/tax/dimension actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `split/category/tax/dimension actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Priority** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `priority`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Suggestions/automation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `suggestions/automation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Testing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `testing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **History** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Payee/text/amount/account conditions**
+- **Split/category/tax/dimension actions**
+- **Priority**
+- **Suggestions/automation**
+- **Testing**
+- **History**
 
 ### Technology delivery matrix
 

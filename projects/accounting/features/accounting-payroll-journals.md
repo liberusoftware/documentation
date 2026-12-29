@@ -92,23 +92,21 @@ The Accounting Payroll Journals module owns accounting payroll journals domain b
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Gross pay** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gross pay`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Taxes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `taxes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deductions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deductions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Benefits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `benefits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Employer costs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `employer costs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Net pay** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `net pay`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Liabilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `liabilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Posting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `posting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reversal** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reversal`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Corrections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `corrections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Gross pay**
+- **Taxes**
+- **Deductions**
+- **Benefits**
+- **Employer costs**
+- **Net pay**
+- **Liabilities**
+- **Allocation**
+- **Posting**
+- **Reversal**
+- **Corrections**
 
 ### Technology delivery matrix
 

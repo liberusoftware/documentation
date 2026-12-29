@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Work types:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Service appointments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dispatch references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Technician/contractor visibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Asset/service history:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Maintenance module handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Work types`, `Service appointments`, `Dispatch references`, `Technician/contractor visibility`, `Asset/service history`, `Maintenance module handoff`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `work-types`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `service-appointments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dispatch-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `technician-contractor-visibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `asset-service-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `maintenance-module-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/field-service-coordination.md)) |
 | Capability Nuxt module skeleton | [`module-crm-field-service-coordination-nuxt`](https://github.com/liberusoftware/module-crm-field-service-coordination-nuxt) (`@liberusoftware/module-crm-field-service-coordination-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Work types** | Expose composable and Vue 3 component for `work types` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/field-service-coordination.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Service appointments** | Expose composable and Vue 3 component for `service appointments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/field-service-coordination.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Dispatch references** | Expose composable and Vue 3 component for `dispatch references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/field-service-coordination.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Technician/contractor visibility** | Expose composable and Vue 3 component for `technician/contractor visibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/field-service-coordination.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Asset/service history** | Expose composable and Vue 3 component for `asset/service history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/field-service-coordination.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Maintenance module handoff** | Expose composable and Vue 3 component for `maintenance module handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/field-service-coordination.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Work types**
+- **Service appointments**
+- **Dispatch references**
+- **Technician/contractor visibility**
+- **Asset/service history**
+- **Maintenance module handoff**
 
 ### Observed domain and transport source evidence
 

@@ -18,18 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Quotas:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ramps:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Crediting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Splits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Territories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attainment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Commission plans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accelerators:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payroll/export adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Quotas`, `Ramps`, `Crediting`, `Splits`, `Territories`, `Attainment`, `Commission plans`, `Accelerators`, `Adjustments`, `Disputes`, `Approvals`, `Payroll/export adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -40,18 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `quotas`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ramps`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `crediting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `splits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `territories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attainment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `commission-plans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accelerators`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payroll-export-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-quotas-and-incentives-filament`](https://github.com/liberusoftware/module-crm-quotas-and-incentives-filament) (`liberusoftware/crm-quotas-and-incentives-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/quotas-and-incentives.md) · [API plan](../api/quotas-and-incentives.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Quotas** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quotas`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ramps** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ramps`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Crediting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crediting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Splits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `splits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Territories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `territories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attainment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attainment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Commission plans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `commission plans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accelerators** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accelerators`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payroll/export adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payroll/export adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quotas**
+- **Ramps**
+- **Crediting**
+- **Splits**
+- **Territories**
+- **Attainment**
+- **Commission plans**
+- **Accelerators**
+- **Adjustments**
+- **Disputes**
+- **Approvals**
+- **Payroll/export adapters**
 
 ### Observed domain and transport source evidence
 

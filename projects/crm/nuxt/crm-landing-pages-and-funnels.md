@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Multi-step funnels:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Landing/thank-you pages:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Domains:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SEO metadata:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Personalization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Forms:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preview:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Publish:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Conversion tracking:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Multi-step funnels`, `Landing/thank-you pages`, `Templates`, `Domains`, `SEO metadata`, `Personalization`, `Forms`, `Order links`, `Preview`, `Publish`, `Conversion tracking`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `multi-step-funnels`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `landing-thank-you-pages`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `domains`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `seo-metadata`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `personalization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `forms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preview`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `publish`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conversion-tracking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-landing-pages-and-funnels.md)) |
 | Capability Nuxt module skeleton | [`module-crm-landing-pages-and-funnels-nuxt`](https://github.com/liberusoftware/module-crm-landing-pages-and-funnels-nuxt) (`@liberusoftware/module-crm-landing-pages-and-funnels-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Multi-step funnels** | Expose composable and Vue 3 component for `multi-step funnels` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Landing/thank-you pages** | Expose composable and Vue 3 component for `landing/thank-you pages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Domains** | Expose composable and Vue 3 component for `domains` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **SEO metadata** | Expose composable and Vue 3 component for `seo metadata` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Personalization** | Expose composable and Vue 3 component for `personalization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Forms** | Expose composable and Vue 3 component for `forms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Order links** | Expose composable and Vue 3 component for `order links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Preview** | Expose composable and Vue 3 component for `preview` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Publish** | Expose composable and Vue 3 component for `publish` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Conversion tracking** | Expose composable and Vue 3 component for `conversion tracking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-landing-pages-and-funnels.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Multi-step funnels**
+- **Landing/thank-you pages**
+- **Templates**
+- **Domains**
+- **SEO metadata**
+- **Personalization**
+- **Forms**
+- **Order links**
+- **Preview**
+- **Publish**
+- **Conversion tracking**
 
 ### Observed domain and transport source evidence
 

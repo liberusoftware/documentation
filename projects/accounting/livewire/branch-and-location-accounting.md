@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Branch/location dimensions or books:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Local sequences/tax:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Allocations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Performance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statutory requirements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Branch/location dimensions or books`, `Local sequences/tax`, `Allocations`, `Performance`, `Statutory requirements`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `branch-location-dimensions-or-books`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `local-sequences-tax`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `allocations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `performance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statutory-requirements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/branch-and-location-accounting.md) · [API plan](../api/branch-and-location-accounting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Branch/location dimensions or books** | Expose a focused Livewire 4 component and namespaced Blade default view for `branch/location dimensions or books` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Local sequences/tax** | Expose a focused Livewire 4 component and namespaced Blade default view for `local sequences/tax` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Allocations** | Expose a focused Livewire 4 component and namespaced Blade default view for `allocations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Performance** | Expose a focused Livewire 4 component and namespaced Blade default view for `performance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statutory requirements** | Expose a focused Livewire 4 component and namespaced Blade default view for `statutory requirements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Branch/location dimensions or books**
+- **Local sequences/tax**
+- **Allocations**
+- **Performance**
+- **Statutory requirements**
 
 ### Observed domain and transport source evidence
 

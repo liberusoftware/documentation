@@ -96,20 +96,18 @@ The Media and Documents module owns Photos, floorplans, video, certificates, rig
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Photos** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `photos`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Floorplans** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `floorplans`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Video** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `video`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Certificates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `certificates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rights** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rights`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ordering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ordering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Brochures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `brochures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Photos**
+- **Floorplans**
+- **Video**
+- **Certificates**
+- **Rights**
+- **Ordering**
+- **Brochures**
+- **Retention**
 
 ### Technology delivery matrix
 

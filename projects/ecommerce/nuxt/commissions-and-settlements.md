@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Commission rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fees:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Split references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reserves:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adjustments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Seller statements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payout approval/export:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Commission rules`, `Fees`, `Split references`, `Reserves`, `Adjustments`, `Seller statements`, `Payout approval/export`, `Reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `commission-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fees`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `split-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reserves`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adjustments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `seller-statements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payout-approval-export`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/commissions-and-settlements.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-commissions-and-settlements-nuxt`](https://github.com/liberusoftware/module-ecommerce-commissions-and-settlements-nuxt) (`@liberusoftware/module-ecommerce-commissions-and-settlements-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Commission rules** | Expose composable and Vue 3 component for `commission rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fees** | Expose composable and Vue 3 component for `fees` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Split references** | Expose composable and Vue 3 component for `split references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reserves** | Expose composable and Vue 3 component for `reserves` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Adjustments** | Expose composable and Vue 3 component for `adjustments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Seller statements** | Expose composable and Vue 3 component for `seller statements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Payout approval/export** | Expose composable and Vue 3 component for `payout approval/export` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commissions-and-settlements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commission rules**
+- **Fees**
+- **Split references**
+- **Reserves**
+- **Adjustments**
+- **Seller statements**
+- **Payout approval/export**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

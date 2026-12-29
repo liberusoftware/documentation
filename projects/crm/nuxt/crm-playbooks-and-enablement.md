@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Guided scripts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Qualification cards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Battlecards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Onboarding content:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Required evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Coaching checklists:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Document/content recommendations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Usage analytics:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guided scripts`, `Qualification cards`, `Battlecards`, `Onboarding content`, `Required evidence`, `Coaching checklists`, `Document/content recommendations`, `Usage analytics`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `guided-scripts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `qualification-cards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `battlecards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `onboarding-content`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `required-evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `coaching-checklists`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `document-content-recommendations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `usage-analytics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-playbooks-and-enablement.md)) |
 | Capability Nuxt module skeleton | [`module-crm-playbooks-and-enablement-nuxt`](https://github.com/liberusoftware/module-crm-playbooks-and-enablement-nuxt) (`@liberusoftware/module-crm-playbooks-and-enablement-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Guided scripts** | Expose composable and Vue 3 component for `guided scripts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Qualification cards** | Expose composable and Vue 3 component for `qualification cards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Battlecards** | Expose composable and Vue 3 component for `battlecards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Onboarding content** | Expose composable and Vue 3 component for `onboarding content` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Required evidence** | Expose composable and Vue 3 component for `required evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Coaching checklists** | Expose composable and Vue 3 component for `coaching checklists` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Document/content recommendations** | Expose composable and Vue 3 component for `document/content recommendations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Usage analytics** | Expose composable and Vue 3 component for `usage analytics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-playbooks-and-enablement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided scripts**
+- **Qualification cards**
+- **Battlecards**
+- **Onboarding content**
+- **Required evidence**
+- **Coaching checklists**
+- **Document/content recommendations**
+- **Usage analytics**
 
 ### Observed domain and transport source evidence
 

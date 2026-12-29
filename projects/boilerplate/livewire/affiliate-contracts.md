@@ -19,12 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **AffiliateProgramContract and attribution window DTOs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **ReferralAttributionContract and signed touch tokens:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **ConversionRecorderContract and idempotent clawbacks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CommissionCalculatorContract and tiered rate rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **FraudAndSelfReferralPolicyContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **PayoutSettlementContract and RewardFulfillmentContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `AffiliateProgramContract and attribution window DTOs`, `ReferralAttributionContract and signed touch tokens`, `ConversionRecorderContract and idempotent clawbacks`, `CommissionCalculatorContract and tiered rate rules`, `FraudAndSelfReferralPolicyContract`, `PayoutSettlementContract and RewardFulfillmentContract`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,12 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `affiliateprogramcontract-and-attribution-window-dtos`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `referralattributioncontract-and-signed-touch-tokens`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conversionrecordercontract-and-idempotent-clawbacks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `commissioncalculatorcontract-and-tiered-rate-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fraudandselfreferralpolicycontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payoutsettlementcontract-and-rewardfulfillmentcontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/affiliate-contracts.md) · [API plan](../api/affiliate-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **AffiliateProgramContract and attribution window DTOs** | Expose a focused Livewire 4 component and namespaced Blade default view for `affiliateprogramcontract and attribution window dtos` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **ReferralAttributionContract and signed touch tokens** | Expose a focused Livewire 4 component and namespaced Blade default view for `referralattributioncontract and signed touch tokens` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **ConversionRecorderContract and idempotent clawbacks** | Expose a focused Livewire 4 component and namespaced Blade default view for `conversionrecordercontract and idempotent clawbacks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CommissionCalculatorContract and tiered rate rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `commissioncalculatorcontract and tiered rate rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **FraudAndSelfReferralPolicyContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `fraudandselfreferralpolicycontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **PayoutSettlementContract and RewardFulfillmentContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `payoutsettlementcontract and rewardfulfillmentcontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **AffiliateProgramContract and attribution window DTOs**
+- **ReferralAttributionContract and signed touch tokens**
+- **ConversionRecorderContract and idempotent clawbacks**
+- **CommissionCalculatorContract and tiered rate rules**
+- **FraudAndSelfReferralPolicyContract**
+- **PayoutSettlementContract and RewardFulfillmentContract**
 
 ### Observed domain and transport source evidence
 

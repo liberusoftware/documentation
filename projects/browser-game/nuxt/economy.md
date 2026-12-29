@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Currencies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Faucets/sinks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Vendors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pricing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Trading:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Auction house:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fees:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Anti-abuse controls:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Currencies`, `Faucets/sinks`, `Vendors`, `Pricing`, `Trading`, `Auction house`, `Fees`, `Anti-abuse controls`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `currencies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `faucets-sinks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `vendors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pricing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `trading`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `auction-house`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fees`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `anti-abuse-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/economy.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-economy-nuxt`](https://github.com/liberusoftware/module-browser-game-economy-nuxt) (`@liberusoftware/module-browser-game-economy-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Currencies** | Expose composable and Vue 3 component for `currencies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Faucets/sinks** | Expose composable and Vue 3 component for `faucets/sinks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Vendors** | Expose composable and Vue 3 component for `vendors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Pricing** | Expose composable and Vue 3 component for `pricing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Trading** | Expose composable and Vue 3 component for `trading` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Auction house** | Expose composable and Vue 3 component for `auction house` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Fees** | Expose composable and Vue 3 component for `fees` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Anti-abuse controls** | Expose composable and Vue 3 component for `anti-abuse controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/economy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Currencies**
+- **Faucets/sinks**
+- **Vendors**
+- **Pricing**
+- **Trading**
+- **Auction house**
+- **Fees**
+- **Anti-abuse controls**
 
 ### Observed domain and transport source evidence
 

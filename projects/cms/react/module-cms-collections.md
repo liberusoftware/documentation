@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Custom collections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Hierarchical and flat taxonomies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Term assignments and ordering:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Filterable archive queries:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Localized term slugs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Custom collections`, `Hierarchical and flat taxonomies`, `Term assignments and ordering`, `Filterable archive queries`, `Localized term slugs`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `custom-collections`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `hierarchical-and-flat-taxonomies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `term-assignments-and-ordering`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `filterable-archive-queries`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `localized-term-slugs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-collections-react-inertia`](https://github.com/liberusoftware/module-cms-collections-react-inertia) (`@liberusoftware/module-cms-collections-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-collections.md) · [Core plan](../core/module-cms-collections.md) · [API plan](../api/module-cms-collections.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Custom collections** | Render `custom collections` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Hierarchical and flat taxonomies** | Render `hierarchical and flat taxonomies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Term assignments and ordering** | Render `term assignments and ordering` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Filterable archive queries** | Render `filterable archive queries` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Localized term slugs** | Render `localized term slugs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Custom collections**
+- **Hierarchical and flat taxonomies**
+- **Term assignments and ordering**
+- **Filterable archive queries**
+- **Localized term slugs**
 
 ### Observed domain and transport source evidence
 

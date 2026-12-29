@@ -88,19 +88,17 @@ The Module Automation Ai Gateway module owns module automation ai gateway domain
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Provider contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Model catalog** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `model catalog`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fallback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fallback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Structured output** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `structured output`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tool policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tool policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Usage metering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `usage metering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Provider contracts**
+- **Model catalog**
+- **Routing**
+- **Fallback**
+- **Structured output**
+- **Tool policy**
+- **Usage metering**
 
 ### Technology delivery matrix
 

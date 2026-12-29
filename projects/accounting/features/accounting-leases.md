@@ -88,19 +88,17 @@ The Accounting Leases module owns accounting leases domain behavior. It is the a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Lease records** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lease records`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Right-of-use assets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `right-of-use assets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Liabilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `liabilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Interest/depreciation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `interest/depreciation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Modifications** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `modifications`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Disclosures (optional)** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disclosures (optional)`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Lease records**
+- **Payment schedules**
+- **Right-of-use assets**
+- **Liabilities**
+- **Interest/depreciation**
+- **Modifications**
+- **Disclosures (optional)**
 
 ### Technology delivery matrix
 

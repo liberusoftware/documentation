@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Mailbox sync:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Send/log:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Snippets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scheduling:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Open/click/reply tracking policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared/team inbox:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Signatures:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sidebars:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gmail/Outlook adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Mailbox sync`, `Send/log`, `Templates`, `Snippets`, `Scheduling`, `Open/click/reply tracking policy`, `Shared/team inbox`, `Signatures`, `Sidebars`, `Gmail/Outlook adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `mailbox-sync`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `send-log`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `snippets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scheduling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `open-click-reply-tracking-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-team-inbox`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `signatures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sidebars`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gmail-outlook-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-email-productivity-filament`](https://github.com/liberusoftware/module-crm-email-productivity-filament) (`liberusoftware/crm-email-productivity-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-email-productivity.md) · [API plan](../api/crm-email-productivity.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Mailbox sync** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mailbox sync`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Send/log** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `send/log`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Snippets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `snippets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scheduling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scheduling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Open/click/reply tracking policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `open/click/reply tracking policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared/team inbox** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared/team inbox`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Signatures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `signatures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sidebars** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sidebars`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gmail/Outlook adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gmail/outlook adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Mailbox sync**
+- **Send/log**
+- **Templates**
+- **Snippets**
+- **Scheduling**
+- **Open/click/reply tracking policy**
+- **Shared/team inbox**
+- **Signatures**
+- **Sidebars**
+- **Gmail/Outlook adapters**
 
 ### Observed domain and transport source evidence
 

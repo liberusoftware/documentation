@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Referral programs extending AffiliateProgramContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Links/codes via ReferralAttributionContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Advocates and referred prospects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Qualification via ConversionRecorderContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rewards via RewardFulfillmentContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Status and multi-touch attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Referral programs extending AffiliateProgramContract`, `Links/codes via ReferralAttributionContract`, `Advocates and referred prospects`, `Qualification via ConversionRecorderContract`, `Rewards via RewardFulfillmentContract`, `Fraud/duplicate controls via FraudAndSelfReferralPolicyContract`, `Status and multi-touch attribution`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `referral-programs-extending-affiliateprogramcontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `links-codes-via-referralattributioncontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `advocates-and-referred-prospects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `qualification-via-conversionrecordercontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rewards-via-rewardfulfillmentcontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fraud-duplicate-controls-via-fraudandselfreferralpolicycontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `status-and-multi-touch-attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Referral programs extending AffiliateProgramContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `referral programs extending affiliateprogramcontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Links/codes via ReferralAttributionContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `links/codes via referralattributioncontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Advocates and referred prospects** | Expose a focused Livewire 4 component and namespaced Blade default view for `advocates and referred prospects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Qualification via ConversionRecorderContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `qualification via conversionrecordercontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rewards via RewardFulfillmentContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `rewards via rewardfulfillmentcontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `fraud/duplicate controls via fraudandselfreferralpolicycontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Status and multi-touch attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `status and multi-touch attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs extending AffiliateProgramContract**
+- **Links/codes via ReferralAttributionContract**
+- **Advocates and referred prospects**
+- **Qualification via ConversionRecorderContract**
+- **Rewards via RewardFulfillmentContract**
+- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract**
+- **Status and multi-touch attribution**
 
 ### Observed domain and transport source evidence
 

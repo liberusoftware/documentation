@@ -31,16 +31,15 @@ Crash a scanner/worker and reopen a session with the plugin absent. Verify the s
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/plugin-hosting.md)) |
 | Capability Nuxt module skeleton | [`module-music-plugin-hosting-nuxt`](https://github.com/liberusoftware/module-music-plugin-hosting-nuxt) (`@liberusoftware/module-music-plugin-hosting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Plugin discovery** | Expose composable and Vue 3 component for `plugin discovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/plugin-hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Scanning** | Expose composable and Vue 3 component for `scanning` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/plugin-hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Process isolation** | Expose composable and Vue 3 component for `process isolation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/plugin-hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **State snapshots** | Expose composable and Vue 3 component for `state snapshots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/plugin-hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Compatibility** | Expose composable and Vue 3 component for `compatibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/plugin-hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Missing-plugin recovery** | Expose composable and Vue 3 component for `missing-plugin recovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/plugin-hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Plugin discovery**
+- **Scanning**
+- **Process isolation**
+- **State snapshots**
+- **Compatibility**
+- **Missing-plugin recovery**
 
 ### Observed domain and transport source evidence
 

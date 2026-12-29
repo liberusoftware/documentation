@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Record comments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mentions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Followers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared work queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Handoffs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Internal channels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Collaboration-provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Record comments`, `Mentions`, `Followers`, `Shared work queues`, `Approvals`, `Handoffs`, `Internal channels`, `Collaboration-provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `record-comments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mentions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `followers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-work-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `handoffs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `internal-channels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `collaboration-provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-collaboration-filament`](https://github.com/liberusoftware/module-crm-collaboration-filament) (`liberusoftware/crm-collaboration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-collaboration.md) · [API plan](../api/crm-collaboration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Record comments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `record comments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mentions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mentions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Followers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `followers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared work queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared work queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Handoffs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `handoffs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Internal channels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `internal channels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collaboration-provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collaboration-provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Record comments**
+- **Mentions**
+- **Followers**
+- **Shared work queues**
+- **Approvals**
+- **Handoffs**
+- **Internal channels**
+- **Collaboration-provider adapters**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Organizations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Service settings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statuses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Numbering:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Priorities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared events:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Organizations`, `Service settings`, `Statuses`, `Numbering`, `Priorities`, `Shared events`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `organizations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `service-settings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statuses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `numbering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `priorities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-maintenance-core-filament`](https://github.com/liberusoftware/module-maintenance-maintenance-core-filament) (`liberusoftware/maintenance-maintenance-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-maintenance-core.md) · [API plan](../api/module-maintenance-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Organizations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `organizations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Service settings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service settings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statuses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statuses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Numbering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `numbering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Priorities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `priorities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Organizations**
+- **Service settings**
+- **Statuses**
+- **Numbering**
+- **Priorities**
+- **Shared events**
 
 ### Observed domain and transport source evidence
 

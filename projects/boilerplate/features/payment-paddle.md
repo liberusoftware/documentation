@@ -93,17 +93,15 @@ The Payment Paddle Adapter module owns Paddle Billing Merchant-of-Record provide
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paddle billing transactions and merchant-of-record checkout`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Paddle adjustments for full/partial refunds and credits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paddle adjustments for full/partial refunds and credits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer saved payment methods and subscription bridge** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer saved payment methods and subscription bridge`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Paddle-Signature ts/h1 HMAC webhook verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paddle-signature ts/h1 hmac webhook verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax, Merchant-of-Record fee, and payout reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax, merchant-of-record fee, and payout reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Paddle adjustments for full/partial refunds and credits**
+- **Customer saved payment methods and subscription bridge**
+- **Paddle-Signature ts/h1 HMAC webhook verification**
+- **Tax, Merchant-of-Record fee, and payout reconciliation**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Ideal-customer profiles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Prospect searches:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **List building:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Research queues:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contact reveal/credits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider provenance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compliant export/outreach handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Ideal-customer profiles`, `Prospect searches`, `List building`, `Research queues`, `Contact reveal/credits`, `Provider provenance`, `Compliant export/outreach handoff`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `ideal-customer-profiles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `prospect-searches`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `list-building`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `research-queues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contact-reveal-credits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-provenance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compliant-export-outreach-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/prospecting.md)) |
 | Capability Nuxt module skeleton | [`module-crm-prospecting-nuxt`](https://github.com/liberusoftware/module-crm-prospecting-nuxt) (`@liberusoftware/module-crm-prospecting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Ideal-customer profiles** | Expose composable and Vue 3 component for `ideal-customer profiles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/prospecting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Prospect searches** | Expose composable and Vue 3 component for `prospect searches` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/prospecting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **List building** | Expose composable and Vue 3 component for `list building` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/prospecting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Research queues** | Expose composable and Vue 3 component for `research queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/prospecting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Contact reveal/credits** | Expose composable and Vue 3 component for `contact reveal/credits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/prospecting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Provider provenance** | Expose composable and Vue 3 component for `provider provenance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/prospecting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Compliant export/outreach handoff** | Expose composable and Vue 3 component for `compliant export/outreach handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/prospecting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Ideal-customer profiles**
+- **Prospect searches**
+- **List building**
+- **Research queues**
+- **Contact reveal/credits**
+- **Provider provenance**
+- **Compliant export/outreach handoff**
 
 ### Observed domain and transport source evidence
 

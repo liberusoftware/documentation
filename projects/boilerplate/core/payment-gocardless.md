@@ -32,18 +32,19 @@ Test domain rules, contract compliance, actions, policies, validation, persisten
 API, Filament, Livewire, React, Vue, Next.js, Nuxt, React Native, and Flutter/Dart consumers use only this package's public contracts. See [PAYMENTS.md](../../../architecture/PAYMENTS.md), [DDD patterns](../../../standards/DOMAIN-DRIVEN-DESIGN-PATTERNS.md), and [testing](../../../standards/TESTING.md).
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **GoCardless Billing Requests and Instant Bank Pay (Open Banking)** | Model `gocardless billing requests and instant bank pay (open banking)` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)** | Model `direct debit mandate lifecycle (bacs, sepa, ach, pad, becs)` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Bank payment collection, cancellation, retry, and refunds** | Model `bank payment collection, cancellation, retry, and refunds` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **GoCardless Webhook-Signature HMAC-SHA256 verification** | Model `gocardless webhook-signature hmac-sha256 verification` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Late failure, chargeback claim, and payout batch reconciliation** | Model `late failure, chargeback claim, and payout batch reconciliation` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **GoCardless Billing Requests and Instant Bank Pay (Open Banking)**
+- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)**
+- **Bank payment collection, cancellation, retry, and refunds**
+- **GoCardless Webhook-Signature HMAC-SHA256 verification**
+- **Late failure, chargeback claim, and payout batch reconciliation**
 ### Observed domain and transport source evidence
 
 No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.

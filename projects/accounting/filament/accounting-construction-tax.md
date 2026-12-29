@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **CIS-style subcontractor verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deduction rates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Monthly returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Corrections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Filing adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `CIS-style subcontractor verification`, `Deduction rates`, `Statements`, `Monthly returns`, `Corrections`, `Filing adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `cis-style-subcontractor-verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deduction-rates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `monthly-returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `corrections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `filing-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-construction-tax-filament`](https://github.com/liberusoftware/module-accounting-construction-tax-filament) (`liberusoftware/accounting-construction-tax-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-construction-tax.md) · [API plan](../api/accounting-construction-tax.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **CIS-style subcontractor verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cis-style subcontractor verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deduction rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deduction rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Monthly returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `monthly returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Corrections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `corrections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Filing adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `filing adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **CIS-style subcontractor verification**
+- **Deduction rates**
+- **Statements**
+- **Monthly returns**
+- **Corrections**
+- **Filing adapters**
 
 ### Observed domain and transport source evidence
 

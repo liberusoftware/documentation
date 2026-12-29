@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Permission-safe listings from content/fields/relationships with filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sorting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Grouping:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exposed filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pagination:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Feeds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Displays:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Permission-safe listings from content/fields/relationships with filters`, `Sorting`, `Grouping`, `Exposed filters`, `Pagination`, `Feeds`, `Displays`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `permission-safe-listings-from-content-fields-relationships-with-filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sorting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `grouping`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exposed-filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pagination`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `feeds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `displays`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-views-and-query-builder.md) · [API plan](../api/module-cms-views-and-query-builder.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Permission-safe listings from content/fields/relationships with filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `permission-safe listings from content/fields/relationships with filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sorting** | Expose a focused Livewire 4 component and namespaced Blade default view for `sorting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Grouping** | Expose a focused Livewire 4 component and namespaced Blade default view for `grouping` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exposed filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `exposed filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pagination** | Expose a focused Livewire 4 component and namespaced Blade default view for `pagination` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Feeds** | Expose a focused Livewire 4 component and namespaced Blade default view for `feeds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Displays** | Expose a focused Livewire 4 component and namespaced Blade default view for `displays` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-safe listings from content/fields/relationships with filters**
+- **Sorting**
+- **Grouping**
+- **Exposed filters**
+- **Pagination**
+- **Feeds**
+- **Displays**
 
 ### Observed domain and transport source evidence
 

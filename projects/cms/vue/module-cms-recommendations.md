@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Popular/latest/related/trending/editorial lists:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pluggable ranking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audience context:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exclusions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Explanation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Popular/latest/related/trending/editorial lists`, `Pluggable ranking`, `Audience context`, `Exclusions`, `Explanation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `popular-latest-related-trending-editorial-lists`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `pluggable-ranking`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `audience-context`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `exclusions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `explanation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-recommendations-vue-inertia`](https://github.com/liberusoftware/module-cms-recommendations-vue-inertia) (`@liberusoftware/module-cms-recommendations-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-cms-recommendations.md) · [Core plan](../core/module-cms-recommendations.md) · [API plan](../api/module-cms-recommendations.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Popular/latest/related/trending/editorial lists** | Render `popular/latest/related/trending/editorial lists` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Pluggable ranking** | Render `pluggable ranking` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Audience context** | Render `audience context` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Exclusions** | Render `exclusions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Explanation** | Render `explanation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Popular/latest/related/trending/editorial lists**
+- **Pluggable ranking**
+- **Audience context**
+- **Exclusions**
+- **Explanation**
 
 ### Observed domain and transport source evidence
 

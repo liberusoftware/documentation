@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Currencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Faucets/sinks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Vendors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pricing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Trading:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Auction house:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Anti-abuse controls:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Currencies`, `Faucets/sinks`, `Vendors`, `Pricing`, `Trading`, `Auction house`, `Fees`, `Anti-abuse controls`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `currencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `faucets-sinks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `vendors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pricing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `trading`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `auction-house`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `anti-abuse-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-economy-filament`](https://github.com/liberusoftware/module-browser-game-economy-filament) (`liberusoftware/browser-game-economy-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/economy.md) · [API plan](../api/economy.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Currencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `currencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Faucets/sinks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `faucets/sinks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Vendors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `vendors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pricing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pricing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Trading** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trading`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Auction house** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `auction house`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Anti-abuse controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `anti-abuse controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Currencies**
+- **Faucets/sinks**
+- **Vendors**
+- **Pricing**
+- **Trading**
+- **Auction house**
+- **Fees**
+- **Anti-abuse controls**
 
 ### Observed domain and transport source evidence
 

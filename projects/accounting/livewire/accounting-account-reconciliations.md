@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **GL account templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Source balances:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Supporting items:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preparer/reviewer:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Aging:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Certification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Carry-forward:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `GL account templates`, `Source balances`, `Supporting items`, `Preparer/reviewer`, `Aging`, `Certification`, `Carry-forward`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `gl-account-templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `source-balances`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `supporting-items`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preparer-reviewer`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `aging`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `certification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `carry-forward`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-account-reconciliations.md) · [API plan](../api/accounting-account-reconciliations.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **GL account templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `gl account templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Source balances** | Expose a focused Livewire 4 component and namespaced Blade default view for `source balances` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Supporting items** | Expose a focused Livewire 4 component and namespaced Blade default view for `supporting items` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preparer/reviewer** | Expose a focused Livewire 4 component and namespaced Blade default view for `preparer/reviewer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Aging** | Expose a focused Livewire 4 component and namespaced Blade default view for `aging` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Certification** | Expose a focused Livewire 4 component and namespaced Blade default view for `certification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Carry-forward** | Expose a focused Livewire 4 component and namespaced Blade default view for `carry-forward` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GL account templates**
+- **Source balances**
+- **Supporting items**
+- **Preparer/reviewer**
+- **Aging**
+- **Certification**
+- **Carry-forward**
 
 ### Observed domain and transport source evidence
 

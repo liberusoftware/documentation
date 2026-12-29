@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Product feeds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shops:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tagged products:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Checkout handoff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Lead/order events:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Policy status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Product feeds`, `Shops`, `Tagged products`, `Checkout handoff`, `Lead/order events`, `Policy status`, `Channel adapters`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `product-feeds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `shops`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tagged-products`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `checkout-handoff`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `lead-order-events`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `policy-status`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `channel-adapters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-social-commerce-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-social-commerce-vue-inertia) (`@liberusoftware/module-ecommerce-social-commerce-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/social-commerce.md) · [Core plan](../core/social-commerce.md) · [API plan](../api/social-commerce.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Product feeds** | Render `product feeds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Shops** | Render `shops` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tagged products** | Render `tagged products` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Checkout handoff** | Render `checkout handoff` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Lead/order events** | Render `lead/order events` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Policy status** | Render `policy status` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Channel adapters** | Render `channel adapters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Product feeds**
+- **Shops**
+- **Tagged products**
+- **Checkout handoff**
+- **Lead/order events**
+- **Policy status**
+- **Channel adapters**
 
 ### Observed domain and transport source evidence
 

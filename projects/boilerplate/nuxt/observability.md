@@ -31,18 +31,17 @@ The package is optional and installable independently. Applications may omit it,
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/observability.md)) |
 | Capability Nuxt module skeleton | [`module-observability-nuxt`](https://github.com/liberusoftware/module-observability-nuxt) (`@liberusoftware/module-observability-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Structured logs** | Expose composable and Vue 3 component for `structured logs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Correlation** | Expose composable and Vue 3 component for `correlation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Metrics** | Expose composable and Vue 3 component for `metrics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Traces** | Expose composable and Vue 3 component for `traces` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Exception reporting** | Expose composable and Vue 3 component for `exception reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Health checks** | Expose composable and Vue 3 component for `health checks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Redaction** | Expose composable and Vue 3 component for `redaction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **SLO hooks** | Expose composable and Vue 3 component for `slo hooks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Structured logs**
+- **Correlation**
+- **Metrics**
+- **Traces**
+- **Exception reporting**
+- **Health checks**
+- **Redaction**
+- **SLO hooks**
 
 ### Observed domain and transport source evidence
 

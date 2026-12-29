@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **References:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Testimonials:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reviews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Case-study consent:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Speakers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Advisory boards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Nominations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recognition history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `References`, `Testimonials`, `Reviews`, `Case-study consent`, `Speakers`, `Advisory boards`, `Nominations`, `Requests`, `Recognition history`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `testimonials`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reviews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `case-study-consent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `speakers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `advisory-boards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `nominations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recognition-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-advocacy-filament`](https://github.com/liberusoftware/module-crm-advocacy-filament) (`liberusoftware/crm-advocacy-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-advocacy.md) · [API plan](../api/crm-advocacy.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **References** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Testimonials** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `testimonials`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reviews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reviews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Case-study consent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `case-study consent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Speakers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `speakers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Advisory boards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `advisory boards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Nominations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nominations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recognition history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recognition history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **References**
+- **Testimonials**
+- **Reviews**
+- **Case-study consent**
+- **Speakers**
+- **Advisory boards**
+- **Nominations**
+- **Requests**
+- **Recognition history**
 
 ### Observed domain and transport source evidence
 

@@ -89,20 +89,18 @@ The Crm Attribution module owns crm attribution domain behavior. It is the autho
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **First/last/multi-touch models** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `first/last/multi-touch models`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Campaign members** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `campaign members`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source normalization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source normalization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **UTM/click IDs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `utm/click ids`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Offline conversions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `offline conversions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Influence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `influence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Model comparison** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `model comparison`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **First/last/multi-touch models**
+- **Campaign members**
+- **Source normalization**
+- **UTM/click IDs**
+- **Offline conversions**
+- **Influence**
+- **Cost allocation**
+- **Model comparison**
 
 ### Technology delivery matrix
 

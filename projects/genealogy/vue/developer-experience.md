@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Local setup:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fixtures:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Factories:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quality scripts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **CI:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Architecture tests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Docs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Upgrade automation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Local setup`, `Fixtures`, `Factories`, `Quality scripts`, `CI`, `Architecture tests`, `Docs`, `Upgrade automation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `local-setup`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `fixtures`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `factories`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `quality-scripts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `ci`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `architecture-tests`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `docs`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `upgrade-automation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-developer-experience-vue-inertia`](https://github.com/liberusoftware/module-developer-experience-vue-inertia) (`@liberusoftware/module-developer-experience-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/developer-experience.md) · [Core plan](../core/developer-experience.md) · [API plan](../api/developer-experience.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Local setup** | Render `local setup` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Fixtures** | Render `fixtures` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Factories** | Render `factories` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Quality scripts** | Render `quality scripts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **CI** | Render `ci` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Architecture tests** | Render `architecture tests` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Docs** | Render `docs` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Upgrade automation** | Render `upgrade automation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local setup**
+- **Fixtures**
+- **Factories**
+- **Quality scripts**
+- **CI**
+- **Architecture tests**
+- **Docs**
+- **Upgrade automation**
 
 ### Observed domain and transport source evidence
 

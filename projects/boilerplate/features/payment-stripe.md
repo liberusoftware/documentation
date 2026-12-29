@@ -95,18 +95,16 @@ The Payment Stripe Adapter module owns the single shared Stripe merchant payment
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Latest Stripe SDK client and pinned API version** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `latest stripe sdk client and pinned api version`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paymentintents, checkout sessions, and 3ds2/sca confirmation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SetupIntents and PaymentMethod vaulting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `setupintents and paymentmethod vaulting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Full/partial capture, cancellation, and idempotent refunds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `full/partial capture, cancellation, and idempotent refunds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stripe-Signature webhook verification and normalization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stripe-signature webhook verification and normalization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stripe disputes, terminal pos, and balancetransaction reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Latest Stripe SDK client and pinned API version**
+- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation**
+- **SetupIntents and PaymentMethod vaulting**
+- **Full/partial capture, cancellation, and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation**
 
 ### Technology delivery matrix
 

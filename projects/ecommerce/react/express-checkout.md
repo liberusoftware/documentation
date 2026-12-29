@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Wallet/provider accelerated checkout:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Known-customer context:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shipping/payment callbacks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Totals validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fallback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Wallet/provider accelerated checkout`, `Known-customer context`, `Shipping/payment callbacks`, `Totals validation`, `Fallback`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `wallet-provider-accelerated-checkout`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `known-customer-context`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `shipping-payment-callbacks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `totals-validation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fallback`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-express-checkout-react-inertia`](https://github.com/liberusoftware/module-ecommerce-express-checkout-react-inertia) (`@liberusoftware/module-ecommerce-express-checkout-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/express-checkout.md) · [Core plan](../core/express-checkout.md) · [API plan](../api/express-checkout.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Wallet/provider accelerated checkout** | Render `wallet/provider accelerated checkout` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Known-customer context** | Render `known-customer context` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Shipping/payment callbacks** | Render `shipping/payment callbacks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Totals validation** | Render `totals validation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fallback** | Render `fallback` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Wallet/provider accelerated checkout**
+- **Known-customer context**
+- **Shipping/payment callbacks**
+- **Totals validation**
+- **Fallback**
 
 ### Observed domain and transport source evidence
 

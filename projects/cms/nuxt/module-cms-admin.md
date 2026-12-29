@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Editorial workspaces:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Role-aware navigation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Saved views and filters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bulk editorial actions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Activity and status widgets:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Editorial workspaces`, `Role-aware navigation`, `Saved views and filters`, `Bulk editorial actions`, `Activity and status widgets`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `editorial-workspaces`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `role-aware-navigation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `saved-views-and-filters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bulk-editorial-actions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `activity-and-status-widgets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-cms-admin.md)) |
 | Capability Nuxt module skeleton | [`module-cms-admin-nuxt`](https://github.com/liberusoftware/module-cms-admin-nuxt) (`@liberusoftware/module-cms-admin-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Editorial workspaces** | Expose composable and Vue 3 component for `editorial workspaces` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-admin.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Role-aware navigation** | Expose composable and Vue 3 component for `role-aware navigation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-admin.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Saved views and filters** | Expose composable and Vue 3 component for `saved views and filters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-admin.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Bulk editorial actions** | Expose composable and Vue 3 component for `bulk editorial actions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-admin.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Activity and status widgets** | Expose composable and Vue 3 component for `activity and status widgets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-admin.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Editorial workspaces**
+- **Role-aware navigation**
+- **Saved views and filters**
+- **Bulk editorial actions**
+- **Activity and status widgets**
 
 ### Observed domain and transport source evidence
 

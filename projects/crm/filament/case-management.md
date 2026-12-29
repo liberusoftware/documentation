@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Tickets/cases:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Types:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pipelines:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statuses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Priorities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Parent/child cases:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Related assets/orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Entitlements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Escalation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Tickets/cases`, `Types`, `Pipelines`, `Statuses`, `Priorities`, `Ownership`, `Parent/child cases`, `Related assets/orders`, `Entitlements`, `Escalation`, `Audit`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `tickets-cases`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `types`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pipelines`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statuses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `priorities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `parent-child-cases`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `related-assets-orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `entitlements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `escalation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-case-management-filament`](https://github.com/liberusoftware/module-crm-case-management-filament) (`liberusoftware/crm-case-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/case-management.md) · [API plan](../api/case-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Tickets/cases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tickets/cases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Types** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `types`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pipelines** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pipelines`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statuses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statuses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Priorities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `priorities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Parent/child cases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `parent/child cases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Related assets/orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `related assets/orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Entitlements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `entitlements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Escalation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `escalation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tickets/cases**
+- **Types**
+- **Pipelines**
+- **Statuses**
+- **Priorities**
+- **Ownership**
+- **Parent/child cases**
+- **Related assets/orders**
+- **Entitlements**
+- **Escalation**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

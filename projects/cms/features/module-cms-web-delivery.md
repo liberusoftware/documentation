@@ -89,20 +89,18 @@ The Module Cms Web Delivery module owns module cms web delivery domain behavior.
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Canonical route rendering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `canonical route rendering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Response metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `response metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cache tags** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cache tags`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preview mode** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preview mode`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Redirects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `redirects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Errors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `errors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Maintenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `maintenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Edge invalidation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `edge invalidation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Canonical route rendering**
+- **Response metadata**
+- **Cache tags**
+- **Preview mode**
+- **Redirects**
+- **Errors**
+- **Maintenance**
+- **Edge invalidation**
 
 ### Technology delivery matrix
 

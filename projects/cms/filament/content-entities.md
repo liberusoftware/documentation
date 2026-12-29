@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Typed entities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bundles/content types:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Authorship:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cloning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Relationships:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Canonical identifiers:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Typed entities`, `Bundles/content types`, `Lifecycle`, `Authorship`, `Status`, `Cloning`, `Relationships`, `Canonical identifiers`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `typed-entities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bundles-content-types`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `authorship`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cloning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `relationships`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `canonical-identifiers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-content-entities-filament`](https://github.com/liberusoftware/module-cms-content-entities-filament) (`liberusoftware/cms-content-entities-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/content-entities.md) · [API plan](../api/content-entities.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Typed entities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed entities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bundles/content types** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bundles/content types`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authorship** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authorship`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cloning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cloning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Relationships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `relationships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Canonical identifiers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `canonical identifiers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Typed entities**
+- **Bundles/content types**
+- **Lifecycle**
+- **Authorship**
+- **Status**
+- **Cloning**
+- **Relationships**
+- **Canonical identifiers**
 
 ### Observed domain and transport source evidence
 

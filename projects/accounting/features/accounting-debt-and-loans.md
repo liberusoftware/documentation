@@ -89,20 +89,18 @@ The Accounting Debt And Loans module owns accounting debt and loans domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Facilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `facilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drawdowns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drawdowns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Repayments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `repayments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Interest/fees** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `interest/fees`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Covenants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `covenants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Current/non-current split** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `current/non-current split`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Facilities**
+- **Drawdowns**
+- **Repayments**
+- **Interest/fees**
+- **Schedules**
+- **Covenants**
+- **Current/non-current split**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

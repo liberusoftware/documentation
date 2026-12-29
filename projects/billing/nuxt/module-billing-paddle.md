@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Paddle Billing transactions and Merchant-of-Record checkout:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transaction capture and full/partial refund adjustments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Saved payment methods and subscription renewal bridge:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Paddle-Signature webhook verification and normalization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider references, MoR tax/fee breakdown, and settlement reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Paddle Billing transactions and Merchant-of-Record checkout`, `Transaction capture and full/partial refund adjustments`, `Saved payment methods and subscription renewal bridge`, `Paddle-Signature webhook verification and normalization`, `Provider references, MoR tax/fee breakdown, and settlement reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `paddle-billing-transactions-and-merchant-of-record-checkout`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transaction-capture-and-full-partial-refund-adjustments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `saved-payment-methods-and-subscription-renewal-bridge`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paddle-signature-webhook-verification-and-normalization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-references-mor-tax-fee-breakdown-and-settlement-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-paddle.md)) |
 | Capability Nuxt module skeleton | [`module-billing-paddle-nuxt`](https://github.com/liberusoftware/module-billing-paddle-nuxt) (`@liberusoftware/module-billing-paddle-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Expose composable and Vue 3 component for `paddle billing transactions and merchant-of-record checkout` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-paddle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Transaction capture and full/partial refund adjustments** | Expose composable and Vue 3 component for `transaction capture and full/partial refund adjustments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-paddle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Saved payment methods and subscription renewal bridge** | Expose composable and Vue 3 component for `saved payment methods and subscription renewal bridge` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-paddle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Paddle-Signature webhook verification and normalization** | Expose composable and Vue 3 component for `paddle-signature webhook verification and normalization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-paddle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Provider references, MoR tax/fee breakdown, and settlement reconciliation** | Expose composable and Vue 3 component for `provider references, mor tax/fee breakdown, and settlement reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-paddle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Transaction capture and full/partial refund adjustments**
+- **Saved payment methods and subscription renewal bridge**
+- **Paddle-Signature webhook verification and normalization**
+- **Provider references, MoR tax/fee breakdown, and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Full-text search:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Facets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Autocomplete:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Synonyms:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redirects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ranking rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Typo tolerance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Query analytics:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Full-text search`, `Facets`, `Autocomplete`, `Synonyms`, `Redirects`, `Ranking rules`, `Typo tolerance`, `Query analytics`, `Provider adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `full-text-search`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `facets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `autocomplete`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `synonyms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redirects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ranking-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `typo-tolerance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `query-analytics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/search-and-discovery.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-search-and-discovery-nuxt`](https://github.com/liberusoftware/module-ecommerce-search-and-discovery-nuxt) (`@liberusoftware/module-ecommerce-search-and-discovery-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Full-text search** | Expose composable and Vue 3 component for `full-text search` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Facets** | Expose composable and Vue 3 component for `facets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Autocomplete** | Expose composable and Vue 3 component for `autocomplete` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Synonyms** | Expose composable and Vue 3 component for `synonyms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Redirects** | Expose composable and Vue 3 component for `redirects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Ranking rules** | Expose composable and Vue 3 component for `ranking rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Typo tolerance** | Expose composable and Vue 3 component for `typo tolerance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Query analytics** | Expose composable and Vue 3 component for `query analytics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Provider adapters** | Expose composable and Vue 3 component for `provider adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/search-and-discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Full-text search**
+- **Facets**
+- **Autocomplete**
+- **Synonyms**
+- **Redirects**
+- **Ranking rules**
+- **Typo tolerance**
+- **Query analytics**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

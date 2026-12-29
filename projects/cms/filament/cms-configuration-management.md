@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Exportable versioned CMS configuration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Environment comparison:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dependency validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Promotion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Secrets exclusion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rollback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Exportable versioned CMS configuration`, `Environment comparison`, `Dependency validation`, `Promotion`, `Secrets exclusion`, `Rollback`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `exportable-versioned-cms-configuration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `environment-comparison`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dependency-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `promotion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `secrets-exclusion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rollback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-configuration-management-filament`](https://github.com/liberusoftware/module-cms-configuration-management-filament) (`liberusoftware/cms-configuration-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-configuration-management.md) · [API plan](../api/cms-configuration-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Exportable versioned CMS configuration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exportable versioned cms configuration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Environment comparison** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `environment comparison`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dependency validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependency validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Promotion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `promotion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Secrets exclusion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `secrets exclusion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rollback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rollback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Exportable versioned CMS configuration**
+- **Environment comparison**
+- **Dependency validation**
+- **Promotion**
+- **Secrets exclusion**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

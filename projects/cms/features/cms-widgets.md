@@ -86,17 +86,15 @@ The Cms Widgets module owns cms widgets domain behavior. It is the authoritative
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Reusable widget areas** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reusable widget areas`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dynamic query and callout widgets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dynamic query and callout widgets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Placement and visibility rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `placement and visibility rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cache tags and invalidation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cache tags and invalidation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Theme-safe widget templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `theme-safe widget templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Reusable widget areas**
+- **Dynamic query and callout widgets**
+- **Placement and visibility rules**
+- **Cache tags and invalidation**
+- **Theme-safe widget templates**
 
 ### Technology delivery matrix
 

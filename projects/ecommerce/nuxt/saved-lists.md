@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Wishlists:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Favorites:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Gift registries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Requisition lists:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Repeat-order lists:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sharing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Privacy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Alerts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cart conversion:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Wishlists`, `Favorites`, `Gift registries`, `Requisition lists`, `Repeat-order lists`, `Sharing`, `Privacy`, `Alerts`, `Cart conversion`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `wishlists`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `favorites`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gift-registries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `requisition-lists`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `repeat-order-lists`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sharing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `privacy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `alerts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cart-conversion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/saved-lists.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-saved-lists-nuxt`](https://github.com/liberusoftware/module-ecommerce-saved-lists-nuxt) (`@liberusoftware/module-ecommerce-saved-lists-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Wishlists** | Expose composable and Vue 3 component for `wishlists` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Favorites** | Expose composable and Vue 3 component for `favorites` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Gift registries** | Expose composable and Vue 3 component for `gift registries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Requisition lists** | Expose composable and Vue 3 component for `requisition lists` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Repeat-order lists** | Expose composable and Vue 3 component for `repeat-order lists` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Sharing** | Expose composable and Vue 3 component for `sharing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Privacy** | Expose composable and Vue 3 component for `privacy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Alerts** | Expose composable and Vue 3 component for `alerts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Cart conversion** | Expose composable and Vue 3 component for `cart conversion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/saved-lists.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Wishlists**
+- **Favorites**
+- **Gift registries**
+- **Requisition lists**
+- **Repeat-order lists**
+- **Sharing**
+- **Privacy**
+- **Alerts**
+- **Cart conversion**
 
 ### Observed domain and transport source evidence
 

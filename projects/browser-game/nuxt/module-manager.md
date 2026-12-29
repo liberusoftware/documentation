@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Manifest discovery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dependency resolution:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Enablement:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lifecycle:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compatibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Registry caching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Diagnostics:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Manifest discovery`, `Dependency resolution`, `Enablement`, `Lifecycle`, `Compatibility`, `Registry caching`, `Diagnostics`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `manifest-discovery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dependency-resolution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `enablement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lifecycle`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compatibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `registry-caching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `diagnostics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-manager.md)) |
 | Capability Nuxt module skeleton | [`module-manager-nuxt`](https://github.com/liberusoftware/module-manager-nuxt) (`@liberusoftware/module-manager-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Manifest discovery** | Expose composable and Vue 3 component for `manifest discovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-manager.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Dependency resolution** | Expose composable and Vue 3 component for `dependency resolution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-manager.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Enablement** | Expose composable and Vue 3 component for `enablement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-manager.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Lifecycle** | Expose composable and Vue 3 component for `lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-manager.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Compatibility** | Expose composable and Vue 3 component for `compatibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-manager.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Registry caching** | Expose composable and Vue 3 component for `registry caching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-manager.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Diagnostics** | Expose composable and Vue 3 component for `diagnostics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-manager.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Manifest discovery**
+- **Dependency resolution**
+- **Enablement**
+- **Lifecycle**
+- **Compatibility**
+- **Registry caching**
+- **Diagnostics**
 
 ### Observed domain and transport source evidence
 

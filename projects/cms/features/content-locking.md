@@ -92,18 +92,16 @@ The Content Locking module owns Optimistic concurrency, edit presence, takeover 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Optimistic concurrency** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `optimistic concurrency`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Edit presence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `edit presence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Takeover policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `takeover policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conflict comparison** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conflict comparison`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Merge** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `merge`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recovery** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recovery`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Optimistic concurrency**
+- **Edit presence**
+- **Takeover policy**
+- **Conflict comparison**
+- **Merge**
+- **Recovery**
 
 ### Technology delivery matrix
 

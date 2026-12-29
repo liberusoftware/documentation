@@ -88,19 +88,17 @@ The Crm Personalization module owns crm personalization domain behavior. It is t
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Rules and decisioning for content** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rules and decisioning for content`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Offer** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `offer`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Channel** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channel`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Send time** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `send time`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locale** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locale`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer attributes with holdouts and fallback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer attributes with holdouts and fallback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Rules and decisioning for content**
+- **Offer**
+- **Channel**
+- **Send time**
+- **Locale**
+- **Lifecycle**
+- **Customer attributes with holdouts and fallback**
 
 ### Technology delivery matrix
 

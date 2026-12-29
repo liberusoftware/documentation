@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Organizations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Teams:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Memberships:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invitations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Switching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transfer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Organizations`, `Teams`, `Memberships`, `Invitations`, `Ownership`, `Switching`, `Transfer`, `Lifecycle`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `organizations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `teams`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `memberships`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invitations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `switching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transfer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-organizations-teams-filament`](https://github.com/liberusoftware/module-organizations-teams-filament) (`liberusoftware/organizations-teams-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/organizations-teams.md) · [API plan](../api/organizations-teams.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Organizations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `organizations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Teams** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `teams`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Memberships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `memberships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invitations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invitations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Switching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `switching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transfer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Organizations**
+- **Teams**
+- **Memberships**
+- **Invitations**
+- **Ownership**
+- **Switching**
+- **Transfer**
+- **Lifecycle**
 
 ### Observed domain and transport source evidence
 

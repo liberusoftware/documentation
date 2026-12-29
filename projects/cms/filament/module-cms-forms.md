@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Form schema builder:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Multi-step and conditional fields:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Spam and rate-limit protection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent and retention tracking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Submission inbox and exports:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Form schema builder`, `Multi-step and conditional fields`, `Spam and rate-limit protection`, `Consent and retention tracking`, `Submission inbox and exports`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `form-schema-builder`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `multi-step-and-conditional-fields`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `spam-and-rate-limit-protection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent-and-retention-tracking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `submission-inbox-and-exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-forms-filament`](https://github.com/liberusoftware/module-cms-forms-filament) (`liberusoftware/cms-forms-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-forms.md) · [API plan](../api/module-cms-forms.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Form schema builder** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `form schema builder`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Multi-step and conditional fields** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `multi-step and conditional fields`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Spam and rate-limit protection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `spam and rate-limit protection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent and retention tracking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent and retention tracking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Submission inbox and exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `submission inbox and exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Form schema builder**
+- **Multi-step and conditional fields**
+- **Spam and rate-limit protection**
+- **Consent and retention tracking**
+- **Submission inbox and exports**
 
 ### Observed domain and transport source evidence
 

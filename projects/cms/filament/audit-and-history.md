@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Content/configuration change history:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Publication evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Privileged reads/actions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tamper-aware retention:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content/configuration change history`, `Publication evidence`, `Privileged reads/actions`, `Exports`, `Tamper-aware retention`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `content-configuration-change-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `publication-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `privileged-reads-actions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tamper-aware-retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-audit-and-history-filament`](https://github.com/liberusoftware/module-cms-audit-and-history-filament) (`liberusoftware/cms-audit-and-history-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/audit-and-history.md) · [API plan](../api/audit-and-history.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Content/configuration change history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content/configuration change history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Publication evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `publication evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privileged reads/actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privileged reads/actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tamper-aware retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tamper-aware retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content/configuration change history**
+- **Publication evidence**
+- **Privileged reads/actions**
+- **Exports**
+- **Tamper-aware retention**
 
 ### Observed domain and transport source evidence
 

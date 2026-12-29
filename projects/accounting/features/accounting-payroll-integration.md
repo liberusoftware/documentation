@@ -86,17 +86,15 @@ The Accounting Payroll Integration module owns accounting payroll integration do
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Provider/period/run identity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider/period/run identity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Employee/contractor references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `employee/contractor references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Import validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `import validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dimensions/projects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dimensions/projects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Provider/period/run identity**
+- **Employee/contractor references**
+- **Import validation**
+- **Dimensions/projects**
+- **Provider adapters**
 
 ### Technology delivery matrix
 

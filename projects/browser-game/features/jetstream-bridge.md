@@ -87,18 +87,16 @@ The Jetstream Bridge module owns jetstream bridge domain behavior. It is the aut
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Jetstream-compatible profile** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `jetstream-compatible profile`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Security** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `security`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Team** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `team`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Token** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `token`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Session** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `session`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Account-deletion action contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `account-deletion action contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Jetstream-compatible profile**
+- **Security**
+- **Team**
+- **Token**
+- **Session**
+- **Account-deletion action contracts**
 
 ### Technology delivery matrix
 

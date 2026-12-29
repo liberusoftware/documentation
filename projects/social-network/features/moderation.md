@@ -96,20 +96,18 @@ The Moderation module owns Reports, queues, policy/rules, evidence, actions, app
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Reports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Policy/rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `policy/rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Appeals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `appeals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sanctions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sanctions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transparency** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transparency`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Reports**
+- **Queues**
+- **Policy/rules**
+- **Evidence**
+- **Actions**
+- **Appeals**
+- **Sanctions**
+- **Transparency**
 
 ### Technology delivery matrix
 

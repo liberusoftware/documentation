@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Permission-bounded search:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Summaries:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preparation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Drafting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Record updates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Task creation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Action confirmation using the Automation AI Gateway:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-bounded search`, `Summaries`, `Preparation`, `Drafting`, `Record updates`, `Task creation`, `Action confirmation using the Automation AI Gateway`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `permission-bounded-search`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `summaries`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `preparation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `drafting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `record-updates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `task-creation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `action-confirmation-using-the-automation-ai-gateway`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-copilot-react-inertia`](https://github.com/liberusoftware/module-crm-copilot-react-inertia) (`@liberusoftware/module-crm-copilot-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-copilot.md) · [Core plan](../core/crm-copilot.md) · [API plan](../api/crm-copilot.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Permission-bounded search** | Render `permission-bounded search` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Summaries** | Render `summaries` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Preparation** | Render `preparation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Drafting** | Render `drafting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Record updates** | Render `record updates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Task creation** | Render `task creation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Action confirmation using the Automation AI Gateway** | Render `action confirmation using the automation ai gateway` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded search**
+- **Summaries**
+- **Preparation**
+- **Drafting**
+- **Record updates**
+- **Task creation**
+- **Action confirmation using the Automation AI Gateway**
 
 ### Observed domain and transport source evidence
 

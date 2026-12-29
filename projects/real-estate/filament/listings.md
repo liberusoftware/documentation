@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Channel content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pricing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Availability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Publication rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Portal feeds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Channel content`, `Pricing`, `Availability`, `Publication rules`, `Portal feeds`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `channel-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pricing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `availability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `publication-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `portal-feeds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-listings-filament`](https://github.com/liberusoftware/module-real-estate-listings-filament) (`liberusoftware/real-estate-listings-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/listings.md) · [API plan](../api/listings.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Channel content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pricing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pricing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Publication rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `publication rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Portal feeds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `portal feeds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Channel content**
+- **Pricing**
+- **Availability**
+- **Publication rules**
+- **Portal feeds**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

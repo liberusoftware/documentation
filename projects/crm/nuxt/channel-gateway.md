@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Provider-neutral email:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SMS/MMS:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **WhatsApp:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Web chat:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Social messaging:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Push contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Health:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider selection:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider-neutral email`, `SMS/MMS`, `WhatsApp`, `Web chat`, `Social messaging`, `Push contracts`, `Routing`, `Templates`, `Health`, `Provider selection`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `provider-neutral-email`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sms-mms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `whatsapp`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `web-chat`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `social-messaging`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `push-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `health`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-selection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/channel-gateway.md)) |
 | Capability Nuxt module skeleton | [`module-crm-channel-gateway-nuxt`](https://github.com/liberusoftware/module-crm-channel-gateway-nuxt) (`@liberusoftware/module-crm-channel-gateway-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Provider-neutral email** | Expose composable and Vue 3 component for `provider-neutral email` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **SMS/MMS** | Expose composable and Vue 3 component for `sms/mms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **WhatsApp** | Expose composable and Vue 3 component for `whatsapp` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Web chat** | Expose composable and Vue 3 component for `web chat` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Social messaging** | Expose composable and Vue 3 component for `social messaging` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Push contracts** | Expose composable and Vue 3 component for `push contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Routing** | Expose composable and Vue 3 component for `routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Health** | Expose composable and Vue 3 component for `health` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Provider selection** | Expose composable and Vue 3 component for `provider selection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/channel-gateway.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider-neutral email**
+- **SMS/MMS**
+- **WhatsApp**
+- **Web chat**
+- **Social messaging**
+- **Push contracts**
+- **Routing**
+- **Templates**
+- **Health**
+- **Provider selection**
 
 ### Observed domain and transport source evidence
 

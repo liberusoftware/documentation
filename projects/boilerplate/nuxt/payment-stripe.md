@@ -19,12 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Latest Stripe SDK client and pinned API version:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SetupIntents and PaymentMethod vaulting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Full/partial capture, cancellation, and idempotent refunds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stripe-Signature webhook verification and normalization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Latest Stripe SDK client and pinned API version`, `PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation`, `SetupIntents and PaymentMethod vaulting`, `Full/partial capture, cancellation, and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Stripe disputes, Terminal POS, and BalanceTransaction reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,12 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `latest-stripe-sdk-client-and-pinned-api-version`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paymentintents-checkout-sessions-and-3ds2-sca-confirmation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `setupintents-and-paymentmethod-vaulting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `full-partial-capture-cancellation-and-idempotent-refunds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stripe-signature-webhook-verification-and-normalization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stripe-disputes-terminal-pos-and-balancetransaction-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-stripe.md)) |
 | Capability Nuxt module skeleton | `module-payment-stripe-nuxt` (`@liberusoftware/module-payment-stripe-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Latest Stripe SDK client and pinned API version** | Expose composable and Vue 3 component for `latest stripe sdk client and pinned api version` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation** | Expose composable and Vue 3 component for `paymentintents, checkout sessions, and 3ds2/sca confirmation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **SetupIntents and PaymentMethod vaulting** | Expose composable and Vue 3 component for `setupintents and paymentmethod vaulting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Full/partial capture, cancellation, and idempotent refunds** | Expose composable and Vue 3 component for `full/partial capture, cancellation, and idempotent refunds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Stripe-Signature webhook verification and normalization** | Expose composable and Vue 3 component for `stripe-signature webhook verification and normalization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation** | Expose composable and Vue 3 component for `stripe disputes, terminal pos, and balancetransaction reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Latest Stripe SDK client and pinned API version**
+- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation**
+- **SetupIntents and PaymentMethod vaulting**
+- **Full/partial capture, cancellation, and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation**
 
 ### Observed domain and transport source evidence
 

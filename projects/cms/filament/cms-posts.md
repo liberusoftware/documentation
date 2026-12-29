@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Articles and editorial posts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Authors and contributor attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Series and category assignments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scheduled publication and feeds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reading metadata and SEO:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Articles and editorial posts`, `Authors and contributor attribution`, `Series and category assignments`, `Scheduled publication and feeds`, `Reading metadata and SEO`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `articles-and-editorial-posts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `authors-and-contributor-attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `series-and-category-assignments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scheduled-publication-and-feeds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reading-metadata-and-seo`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-posts-filament`](https://github.com/liberusoftware/module-cms-posts-filament) (`liberusoftware/cms-posts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-posts.md) · [API plan](../api/cms-posts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Articles and editorial posts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `articles and editorial posts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authors and contributor attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authors and contributor attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Series and category assignments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `series and category assignments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scheduled publication and feeds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scheduled publication and feeds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reading metadata and SEO** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reading metadata and seo`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Articles and editorial posts**
+- **Authors and contributor attribution**
+- **Series and category assignments**
+- **Scheduled publication and feeds**
+- **Reading metadata and SEO**
 
 ### Observed domain and transport source evidence
 

@@ -19,12 +19,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **WebAuthn registration ceremonies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Discoverable credentials and passwordless sign-in:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cryptographic step-up authentication:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Attestation and signature-counter clone detection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Passkey lifecycle, naming, and revocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account recovery and security audit evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `WebAuthn registration ceremonies`, `Discoverable credentials and passwordless sign-in`, `Cryptographic step-up authentication`, `Attestation and signature-counter clone detection`, `Passkey lifecycle, naming, and revocation`, `Account recovery and security audit evidence`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,12 +30,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `webauthn-registration-ceremonies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `discoverable-credentials-and-passwordless-sign-in`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cryptographic-step-up-authentication`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `attestation-and-signature-counter-clone-detection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `passkey-lifecycle-naming-and-revocation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-recovery-and-security-audit-evidence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -70,16 +60,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | `module-passkeys-react-inertia` (`@liberusoftware/module-passkeys-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/passkeys.md) · [Core plan](../core/passkeys.md) · [API plan](../api/passkeys.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **WebAuthn registration ceremonies** | Render `webauthn registration ceremonies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Discoverable credentials and passwordless sign-in** | Render `discoverable credentials and passwordless sign-in` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cryptographic step-up authentication** | Render `cryptographic step-up authentication` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Attestation and signature-counter clone detection** | Render `attestation and signature-counter clone detection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Passkey lifecycle, naming, and revocation** | Render `passkey lifecycle, naming, and revocation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account recovery and security audit evidence** | Render `account recovery and security audit evidence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WebAuthn registration ceremonies**
+- **Discoverable credentials and passwordless sign-in**
+- **Cryptographic step-up authentication**
+- **Attestation and signature-counter clone detection**
+- **Passkey lifecycle, naming, and revocation**
+- **Account recovery and security audit evidence**
 
 ### Observed domain and transport source evidence
 

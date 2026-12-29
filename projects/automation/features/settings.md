@@ -87,18 +87,16 @@ The Settings module owns settings domain behavior. It is the authoritative bound
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Typed application/organization/team/user settings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `typed application/organization/team/user settings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Precedence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `precedence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Secrets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `secrets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audit** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audit`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cache invalidation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cache invalidation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Typed application/organization/team/user settings**
+- **Precedence**
+- **Validation**
+- **Secrets**
+- **Audit**
+- **Cache invalidation**
 
 ### Technology delivery matrix
 

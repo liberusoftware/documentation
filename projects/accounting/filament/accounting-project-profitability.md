@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Revenue:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Margin:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Estimates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Committed/actual:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Unbilled WIP:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Realization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dashboards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drill-through:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Revenue`, `Cost`, `Margin`, `Estimates`, `Committed/actual`, `Unbilled WIP`, `Realization`, `Dashboards`, `Drill-through`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `revenue`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `margin`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `estimates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `committed-actual`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `unbilled-wip`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `realization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dashboards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drill-through`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-project-profitability-filament`](https://github.com/liberusoftware/module-accounting-project-profitability-filament) (`liberusoftware/accounting-project-profitability-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-project-profitability.md) · [API plan](../api/accounting-project-profitability.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Revenue** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revenue`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Margin** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `margin`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Estimates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `estimates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Committed/actual** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `committed/actual`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unbilled WIP** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unbilled wip`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Realization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `realization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dashboards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dashboards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drill-through** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drill-through`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Revenue**
+- **Cost**
+- **Margin**
+- **Estimates**
+- **Committed/actual**
+- **Unbilled WIP**
+- **Realization**
+- **Dashboards**
+- **Drill-through**
 
 ### Observed domain and transport source evidence
 

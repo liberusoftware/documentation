@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Wallet/provider accelerated checkout:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Known-customer context:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shipping/payment callbacks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Totals validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fallback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Wallet/provider accelerated checkout`, `Known-customer context`, `Shipping/payment callbacks`, `Totals validation`, `Fallback`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `wallet-provider-accelerated-checkout`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `known-customer-context`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shipping-payment-callbacks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `totals-validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fallback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/express-checkout.md) · [API plan](../api/express-checkout.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Wallet/provider accelerated checkout** | Expose a focused Livewire 4 component and namespaced Blade default view for `wallet/provider accelerated checkout` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Known-customer context** | Expose a focused Livewire 4 component and namespaced Blade default view for `known-customer context` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shipping/payment callbacks** | Expose a focused Livewire 4 component and namespaced Blade default view for `shipping/payment callbacks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Totals validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `totals validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fallback** | Expose a focused Livewire 4 component and namespaced Blade default view for `fallback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Wallet/provider accelerated checkout**
+- **Known-customer context**
+- **Shipping/payment callbacks**
+- **Totals validation**
+- **Fallback**
 
 ### Observed domain and transport source evidence
 

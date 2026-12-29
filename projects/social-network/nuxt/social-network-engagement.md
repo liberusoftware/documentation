@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Reactions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Comments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Replies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sharing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bookmarks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Counters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Abuse limits:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reactions`, `Comments`, `Replies`, `Sharing`, `Bookmarks`, `Counters`, `Abuse limits`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `reactions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `comments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `replies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sharing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bookmarks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `counters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `abuse-limits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-social-network-laravel-api`](https://github.com/liberusoftware/project-social-network-laravel-api) (or `/api/v1` parity on `project-social-network-laravel-go` / `project-social-network-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/social-network-engagement.md)) |
 | Capability Nuxt module skeleton | [`module-social-network-engagement-nuxt`](https://github.com/liberusoftware/module-social-network-engagement-nuxt) (`@liberusoftware/module-social-network-engagement-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Reactions** | Expose composable and Vue 3 component for `reactions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-network-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Comments** | Expose composable and Vue 3 component for `comments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-network-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Replies** | Expose composable and Vue 3 component for `replies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-network-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Sharing** | Expose composable and Vue 3 component for `sharing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-network-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Bookmarks** | Expose composable and Vue 3 component for `bookmarks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-network-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Counters** | Expose composable and Vue 3 component for `counters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-network-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Abuse limits** | Expose composable and Vue 3 component for `abuse limits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/social-network-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reactions**
+- **Comments**
+- **Replies**
+- **Sharing**
+- **Bookmarks**
+- **Counters**
+- **Abuse limits**
 
 ### Observed domain and transport source evidence
 

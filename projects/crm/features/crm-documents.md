@@ -98,21 +98,19 @@ The CRM Documents module owns Sales/service files, templates, folders, links, ac
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Sales/service files** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sales/service files`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Folders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `folders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Access** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `access`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Engagement tracking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `engagement tracking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versioning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versioning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **External-storage adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `external-storage adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Sales/service files**
+- **Templates**
+- **Folders**
+- **Links**
+- **Access**
+- **Engagement tracking**
+- **Versioning**
+- **Retention**
+- **External-storage adapters**
 
 ### Technology delivery matrix
 

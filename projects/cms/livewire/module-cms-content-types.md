@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Content type definitions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Typed field groups and repeaters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation and reference rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schema versioning and migrations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **API projection rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Content type definitions`, `Typed field groups and repeaters`, `Validation and reference rules`, `Schema versioning and migrations`, `API projection rules`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `content-type-definitions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `typed-field-groups-and-repeaters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation-and-reference-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schema-versioning-and-migrations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `api-projection-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-content-types.md) · [API plan](../api/module-cms-content-types.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Content type definitions** | Expose a focused Livewire 4 component and namespaced Blade default view for `content type definitions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Typed field groups and repeaters** | Expose a focused Livewire 4 component and namespaced Blade default view for `typed field groups and repeaters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation and reference rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation and reference rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schema versioning and migrations** | Expose a focused Livewire 4 component and namespaced Blade default view for `schema versioning and migrations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **API projection rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `api projection rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content type definitions**
+- **Typed field groups and repeaters**
+- **Validation and reference rules**
+- **Schema versioning and migrations**
+- **API projection rules**
 
 ### Observed domain and transport source evidence
 

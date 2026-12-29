@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Sources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Repositories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Citations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Extracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assertions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Proof conclusions:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sources`, `Repositories`, `Citations`, `Extracts`, `Assertions`, `Confidence`, `Proof conclusions`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `sources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `repositories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `citations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `extracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assertions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `proof-conclusions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-genealogy-evidence-filament`](https://github.com/liberusoftware/module-genealogy-evidence-filament) (`liberusoftware/genealogy-evidence-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/evidence.md) · [API plan](../api/evidence.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Sources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Repositories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `repositories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Citations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `citations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Extracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `extracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assertions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assertions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Proof conclusions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `proof conclusions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sources**
+- **Repositories**
+- **Citations**
+- **Extracts**
+- **Assertions**
+- **Confidence**
+- **Proof conclusions**
 
 ### Observed domain and transport source evidence
 

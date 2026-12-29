@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Sequences/cadences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Multi-channel steps:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Templates/snippets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Task queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Enrollment/re-entry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Throttles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Timezone windows:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reply/meeting stop rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Experiments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Sequences/cadences`, `Multi-channel steps`, `Templates/snippets`, `Task queues`, `Enrollment/re-entry`, `Throttles`, `Timezone windows`, `Reply/meeting stop rules`, `Experiments`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `sequences-cadences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `multi-channel-steps`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `templates-snippets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `task-queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `enrollment-re-entry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `throttles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `timezone-windows`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reply-meeting-stop-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `experiments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/sales-engagement.md) · [API plan](../api/sales-engagement.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Sequences/cadences** | Expose a focused Livewire 4 component and namespaced Blade default view for `sequences/cadences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Multi-channel steps** | Expose a focused Livewire 4 component and namespaced Blade default view for `multi-channel steps` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Templates/snippets** | Expose a focused Livewire 4 component and namespaced Blade default view for `templates/snippets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Task queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `task queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Enrollment/re-entry** | Expose a focused Livewire 4 component and namespaced Blade default view for `enrollment/re-entry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Throttles** | Expose a focused Livewire 4 component and namespaced Blade default view for `throttles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Timezone windows** | Expose a focused Livewire 4 component and namespaced Blade default view for `timezone windows` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reply/meeting stop rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `reply/meeting stop rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Experiments** | Expose a focused Livewire 4 component and namespaced Blade default view for `experiments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sequences/cadences**
+- **Multi-channel steps**
+- **Templates/snippets**
+- **Task queues**
+- **Enrollment/re-entry**
+- **Throttles**
+- **Timezone windows**
+- **Reply/meeting stop rules**
+- **Experiments**
 
 ### Observed domain and transport source evidence
 

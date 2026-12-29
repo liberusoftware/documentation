@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Composition manifest:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capability graph:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle coordination:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Release gates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership registry:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Composition manifest`, `Capability graph`, `Lifecycle coordination`, `Release gates`, `Ownership registry`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `composition-manifest`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capability-graph`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle-coordination`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `release-gates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership-registry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-module-liberu-platform-orchestration-c64302ad-filament`](https://github.com/liberusoftware/module-module-liberu-platform-orchestration-c64302ad-filament) (`liberusoftware/module-liberu-platform-orchestration-c64302ad-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/liberu-platform-orchestration.md) · [API plan](../api/liberu-platform-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Composition manifest** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `composition manifest`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capability graph** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capability graph`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle coordination** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle coordination`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Release gates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `release gates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership registry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership registry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Composition manifest**
+- **Capability graph**
+- **Lifecycle coordination**
+- **Release gates**
+- **Ownership registry**
 
 ### Observed domain and transport source evidence
 

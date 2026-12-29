@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Quotes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Carts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Checkout:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fraud review:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Agreements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Change orders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Quotes`, `Carts`, `Checkout`, `Fraud review`, `Agreements`, `Order state`, `Change orders`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `quotes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `carts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `checkout`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fraud-review`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `agreements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `change-orders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/orders.md) · [API plan](../api/orders.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Quotes** | Expose a focused Livewire 4 component and namespaced Blade default view for `quotes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Carts** | Expose a focused Livewire 4 component and namespaced Blade default view for `carts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Checkout** | Expose a focused Livewire 4 component and namespaced Blade default view for `checkout` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fraud review** | Expose a focused Livewire 4 component and namespaced Blade default view for `fraud review` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Agreements** | Expose a focused Livewire 4 component and namespaced Blade default view for `agreements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order state** | Expose a focused Livewire 4 component and namespaced Blade default view for `order state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Change orders** | Expose a focused Livewire 4 component and namespaced Blade default view for `change orders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quotes**
+- **Carts**
+- **Checkout**
+- **Fraud review**
+- **Agreements**
+- **Order state**
+- **Change orders**
 
 ### Observed domain and transport source evidence
 

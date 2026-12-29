@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Web chat:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bot/playbook builder:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Qualification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Knowledge answers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Meeting booking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Live-agent handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Office hours:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transcripts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel identity:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Web chat`, `Bot/playbook builder`, `Qualification`, `Knowledge answers`, `Meeting booking`, `Live-agent handoff`, `Office hours`, `Transcripts`, `Channel identity`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `web-chat`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bot-playbook-builder`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qualification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `knowledge-answers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `meeting-booking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `live-agent-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `office-hours`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transcripts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-identity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-chat-and-bots-filament`](https://github.com/liberusoftware/module-crm-chat-and-bots-filament) (`liberusoftware/crm-chat-and-bots-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-chat-and-bots.md) · [API plan](../api/crm-chat-and-bots.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Web chat** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `web chat`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bot/playbook builder** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bot/playbook builder`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Qualification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qualification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Knowledge answers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `knowledge answers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Meeting booking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `meeting booking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Live-agent handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `live-agent handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Office hours** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `office hours`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transcripts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transcripts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel identity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel identity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Web chat**
+- **Bot/playbook builder**
+- **Qualification**
+- **Knowledge answers**
+- **Meeting booking**
+- **Live-agent handoff**
+- **Office hours**
+- **Transcripts**
+- **Channel identity**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Hosting accounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Plans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Control-panel adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SSL:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Resources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle operations:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hosting accounts`, `Plans`, `Control-panel adapters`, `SSL`, `Resources`, `Lifecycle operations`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `hosting-accounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `plans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `control-panel-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ssl`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `resources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle-operations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-hosting-filament`](https://github.com/liberusoftware/module-billing-hosting-filament) (`liberusoftware/billing-hosting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/hosting.md) · [API plan](../api/hosting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Hosting accounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hosting accounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Plans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `plans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Control-panel adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `control-panel adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SSL** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ssl`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle operations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle operations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hosting accounts**
+- **Plans**
+- **Control-panel adapters**
+- **SSL**
+- **Resources**
+- **Lifecycle operations**
 
 ### Observed domain and transport source evidence
 

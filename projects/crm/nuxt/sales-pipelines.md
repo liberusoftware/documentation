@@ -18,18 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Multiple pipelines:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stages:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Opportunities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Products:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Values:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Probabilities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Close dates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Competitors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dependencies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stage history:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rotting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Loss reasons:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Multiple pipelines`, `Stages`, `Opportunities`, `Products`, `Values`, `Probabilities`, `Close dates`, `Competitors`, `Dependencies`, `Stage history`, `Rotting`, `Loss reasons`.
 
 ## 3. Nuxt 4 implementation
 
@@ -40,18 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `multiple-pipelines`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stages`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `opportunities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `products`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `values`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `probabilities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `close-dates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `competitors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dependencies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stage-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rotting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `loss-reasons`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -82,22 +60,21 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sales-pipelines.md)) |
 | Capability Nuxt module skeleton | [`module-crm-sales-pipelines-nuxt`](https://github.com/liberusoftware/module-crm-sales-pipelines-nuxt) (`@liberusoftware/module-crm-sales-pipelines-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Multiple pipelines** | Expose composable and Vue 3 component for `multiple pipelines` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Stages** | Expose composable and Vue 3 component for `stages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Opportunities** | Expose composable and Vue 3 component for `opportunities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Products** | Expose composable and Vue 3 component for `products` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Values** | Expose composable and Vue 3 component for `values` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Probabilities** | Expose composable and Vue 3 component for `probabilities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Close dates** | Expose composable and Vue 3 component for `close dates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Competitors** | Expose composable and Vue 3 component for `competitors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Dependencies** | Expose composable and Vue 3 component for `dependencies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Stage history** | Expose composable and Vue 3 component for `stage history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Rotting** | Expose composable and Vue 3 component for `rotting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Loss reasons** | Expose composable and Vue 3 component for `loss reasons` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-pipelines.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Multiple pipelines**
+- **Stages**
+- **Opportunities**
+- **Products**
+- **Values**
+- **Probabilities**
+- **Close dates**
+- **Competitors**
+- **Dependencies**
+- **Stage history**
+- **Rotting**
+- **Loss reasons**
 
 ### Observed domain and transport source evidence
 

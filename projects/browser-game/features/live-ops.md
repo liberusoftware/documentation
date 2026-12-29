@@ -94,19 +94,17 @@ The Live Ops module owns Daily activities, events, seasons, content schedules, a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Daily activities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `daily activities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Seasons** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `seasons`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Content schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `content schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Announcements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `announcements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Grants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `grants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Daily activities**
+- **Events**
+- **Seasons**
+- **Content schedules**
+- **Announcements**
+- **Grants**
+- **Rollback**
 
 ### Technology delivery matrix
 

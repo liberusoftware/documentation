@@ -90,17 +90,15 @@ The Places module owns Historical/current place hierarchy, names over time, coor
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Historical/current place hierarchy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `historical/current place hierarchy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Names over time** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `names over time`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Coordinates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `coordinates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Jurisdictions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `jurisdictions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Maps** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `maps`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Historical/current place hierarchy**
+- **Names over time**
+- **Coordinates**
+- **Jurisdictions**
+- **Maps**
 
 ### Technology delivery matrix
 

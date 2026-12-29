@@ -92,18 +92,16 @@ The Construction Tax module owns CIS-style subcontractor verification, deduction
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **CIS-style subcontractor verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cis-style subcontractor verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deduction rates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deduction rates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Statements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `statements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Monthly returns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `monthly returns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Corrections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `corrections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Filing adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `filing adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **CIS-style subcontractor verification**
+- **Deduction rates**
+- **Statements**
+- **Monthly returns**
+- **Corrections**
+- **Filing adapters**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Driver/manual forecasts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scenarios:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rolling periods:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Actual replacement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Assumptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Variance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Driver/manual forecasts`, `Scenarios`, `Rolling periods`, `Actual replacement`, `Assumptions`, `Approvals`, `Variance`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `driver-manual-forecasts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scenarios`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rolling-periods`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `actual-replacement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `assumptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `variance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-forecasts.md) · [API plan](../api/accounting-forecasts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Driver/manual forecasts** | Expose a focused Livewire 4 component and namespaced Blade default view for `driver/manual forecasts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scenarios** | Expose a focused Livewire 4 component and namespaced Blade default view for `scenarios` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rolling periods** | Expose a focused Livewire 4 component and namespaced Blade default view for `rolling periods` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Actual replacement** | Expose a focused Livewire 4 component and namespaced Blade default view for `actual replacement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Assumptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `assumptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Variance** | Expose a focused Livewire 4 component and namespaced Blade default view for `variance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Driver/manual forecasts**
+- **Scenarios**
+- **Rolling periods**
+- **Actual replacement**
+- **Assumptions**
+- **Approvals**
+- **Variance**
 
 ### Observed domain and transport source evidence
 

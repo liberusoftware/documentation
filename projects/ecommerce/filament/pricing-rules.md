@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Catalog/cart rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conditions/actions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Priorities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stacking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exclusivity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Usage budgets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Effective dates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Simulation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Explanation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Catalog/cart rules`, `Conditions/actions`, `Priorities`, `Stacking`, `Exclusivity`, `Usage budgets`, `Effective dates`, `Simulation`, `Explanation`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `catalog-cart-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conditions-actions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `priorities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stacking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exclusivity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `usage-budgets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `effective-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `simulation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `explanation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-pricing-rules-filament`](https://github.com/liberusoftware/module-ecommerce-pricing-rules-filament) (`liberusoftware/ecommerce-pricing-rules-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/pricing-rules.md) · [API plan](../api/pricing-rules.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Catalog/cart rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `catalog/cart rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conditions/actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conditions/actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Priorities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `priorities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stacking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stacking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exclusivity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exclusivity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Usage budgets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `usage budgets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Effective dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `effective dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Simulation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `simulation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Explanation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `explanation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Catalog/cart rules**
+- **Conditions/actions**
+- **Priorities**
+- **Stacking**
+- **Exclusivity**
+- **Usage budgets**
+- **Effective dates**
+- **Simulation**
+- **Explanation**
 
 ### Observed domain and transport source evidence
 

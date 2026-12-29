@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Perpetual/periodic methods:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Valuation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cost layers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cost of sales:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Landed cost:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Write-downs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Subledger reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Perpetual/periodic methods`, `Valuation`, `Cost layers`, `Cost of sales`, `Landed cost`, `Adjustments`, `Write-downs`, `Subledger reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `perpetual-periodic-methods`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `valuation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cost-layers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cost-of-sales`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `landed-cost`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `write-downs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `subledger-reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/inventory-accounting.md) · [API plan](../api/inventory-accounting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Perpetual/periodic methods** | Expose a focused Livewire 4 component and namespaced Blade default view for `perpetual/periodic methods` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Valuation** | Expose a focused Livewire 4 component and namespaced Blade default view for `valuation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cost layers** | Expose a focused Livewire 4 component and namespaced Blade default view for `cost layers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cost of sales** | Expose a focused Livewire 4 component and namespaced Blade default view for `cost of sales` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Landed cost** | Expose a focused Livewire 4 component and namespaced Blade default view for `landed cost` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Write-downs** | Expose a focused Livewire 4 component and namespaced Blade default view for `write-downs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Subledger reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `subledger reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Perpetual/periodic methods**
+- **Valuation**
+- **Cost layers**
+- **Cost of sales**
+- **Landed cost**
+- **Adjustments**
+- **Write-downs**
+- **Subledger reconciliation**
 
 ### Observed domain and transport source evidence
 

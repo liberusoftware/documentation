@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Omnichannel threads:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Participants:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Identity matching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assignments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Collision detection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drafts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Internal notes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attachments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery/read state:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Timeline:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Omnichannel threads`, `Participants`, `Identity matching`, `Assignments`, `Collision detection`, `Drafts`, `Internal notes`, `Attachments`, `Delivery/read state`, `Timeline`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `omnichannel-threads`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `participants`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `identity-matching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assignments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `collision-detection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drafts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `internal-notes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attachments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-read-state`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `timeline`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-unified-conversations.md)) |
 | Capability Nuxt module skeleton | [`module-crm-unified-conversations-nuxt`](https://github.com/liberusoftware/module-crm-unified-conversations-nuxt) (`@liberusoftware/module-crm-unified-conversations-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Omnichannel threads** | Expose composable and Vue 3 component for `omnichannel threads` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Participants** | Expose composable and Vue 3 component for `participants` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Identity matching** | Expose composable and Vue 3 component for `identity matching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Assignments** | Expose composable and Vue 3 component for `assignments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Collision detection** | Expose composable and Vue 3 component for `collision detection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Drafts** | Expose composable and Vue 3 component for `drafts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Internal notes** | Expose composable and Vue 3 component for `internal notes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Attachments** | Expose composable and Vue 3 component for `attachments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Delivery/read state** | Expose composable and Vue 3 component for `delivery/read state` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Timeline** | Expose composable and Vue 3 component for `timeline` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-unified-conversations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Omnichannel threads**
+- **Participants**
+- **Identity matching**
+- **Assignments**
+- **Collision detection**
+- **Drafts**
+- **Internal notes**
+- **Attachments**
+- **Delivery/read state**
+- **Timeline**
 
 ### Observed domain and transport source evidence
 

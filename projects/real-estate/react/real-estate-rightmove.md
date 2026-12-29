@@ -18,9 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Rightmove sync state:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider payload boundary:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Retry and error state:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rightmove sync state`, `Provider payload boundary`, `Retry and error state`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -31,9 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `rightmove-sync-state`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `provider-payload-boundary`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `retry-and-error-state`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -76,13 +72,12 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-real-estate-rightmove-react-inertia`](https://github.com/liberusoftware/module-real-estate-rightmove-react-inertia) (`@liberusoftware/module-real-estate-rightmove-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/real-estate-rightmove.md) · [Core plan](../core/real-estate-rightmove.md) · [API plan](../api/real-estate-rightmove.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Rightmove sync state** | Render `rightmove sync state` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Provider payload boundary** | Render `provider payload boundary` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Retry and error state** | Render `retry and error state` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rightmove sync state**
+- **Provider payload boundary**
+- **Retry and error state**
 
 ### Observed domain and transport source evidence
 

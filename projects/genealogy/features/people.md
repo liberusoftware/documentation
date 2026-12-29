@@ -92,18 +92,16 @@ The People module owns Names, identities, attributes, life events, living/deceas
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Names** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `names`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Identities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `identities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attributes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attributes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Life events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `life events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Living/deceased status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `living/deceased status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Merge candidates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `merge candidates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Names**
+- **Identities**
+- **Attributes**
+- **Life events**
+- **Living/deceased status**
+- **Merge candidates**
 
 ### Technology delivery matrix
 

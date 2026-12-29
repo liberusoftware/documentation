@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Authorized indexing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Facets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Spelling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Synonyms:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Relevance:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Autocomplete:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Federated sources:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reindex:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Search analytics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Authorized indexing`, `Facets`, `Spelling`, `Synonyms`, `Relevance`, `Autocomplete`, `Federated sources`, `Reindex`, `Search analytics`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `authorized-indexing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `facets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `spelling`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `synonyms`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `relevance`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `autocomplete`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `federated-sources`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reindex`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `search-analytics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-content-search-react-inertia`](https://github.com/liberusoftware/module-cms-content-search-react-inertia) (`@liberusoftware/module-cms-content-search-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/content-search.md) · [Core plan](../core/content-search.md) · [API plan](../api/content-search.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Authorized indexing** | Render `authorized indexing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Facets** | Render `facets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Spelling** | Render `spelling` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Synonyms** | Render `synonyms` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Relevance** | Render `relevance` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Autocomplete** | Render `autocomplete` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Federated sources** | Render `federated sources` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reindex** | Render `reindex` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Search analytics** | Render `search analytics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Authorized indexing**
+- **Facets**
+- **Spelling**
+- **Synonyms**
+- **Relevance**
+- **Autocomplete**
+- **Federated sources**
+- **Reindex**
+- **Search analytics**
 
 ### Observed domain and transport source evidence
 

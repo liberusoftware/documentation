@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Translation provider interface contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locale and language-pair value objects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Segment translation request and result DTOs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fallback and quota error contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Catalog synchronization metadata:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Translation provider interface contracts`, `Locale and language-pair value objects`, `Segment translation request and result DTOs`, `Fallback and quota error contracts`, `Catalog synchronization metadata`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `translation-provider-interface-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locale-and-language-pair-value-objects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `segment-translation-request-and-result-dtos`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fallback-and-quota-error-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `catalog-synchronization-metadata`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/localization-contracts.md)) |
 | Capability Nuxt module skeleton | [`module-localization-contracts-nuxt`](https://github.com/liberusoftware/module-localization-contracts-nuxt) (`@liberusoftware/module-localization-contracts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Translation provider interface contracts** | Expose composable and Vue 3 component for `translation provider interface contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Locale and language-pair value objects** | Expose composable and Vue 3 component for `locale and language-pair value objects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Segment translation request and result DTOs** | Expose composable and Vue 3 component for `segment translation request and result dtos` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Fallback and quota error contracts** | Expose composable and Vue 3 component for `fallback and quota error contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Catalog synchronization metadata** | Expose composable and Vue 3 component for `catalog synchronization metadata` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Translation provider interface contracts**
+- **Locale and language-pair value objects**
+- **Segment translation request and result DTOs**
+- **Fallback and quota error contracts**
+- **Catalog synchronization metadata**
 
 ### Observed domain and transport source evidence
 

@@ -31,14 +31,13 @@ Verify quantized launches during tempo changes and reject invalid follow-action 
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/clip-launcher.md) · [API plan](../api/clip-launcher.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Quantized clip launch** | Expose a focused Livewire 4 component and namespaced Blade default view for `quantized clip launch` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scenes** | Expose a focused Livewire 4 component and namespaced Blade default view for `scenes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Follow actions** | Expose a focused Livewire 4 component and namespaced Blade default view for `follow actions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recording performances into the arrangement** | Expose a focused Livewire 4 component and namespaced Blade default view for `recording performances into the arrangement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quantized clip launch**
+- **Scenes**
+- **Follow actions**
+- **Recording performances into the arrangement**
 
 ### Observed domain and transport source evidence
 

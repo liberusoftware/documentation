@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Driver/manual forecasts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scenarios:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rolling periods:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Actual replacement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assumptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Variance:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Driver/manual forecasts`, `Scenarios`, `Rolling periods`, `Actual replacement`, `Assumptions`, `Approvals`, `Variance`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `driver-manual-forecasts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scenarios`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rolling-periods`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `actual-replacement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assumptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `variance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-forecasts-filament`](https://github.com/liberusoftware/module-accounting-forecasts-filament) (`liberusoftware/accounting-forecasts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/forecasts.md) · [API plan](../api/forecasts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Driver/manual forecasts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `driver/manual forecasts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scenarios** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scenarios`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rolling periods** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rolling periods`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Actual replacement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `actual replacement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assumptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assumptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Variance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `variance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Driver/manual forecasts**
+- **Scenarios**
+- **Rolling periods**
+- **Actual replacement**
+- **Assumptions**
+- **Approvals**
+- **Variance**
 
 ### Observed domain and transport source evidence
 

@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Form schema builder:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Multi-step and conditional fields:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Spam and rate-limit protection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Consent and retention tracking:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Submission inbox and exports:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Form schema builder`, `Multi-step and conditional fields`, `Spam and rate-limit protection`, `Consent and retention tracking`, `Submission inbox and exports`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `form-schema-builder`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `multi-step-and-conditional-fields`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `spam-and-rate-limit-protection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `consent-and-retention-tracking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `submission-inbox-and-exports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-cms-forms.md)) |
 | Capability Nuxt module skeleton | [`module-cms-forms-nuxt`](https://github.com/liberusoftware/module-cms-forms-nuxt) (`@liberusoftware/module-cms-forms-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Form schema builder** | Expose composable and Vue 3 component for `form schema builder` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-forms.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Multi-step and conditional fields** | Expose composable and Vue 3 component for `multi-step and conditional fields` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-forms.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Spam and rate-limit protection** | Expose composable and Vue 3 component for `spam and rate-limit protection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-forms.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Consent and retention tracking** | Expose composable and Vue 3 component for `consent and retention tracking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-forms.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Submission inbox and exports** | Expose composable and Vue 3 component for `submission inbox and exports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-forms.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Form schema builder**
+- **Multi-step and conditional fields**
+- **Spam and rate-limit protection**
+- **Consent and retention tracking**
+- **Submission inbox and exports**
 
 ### Observed domain and transport source evidence
 

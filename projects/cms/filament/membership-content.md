@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Gated content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Memberships/entitlement references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drip schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Downloads:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Portal integration:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Gated content`, `Access rules`, `Memberships/entitlement references`, `Drip schedules`, `Downloads`, `Portal integration`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `gated-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `memberships-entitlement-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drip-schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `downloads`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `portal-integration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-membership-content-filament`](https://github.com/liberusoftware/module-cms-membership-content-filament) (`liberusoftware/cms-membership-content-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/membership-content.md) · [API plan](../api/membership-content.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Gated content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gated content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Memberships/entitlement references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `memberships/entitlement references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drip schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drip schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Downloads** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `downloads`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Portal integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `portal integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Gated content**
+- **Access rules**
+- **Memberships/entitlement references**
+- **Drip schedules**
+- **Downloads**
+- **Portal integration**
 
 ### Observed domain and transport source evidence
 

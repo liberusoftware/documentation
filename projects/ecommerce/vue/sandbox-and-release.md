@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Test stores/data policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Configuration/catalog snapshots:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dependency comparison:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Staging:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Promotion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rollback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Smoke tests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Test stores/data policy`, `Configuration/catalog snapshots`, `Dependency comparison`, `Staging`, `Promotion`, `Rollback`, `Smoke tests`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `test-stores-data-policy`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `configuration-catalog-snapshots`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `dependency-comparison`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `staging`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `promotion`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `rollback`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `smoke-tests`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-sandbox-and-release-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-sandbox-and-release-vue-inertia) (`@liberusoftware/module-ecommerce-sandbox-and-release-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/sandbox-and-release.md) · [Core plan](../core/sandbox-and-release.md) · [API plan](../api/sandbox-and-release.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Test stores/data policy** | Render `test stores/data policy` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Configuration/catalog snapshots** | Render `configuration/catalog snapshots` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Dependency comparison** | Render `dependency comparison` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Staging** | Render `staging` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Promotion** | Render `promotion` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Rollback** | Render `rollback` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Smoke tests** | Render `smoke tests` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Test stores/data policy**
+- **Configuration/catalog snapshots**
+- **Dependency comparison**
+- **Staging**
+- **Promotion**
+- **Rollback**
+- **Smoke tests**
 
 ### Observed domain and transport source evidence
 

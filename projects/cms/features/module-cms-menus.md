@@ -86,17 +86,15 @@ The Module Cms Menus module owns module cms menus domain behavior. It is the aut
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Menu locations and trees** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `menu locations and trees`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Internal and external link targets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `internal and external link targets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Visibility and audience rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `visibility and audience rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Breadcrumbs and active state** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `breadcrumbs and active state`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Localized navigation structures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `localized navigation structures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Menu locations and trees**
+- **Internal and external link targets**
+- **Visibility and audience rules**
+- **Breadcrumbs and active state**
+- **Localized navigation structures**
 
 ### Technology delivery matrix
 

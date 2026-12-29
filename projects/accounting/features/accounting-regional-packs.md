@@ -88,19 +88,17 @@ The Accounting Regional Packs module owns accounting regional packs domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Country-specific tax** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `country-specific tax`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Document formats** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `document formats`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Filing calendars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `filing calendars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Account templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `account templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Terminology** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `terminology`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compliance tests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compliance tests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Country-specific tax**
+- **Reports**
+- **Document formats**
+- **Filing calendars**
+- **Account templates**
+- **Terminology**
+- **Compliance tests**
 
 ### Technology delivery matrix
 

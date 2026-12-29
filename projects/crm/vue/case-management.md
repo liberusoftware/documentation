@@ -18,17 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Tickets/cases:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Types:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pipelines:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Statuses:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Priorities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Ownership:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Parent/child cases:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Related assets/orders:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Entitlements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Escalation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audit:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Tickets/cases`, `Types`, `Pipelines`, `Statuses`, `Priorities`, `Ownership`, `Parent/child cases`, `Related assets/orders`, `Entitlements`, `Escalation`, `Audit`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `tickets-cases`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `types`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `pipelines`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `statuses`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `priorities`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `ownership`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `parent-child-cases`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `related-assets-orders`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `entitlements`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `escalation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `audit`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-case-management-vue-inertia`](https://github.com/liberusoftware/module-crm-case-management-vue-inertia) (`@liberusoftware/module-crm-case-management-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/case-management.md) · [Core plan](../core/case-management.md) · [API plan](../api/case-management.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Tickets/cases** | Render `tickets/cases` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Types** | Render `types` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Pipelines** | Render `pipelines` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Statuses** | Render `statuses` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Priorities** | Render `priorities` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Ownership** | Render `ownership` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Parent/child cases** | Render `parent/child cases` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Related assets/orders** | Render `related assets/orders` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Entitlements** | Render `entitlements` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Escalation** | Render `escalation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Audit** | Render `audit` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tickets/cases**
+- **Types**
+- **Pipelines**
+- **Statuses**
+- **Priorities**
+- **Ownership**
+- **Parent/child cases**
+- **Related assets/orders**
+- **Entitlements**
+- **Escalation**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

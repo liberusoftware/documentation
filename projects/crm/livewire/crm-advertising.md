@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Ad-account connections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Campaign visibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lead-ad ingestion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CRM audiences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Offline/server conversions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Spend/performance sync:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Ad-account connections`, `Campaign visibility`, `Lead-ad ingestion`, `CRM audiences`, `Offline/server conversions`, `Spend/performance sync`, `Attribution`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `ad-account-connections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `campaign-visibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lead-ad-ingestion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `crm-audiences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `offline-server-conversions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `spend-performance-sync`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-advertising.md) · [API plan](../api/crm-advertising.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Ad-account connections** | Expose a focused Livewire 4 component and namespaced Blade default view for `ad-account connections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Campaign visibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `campaign visibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lead-ad ingestion** | Expose a focused Livewire 4 component and namespaced Blade default view for `lead-ad ingestion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CRM audiences** | Expose a focused Livewire 4 component and namespaced Blade default view for `crm audiences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Offline/server conversions** | Expose a focused Livewire 4 component and namespaced Blade default view for `offline/server conversions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Spend/performance sync** | Expose a focused Livewire 4 component and namespaced Blade default view for `spend/performance sync` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Ad-account connections**
+- **Campaign visibility**
+- **Lead-ad ingestion**
+- **CRM audiences**
+- **Offline/server conversions**
+- **Spend/performance sync**
+- **Attribution**
 
 ### Observed domain and transport source evidence
 

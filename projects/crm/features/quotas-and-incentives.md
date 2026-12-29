@@ -104,24 +104,22 @@ The Quotas and Incentives module owns Quotas, ramps, crediting, splits, territor
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Quotas** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quotas`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ramps** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ramps`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Crediting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `crediting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Splits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `splits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Territories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `territories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attainment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attainment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Commission plans** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commission plans`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Accelerators** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accelerators`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Disputes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disputes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payroll/export adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payroll/export adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Quotas**
+- **Ramps**
+- **Crediting**
+- **Splits**
+- **Territories**
+- **Attainment**
+- **Commission plans**
+- **Accelerators**
+- **Adjustments**
+- **Disputes**
+- **Approvals**
+- **Payroll/export adapters**
 
 ### Technology delivery matrix
 

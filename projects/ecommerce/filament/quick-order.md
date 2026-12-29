@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **SKU/name entry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Matrix ordering:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CSV upload:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Availability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Saved/requisition lists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bulk cart add:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `SKU/name entry`, `Matrix ordering`, `CSV upload`, `Validation`, `Availability`, `Saved/requisition lists`, `Bulk cart add`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `sku-name-entry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `matrix-ordering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `csv-upload`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `availability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `saved-requisition-lists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bulk-cart-add`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-quick-order-filament`](https://github.com/liberusoftware/module-ecommerce-quick-order-filament) (`liberusoftware/ecommerce-quick-order-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/quick-order.md) · [API plan](../api/quick-order.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **SKU/name entry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sku/name entry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Matrix ordering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `matrix ordering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CSV upload** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `csv upload`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Saved/requisition lists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `saved/requisition lists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bulk cart add** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bulk cart add`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **SKU/name entry**
+- **Matrix ordering**
+- **CSV upload**
+- **Validation**
+- **Availability**
+- **Saved/requisition lists**
+- **Bulk cart add**
 
 ### Observed domain and transport source evidence
 

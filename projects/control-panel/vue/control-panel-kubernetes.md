@@ -18,17 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Clusters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Nodes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Namespaces:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **RBAC:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Workloads:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Ingress:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Helm:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Storage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Autoscaling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Upgrades:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Multi-cluster views:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Clusters`, `Nodes`, `Namespaces`, `RBAC`, `Workloads`, `Ingress`, `Helm`, `Storage`, `Autoscaling`, `Upgrades`, `Multi-cluster views`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `clusters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `nodes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `namespaces`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `rbac`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `workloads`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `ingress`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `helm`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `storage`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `autoscaling`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `upgrades`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `multi-cluster-views`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-control-panel-kubernetes-vue-inertia`](https://github.com/liberusoftware/module-control-panel-kubernetes-vue-inertia) (`@liberusoftware/module-control-panel-kubernetes-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/control-panel-kubernetes.md) · [Core plan](../core/control-panel-kubernetes.md) · [API plan](../api/control-panel-kubernetes.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Clusters** | Render `clusters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Nodes** | Render `nodes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Namespaces** | Render `namespaces` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **RBAC** | Render `rbac` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Workloads** | Render `workloads` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Ingress** | Render `ingress` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Helm** | Render `helm` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Storage** | Render `storage` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Autoscaling** | Render `autoscaling` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Upgrades** | Render `upgrades` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Multi-cluster views** | Render `multi-cluster views` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Clusters**
+- **Nodes**
+- **Namespaces**
+- **RBAC**
+- **Workloads**
+- **Ingress**
+- **Helm**
+- **Storage**
+- **Autoscaling**
+- **Upgrades**
+- **Multi-cluster views**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **MRR/ARR:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Churn:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Aging:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Revenue:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Usage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provisioning:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Collection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider metrics:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `MRR/ARR`, `Churn`, `Aging`, `Revenue`, `Tax`, `Usage`, `Provisioning`, `Collection`, `Provider metrics`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `mrr-arr`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `churn`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `aging`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `revenue`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `usage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provisioning`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `collection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-metrics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/reporting.md)) |
 | Capability Nuxt module skeleton | [`module-billing-reporting-nuxt`](https://github.com/liberusoftware/module-billing-reporting-nuxt) (`@liberusoftware/module-billing-reporting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **MRR/ARR** | Expose composable and Vue 3 component for `mrr/arr` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Churn** | Expose composable and Vue 3 component for `churn` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Aging** | Expose composable and Vue 3 component for `aging` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Revenue** | Expose composable and Vue 3 component for `revenue` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Tax** | Expose composable and Vue 3 component for `tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Usage** | Expose composable and Vue 3 component for `usage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Provisioning** | Expose composable and Vue 3 component for `provisioning` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Collection** | Expose composable and Vue 3 component for `collection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Provider metrics** | Expose composable and Vue 3 component for `provider metrics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **MRR/ARR**
+- **Churn**
+- **Aging**
+- **Revenue**
+- **Tax**
+- **Usage**
+- **Provisioning**
+- **Collection**
+- **Provider metrics**
 
 ### Observed domain and transport source evidence
 

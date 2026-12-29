@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Design styles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Furniture placement:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Room layouts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Materials and lighting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Public templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Thumbnail uploads:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **VR exports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Design styles`, `Furniture placement`, `Room layouts`, `Materials and lighting`, `Public templates`, `Thumbnail uploads`, `VR exports`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `design-styles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `furniture-placement`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `room-layouts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `materials-and-lighting`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `public-templates`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `thumbnail-uploads`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `vr-exports`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-real-estate-vr-design-vue-inertia`](https://github.com/liberusoftware/module-real-estate-vr-design-vue-inertia) (`@liberusoftware/module-real-estate-vr-design-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/real-estate-vr-design.md) · [Core plan](../core/real-estate-vr-design.md) · [API plan](../api/real-estate-vr-design.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Design styles** | Render `design styles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Furniture placement** | Render `furniture placement` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Room layouts** | Render `room layouts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Materials and lighting** | Render `materials and lighting` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Public templates** | Render `public templates` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Thumbnail uploads** | Render `thumbnail uploads` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **VR exports** | Render `vr exports` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Design styles**
+- **Furniture placement**
+- **Room layouts**
+- **Materials and lighting**
+- **Public templates**
+- **Thumbnail uploads**
+- **VR exports**
 
 ### Observed domain and transport source evidence
 

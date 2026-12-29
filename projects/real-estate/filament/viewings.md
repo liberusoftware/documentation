@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Availability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Booking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confirmation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accompaniment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reminders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Feedback:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **No-shows:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Availability`, `Booking`, `Confirmation`, `Access`, `Accompaniment`, `Reminders`, `Feedback`, `No-shows`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `availability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `booking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confirmation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accompaniment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reminders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `feedback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `no-shows`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-viewings-filament`](https://github.com/liberusoftware/module-real-estate-viewings-filament) (`liberusoftware/real-estate-viewings-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/viewings.md) · [API plan](../api/viewings.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Availability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Booking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `booking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confirmation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confirmation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accompaniment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accompaniment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reminders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reminders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Feedback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `feedback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **No-shows** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `no-shows`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Availability**
+- **Booking**
+- **Confirmation**
+- **Access**
+- **Accompaniment**
+- **Reminders**
+- **Feedback**
+- **No-shows**
 
 ### Observed domain and transport source evidence
 

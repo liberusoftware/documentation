@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Provider usage imports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Wallets/credits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Threshold reloads:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost/markup rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Client charges:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Billing/Accounting handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider usage imports`, `Wallets/credits`, `Threshold reloads`, `Cost/markup rules`, `Client charges`, `Exceptions`, `Reconciliation`, `Billing/Accounting handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `provider-usage-imports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `wallets-credits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `threshold-reloads`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-markup-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `client-charges`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `billing-accounting-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-usage-wallet-and-rebilling-filament`](https://github.com/liberusoftware/module-crm-usage-wallet-and-rebilling-filament) (`liberusoftware/crm-usage-wallet-and-rebilling-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/usage-wallet-and-rebilling.md) · [API plan](../api/usage-wallet-and-rebilling.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Provider usage imports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider usage imports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Wallets/credits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `wallets/credits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Threshold reloads** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `threshold reloads`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost/markup rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost/markup rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Client charges** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `client charges`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Billing/Accounting handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `billing/accounting handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider usage imports**
+- **Wallets/credits**
+- **Threshold reloads**
+- **Cost/markup rules**
+- **Client charges**
+- **Exceptions**
+- **Reconciliation**
+- **Billing/Accounting handoff**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Case classification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Knowledge retrieval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Response drafts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Resolution plans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tool use:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Confidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Escalation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quality review:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Case classification`, `Knowledge retrieval`, `Response drafts`, `Resolution plans`, `Tool use`, `Confidence`, `Escalation`, `Quality review`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `case-classification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `knowledge-retrieval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `response-drafts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `resolution-plans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tool-use`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `confidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `escalation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quality-review`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-service-agent.md) · [API plan](../api/crm-service-agent.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Case classification** | Expose a focused Livewire 4 component and namespaced Blade default view for `case classification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Knowledge retrieval** | Expose a focused Livewire 4 component and namespaced Blade default view for `knowledge retrieval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Response drafts** | Expose a focused Livewire 4 component and namespaced Blade default view for `response drafts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Resolution plans** | Expose a focused Livewire 4 component and namespaced Blade default view for `resolution plans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tool use** | Expose a focused Livewire 4 component and namespaced Blade default view for `tool use` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Confidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `confidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Escalation** | Expose a focused Livewire 4 component and namespaced Blade default view for `escalation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quality review** | Expose a focused Livewire 4 component and namespaced Blade default view for `quality review` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Case classification**
+- **Knowledge retrieval**
+- **Response drafts**
+- **Resolution plans**
+- **Tool use**
+- **Confidence**
+- **Escalation**
+- **Quality review**
 
 ### Observed domain and transport source evidence
 

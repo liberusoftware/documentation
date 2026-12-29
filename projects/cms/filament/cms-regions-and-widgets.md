@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Theme regions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reusable widgets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Placement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ordering:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Visibility by route/context/audience:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Caching:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Theme regions`, `Reusable widgets`, `Placement`, `Ordering`, `Visibility by route/context/audience`, `Schedules`, `Caching`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `theme-regions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reusable-widgets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `placement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ordering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `visibility-by-route-context-audience`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `caching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-regions-and-widgets-filament`](https://github.com/liberusoftware/module-cms-regions-and-widgets-filament) (`liberusoftware/cms-regions-and-widgets-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-regions-and-widgets.md) · [API plan](../api/cms-regions-and-widgets.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Theme regions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `theme regions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reusable widgets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reusable widgets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Placement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `placement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ordering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ordering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Visibility by route/context/audience** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `visibility by route/context/audience`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Caching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `caching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme regions**
+- **Reusable widgets**
+- **Placement**
+- **Ordering**
+- **Visibility by route/context/audience**
+- **Schedules**
+- **Caching**
 
 ### Observed domain and transport source evidence
 

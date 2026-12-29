@@ -100,22 +100,20 @@ The Forecasting module owns Forecast categories, rollups, manager adjustments, c
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Forecast categories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `forecast categories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollups** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollups`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Manager adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `manager adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Commit/best-case/pipeline views** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commit/best-case/pipeline views`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Coverage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `coverage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Trend** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `trend`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scenario** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scenario`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **History** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Accuracy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accuracy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Submission workflow** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `submission workflow`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Forecast categories**
+- **Rollups**
+- **Manager adjustments**
+- **Commit/best-case/pipeline views**
+- **Coverage**
+- **Trend**
+- **Scenario**
+- **History**
+- **Accuracy**
+- **Submission workflow**
 
 ### Technology delivery matrix
 

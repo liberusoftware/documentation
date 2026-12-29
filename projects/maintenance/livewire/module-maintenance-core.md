@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Organizations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Service settings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statuses:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Numbering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Priorities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Organizations`, `Service settings`, `Statuses`, `Numbering`, `Priorities`, `Shared events`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `organizations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `service-settings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statuses`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `numbering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `priorities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-maintenance-core.md) · [API plan](../api/module-maintenance-core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Organizations** | Expose a focused Livewire 4 component and namespaced Blade default view for `organizations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Service settings** | Expose a focused Livewire 4 component and namespaced Blade default view for `service settings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statuses** | Expose a focused Livewire 4 component and namespaced Blade default view for `statuses` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Numbering** | Expose a focused Livewire 4 component and namespaced Blade default view for `numbering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Priorities** | Expose a focused Livewire 4 component and namespaced Blade default view for `priorities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared events** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Organizations**
+- **Service settings**
+- **Statuses**
+- **Numbering**
+- **Priorities**
+- **Shared events**
 
 ### Observed domain and transport source evidence
 

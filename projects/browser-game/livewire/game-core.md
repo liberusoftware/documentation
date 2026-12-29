@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Worlds/shards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Game clock:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rulesets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Content versions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Feature flags:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maintenance state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Worlds/shards`, `Game clock`, `Rulesets`, `Content versions`, `Feature flags`, `Maintenance state`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `worlds-shards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `game-clock`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rulesets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `content-versions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `feature-flags`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maintenance-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/game-core.md) · [API plan](../api/game-core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Worlds/shards** | Expose a focused Livewire 4 component and namespaced Blade default view for `worlds/shards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Game clock** | Expose a focused Livewire 4 component and namespaced Blade default view for `game clock` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rulesets** | Expose a focused Livewire 4 component and namespaced Blade default view for `rulesets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Content versions** | Expose a focused Livewire 4 component and namespaced Blade default view for `content versions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Feature flags** | Expose a focused Livewire 4 component and namespaced Blade default view for `feature flags` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maintenance state** | Expose a focused Livewire 4 component and namespaced Blade default view for `maintenance state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Worlds/shards**
+- **Game clock**
+- **Rulesets**
+- **Content versions**
+- **Feature flags**
+- **Maintenance state**
 
 ### Observed domain and transport source evidence
 

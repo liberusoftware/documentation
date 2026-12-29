@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Individual/team/company goals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Activity/outcome targets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scorecards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Leaderboards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reviews:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Coaching plans:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Performance history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Individual/team/company goals`, `Activity/outcome targets`, `Scorecards`, `Leaderboards`, `Reviews`, `Coaching plans`, `Performance history`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `individual-team-company-goals`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `activity-outcome-targets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `scorecards`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `leaderboards`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reviews`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `coaching-plans`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `performance-history`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-goals-and-performance-vue-inertia`](https://github.com/liberusoftware/module-crm-goals-and-performance-vue-inertia) (`@liberusoftware/module-crm-goals-and-performance-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/goals-and-performance.md) · [Core plan](../core/goals-and-performance.md) · [API plan](../api/goals-and-performance.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Individual/team/company goals** | Render `individual/team/company goals` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Activity/outcome targets** | Render `activity/outcome targets` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Scorecards** | Render `scorecards` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Leaderboards** | Render `leaderboards` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reviews** | Render `reviews` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Coaching plans** | Render `coaching plans` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Performance history** | Render `performance history` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Individual/team/company goals**
+- **Activity/outcome targets**
+- **Scorecards**
+- **Leaderboards**
+- **Reviews**
+- **Coaching plans**
+- **Performance history**
 
 ### Observed domain and transport source evidence
 

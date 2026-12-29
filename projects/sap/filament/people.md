@@ -66,19 +66,18 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Capability Filament package | [`module-sap-people-filament`](https://github.com/liberusoftware/module-sap-people-filament) (`liberusoftware/sap-people-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/people.md) · [API plan](../api/people.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Workforce records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `workforce records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recruitment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recruitment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Onboarding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `onboarding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Skills** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `skills`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Absence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `absence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Performance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `performance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Learning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `learning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compensation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compensation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payroll interfaces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payroll interfaces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Workforce records**
+- **Recruitment**
+- **Onboarding**
+- **Skills**
+- **Absence**
+- **Performance**
+- **Learning**
+- **Compensation**
+- **Payroll interfaces**
 
 ### Observed domain and transport source evidence
 

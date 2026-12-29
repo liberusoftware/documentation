@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Partner opportunities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Shared pipelines:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Referrals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reseller pricing references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quotes/orders handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Commissions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Forecasts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Partner portal:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Partner opportunities`, `Shared pipelines`, `Referrals`, `Reseller pricing references`, `Quotes/orders handoff`, `Commissions`, `Forecasts`, `Partner portal`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `partner-opportunities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `shared-pipelines`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `referrals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reseller-pricing-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quotes-orders-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `commissions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `forecasts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `partner-portal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-channel-sales.md)) |
 | Capability Nuxt module skeleton | [`module-crm-channel-sales-nuxt`](https://github.com/liberusoftware/module-crm-channel-sales-nuxt) (`@liberusoftware/module-crm-channel-sales-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Partner opportunities** | Expose composable and Vue 3 component for `partner opportunities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Shared pipelines** | Expose composable and Vue 3 component for `shared pipelines` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Referrals** | Expose composable and Vue 3 component for `referrals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reseller pricing references** | Expose composable and Vue 3 component for `reseller pricing references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Quotes/orders handoff** | Expose composable and Vue 3 component for `quotes/orders handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Commissions** | Expose composable and Vue 3 component for `commissions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Forecasts** | Expose composable and Vue 3 component for `forecasts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Partner portal** | Expose composable and Vue 3 component for `partner portal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-channel-sales.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Partner opportunities**
+- **Shared pipelines**
+- **Referrals**
+- **Reseller pricing references**
+- **Quotes/orders handoff**
+- **Commissions**
+- **Forecasts**
+- **Partner portal**
 
 ### Observed domain and transport source evidence
 

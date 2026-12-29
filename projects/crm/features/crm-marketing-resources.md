@@ -88,19 +88,17 @@ The Crm Marketing Resources module owns crm marketing resources domain behavior.
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Brand kits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `brand kits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reusable content blocks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reusable content blocks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Campaign files** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `campaign files`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Usage rights** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `usage rights`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CMS/media references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cms/media references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Brand kits**
+- **Reusable content blocks**
+- **Campaign files**
+- **Templates**
+- **Approvals**
+- **Usage rights**
+- **CMS/media references**
 
 ### Technology delivery matrix
 

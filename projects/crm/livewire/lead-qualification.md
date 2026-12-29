@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Lifecycle stages:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fit/engagement scoring:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **MQL/PQL/SQL/service-qualified rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Qualification frameworks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Disqualification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Nurture:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conversion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Lifecycle stages`, `Fit/engagement scoring`, `MQL/PQL/SQL/service-qualified rules`, `Qualification frameworks`, `Disqualification`, `Nurture`, `Conversion`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `lifecycle-stages`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fit-engagement-scoring`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `mql-pql-sql-service-qualified-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `qualification-frameworks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `disqualification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `nurture`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conversion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/lead-qualification.md) · [API plan](../api/lead-qualification.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Lifecycle stages** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle stages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fit/engagement scoring** | Expose a focused Livewire 4 component and namespaced Blade default view for `fit/engagement scoring` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **MQL/PQL/SQL/service-qualified rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `mql/pql/sql/service-qualified rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Qualification frameworks** | Expose a focused Livewire 4 component and namespaced Blade default view for `qualification frameworks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Disqualification** | Expose a focused Livewire 4 component and namespaced Blade default view for `disqualification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Nurture** | Expose a focused Livewire 4 component and namespaced Blade default view for `nurture` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lifecycle stages**
+- **Fit/engagement scoring**
+- **MQL/PQL/SQL/service-qualified rules**
+- **Qualification frameworks**
+- **Disqualification**
+- **Nurture**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

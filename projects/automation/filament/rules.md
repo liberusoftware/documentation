@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Typed conditions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expressions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Simulation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reusable decision tables:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Typed conditions`, `Expressions`, `Validation`, `Simulation`, `Reusable decision tables`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `typed-conditions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expressions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `simulation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reusable-decision-tables`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-automation-rules-filament`](https://github.com/liberusoftware/module-automation-rules-filament) (`liberusoftware/automation-rules-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/rules.md) · [API plan](../api/rules.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Typed conditions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed conditions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expressions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expressions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Simulation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `simulation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reusable decision tables** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reusable decision tables`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Typed conditions**
+- **Expressions**
+- **Validation**
+- **Simulation**
+- **Reusable decision tables**
 
 ### Observed domain and transport source evidence
 

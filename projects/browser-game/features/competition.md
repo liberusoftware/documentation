@@ -94,19 +94,17 @@ The Competition module owns PvP modes, matchmaking, seasons, rankings, leaderboa
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **PvP modes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pvp modes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Matchmaking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `matchmaking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Seasons** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `seasons`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rankings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rankings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Leaderboards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `leaderboards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rewards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rewards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Anti-collusion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `anti-collusion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **PvP modes**
+- **Matchmaking**
+- **Seasons**
+- **Rankings**
+- **Leaderboards**
+- **Rewards**
+- **Anti-collusion**
 
 ### Technology delivery matrix
 

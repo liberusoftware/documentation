@@ -19,12 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **AffiliateProgramContract and attribution window DTOs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **ReferralAttributionContract and signed touch tokens:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **ConversionRecorderContract and idempotent clawbacks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CommissionCalculatorContract and tiered rate rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **FraudAndSelfReferralPolicyContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PayoutSettlementContract and RewardFulfillmentContract:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `AffiliateProgramContract and attribution window DTOs`, `ReferralAttributionContract and signed touch tokens`, `ConversionRecorderContract and idempotent clawbacks`, `CommissionCalculatorContract and tiered rate rules`, `FraudAndSelfReferralPolicyContract`, `PayoutSettlementContract and RewardFulfillmentContract`.
 
 ## 3. Filament 5 implementation
 
@@ -35,12 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `affiliateprogramcontract-and-attribution-window-dtos`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `referralattributioncontract-and-signed-touch-tokens`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversionrecordercontract-and-idempotent-clawbacks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `commissioncalculatorcontract-and-tiered-rate-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fraudandselfreferralpolicycontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payoutsettlementcontract-and-rewardfulfillmentcontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -57,16 +47,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-affiliate-contracts-filament` (`liberusoftware/affiliate-contracts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/affiliate-contracts.md) · [API plan](../api/affiliate-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **AffiliateProgramContract and attribution window DTOs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `affiliateprogramcontract and attribution window dtos`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **ReferralAttributionContract and signed touch tokens** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `referralattributioncontract and signed touch tokens`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **ConversionRecorderContract and idempotent clawbacks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversionrecordercontract and idempotent clawbacks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CommissionCalculatorContract and tiered rate rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `commissioncalculatorcontract and tiered rate rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **FraudAndSelfReferralPolicyContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fraudandselfreferralpolicycontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PayoutSettlementContract and RewardFulfillmentContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payoutsettlementcontract and rewardfulfillmentcontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **AffiliateProgramContract and attribution window DTOs**
+- **ReferralAttributionContract and signed touch tokens**
+- **ConversionRecorderContract and idempotent clawbacks**
+- **CommissionCalculatorContract and tiered rate rules**
+- **FraudAndSelfReferralPolicyContract**
+- **PayoutSettlementContract and RewardFulfillmentContract**
 
 ### Observed domain and transport source evidence
 

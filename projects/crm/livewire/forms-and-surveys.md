@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Drag-and-drop schemas:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conditional fields:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Progressive profiling:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Spam controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Hidden attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Embedding:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Submissions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Follow-up:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Drag-and-drop schemas`, `Conditional fields`, `Progressive profiling`, `Validation`, `Spam controls`, `Consent`, `Hidden attribution`, `Embedding`, `Submissions`, `Follow-up`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `drag-and-drop-schemas`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conditional-fields`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `progressive-profiling`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `spam-controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hidden-attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `embedding`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `submissions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `follow-up`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/forms-and-surveys.md) · [API plan](../api/forms-and-surveys.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Drag-and-drop schemas** | Expose a focused Livewire 4 component and namespaced Blade default view for `drag-and-drop schemas` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conditional fields** | Expose a focused Livewire 4 component and namespaced Blade default view for `conditional fields` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Progressive profiling** | Expose a focused Livewire 4 component and namespaced Blade default view for `progressive profiling` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Spam controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `spam controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Hidden attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `hidden attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Embedding** | Expose a focused Livewire 4 component and namespaced Blade default view for `embedding` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Submissions** | Expose a focused Livewire 4 component and namespaced Blade default view for `submissions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Follow-up** | Expose a focused Livewire 4 component and namespaced Blade default view for `follow-up` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Drag-and-drop schemas**
+- **Conditional fields**
+- **Progressive profiling**
+- **Validation**
+- **Spam controls**
+- **Consent**
+- **Hidden attribution**
+- **Embedding**
+- **Submissions**
+- **Follow-up**
 
 ### Observed domain and transport source evidence
 

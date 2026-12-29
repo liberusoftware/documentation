@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Leads inbox:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Manual/import/API capture:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Forms:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Surveys:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **QR codes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Chat:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Calls:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Advertisements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Referrals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Source metadata:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Leads inbox`, `Manual/import/API capture`, `Forms`, `Surveys`, `QR codes`, `Chat`, `Calls`, `Advertisements`, `Events`, `Referrals`, `Source metadata`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `leads-inbox`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `manual-import-api-capture`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `forms`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `surveys`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `qr-codes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `chat`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `calls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `advertisements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `referrals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `source-metadata`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-lead-capture.md)) |
 | Capability Nuxt module skeleton | [`module-crm-lead-capture-nuxt`](https://github.com/liberusoftware/module-crm-lead-capture-nuxt) (`@liberusoftware/module-crm-lead-capture-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Leads inbox** | Expose composable and Vue 3 component for `leads inbox` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Manual/import/API capture** | Expose composable and Vue 3 component for `manual/import/api capture` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Forms** | Expose composable and Vue 3 component for `forms` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Surveys** | Expose composable and Vue 3 component for `surveys` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **QR codes** | Expose composable and Vue 3 component for `qr codes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Chat** | Expose composable and Vue 3 component for `chat` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Calls** | Expose composable and Vue 3 component for `calls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Advertisements** | Expose composable and Vue 3 component for `advertisements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Events** | Expose composable and Vue 3 component for `events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Referrals** | Expose composable and Vue 3 component for `referrals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Source metadata** | Expose composable and Vue 3 component for `source metadata` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-lead-capture.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Leads inbox**
+- **Manual/import/API capture**
+- **Forms**
+- **Surveys**
+- **QR codes**
+- **Chat**
+- **Calls**
+- **Advertisements**
+- **Events**
+- **Referrals**
+- **Source metadata**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Catalog/cart rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conditions/actions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Priorities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stacking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exclusivity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Usage budgets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Effective dates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Simulation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Explanation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Catalog/cart rules`, `Conditions/actions`, `Priorities`, `Stacking`, `Exclusivity`, `Usage budgets`, `Effective dates`, `Simulation`, `Explanation`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `catalog-cart-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conditions-actions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `priorities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stacking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exclusivity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `usage-budgets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `effective-dates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `simulation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `explanation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/pricing-rules.md) · [API plan](../api/pricing-rules.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Catalog/cart rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `catalog/cart rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conditions/actions** | Expose a focused Livewire 4 component and namespaced Blade default view for `conditions/actions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Priorities** | Expose a focused Livewire 4 component and namespaced Blade default view for `priorities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stacking** | Expose a focused Livewire 4 component and namespaced Blade default view for `stacking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exclusivity** | Expose a focused Livewire 4 component and namespaced Blade default view for `exclusivity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Usage budgets** | Expose a focused Livewire 4 component and namespaced Blade default view for `usage budgets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Effective dates** | Expose a focused Livewire 4 component and namespaced Blade default view for `effective dates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Simulation** | Expose a focused Livewire 4 component and namespaced Blade default view for `simulation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Explanation** | Expose a focused Livewire 4 component and namespaced Blade default view for `explanation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Catalog/cart rules**
+- **Conditions/actions**
+- **Priorities**
+- **Stacking**
+- **Exclusivity**
+- **Usage budgets**
+- **Effective dates**
+- **Simulation**
+- **Explanation**
 
 ### Observed domain and transport source evidence
 

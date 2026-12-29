@@ -18,10 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Genealogy gamification points:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Genealogy gamification achievements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Genealogy gamification progress:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Genealogy gamification leaderboard:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Genealogy gamification points`, `Genealogy gamification achievements`, `Genealogy gamification progress`, `Genealogy gamification leaderboard`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -32,10 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `genealogy-gamification-points`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `genealogy-gamification-achievements`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `genealogy-gamification-progress`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `genealogy-gamification-leaderboard`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -78,14 +72,13 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-genealogy-gamification-vue-inertia`](https://github.com/liberusoftware/module-genealogy-gamification-vue-inertia) (`@liberusoftware/module-genealogy-gamification-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/genealogy-gamification.md) · [Core plan](../core/genealogy-gamification.md) · [API plan](../api/genealogy-gamification.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Genealogy gamification points** | Render `genealogy gamification points` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Genealogy gamification achievements** | Render `genealogy gamification achievements` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Genealogy gamification progress** | Render `genealogy gamification progress` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Genealogy gamification leaderboard** | Render `genealogy gamification leaderboard` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Genealogy gamification points**
+- **Genealogy gamification achievements**
+- **Genealogy gamification progress**
+- **Genealogy gamification leaderboard**
 
 ### Observed domain and transport source evidence
 

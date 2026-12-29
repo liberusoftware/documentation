@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Editorial workspaces:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Role-aware navigation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Saved views and filters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bulk editorial actions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Activity and status widgets:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Editorial workspaces`, `Role-aware navigation`, `Saved views and filters`, `Bulk editorial actions`, `Activity and status widgets`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `editorial-workspaces`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `role-aware-navigation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `saved-views-and-filters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bulk-editorial-actions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `activity-and-status-widgets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-admin-filament`](https://github.com/liberusoftware/module-cms-admin-filament) (`liberusoftware/cms-admin-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-admin.md) · [API plan](../api/module-cms-admin.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Editorial workspaces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `editorial workspaces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Role-aware navigation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `role-aware navigation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Saved views and filters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `saved views and filters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bulk editorial actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bulk editorial actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Activity and status widgets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `activity and status widgets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Editorial workspaces**
+- **Role-aware navigation**
+- **Saved views and filters**
+- **Bulk editorial actions**
+- **Activity and status widgets**
 
 ### Observed domain and transport source evidence
 

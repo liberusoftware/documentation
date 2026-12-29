@@ -18,10 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **VoIP/SMS service inventory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Number lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Usage/rating imports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `VoIP/SMS service inventory`, `Number lifecycle`, `Usage/rating imports`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -32,10 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `voip-sms-service-inventory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `number-lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `usage-rating-imports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -58,14 +52,13 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-communications-filament`](https://github.com/liberusoftware/module-billing-communications-filament) (`liberusoftware/billing-communications-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/communications.md) · [API plan](../api/communications.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **VoIP/SMS service inventory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `voip/sms service inventory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Number lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `number lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Usage/rating imports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `usage/rating imports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **VoIP/SMS service inventory**
+- **Number lifecycle**
+- **Usage/rating imports**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

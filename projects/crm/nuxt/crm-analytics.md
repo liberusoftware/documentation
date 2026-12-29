@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Governed datasets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dashboards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pivots:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Funnels:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cohorts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Goals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Row-level access:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Metric lineage:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed datasets`, `Dashboards`, `Reports`, `Pivots`, `Funnels`, `Cohorts`, `Goals`, `Schedules`, `Exports`, `Row-level access`, `Metric lineage`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `governed-datasets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dashboards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pivots`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `funnels`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cohorts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `goals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `row-level-access`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `metric-lineage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-analytics.md)) |
 | Capability Nuxt module skeleton | [`module-crm-analytics-nuxt`](https://github.com/liberusoftware/module-crm-analytics-nuxt) (`@liberusoftware/module-crm-analytics-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Governed datasets** | Expose composable and Vue 3 component for `governed datasets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Dashboards** | Expose composable and Vue 3 component for `dashboards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reports** | Expose composable and Vue 3 component for `reports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Pivots** | Expose composable and Vue 3 component for `pivots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Funnels** | Expose composable and Vue 3 component for `funnels` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Cohorts** | Expose composable and Vue 3 component for `cohorts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Goals** | Expose composable and Vue 3 component for `goals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Schedules** | Expose composable and Vue 3 component for `schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Exports** | Expose composable and Vue 3 component for `exports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Row-level access** | Expose composable and Vue 3 component for `row-level access` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Metric lineage** | Expose composable and Vue 3 component for `metric lineage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-analytics.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed datasets**
+- **Dashboards**
+- **Reports**
+- **Pivots**
+- **Funnels**
+- **Cohorts**
+- **Goals**
+- **Schedules**
+- **Exports**
+- **Row-level access**
+- **Metric lineage**
 
 ### Observed domain and transport source evidence
 

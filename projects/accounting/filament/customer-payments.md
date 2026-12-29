@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Receipts and online payment links via payment-contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gateway/bank references and provider provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deposits and undeposited funds clearing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocations and partial/overpayments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refunds and chargeback adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation with merchant settlements:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receipts and online payment links via payment-contracts`, `Gateway/bank references and provider provenance`, `Deposits and undeposited funds clearing`, `Allocations and partial/overpayments`, `Refunds and chargeback adjustments`, `Reconciliation with merchant settlements`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `receipts-and-online-payment-links-via-payment-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gateway-bank-references-and-provider-provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deposits-and-undeposited-funds-clearing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocations-and-partial-overpayments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refunds-and-chargeback-adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation-with-merchant-settlements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-customer-payments-filament`](https://github.com/liberusoftware/module-accounting-customer-payments-filament) (`liberusoftware/accounting-customer-payments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/customer-payments.md) · [API plan](../api/customer-payments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Receipts and online payment links via payment-contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipts and online payment links via payment-contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gateway/bank references and provider provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gateway/bank references and provider provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deposits and undeposited funds clearing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deposits and undeposited funds clearing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocations and partial/overpayments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocations and partial/overpayments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refunds and chargeback adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refunds and chargeback adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation with merchant settlements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation with merchant settlements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipts and online payment links via payment-contracts**
+- **Gateway/bank references and provider provenance**
+- **Deposits and undeposited funds clearing**
+- **Allocations and partial/overpayments**
+- **Refunds and chargeback adjustments**
+- **Reconciliation with merchant settlements**
 
 ### Observed domain and transport source evidence
 

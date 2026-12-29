@@ -31,19 +31,18 @@ Verify routing cycle detection, solo behavior, channel layouts and delay compens
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/mixer-routing.md)) |
 | Capability Nuxt module skeleton | [`module-music-mixer-routing-nuxt`](https://github.com/liberusoftware/module-music-mixer-routing-nuxt) (`@liberusoftware/module-music-mixer-routing-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Channels** | Expose composable and Vue 3 component for `channels` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Buses** | Expose composable and Vue 3 component for `buses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Sends** | Expose composable and Vue 3 component for `sends` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Sidechains** | Expose composable and Vue 3 component for `sidechains` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Pan** | Expose composable and Vue 3 component for `pan` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Gain** | Expose composable and Vue 3 component for `gain` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Groups** | Expose composable and Vue 3 component for `groups` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Solo/mute** | Expose composable and Vue 3 component for `solo/mute` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Routing snapshots** | Expose composable and Vue 3 component for `routing snapshots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/mixer-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Channels**
+- **Buses**
+- **Sends**
+- **Sidechains**
+- **Pan**
+- **Gain**
+- **Groups**
+- **Solo/mute**
+- **Routing snapshots**
 
 ### Observed domain and transport source evidence
 

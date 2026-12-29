@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Theme discovery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **View overrides:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Safe asset directives:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preferences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Panel palettes:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Theme discovery`, `View overrides`, `Safe asset directives`, `Preferences`, `Panel palettes`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `theme-discovery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `view-overrides`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `safe-asset-directives`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preferences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `panel-palettes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-theme-support-filament`](https://github.com/liberusoftware/module-theme-support-filament) (`liberusoftware/theme-support-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/theme-support.md) · [API plan](../api/theme-support.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Theme discovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `theme discovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **View overrides** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `view overrides`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Safe asset directives** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `safe asset directives`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preferences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preferences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Panel palettes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `panel palettes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme discovery**
+- **View overrides**
+- **Safe asset directives**
+- **Preferences**
+- **Panel palettes**
 
 ### Observed domain and transport source evidence
 

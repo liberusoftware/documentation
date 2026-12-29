@@ -89,20 +89,18 @@ The Module Cms Site Recipes module owns module cms site recipes domain behavior.
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Versioned bundles of modules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versioned bundles of modules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Configuration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `configuration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Content types** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `content types`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Workflows** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workflows`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Menus** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `menus`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Blocks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `blocks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Themes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `themes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Starter content** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `starter content`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Versioned bundles of modules**
+- **Configuration**
+- **Content types**
+- **Workflows**
+- **Menus**
+- **Blocks**
+- **Themes**
+- **Starter content**
 
 ### Technology delivery matrix
 

@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Role-specific KPIs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Widgets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Periods:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dimensions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Targets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drill-through:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Refresh status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sharing:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Role-specific KPIs`, `Widgets`, `Periods`, `Dimensions`, `Targets`, `Drill-through`, `Refresh status`, `Sharing`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `role-specific-kpis`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `widgets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `periods`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dimensions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `targets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drill-through`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `refresh-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sharing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-dashboards.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-dashboards-nuxt`](https://github.com/liberusoftware/module-accounting-dashboards-nuxt) (`@liberusoftware/module-accounting-dashboards-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Role-specific KPIs** | Expose composable and Vue 3 component for `role-specific kpis` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Widgets** | Expose composable and Vue 3 component for `widgets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Periods** | Expose composable and Vue 3 component for `periods` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Dimensions** | Expose composable and Vue 3 component for `dimensions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Targets** | Expose composable and Vue 3 component for `targets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Drill-through** | Expose composable and Vue 3 component for `drill-through` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Refresh status** | Expose composable and Vue 3 component for `refresh status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Sharing** | Expose composable and Vue 3 component for `sharing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-dashboards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Role-specific KPIs**
+- **Widgets**
+- **Periods**
+- **Dimensions**
+- **Targets**
+- **Drill-through**
+- **Refresh status**
+- **Sharing**
 
 ### Observed domain and transport source evidence
 

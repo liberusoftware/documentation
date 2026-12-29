@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Catalog/cart rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Conditions/actions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Priorities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stacking:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exclusivity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Usage budgets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Effective dates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Simulation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Explanation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Catalog/cart rules`, `Conditions/actions`, `Priorities`, `Stacking`, `Exclusivity`, `Usage budgets`, `Effective dates`, `Simulation`, `Explanation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `catalog-cart-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conditions-actions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `priorities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stacking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exclusivity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `usage-budgets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `effective-dates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `simulation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `explanation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/pricing-rules.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-pricing-rules-nuxt`](https://github.com/liberusoftware/module-ecommerce-pricing-rules-nuxt) (`@liberusoftware/module-ecommerce-pricing-rules-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Catalog/cart rules** | Expose composable and Vue 3 component for `catalog/cart rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Conditions/actions** | Expose composable and Vue 3 component for `conditions/actions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Priorities** | Expose composable and Vue 3 component for `priorities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Stacking** | Expose composable and Vue 3 component for `stacking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Exclusivity** | Expose composable and Vue 3 component for `exclusivity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Usage budgets** | Expose composable and Vue 3 component for `usage budgets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Effective dates** | Expose composable and Vue 3 component for `effective dates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Simulation** | Expose composable and Vue 3 component for `simulation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Explanation** | Expose composable and Vue 3 component for `explanation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pricing-rules.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Catalog/cart rules**
+- **Conditions/actions**
+- **Priorities**
+- **Stacking**
+- **Exclusivity**
+- **Usage budgets**
+- **Effective dates**
+- **Simulation**
+- **Explanation**
 
 ### Observed domain and transport source evidence
 

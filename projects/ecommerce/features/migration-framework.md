@@ -100,22 +100,20 @@ The Migration Framework module owns WooCommerce, Magento/Adobe Commerce, Shopify
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **WooCommerce** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `woocommerce`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Magento/Adobe Commerce** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `magento/adobe commerce`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shopify** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shopify`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Generic source adapters with mappings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `generic source adapters with mappings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dry run** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dry run`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Batches** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `batches`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Resume** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `resume`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Media** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `media`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Redirects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `redirects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **WooCommerce**
+- **Magento/Adobe Commerce**
+- **Shopify**
+- **Generic source adapters with mappings**
+- **Dry run**
+- **Batches**
+- **Resume**
+- **Media**
+- **Redirects**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Funds/campaigns:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **One-time/recurring gifts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suggested/custom amount:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Donor preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Receipts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Anonymity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CRM/accounting references:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Funds/campaigns`, `One-time/recurring gifts`, `Suggested/custom amount`, `Donor preferences`, `Receipts`, `Anonymity`, `CRM/accounting references`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `funds-campaigns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `one-time-recurring-gifts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suggested-custom-amount`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `donor-preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `receipts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `anonymity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `crm-accounting-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/donations.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-donations-nuxt`](https://github.com/liberusoftware/module-ecommerce-donations-nuxt) (`@liberusoftware/module-ecommerce-donations-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Funds/campaigns** | Expose composable and Vue 3 component for `funds/campaigns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/donations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **One-time/recurring gifts** | Expose composable and Vue 3 component for `one-time/recurring gifts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/donations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Suggested/custom amount** | Expose composable and Vue 3 component for `suggested/custom amount` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/donations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Donor preferences** | Expose composable and Vue 3 component for `donor preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/donations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Receipts** | Expose composable and Vue 3 component for `receipts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/donations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Anonymity** | Expose composable and Vue 3 component for `anonymity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/donations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **CRM/accounting references** | Expose composable and Vue 3 component for `crm/accounting references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/donations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Funds/campaigns**
+- **One-time/recurring gifts**
+- **Suggested/custom amount**
+- **Donor preferences**
+- **Receipts**
+- **Anonymity**
+- **CRM/accounting references**
 
 ### Observed domain and transport source evidence
 

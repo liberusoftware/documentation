@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Registrations/nexus:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Destination/origin rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Taxable bases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Liabilities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Return periods:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calculation adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Registrations/nexus`, `Destination/origin rules`, `Taxable bases`, `Liabilities`, `Adjustments`, `Return periods`, `Calculation adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `registrations-nexus`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `destination-origin-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `taxable-bases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `liabilities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `return-periods`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calculation-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-sales-tax-and-gst.md) · [API plan](../api/accounting-sales-tax-and-gst.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Registrations/nexus** | Expose a focused Livewire 4 component and namespaced Blade default view for `registrations/nexus` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Destination/origin rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `destination/origin rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Taxable bases** | Expose a focused Livewire 4 component and namespaced Blade default view for `taxable bases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Liabilities** | Expose a focused Livewire 4 component and namespaced Blade default view for `liabilities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Return periods** | Expose a focused Livewire 4 component and namespaced Blade default view for `return periods` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calculation adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `calculation adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Registrations/nexus**
+- **Destination/origin rules**
+- **Taxable bases**
+- **Liabilities**
+- **Adjustments**
+- **Return periods**
+- **Calculation adapters**
 
 ### Observed domain and transport source evidence
 

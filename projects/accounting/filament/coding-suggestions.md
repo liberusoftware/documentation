@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Account/tax/dimension/payee suggestions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Explanations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **User feedback:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policy thresholds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account/tax/dimension/payee suggestions`, `Confidence`, `Explanations`, `User feedback`, `Policy thresholds`, `Review`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `account-tax-dimension-payee-suggestions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `explanations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `user-feedback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policy-thresholds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-coding-suggestions-filament`](https://github.com/liberusoftware/module-accounting-coding-suggestions-filament) (`liberusoftware/accounting-coding-suggestions-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/coding-suggestions.md) · [API plan](../api/coding-suggestions.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Account/tax/dimension/payee suggestions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account/tax/dimension/payee suggestions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Explanations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `explanations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **User feedback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `user feedback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policy thresholds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policy thresholds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account/tax/dimension/payee suggestions**
+- **Confidence**
+- **Explanations**
+- **User feedback**
+- **Policy thresholds**
+- **Review**
 
 ### Observed domain and transport source evidence
 

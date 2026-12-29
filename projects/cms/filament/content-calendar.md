@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Editorial calendar:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Campaigns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deadlines:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assignments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conflicts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drag/drop rescheduling:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel/site filters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Editorial calendar`, `Campaigns`, `Deadlines`, `Assignments`, `Conflicts`, `Drag/drop rescheduling`, `Channel/site filters`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `editorial-calendar`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `campaigns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deadlines`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assignments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conflicts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drag-drop-rescheduling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-site-filters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-content-calendar-filament`](https://github.com/liberusoftware/module-cms-content-calendar-filament) (`liberusoftware/cms-content-calendar-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/content-calendar.md) · [API plan](../api/content-calendar.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Editorial calendar** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `editorial calendar`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Campaigns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `campaigns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deadlines** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deadlines`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assignments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assignments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conflicts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conflicts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drag/drop rescheduling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drag/drop rescheduling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel/site filters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel/site filters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Editorial calendar**
+- **Campaigns**
+- **Deadlines**
+- **Assignments**
+- **Conflicts**
+- **Drag/drop rescheduling**
+- **Channel/site filters**
 
 ### Observed domain and transport source evidence
 

@@ -91,22 +91,20 @@ The Crm Sla And Entitlements module owns crm sla and entitlements domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Service contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `service contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Coverage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `coverage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Business calendars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `business calendars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Response/resolution targets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `response/resolution targets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Milestones** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `milestones`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pauses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pauses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Warnings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `warnings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Breaches** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `breaches`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Escalations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `escalations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exceptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exceptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Service contracts**
+- **Coverage**
+- **Business calendars**
+- **Response/resolution targets**
+- **Milestones**
+- **Pauses**
+- **Warnings**
+- **Breaches**
+- **Escalations**
+- **Exceptions**
 
 ### Technology delivery matrix
 

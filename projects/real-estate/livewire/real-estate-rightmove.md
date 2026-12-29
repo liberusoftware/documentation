@@ -18,9 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Rightmove sync state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider payload boundary:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retry and error state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Rightmove sync state`, `Provider payload boundary`, `Retry and error state`.
 
 ## 3. Livewire 4 implementation
 
@@ -31,9 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `rightmove-sync-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-payload-boundary`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retry-and-error-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,13 +52,12 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/real-estate-rightmove.md) · [API plan](../api/real-estate-rightmove.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Rightmove sync state** | Expose a focused Livewire 4 component and namespaced Blade default view for `rightmove sync state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider payload boundary** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider payload boundary` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retry and error state** | Expose a focused Livewire 4 component and namespaced Blade default view for `retry and error state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rightmove sync state**
+- **Provider payload boundary**
+- **Retry and error state**
 
 ### Observed domain and transport source evidence
 

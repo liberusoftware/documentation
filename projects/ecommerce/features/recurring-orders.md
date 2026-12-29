@@ -96,20 +96,18 @@ The Recurring Orders module owns Repeat schedules, editable upcoming orders, cut
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Repeat schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `repeat schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Editable upcoming orders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `editable upcoming orders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cutoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cutoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Skips** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `skips`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Substitutions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `substitutions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fulfillment generation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fulfillment generation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Failures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `failures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Repeat schedules**
+- **Editable upcoming orders**
+- **Cutoff**
+- **Skips**
+- **Substitutions**
+- **Payment references**
+- **Fulfillment generation**
+- **Failures**
 
 ### Technology delivery matrix
 

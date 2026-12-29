@@ -31,19 +31,18 @@ Verify routing cycle detection, solo behavior, channel layouts and delay compens
 | Capability Filament package | [`module-music-mixer-routing-filament`](https://github.com/liberusoftware/module-music-mixer-routing-filament) (`liberusoftware/music-mixer-routing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/mixer-routing.md) · [API plan](../api/mixer-routing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Channels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Buses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `buses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sends** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sends`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sidechains** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sidechains`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pan** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pan`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gain** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gain`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Groups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `groups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Solo/mute** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `solo/mute`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routing snapshots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routing snapshots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Channels**
+- **Buses**
+- **Sends**
+- **Sidechains**
+- **Pan**
+- **Gain**
+- **Groups**
+- **Solo/mute**
+- **Routing snapshots**
 
 ### Observed domain and transport source evidence
 

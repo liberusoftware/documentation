@@ -31,16 +31,15 @@ Check conversion round trips, ramp integration and metronome alignment. Verify t
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/tempo-groove.md)) |
 | Capability Nuxt module skeleton | [`module-music-tempo-groove-nuxt`](https://github.com/liberusoftware/module-music-tempo-groove-nuxt) (`@liberusoftware/module-music-tempo-groove-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Tempo maps** | Expose composable and Vue 3 component for `tempo maps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tempo-groove.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Meter changes** | Expose composable and Vue 3 component for `meter changes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tempo-groove.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Groove templates** | Expose composable and Vue 3 component for `groove templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tempo-groove.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Swing** | Expose composable and Vue 3 component for `swing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tempo-groove.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Metronome** | Expose composable and Vue 3 component for `metronome` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tempo-groove.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Musical/sample-time conversion** | Expose composable and Vue 3 component for `musical/sample-time conversion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tempo-groove.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tempo maps**
+- **Meter changes**
+- **Groove templates**
+- **Swing**
+- **Metronome**
+- **Musical/sample-time conversion**
 
 ### Observed domain and transport source evidence
 

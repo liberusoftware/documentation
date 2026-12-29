@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Consolidate into shared liberusoftware/payment-stripe:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PaymentIntent and SetupIntent orchestration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment capture and idempotent refunds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stripe-Signature webhook verification and normalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dispute defense and settlement reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider references and gateway driver bridge:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consolidate into shared liberusoftware/payment-stripe`, `PaymentIntent and SetupIntent orchestration`, `Payment capture and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Dispute defense and settlement reconciliation`, `Provider references and gateway driver bridge`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `consolidate-into-shared-liberusoftware-payment-stripe`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paymentintent-and-setupintent-orchestration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-capture-and-idempotent-refunds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stripe-signature-webhook-verification-and-normalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dispute-defense-and-settlement-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-references-and-gateway-driver-bridge`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-stripe-filament`](https://github.com/liberusoftware/module-billing-stripe-filament) (`liberusoftware/billing-stripe-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-stripe.md) · [API plan](../api/module-billing-stripe.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Consolidate into shared liberusoftware/payment-stripe** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consolidate into shared liberusoftware/payment-stripe`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PaymentIntent and SetupIntent orchestration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paymentintent and setupintent orchestration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment capture and idempotent refunds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment capture and idempotent refunds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stripe-Signature webhook verification and normalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stripe-signature webhook verification and normalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dispute defense and settlement reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dispute defense and settlement reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider references and gateway driver bridge** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider references and gateway driver bridge`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consolidate into shared liberusoftware/payment-stripe**
+- **PaymentIntent and SetupIntent orchestration**
+- **Payment capture and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Dispute defense and settlement reconciliation**
+- **Provider references and gateway driver bridge**
 
 ### Observed domain and transport source evidence
 

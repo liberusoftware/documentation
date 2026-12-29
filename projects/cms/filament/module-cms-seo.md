@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Titles/descriptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Canonical URLs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Robots:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Structured data:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Social cards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hreflang:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Index controls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Content checks:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Titles/descriptions`, `Canonical URLs`, `Robots`, `Structured data`, `Social cards`, `Hreflang`, `Index controls`, `Content checks`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `titles-descriptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `canonical-urls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `robots`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `structured-data`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `social-cards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hreflang`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `index-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `content-checks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-seo-filament`](https://github.com/liberusoftware/module-cms-seo-filament) (`liberusoftware/cms-seo-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-seo.md) · [API plan](../api/module-cms-seo.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Titles/descriptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `titles/descriptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Canonical URLs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `canonical urls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Robots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `robots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Structured data** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `structured data`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Social cards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `social cards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hreflang** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hreflang`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Index controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `index controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Content checks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content checks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Titles/descriptions**
+- **Canonical URLs**
+- **Robots**
+- **Structured data**
+- **Social cards**
+- **Hreflang**
+- **Index controls**
+- **Content checks**
 
 ### Observed domain and transport source evidence
 

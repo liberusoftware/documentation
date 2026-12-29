@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Published content delivery endpoints:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preview tokens and draft access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sparse fields and includes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cache tags and ETag revalidation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scoped API rate limits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Published content delivery endpoints`, `Preview tokens and draft access`, `Sparse fields and includes`, `Cache tags and ETag revalidation`, `Scoped API rate limits`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `published-content-delivery-endpoints`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `preview-tokens-and-draft-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `sparse-fields-and-includes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cache-tags-and-etag-revalidation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scoped-api-rate-limits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-api-react-inertia`](https://github.com/liberusoftware/module-cms-api-react-inertia) (`@liberusoftware/module-cms-api-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/api.md) · [Core plan](../core/api.md) · [API plan](../api/api.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Published content delivery endpoints** | Render `published content delivery endpoints` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Preview tokens and draft access** | Render `preview tokens and draft access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Sparse fields and includes** | Render `sparse fields and includes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cache tags and ETag revalidation** | Render `cache tags and etag revalidation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scoped API rate limits** | Render `scoped api rate limits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Published content delivery endpoints**
+- **Preview tokens and draft access**
+- **Sparse fields and includes**
+- **Cache tags and ETag revalidation**
+- **Scoped API rate limits**
 
 ### Observed domain and transport source evidence
 

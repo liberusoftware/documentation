@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Journals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Balanced postings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recurring journals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reversals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Corrections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Allocations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Accruals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Prepayments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Balances:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Journals`, `Balanced postings`, `Recurring journals`, `Reversals`, `Corrections`, `Allocations`, `Accruals`, `Prepayments`, `Balances`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `journals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `balanced-postings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recurring-journals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reversals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `corrections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `allocations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `accruals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `prepayments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `balances`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-general-ledger.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-general-ledger-nuxt`](https://github.com/liberusoftware/module-accounting-general-ledger-nuxt) (`@liberusoftware/module-accounting-general-ledger-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Journals** | Expose composable and Vue 3 component for `journals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Balanced postings** | Expose composable and Vue 3 component for `balanced postings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Recurring journals** | Expose composable and Vue 3 component for `recurring journals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reversals** | Expose composable and Vue 3 component for `reversals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Corrections** | Expose composable and Vue 3 component for `corrections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Allocations** | Expose composable and Vue 3 component for `allocations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Accruals** | Expose composable and Vue 3 component for `accruals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Prepayments** | Expose composable and Vue 3 component for `prepayments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Balances** | Expose composable and Vue 3 component for `balances` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-general-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Journals**
+- **Balanced postings**
+- **Recurring journals**
+- **Reversals**
+- **Corrections**
+- **Allocations**
+- **Accruals**
+- **Prepayments**
+- **Balances**
 
 ### Observed domain and transport source evidence
 

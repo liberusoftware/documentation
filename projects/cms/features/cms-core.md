@@ -96,20 +96,18 @@ The CMS Core module owns Sites, channels, content identity, aliases, ownership, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Sites** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sites`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Channels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Content identity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `content identity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Aliases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `aliases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ownership** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ownership`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shared terminology** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shared terminology`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Settings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `settings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Domain events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `domain events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Sites**
+- **Channels**
+- **Content identity**
+- **Aliases**
+- **Ownership**
+- **Shared terminology**
+- **Settings**
+- **Domain events**
 
 ### Technology delivery matrix
 

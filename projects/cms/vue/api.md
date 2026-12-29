@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Published content delivery endpoints:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preview tokens and draft access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sparse fields and includes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cache tags and ETag revalidation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scoped API rate limits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Published content delivery endpoints`, `Preview tokens and draft access`, `Sparse fields and includes`, `Cache tags and ETag revalidation`, `Scoped API rate limits`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `published-content-delivery-endpoints`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `preview-tokens-and-draft-access`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sparse-fields-and-includes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cache-tags-and-etag-revalidation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `scoped-api-rate-limits`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-api-vue-inertia`](https://github.com/liberusoftware/module-cms-api-vue-inertia) (`@liberusoftware/module-cms-api-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/api.md) · [Core plan](../core/api.md) · [API plan](../api/api.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Published content delivery endpoints** | Render `published content delivery endpoints` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Preview tokens and draft access** | Render `preview tokens and draft access` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sparse fields and includes** | Render `sparse fields and includes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cache tags and ETag revalidation** | Render `cache tags and etag revalidation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Scoped API rate limits** | Render `scoped api rate limits` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Published content delivery endpoints**
+- **Preview tokens and draft access**
+- **Sparse fields and includes**
+- **Cache tags and ETag revalidation**
+- **Scoped API rate limits**
 
 ### Observed domain and transport source evidence
 

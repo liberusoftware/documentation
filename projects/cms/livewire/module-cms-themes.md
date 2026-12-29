@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Theme manifests and parent inheritance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Design tokens and typography:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Template and layout overrides:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Safe asset compilation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preview and activation checks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Theme manifests and parent inheritance`, `Design tokens and typography`, `Template and layout overrides`, `Safe asset compilation`, `Preview and activation checks`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `theme-manifests-and-parent-inheritance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `design-tokens-and-typography`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `template-and-layout-overrides`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `safe-asset-compilation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preview-and-activation-checks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-themes.md) · [API plan](../api/module-cms-themes.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Theme manifests and parent inheritance** | Expose a focused Livewire 4 component and namespaced Blade default view for `theme manifests and parent inheritance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Design tokens and typography** | Expose a focused Livewire 4 component and namespaced Blade default view for `design tokens and typography` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Template and layout overrides** | Expose a focused Livewire 4 component and namespaced Blade default view for `template and layout overrides` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Safe asset compilation** | Expose a focused Livewire 4 component and namespaced Blade default view for `safe asset compilation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preview and activation checks** | Expose a focused Livewire 4 component and namespaced Blade default view for `preview and activation checks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme manifests and parent inheritance**
+- **Design tokens and typography**
+- **Template and layout overrides**
+- **Safe asset compilation**
+- **Preview and activation checks**
 
 ### Observed domain and transport source evidence
 

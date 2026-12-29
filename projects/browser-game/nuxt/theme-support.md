@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Theme discovery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **View overrides:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Safe asset directives:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Panel palettes:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Theme discovery`, `View overrides`, `Safe asset directives`, `Preferences`, `Panel palettes`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `theme-discovery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `view-overrides`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `safe-asset-directives`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `panel-palettes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/theme-support.md)) |
 | Capability Nuxt module skeleton | [`module-theme-support-nuxt`](https://github.com/liberusoftware/module-theme-support-nuxt) (`@liberusoftware/module-theme-support-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Theme discovery** | Expose composable and Vue 3 component for `theme discovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/theme-support.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **View overrides** | Expose composable and Vue 3 component for `view overrides` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/theme-support.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Safe asset directives** | Expose composable and Vue 3 component for `safe asset directives` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/theme-support.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Preferences** | Expose composable and Vue 3 component for `preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/theme-support.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Panel palettes** | Expose composable and Vue 3 component for `panel palettes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/theme-support.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme discovery**
+- **View overrides**
+- **Safe asset directives**
+- **Preferences**
+- **Panel palettes**
 
 ### Observed domain and transport source evidence
 

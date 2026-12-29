@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Photos:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Floorplans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Video:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Certificates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rights:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ordering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Brochures:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Photos`, `Floorplans`, `Video`, `Certificates`, `Rights`, `Ordering`, `Brochures`, `Retention`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `photos`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `floorplans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `video`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `certificates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rights`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ordering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `brochures`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/real-estate-media-and-documents.md) · [API plan](../api/real-estate-media-and-documents.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Photos** | Expose a focused Livewire 4 component and namespaced Blade default view for `photos` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Floorplans** | Expose a focused Livewire 4 component and namespaced Blade default view for `floorplans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Video** | Expose a focused Livewire 4 component and namespaced Blade default view for `video` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Certificates** | Expose a focused Livewire 4 component and namespaced Blade default view for `certificates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rights** | Expose a focused Livewire 4 component and namespaced Blade default view for `rights` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ordering** | Expose a focused Livewire 4 component and namespaced Blade default view for `ordering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Brochures** | Expose a focused Livewire 4 component and namespaced Blade default view for `brochures` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retention** | Expose a focused Livewire 4 component and namespaced Blade default view for `retention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Photos**
+- **Floorplans**
+- **Video**
+- **Certificates**
+- **Rights**
+- **Ordering**
+- **Brochures**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

@@ -16,9 +16,7 @@ This optional API presentation package exposes approved HTTP operations for the 
 
 The domain capability includes:
 
-- Shared user model
-- Team-independent role lookup
-- User authorization policies
+- Users and Roles
 
 Installation does not expose every capability automatically. The host application selects this package, API version, audiences, route groups, and operations in its API manifest.
 

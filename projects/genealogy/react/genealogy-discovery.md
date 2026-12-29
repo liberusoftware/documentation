@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Person/place/source search:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Hints:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Duplicates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Relationship paths:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Privacy-aware indexes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Person/place/source search`, `Hints`, `Duplicates`, `Relationship paths`, `Privacy-aware indexes`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `person-place-source-search`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `hints`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `duplicates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `relationship-paths`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `privacy-aware-indexes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-genealogy-discovery-react-inertia`](https://github.com/liberusoftware/module-genealogy-discovery-react-inertia) (`@liberusoftware/module-genealogy-discovery-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/genealogy-discovery.md) · [Core plan](../core/genealogy-discovery.md) · [API plan](../api/genealogy-discovery.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Person/place/source search** | Render `person/place/source search` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Hints** | Render `hints` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Duplicates** | Render `duplicates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Relationship paths** | Render `relationship paths` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Privacy-aware indexes** | Render `privacy-aware indexes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Person/place/source search**
+- **Hints**
+- **Duplicates**
+- **Relationship paths**
+- **Privacy-aware indexes**
 
 ### Observed domain and transport source evidence
 

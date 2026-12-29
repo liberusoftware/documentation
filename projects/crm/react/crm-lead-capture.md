@@ -18,17 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Leads inbox:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Manual/import/API capture:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Forms:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Surveys:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **QR codes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Chat:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Calls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Advertisements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Events:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Referrals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Source metadata:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Leads inbox`, `Manual/import/API capture`, `Forms`, `Surveys`, `QR codes`, `Chat`, `Calls`, `Advertisements`, `Events`, `Referrals`, `Source metadata`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `leads-inbox`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `manual-import-api-capture`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `forms`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `surveys`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `qr-codes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `chat`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `calls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `advertisements`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `events`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `referrals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `source-metadata`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-lead-capture-react-inertia`](https://github.com/liberusoftware/module-crm-lead-capture-react-inertia) (`@liberusoftware/module-crm-lead-capture-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-lead-capture.md) · [Core plan](../core/crm-lead-capture.md) · [API plan](../api/crm-lead-capture.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Leads inbox** | Render `leads inbox` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Manual/import/API capture** | Render `manual/import/api capture` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Forms** | Render `forms` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Surveys** | Render `surveys` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **QR codes** | Render `qr codes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Chat** | Render `chat` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Calls** | Render `calls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Advertisements** | Render `advertisements` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Events** | Render `events` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Referrals** | Render `referrals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Source metadata** | Render `source metadata` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Leads inbox**
+- **Manual/import/API capture**
+- **Forms**
+- **Surveys**
+- **QR codes**
+- **Chat**
+- **Calls**
+- **Advertisements**
+- **Events**
+- **Referrals**
+- **Source metadata**
 
 ### Observed domain and transport source evidence
 

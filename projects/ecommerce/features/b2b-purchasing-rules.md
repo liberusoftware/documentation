@@ -94,19 +94,17 @@ The B2B Purchasing Rules module owns Minimum/maximum/increment quantities, case 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Minimum/maximum/increment quantities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `minimum/maximum/increment quantities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Case packs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `case packs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Order thresholds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `order thresholds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment/shipping methods** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment/shipping methods`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deposits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deposits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **PO numbers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `po numbers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Minimum/maximum/increment quantities**
+- **Case packs**
+- **Order thresholds**
+- **Payment/shipping methods**
+- **Deposits**
+- **PO numbers**
+- **Approvals**
 
 ### Technology delivery matrix
 

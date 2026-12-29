@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Speech-to-text:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Text-to-speech:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Streaming sessions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Interruption:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Transcripts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Consent controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Speech-to-text`, `Text-to-speech`, `Streaming sessions`, `Interruption`, `Transcripts`, `Consent controls`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `speech-to-text`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `text-to-speech`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `streaming-sessions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `interruption`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `transcripts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `consent-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-automation-voice-react-inertia`](https://github.com/liberusoftware/module-automation-voice-react-inertia) (`@liberusoftware/module-automation-voice-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-automation-voice.md) · [Core plan](../core/module-automation-voice.md) · [API plan](../api/module-automation-voice.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Speech-to-text** | Render `speech-to-text` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Text-to-speech** | Render `text-to-speech` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Streaming sessions** | Render `streaming sessions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Interruption** | Render `interruption` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Transcripts** | Render `transcripts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Consent controls** | Render `consent controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Speech-to-text**
+- **Text-to-speech**
+- **Streaming sessions**
+- **Interruption**
+- **Transcripts**
+- **Consent controls**
 
 ### Observed domain and transport source evidence
 

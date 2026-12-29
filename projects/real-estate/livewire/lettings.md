@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Applications:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Referencing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deposits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Agreements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Move-in/out:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Renewals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rent changes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Notices:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Applications`, `Referencing`, `Deposits`, `Agreements`, `Move-in/out`, `Renewals`, `Rent changes`, `Notices`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `applications`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `referencing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deposits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `agreements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `move-in-out`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `renewals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rent-changes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `notices`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/lettings.md) · [API plan](../api/lettings.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Applications** | Expose a focused Livewire 4 component and namespaced Blade default view for `applications` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Referencing** | Expose a focused Livewire 4 component and namespaced Blade default view for `referencing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deposits** | Expose a focused Livewire 4 component and namespaced Blade default view for `deposits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Agreements** | Expose a focused Livewire 4 component and namespaced Blade default view for `agreements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Move-in/out** | Expose a focused Livewire 4 component and namespaced Blade default view for `move-in/out` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Renewals** | Expose a focused Livewire 4 component and namespaced Blade default view for `renewals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rent changes** | Expose a focused Livewire 4 component and namespaced Blade default view for `rent changes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Notices** | Expose a focused Livewire 4 component and namespaced Blade default view for `notices` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Applications**
+- **Referencing**
+- **Deposits**
+- **Agreements**
+- **Move-in/out**
+- **Renewals**
+- **Rent changes**
+- **Notices**
 
 ### Observed domain and transport source evidence
 

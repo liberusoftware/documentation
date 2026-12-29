@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Theme discovery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **View overrides:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Safe asset directives:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preferences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Panel palettes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Theme discovery`, `View overrides`, `Safe asset directives`, `Preferences`, `Panel palettes`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `theme-discovery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `view-overrides`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `safe-asset-directives`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preferences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `panel-palettes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/theme-support.md) · [API plan](../api/theme-support.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Theme discovery** | Expose a focused Livewire 4 component and namespaced Blade default view for `theme discovery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **View overrides** | Expose a focused Livewire 4 component and namespaced Blade default view for `view overrides` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Safe asset directives** | Expose a focused Livewire 4 component and namespaced Blade default view for `safe asset directives` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preferences** | Expose a focused Livewire 4 component and namespaced Blade default view for `preferences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Panel palettes** | Expose a focused Livewire 4 component and namespaced Blade default view for `panel palettes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme discovery**
+- **View overrides**
+- **Safe asset directives**
+- **Preferences**
+- **Panel palettes**
 
 ### Observed domain and transport source evidence
 

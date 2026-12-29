@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Rent schedule:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Statements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Inspections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compliance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Maintenance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contractors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Owner approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rent schedule`, `Statements`, `Inspections`, `Compliance`, `Maintenance`, `Contractors`, `Owner approvals`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `rent-schedule`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `statements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `inspections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compliance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `maintenance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contractors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `owner-approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) (or `/api/v1` parity on `project-real-estate-laravel-go` / `project-real-estate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/property-management.md)) |
 | Capability Nuxt module skeleton | [`module-real-estate-property-management-nuxt`](https://github.com/liberusoftware/module-real-estate-property-management-nuxt) (`@liberusoftware/module-real-estate-property-management-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Rent schedule** | Expose composable and Vue 3 component for `rent schedule` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/property-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Statements** | Expose composable and Vue 3 component for `statements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/property-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Inspections** | Expose composable and Vue 3 component for `inspections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/property-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Compliance** | Expose composable and Vue 3 component for `compliance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/property-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Maintenance** | Expose composable and Vue 3 component for `maintenance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/property-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Contractors** | Expose composable and Vue 3 component for `contractors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/property-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Owner approvals** | Expose composable and Vue 3 component for `owner approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/property-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rent schedule**
+- **Statements**
+- **Inspections**
+- **Compliance**
+- **Maintenance**
+- **Contractors**
+- **Owner approvals**
 
 ### Observed domain and transport source evidence
 

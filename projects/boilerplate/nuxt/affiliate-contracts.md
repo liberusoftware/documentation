@@ -19,12 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **AffiliateProgramContract and attribution window DTOs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **ReferralAttributionContract and signed touch tokens:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **ConversionRecorderContract and idempotent clawbacks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CommissionCalculatorContract and tiered rate rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **FraudAndSelfReferralPolicyContract:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PayoutSettlementContract and RewardFulfillmentContract:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `AffiliateProgramContract and attribution window DTOs`, `ReferralAttributionContract and signed touch tokens`, `ConversionRecorderContract and idempotent clawbacks`, `CommissionCalculatorContract and tiered rate rules`, `FraudAndSelfReferralPolicyContract`, `PayoutSettlementContract and RewardFulfillmentContract`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,12 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `affiliateprogramcontract-and-attribution-window-dtos`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `referralattributioncontract-and-signed-touch-tokens`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conversionrecordercontract-and-idempotent-clawbacks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `commissioncalculatorcontract-and-tiered-rate-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fraudandselfreferralpolicycontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payoutsettlementcontract-and-rewardfulfillmentcontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/affiliate-contracts.md)) |
 | Capability Nuxt module skeleton | `module-affiliate-contracts-nuxt` (`@liberusoftware/module-affiliate-contracts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **AffiliateProgramContract and attribution window DTOs** | Expose composable and Vue 3 component for `affiliateprogramcontract and attribution window dtos` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliate-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **ReferralAttributionContract and signed touch tokens** | Expose composable and Vue 3 component for `referralattributioncontract and signed touch tokens` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliate-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **ConversionRecorderContract and idempotent clawbacks** | Expose composable and Vue 3 component for `conversionrecordercontract and idempotent clawbacks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliate-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **CommissionCalculatorContract and tiered rate rules** | Expose composable and Vue 3 component for `commissioncalculatorcontract and tiered rate rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliate-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **FraudAndSelfReferralPolicyContract** | Expose composable and Vue 3 component for `fraudandselfreferralpolicycontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliate-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PayoutSettlementContract and RewardFulfillmentContract** | Expose composable and Vue 3 component for `payoutsettlementcontract and rewardfulfillmentcontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/affiliate-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **AffiliateProgramContract and attribution window DTOs**
+- **ReferralAttributionContract and signed touch tokens**
+- **ConversionRecorderContract and idempotent clawbacks**
+- **CommissionCalculatorContract and tiered rate rules**
+- **FraudAndSelfReferralPolicyContract**
+- **PayoutSettlementContract and RewardFulfillmentContract**
 
 ### Observed domain and transport source evidence
 

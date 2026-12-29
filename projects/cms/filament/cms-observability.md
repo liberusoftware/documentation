@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Structured logs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Correlation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Metrics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Traces:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exception reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Health checks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redaction:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SLO hooks:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Structured logs`, `Correlation`, `Metrics`, `Traces`, `Exception reporting`, `Health checks`, `Redaction`, `SLO hooks`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `structured-logs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `correlation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `metrics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `traces`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exception-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `health-checks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redaction`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `slo-hooks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-observability-filament`](https://github.com/liberusoftware/module-cms-observability-filament) (`liberusoftware/cms-observability-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-observability.md) · [API plan](../api/cms-observability.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Structured logs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `structured logs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Correlation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `correlation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Traces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `traces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exception reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exception reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Health checks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `health checks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redaction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redaction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SLO hooks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `slo hooks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Structured logs**
+- **Correlation**
+- **Metrics**
+- **Traces**
+- **Exception reporting**
+- **Health checks**
+- **Redaction**
+- **SLO hooks**
 
 ### Observed domain and transport source evidence
 <!-- layer-implementation-plan:end -->

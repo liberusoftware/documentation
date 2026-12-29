@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **CSAT:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **NPS:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CES:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Custom surveys:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sampling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Responses:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Text analysis:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Alerts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Close-the-loop cases:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Trend reporting:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `CSAT`, `NPS`, `CES`, `Custom surveys`, `Sampling`, `Delivery`, `Responses`, `Text analysis`, `Alerts`, `Close-the-loop cases`, `Trend reporting`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `csat`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `nps`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ces`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `custom-surveys`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sampling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `responses`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `text-analysis`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `alerts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `close-the-loop-cases`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `trend-reporting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/feedback-and-voice-of-customer.md)) |
 | Capability Nuxt module skeleton | [`module-crm-feedback-and-voice-of-customer-nuxt`](https://github.com/liberusoftware/module-crm-feedback-and-voice-of-customer-nuxt) (`@liberusoftware/module-crm-feedback-and-voice-of-customer-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **CSAT** | Expose composable and Vue 3 component for `csat` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **NPS** | Expose composable and Vue 3 component for `nps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **CES** | Expose composable and Vue 3 component for `ces` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Custom surveys** | Expose composable and Vue 3 component for `custom surveys` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Sampling** | Expose composable and Vue 3 component for `sampling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Delivery** | Expose composable and Vue 3 component for `delivery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Responses** | Expose composable and Vue 3 component for `responses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Text analysis** | Expose composable and Vue 3 component for `text analysis` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Alerts** | Expose composable and Vue 3 component for `alerts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Close-the-loop cases** | Expose composable and Vue 3 component for `close-the-loop cases` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Trend reporting** | Expose composable and Vue 3 component for `trend reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/feedback-and-voice-of-customer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **CSAT**
+- **NPS**
+- **CES**
+- **Custom surveys**
+- **Sampling**
+- **Delivery**
+- **Responses**
+- **Text analysis**
+- **Alerts**
+- **Close-the-loop cases**
+- **Trend reporting**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Invoice-risk prioritization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reminder drafts/timing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Promise tracking:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Outcome feedback:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Invoice-risk prioritization`, `Reminder drafts/timing`, `Promise tracking`, `Policy`, `Approval`, `Outcome feedback`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `invoice-risk-prioritization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reminder-drafts-timing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `promise-tracking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `outcome-feedback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cash-collection-assistant.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-cash-collection-assistant-nuxt`](https://github.com/liberusoftware/module-accounting-cash-collection-assistant-nuxt) (`@liberusoftware/module-accounting-cash-collection-assistant-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Invoice-risk prioritization** | Expose composable and Vue 3 component for `invoice-risk prioritization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-collection-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reminder drafts/timing** | Expose composable and Vue 3 component for `reminder drafts/timing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-collection-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Promise tracking** | Expose composable and Vue 3 component for `promise tracking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-collection-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Policy** | Expose composable and Vue 3 component for `policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-collection-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-collection-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Outcome feedback** | Expose composable and Vue 3 component for `outcome feedback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cash-collection-assistant.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Invoice-risk prioritization**
+- **Reminder drafts/timing**
+- **Promise tracking**
+- **Policy**
+- **Approval**
+- **Outcome feedback**
 
 ### Observed domain and transport source evidence
 

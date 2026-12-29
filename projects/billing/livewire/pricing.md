@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Recurring/one-time/usage/tiered pricing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Discounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Proration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Snapshots:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Recurring/one-time/usage/tiered pricing`, `Contracts`, `Discounts`, `Proration`, `Snapshots`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `recurring-one-time-usage-tiered-pricing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `discounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `proration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `snapshots`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/pricing.md) · [API plan](../api/pricing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Recurring/one-time/usage/tiered pricing** | Expose a focused Livewire 4 component and namespaced Blade default view for `recurring/one-time/usage/tiered pricing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Discounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `discounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Proration** | Expose a focused Livewire 4 component and namespaced Blade default view for `proration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Snapshots** | Expose a focused Livewire 4 component and namespaced Blade default view for `snapshots` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Recurring/one-time/usage/tiered pricing**
+- **Contracts**
+- **Discounts**
+- **Proration**
+- **Snapshots**
 
 ### Observed domain and transport source evidence
 

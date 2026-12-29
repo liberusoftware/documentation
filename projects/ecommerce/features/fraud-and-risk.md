@@ -98,21 +98,19 @@ The Fraud and Risk module owns Rules, velocity, identity/device/provider signals
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Velocity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `velocity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Identity/device/provider signals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `identity/device/provider signals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Holds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `holds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Decisions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `decisions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Chargeback feedback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chargeback feedback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Rules**
+- **Velocity**
+- **Identity/device/provider signals**
+- **Review queues**
+- **Holds**
+- **Decisions**
+- **Evidence**
+- **Chargeback feedback**
+- **Provider adapters**
 
 ### Technology delivery matrix
 

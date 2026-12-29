@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Annual/rolling budgets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accounts/dimensions/projects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Imports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Versions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Phasing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Actual comparison:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Revisions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Annual/rolling budgets`, `Accounts/dimensions/projects`, `Imports`, `Versions`, `Approvals`, `Phasing`, `Actual comparison`, `Revisions`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `annual-rolling-budgets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accounts-dimensions-projects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `imports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `versions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `phasing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `actual-comparison`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `revisions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-budgets.md) · [API plan](../api/accounting-budgets.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Annual/rolling budgets** | Expose a focused Livewire 4 component and namespaced Blade default view for `annual/rolling budgets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accounts/dimensions/projects** | Expose a focused Livewire 4 component and namespaced Blade default view for `accounts/dimensions/projects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Imports** | Expose a focused Livewire 4 component and namespaced Blade default view for `imports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Versions** | Expose a focused Livewire 4 component and namespaced Blade default view for `versions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Phasing** | Expose a focused Livewire 4 component and namespaced Blade default view for `phasing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Actual comparison** | Expose a focused Livewire 4 component and namespaced Blade default view for `actual comparison` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Revisions** | Expose a focused Livewire 4 component and namespaced Blade default view for `revisions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Annual/rolling budgets**
+- **Accounts/dimensions/projects**
+- **Imports**
+- **Versions**
+- **Approvals**
+- **Phasing**
+- **Actual comparison**
+- **Revisions**
 
 ### Observed domain and transport source evidence
 

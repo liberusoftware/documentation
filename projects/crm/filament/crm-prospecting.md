@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Ideal-customer profiles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Prospect searches:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **List building:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Research queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contact reveal/credits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compliant export/outreach handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Ideal-customer profiles`, `Prospect searches`, `List building`, `Research queues`, `Contact reveal/credits`, `Provider provenance`, `Compliant export/outreach handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `ideal-customer-profiles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `prospect-searches`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `list-building`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `research-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contact-reveal-credits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compliant-export-outreach-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-prospecting-filament`](https://github.com/liberusoftware/module-crm-prospecting-filament) (`liberusoftware/crm-prospecting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-prospecting.md) · [API plan](../api/crm-prospecting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Ideal-customer profiles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ideal-customer profiles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Prospect searches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `prospect searches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **List building** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `list building`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Research queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `research queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contact reveal/credits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contact reveal/credits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compliant export/outreach handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compliant export/outreach handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Ideal-customer profiles**
+- **Prospect searches**
+- **List building**
+- **Research queues**
+- **Contact reveal/credits**
+- **Provider provenance**
+- **Compliant export/outreach handoff**
 
 ### Observed domain and transport source evidence
 

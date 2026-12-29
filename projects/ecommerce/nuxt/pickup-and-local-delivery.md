@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Locations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Availability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Slots:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preparation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ready-for-pickup:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Curbside:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Routes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Proof:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **No-collection policy:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Locations`, `Availability`, `Slots`, `Preparation`, `Ready-for-pickup`, `Verification`, `Curbside`, `Routes`, `Proof`, `No-collection policy`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `locations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `availability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `slots`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preparation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ready-for-pickup`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `curbside`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `routes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `proof`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `no-collection-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/pickup-and-local-delivery.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-pickup-and-local-delivery-nuxt`](https://github.com/liberusoftware/module-ecommerce-pickup-and-local-delivery-nuxt) (`@liberusoftware/module-ecommerce-pickup-and-local-delivery-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Locations** | Expose composable and Vue 3 component for `locations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Availability** | Expose composable and Vue 3 component for `availability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Slots** | Expose composable and Vue 3 component for `slots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Preparation** | Expose composable and Vue 3 component for `preparation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Ready-for-pickup** | Expose composable and Vue 3 component for `ready-for-pickup` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Verification** | Expose composable and Vue 3 component for `verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Curbside** | Expose composable and Vue 3 component for `curbside` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Routes** | Expose composable and Vue 3 component for `routes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Proof** | Expose composable and Vue 3 component for `proof` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **No-collection policy** | Expose composable and Vue 3 component for `no-collection policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/pickup-and-local-delivery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Locations**
+- **Availability**
+- **Slots**
+- **Preparation**
+- **Ready-for-pickup**
+- **Verification**
+- **Curbside**
+- **Routes**
+- **Proof**
+- **No-collection policy**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Sequences/cadences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Multi-channel steps:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates/snippets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Task queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Enrollment/re-entry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Throttles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Timezone windows:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reply/meeting stop rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Experiments:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sequences/cadences`, `Multi-channel steps`, `Templates/snippets`, `Task queues`, `Enrollment/re-entry`, `Throttles`, `Timezone windows`, `Reply/meeting stop rules`, `Experiments`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `sequences-cadences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `multi-channel-steps`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates-snippets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `task-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `enrollment-re-entry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `throttles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `timezone-windows`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reply-meeting-stop-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `experiments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-sales-engagement-filament`](https://github.com/liberusoftware/module-crm-sales-engagement-filament) (`liberusoftware/crm-sales-engagement-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-sales-engagement.md) · [API plan](../api/crm-sales-engagement.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Sequences/cadences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sequences/cadences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Multi-channel steps** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `multi-channel steps`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates/snippets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates/snippets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Task queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `task queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Enrollment/re-entry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `enrollment/re-entry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Throttles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `throttles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Timezone windows** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `timezone windows`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reply/meeting stop rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reply/meeting stop rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Experiments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `experiments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sequences/cadences**
+- **Multi-channel steps**
+- **Templates/snippets**
+- **Task queues**
+- **Enrollment/re-entry**
+- **Throttles**
+- **Timezone windows**
+- **Reply/meeting stop rules**
+- **Experiments**
 
 ### Observed domain and transport source evidence
 

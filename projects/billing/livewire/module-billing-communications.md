@@ -18,10 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **VoIP/SMS service inventory:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Number lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Usage/rating imports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `VoIP/SMS service inventory`, `Number lifecycle`, `Usage/rating imports`, `Provider adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -32,10 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `voip-sms-service-inventory`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `number-lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `usage-rating-imports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -58,14 +52,13 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-billing-communications.md) · [API plan](../api/module-billing-communications.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **VoIP/SMS service inventory** | Expose a focused Livewire 4 component and namespaced Blade default view for `voip/sms service inventory` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Number lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `number lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Usage/rating imports** | Expose a focused Livewire 4 component and namespaced Blade default view for `usage/rating imports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **VoIP/SMS service inventory**
+- **Number lifecycle**
+- **Usage/rating imports**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

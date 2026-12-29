@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Structured invoice/credit formats:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax-ID validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Network/provider routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Signatures:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery/receipt status:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Archival:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Structured invoice/credit formats`, `Tax-ID validation`, `Network/provider routing`, `Signatures`, `Delivery/receipt status`, `Archival`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `structured-invoice-credit-formats`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax-id-validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `network-provider-routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `signatures`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-receipt-status`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `archival`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/e-invoicing.md) · [API plan](../api/e-invoicing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Structured invoice/credit formats** | Expose a focused Livewire 4 component and namespaced Blade default view for `structured invoice/credit formats` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax-ID validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax-id validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Network/provider routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `network/provider routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Signatures** | Expose a focused Livewire 4 component and namespaced Blade default view for `signatures` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery/receipt status** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery/receipt status` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Archival** | Expose a focused Livewire 4 component and namespaced Blade default view for `archival` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Structured invoice/credit formats**
+- **Tax-ID validation**
+- **Network/provider routing**
+- **Signatures**
+- **Delivery/receipt status**
+- **Archival**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

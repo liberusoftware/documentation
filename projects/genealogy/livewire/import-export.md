@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **GEDCOM and GRAMPS mapping:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dry run:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Duplicate detection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Round trip:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `GEDCOM and GRAMPS mapping`, `Validation`, `Dry run`, `Duplicate detection`, `Reports`, `Round trip`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `gedcom-and-gramps-mapping`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dry-run`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `duplicate-detection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `round-trip`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/import-export.md) · [API plan](../api/import-export.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **GEDCOM and GRAMPS mapping** | Expose a focused Livewire 4 component and namespaced Blade default view for `gedcom and gramps mapping` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dry run** | Expose a focused Livewire 4 component and namespaced Blade default view for `dry run` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Duplicate detection** | Expose a focused Livewire 4 component and namespaced Blade default view for `duplicate detection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reports** | Expose a focused Livewire 4 component and namespaced Blade default view for `reports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Round trip** | Expose a focused Livewire 4 component and namespaced Blade default view for `round trip` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GEDCOM and GRAMPS mapping**
+- **Validation**
+- **Dry run**
+- **Duplicate detection**
+- **Reports**
+- **Round trip**
 
 ### Observed domain and transport source evidence
 

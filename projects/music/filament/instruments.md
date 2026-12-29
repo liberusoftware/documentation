@@ -31,16 +31,15 @@ Test voice stealing, sustained notes, missing samples and deterministic seeded p
 | Capability Filament package | [`module-music-instruments-filament`](https://github.com/liberusoftware/module-music-instruments-filament) (`liberusoftware/music-instruments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/instruments.md) · [API plan](../api/instruments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Built-in synth** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `built-in synth`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drum machine** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drum machine`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sampler** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sampler`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Multisamples** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `multisamples`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Voice allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `voice allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Portable instrument presets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `portable instrument presets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Built-in synth**
+- **Drum machine**
+- **Sampler**
+- **Multisamples**
+- **Voice allocation**
+- **Portable instrument presets**
 
 ### Observed domain and transport source evidence
 

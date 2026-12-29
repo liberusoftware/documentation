@@ -95,18 +95,16 @@ The Payment Contracts module owns provider-neutral merchant payment gateway inte
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **PaymentGatewayAdapterContract and capability descriptors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paymentgatewayadaptercontract and capability descriptors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **PaymentIntentServiceContract and 3DS/SCA client actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paymentintentservicecontract and 3ds/sca client actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **PaymentCaptureAndRefundContract with idempotency** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paymentcaptureandrefundcontract with idempotency`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SavedPaymentMethodVaultContract and mandates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `savedpaymentmethodvaultcontract and mandates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **MerchantWebhookVerifierContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `merchantwebhookverifiercontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disputeandchargebackhandlercontract and payoutandsettlementreconcilercontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **PaymentGatewayAdapterContract and capability descriptors**
+- **PaymentIntentServiceContract and 3DS/SCA client actions**
+- **PaymentCaptureAndRefundContract with idempotency**
+- **SavedPaymentMethodVaultContract and mandates**
+- **MerchantWebhookVerifierContract**
+- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract**
 
 ### Technology delivery matrix
 

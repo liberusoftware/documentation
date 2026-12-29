@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Customer segments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Onboarding plans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Success plans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Objectives:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health scores:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Product/usage signals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Risks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Playbooks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Touchpoints:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Renewals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Customer segments`, `Lifecycle`, `Onboarding plans`, `Success plans`, `Objectives`, `Health scores`, `Product/usage signals`, `Risks`, `Playbooks`, `Touchpoints`, `Renewals`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `customer-segments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `onboarding-plans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `success-plans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `objectives`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health-scores`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `product-usage-signals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `risks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `playbooks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `touchpoints`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `renewals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-customer-success.md) · [API plan](../api/crm-customer-success.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Customer segments** | Expose a focused Livewire 4 component and namespaced Blade default view for `customer segments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Onboarding plans** | Expose a focused Livewire 4 component and namespaced Blade default view for `onboarding plans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Success plans** | Expose a focused Livewire 4 component and namespaced Blade default view for `success plans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Objectives** | Expose a focused Livewire 4 component and namespaced Blade default view for `objectives` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health scores** | Expose a focused Livewire 4 component and namespaced Blade default view for `health scores` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Product/usage signals** | Expose a focused Livewire 4 component and namespaced Blade default view for `product/usage signals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Risks** | Expose a focused Livewire 4 component and namespaced Blade default view for `risks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Playbooks** | Expose a focused Livewire 4 component and namespaced Blade default view for `playbooks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Touchpoints** | Expose a focused Livewire 4 component and namespaced Blade default view for `touchpoints` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Renewals** | Expose a focused Livewire 4 component and namespaced Blade default view for `renewals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer segments**
+- **Lifecycle**
+- **Onboarding plans**
+- **Success plans**
+- **Objectives**
+- **Health scores**
+- **Product/usage signals**
+- **Risks**
+- **Playbooks**
+- **Touchpoints**
+- **Renewals**
 
 ### Observed domain and transport source evidence
 

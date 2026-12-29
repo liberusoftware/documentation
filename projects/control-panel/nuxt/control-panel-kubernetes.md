@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Clusters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Nodes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Namespaces:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **RBAC:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Workloads:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ingress:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Helm:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Storage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Autoscaling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Upgrades:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Multi-cluster views:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Clusters`, `Nodes`, `Namespaces`, `RBAC`, `Workloads`, `Ingress`, `Helm`, `Storage`, `Autoscaling`, `Upgrades`, `Multi-cluster views`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `clusters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `nodes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `namespaces`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rbac`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `workloads`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ingress`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `helm`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `storage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `autoscaling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `upgrades`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `multi-cluster-views`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-control-panel-laravel-api`](https://github.com/liberusoftware/project-control-panel-laravel-api) (or `/api/v1` parity on `project-control-panel-laravel-go` / `project-control-panel-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/control-panel-kubernetes.md)) |
 | Capability Nuxt module skeleton | [`module-control-panel-kubernetes-nuxt`](https://github.com/liberusoftware/module-control-panel-kubernetes-nuxt) (`@liberusoftware/module-control-panel-kubernetes-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Clusters** | Expose composable and Vue 3 component for `clusters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Nodes** | Expose composable and Vue 3 component for `nodes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Namespaces** | Expose composable and Vue 3 component for `namespaces` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **RBAC** | Expose composable and Vue 3 component for `rbac` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Workloads** | Expose composable and Vue 3 component for `workloads` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Ingress** | Expose composable and Vue 3 component for `ingress` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Helm** | Expose composable and Vue 3 component for `helm` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Storage** | Expose composable and Vue 3 component for `storage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Autoscaling** | Expose composable and Vue 3 component for `autoscaling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Upgrades** | Expose composable and Vue 3 component for `upgrades` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Multi-cluster views** | Expose composable and Vue 3 component for `multi-cluster views` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/control-panel-kubernetes.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Clusters**
+- **Nodes**
+- **Namespaces**
+- **RBAC**
+- **Workloads**
+- **Ingress**
+- **Helm**
+- **Storage**
+- **Autoscaling**
+- **Upgrades**
+- **Multi-cluster views**
 
 ### Observed domain and transport source evidence
 

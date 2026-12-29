@@ -96,20 +96,18 @@ The Warranty and Claims module owns Warranty terms, registration, claims, eviden
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Warranty terms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `warranty terms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Registration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `registration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Claims** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `claims`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Troubleshooting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `troubleshooting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Repair/replace/refund decisions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `repair/replace/refund decisions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Providers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `providers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **History** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Warranty terms**
+- **Registration**
+- **Claims**
+- **Evidence**
+- **Troubleshooting**
+- **Repair/replace/refund decisions**
+- **Providers**
+- **History**
 
 ### Technology delivery matrix
 

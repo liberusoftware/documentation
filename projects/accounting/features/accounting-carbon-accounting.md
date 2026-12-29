@@ -89,20 +89,18 @@ The Accounting Carbon Accounting module owns accounting carbon accounting domain
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Activity-data imports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `activity-data imports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Factors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `factors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scopes/categories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scopes/categories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calculations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calculations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Estimates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `estimates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dashboards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dashboards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Export (optional)** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `export (optional)`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Activity-data imports**
+- **Factors**
+- **Scopes/categories**
+- **Calculations**
+- **Evidence**
+- **Estimates**
+- **Dashboards**
+- **Export (optional)**
 
 ### Technology delivery matrix
 

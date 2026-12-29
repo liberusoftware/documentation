@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Social provider redirects:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Callbacks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Identity linking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Protected credentials:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account synchronization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Social provider redirects`, `Callbacks`, `Identity linking`, `Protected credentials`, `Account synchronization`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `social-provider-redirects`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `callbacks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `identity-linking`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `protected-credentials`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-synchronization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-identity-socialstream-react-inertia`](https://github.com/liberusoftware/module-identity-socialstream-react-inertia) (`@liberusoftware/module-identity-socialstream-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/identity-socialstream.md) · [Core plan](../core/identity-socialstream.md) · [API plan](../api/identity-socialstream.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Social provider redirects** | Render `social provider redirects` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Callbacks** | Render `callbacks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Identity linking** | Render `identity linking` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Protected credentials** | Render `protected credentials` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account synchronization** | Render `account synchronization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Social provider redirects**
+- **Callbacks**
+- **Identity linking**
+- **Protected credentials**
+- **Account synchronization**
 
 ### Observed domain and transport source evidence
 

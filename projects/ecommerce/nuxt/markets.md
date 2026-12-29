@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Customer/region/channel market definitions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Domains:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locale:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Currency:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pricing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Availability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax/duty:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Content/theme references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fallback:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Customer/region/channel market definitions`, `Domains`, `Locale`, `Currency`, `Pricing`, `Availability`, `Tax/duty`, `Content/theme references`, `Fallback`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `customer-region-channel-market-definitions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `domains`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locale`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `currency`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pricing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `availability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax-duty`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `content-theme-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fallback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/markets.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-markets-nuxt`](https://github.com/liberusoftware/module-ecommerce-markets-nuxt) (`@liberusoftware/module-ecommerce-markets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Customer/region/channel market definitions** | Expose composable and Vue 3 component for `customer/region/channel market definitions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Domains** | Expose composable and Vue 3 component for `domains` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Locale** | Expose composable and Vue 3 component for `locale` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Currency** | Expose composable and Vue 3 component for `currency` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Pricing** | Expose composable and Vue 3 component for `pricing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Availability** | Expose composable and Vue 3 component for `availability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Tax/duty** | Expose composable and Vue 3 component for `tax/duty` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Content/theme references** | Expose composable and Vue 3 component for `content/theme references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fallback** | Expose composable and Vue 3 component for `fallback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/markets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer/region/channel market definitions**
+- **Domains**
+- **Locale**
+- **Currency**
+- **Pricing**
+- **Availability**
+- **Tax/duty**
+- **Content/theme references**
+- **Fallback**
 
 ### Observed domain and transport source evidence
 

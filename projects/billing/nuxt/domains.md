@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Search:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contacts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Registration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transfer:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Renewal:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redemption:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **EPP:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **DNS:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Registrar adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Search`, `Contacts`, `Registration`, `Transfer`, `Renewal`, `Redemption`, `EPP`, `DNS`, `Registrar adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `search`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contacts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `registration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transfer`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `renewal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redemption`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `epp`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `registrar-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/domains.md)) |
 | Capability Nuxt module skeleton | [`module-billing-domains-nuxt`](https://github.com/liberusoftware/module-billing-domains-nuxt) (`@liberusoftware/module-billing-domains-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Search** | Expose composable and Vue 3 component for `search` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Contacts** | Expose composable and Vue 3 component for `contacts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Registration** | Expose composable and Vue 3 component for `registration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Transfer** | Expose composable and Vue 3 component for `transfer` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Renewal** | Expose composable and Vue 3 component for `renewal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Redemption** | Expose composable and Vue 3 component for `redemption` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **EPP** | Expose composable and Vue 3 component for `epp` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **DNS** | Expose composable and Vue 3 component for `dns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Registrar adapters** | Expose composable and Vue 3 component for `registrar adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/domains.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Search**
+- **Contacts**
+- **Registration**
+- **Transfer**
+- **Renewal**
+- **Redemption**
+- **EPP**
+- **DNS**
+- **Registrar adapters**
 
 ### Observed domain and transport source evidence
 

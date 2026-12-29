@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Approved research:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Target selection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Personalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sequence preparation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Engagement monitoring:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policy-based review/dispatch:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Approved research`, `Target selection`, `Personalization`, `Sequence preparation`, `Engagement monitoring`, `Policy-based review/dispatch`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `approved-research`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `target-selection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `personalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sequence-preparation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `engagement-monitoring`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policy-based-review-dispatch`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-prospecting-agent-filament`](https://github.com/liberusoftware/module-crm-prospecting-agent-filament) (`liberusoftware/crm-prospecting-agent-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/prospecting-agent.md) · [API plan](../api/prospecting-agent.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Approved research** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approved research`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Target selection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `target selection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Personalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `personalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sequence preparation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sequence preparation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Engagement monitoring** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `engagement monitoring`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policy-based review/dispatch** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policy-based review/dispatch`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Approved research**
+- **Target selection**
+- **Personalization**
+- **Sequence preparation**
+- **Engagement monitoring**
+- **Policy-based review/dispatch**
 
 ### Observed domain and transport source evidence
 

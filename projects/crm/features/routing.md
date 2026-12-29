@@ -98,21 +98,19 @@ The Routing module owns Rule, territory, skill, language, availability, workload
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Rule** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rule`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Territory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `territory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Skill** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `skill`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Language** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `language`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Workload** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workload`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Value** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `value`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SLA** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sla`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Round-robin assignment with fallback and acceptance timers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `round-robin assignment with fallback and acceptance timers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Rule**
+- **Territory**
+- **Skill**
+- **Language**
+- **Availability**
+- **Workload**
+- **Value**
+- **SLA**
+- **Round-robin assignment with fallback and acceptance timers**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Actor:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tenant:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Request context:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Material changes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Privileged actions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retention:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tamper evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Actor`, `Tenant`, `Request context`, `Material changes`, `Privileged actions`, `Retention`, `Tamper evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `actor`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tenant`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `request-context`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `material-changes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `privileged-actions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tamper-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-audit-filament`](https://github.com/liberusoftware/module-cms-audit-filament) (`liberusoftware/cms-audit-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-audit.md) · [API plan](../api/cms-audit.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Actor** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `actor`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tenant** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tenant`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Request context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `request context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Material changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `material changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privileged actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privileged actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tamper evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tamper evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Actor**
+- **Tenant**
+- **Request context**
+- **Material changes**
+- **Privileged actions**
+- **Retention**
+- **Tamper evidence**
 
 ### Observed domain and transport source evidence
 

@@ -92,18 +92,16 @@ The Fraud Intelligence module owns Risk features, model/provider scores, decisio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Risk features** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `risk features`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Model/provider scores** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `model/provider scores`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Decision explanations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `decision explanations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drift** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drift`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review quality** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review quality`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Chargeback feedback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chargeback feedback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Risk features**
+- **Model/provider scores**
+- **Decision explanations**
+- **Drift**
+- **Review quality**
+- **Chargeback feedback**
 
 ### Technology delivery matrix
 

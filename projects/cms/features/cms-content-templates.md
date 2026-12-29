@@ -87,18 +87,16 @@ The Cms Content Templates module owns cms content templates domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Starter content** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `starter content`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Presets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `presets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Default fields/blocks/layouts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `default fields/blocks/layouts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Template locking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `template locking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versioning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versioning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Controlled rollout** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `controlled rollout`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Starter content**
+- **Presets**
+- **Default fields/blocks/layouts**
+- **Template locking**
+- **Versioning**
+- **Controlled rollout**
 
 ### Technology delivery matrix
 

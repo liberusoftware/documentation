@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Lawful basis:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Subscriptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Channel/topic preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suppression:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quiet hours:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recording consent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Proof:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Expiry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Withdrawal:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Policy evaluation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lawful basis`, `Subscriptions`, `Channel/topic preferences`, `Suppression`, `Quiet hours`, `Recording consent`, `Proof`, `Expiry`, `Withdrawal`, `Policy evaluation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `lawful-basis`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `subscriptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `channel-topic-preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suppression`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quiet-hours`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recording-consent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `proof`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `expiry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `withdrawal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `policy-evaluation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-consent-and-preferences.md)) |
 | Capability Nuxt module skeleton | [`module-crm-consent-and-preferences-nuxt`](https://github.com/liberusoftware/module-crm-consent-and-preferences-nuxt) (`@liberusoftware/module-crm-consent-and-preferences-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Lawful basis** | Expose composable and Vue 3 component for `lawful basis` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Subscriptions** | Expose composable and Vue 3 component for `subscriptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Channel/topic preferences** | Expose composable and Vue 3 component for `channel/topic preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Suppression** | Expose composable and Vue 3 component for `suppression` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Quiet hours** | Expose composable and Vue 3 component for `quiet hours` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Recording consent** | Expose composable and Vue 3 component for `recording consent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Proof** | Expose composable and Vue 3 component for `proof` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Expiry** | Expose composable and Vue 3 component for `expiry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Withdrawal** | Expose composable and Vue 3 component for `withdrawal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Policy evaluation** | Expose composable and Vue 3 component for `policy evaluation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-consent-and-preferences.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lawful basis**
+- **Subscriptions**
+- **Channel/topic preferences**
+- **Suppression**
+- **Quiet hours**
+- **Recording consent**
+- **Proof**
+- **Expiry**
+- **Withdrawal**
+- **Policy evaluation**
 
 ### Observed domain and transport source evidence
 

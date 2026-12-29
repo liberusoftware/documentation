@@ -98,21 +98,19 @@ The Content Search module owns Authorized indexing, facets, spelling, synonyms, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Authorized indexing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `authorized indexing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Facets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `facets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Spelling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `spelling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Synonyms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `synonyms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Relevance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `relevance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Autocomplete** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `autocomplete`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Federated sources** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `federated sources`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reindex** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reindex`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Search analytics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `search analytics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Authorized indexing**
+- **Facets**
+- **Spelling**
+- **Synonyms**
+- **Relevance**
+- **Autocomplete**
+- **Federated sources**
+- **Reindex**
+- **Search analytics**
 
 ### Technology delivery matrix
 

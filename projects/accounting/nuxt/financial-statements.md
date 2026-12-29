@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Profit and loss:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Balance sheet:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cash flow:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Changes in equity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Comparative periods:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dimensions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drill-through:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Profit and loss`, `Balance sheet`, `Cash flow`, `Changes in equity`, `Comparative periods`, `Dimensions`, `Drill-through`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `profit-and-loss`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `balance-sheet`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cash-flow`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `changes-in-equity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `comparative-periods`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dimensions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drill-through`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/financial-statements.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-financial-statements-nuxt`](https://github.com/liberusoftware/module-accounting-financial-statements-nuxt) (`@liberusoftware/module-accounting-financial-statements-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Profit and loss** | Expose composable and Vue 3 component for `profit and loss` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/financial-statements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Balance sheet** | Expose composable and Vue 3 component for `balance sheet` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/financial-statements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Cash flow** | Expose composable and Vue 3 component for `cash flow` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/financial-statements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Changes in equity** | Expose composable and Vue 3 component for `changes in equity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/financial-statements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Comparative periods** | Expose composable and Vue 3 component for `comparative periods` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/financial-statements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Dimensions** | Expose composable and Vue 3 component for `dimensions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/financial-statements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Drill-through** | Expose composable and Vue 3 component for `drill-through` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/financial-statements.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Profit and loss**
+- **Balance sheet**
+- **Cash flow**
+- **Changes in equity**
+- **Comparative periods**
+- **Dimensions**
+- **Drill-through**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Registration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Authentication:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Logout:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Password recovery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Identity linking:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Security events:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Registration`, `Authentication`, `Logout`, `Password recovery`, `Verification`, `Identity linking`, `Security events`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `registration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `authentication`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `logout`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `password-recovery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `identity-linking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `security-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) (or `/api/v1` parity on `project-maintenance-laravel-go` / `project-maintenance-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/identity-core.md)) |
 | Capability Nuxt module skeleton | [`module-identity-core-nuxt`](https://github.com/liberusoftware/module-identity-core-nuxt) (`@liberusoftware/module-identity-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Registration** | Expose composable and Vue 3 component for `registration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Authentication** | Expose composable and Vue 3 component for `authentication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Logout** | Expose composable and Vue 3 component for `logout` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Password recovery** | Expose composable and Vue 3 component for `password recovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Verification** | Expose composable and Vue 3 component for `verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Identity linking** | Expose composable and Vue 3 component for `identity linking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Security events** | Expose composable and Vue 3 component for `security events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/identity-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Registration**
+- **Authentication**
+- **Logout**
+- **Password recovery**
+- **Verification**
+- **Identity linking**
+- **Security events**
 
 ### Observed domain and transport source evidence
 

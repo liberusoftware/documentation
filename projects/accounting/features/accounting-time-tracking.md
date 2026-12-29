@@ -89,20 +89,18 @@ The Accounting Time Tracking module owns accounting time tracking domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Timesheets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `timesheets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Timers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `timers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Employees/contractors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `employees/contractors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customers/projects/tasks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customers/projects/tasks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Billable/cost rates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `billable/cost rates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payroll/invoice export** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payroll/invoice export`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Corrections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `corrections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Timesheets**
+- **Timers**
+- **Employees/contractors**
+- **Customers/projects/tasks**
+- **Billable/cost rates**
+- **Approval**
+- **Payroll/invoice export**
+- **Corrections**
 
 ### Technology delivery matrix
 

@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Content and media repository contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Block and rendering pipeline interfaces:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Publication state and revision DTOs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Menu and taxonomy query contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Headless delivery and webhook event interfaces:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content and media repository contracts`, `Block and rendering pipeline interfaces`, `Publication state and revision DTOs`, `Menu and taxonomy query contracts`, `Headless delivery and webhook event interfaces`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `content-and-media-repository-contracts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `block-and-rendering-pipeline-interfaces`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `publication-state-and-revision-dtos`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `menu-and-taxonomy-query-contracts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `headless-delivery-and-webhook-event-interfaces`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-contracts-react-inertia`](https://github.com/liberusoftware/module-cms-contracts-react-inertia) (`@liberusoftware/module-cms-contracts-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-contracts.md) · [Core plan](../core/module-cms-contracts.md) · [API plan](../api/module-cms-contracts.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Content and media repository contracts** | Render `content and media repository contracts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Block and rendering pipeline interfaces** | Render `block and rendering pipeline interfaces` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Publication state and revision DTOs** | Render `publication state and revision dtos` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Menu and taxonomy query contracts** | Render `menu and taxonomy query contracts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Headless delivery and webhook event interfaces** | Render `headless delivery and webhook event interfaces` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content and media repository contracts**
+- **Block and rendering pipeline interfaces**
+- **Publication state and revision DTOs**
+- **Menu and taxonomy query contracts**
+- **Headless delivery and webhook event interfaces**
 
 ### Observed domain and transport source evidence
 

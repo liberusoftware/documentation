@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Content and media repository contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Block and rendering pipeline interfaces:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Publication state and revision DTOs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Menu and taxonomy query contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Headless delivery and webhook event interfaces:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content and media repository contracts`, `Block and rendering pipeline interfaces`, `Publication state and revision DTOs`, `Menu and taxonomy query contracts`, `Headless delivery and webhook event interfaces`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `content-and-media-repository-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `block-and-rendering-pipeline-interfaces`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `publication-state-and-revision-dtos`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `menu-and-taxonomy-query-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `headless-delivery-and-webhook-event-interfaces`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cms-contracts.md)) |
 | Capability Nuxt module skeleton | [`module-cms-contracts-nuxt`](https://github.com/liberusoftware/module-cms-contracts-nuxt) (`@liberusoftware/module-cms-contracts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Content and media repository contracts** | Expose composable and Vue 3 component for `content and media repository contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Block and rendering pipeline interfaces** | Expose composable and Vue 3 component for `block and rendering pipeline interfaces` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Publication state and revision DTOs** | Expose composable and Vue 3 component for `publication state and revision dtos` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Menu and taxonomy query contracts** | Expose composable and Vue 3 component for `menu and taxonomy query contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Headless delivery and webhook event interfaces** | Expose composable and Vue 3 component for `headless delivery and webhook event interfaces` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content and media repository contracts**
+- **Block and rendering pipeline interfaces**
+- **Publication state and revision DTOs**
+- **Menu and taxonomy query contracts**
+- **Headless delivery and webhook event interfaces**
 
 ### Observed domain and transport source evidence
 

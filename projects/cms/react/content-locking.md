@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Optimistic concurrency:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Edit presence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Takeover policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conflict comparison:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Merge:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recovery:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Optimistic concurrency`, `Edit presence`, `Takeover policy`, `Conflict comparison`, `Merge`, `Recovery`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `optimistic-concurrency`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `edit-presence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `takeover-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conflict-comparison`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `merge`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recovery`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-content-locking-react-inertia`](https://github.com/liberusoftware/module-cms-content-locking-react-inertia) (`@liberusoftware/module-cms-content-locking-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/content-locking.md) · [Core plan](../core/content-locking.md) · [API plan](../api/content-locking.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Optimistic concurrency** | Render `optimistic concurrency` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Edit presence** | Render `edit presence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Takeover policy** | Render `takeover policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conflict comparison** | Render `conflict comparison` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Merge** | Render `merge` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recovery** | Render `recovery` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Optimistic concurrency**
+- **Edit presence**
+- **Takeover policy**
+- **Conflict comparison**
+- **Merge**
+- **Recovery**
 
 ### Observed domain and transport source evidence
 

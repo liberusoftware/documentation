@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Gross pay:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Taxes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deductions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Benefits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Employer costs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Net pay:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Liabilities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Allocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Posting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reversal:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Corrections:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Gross pay`, `Taxes`, `Deductions`, `Benefits`, `Employer costs`, `Net pay`, `Liabilities`, `Allocation`, `Posting`, `Reversal`, `Corrections`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `gross-pay`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `taxes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deductions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `benefits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `employer-costs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `net-pay`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `liabilities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `allocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `posting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reversal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `corrections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payroll-journals.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-payroll-journals-nuxt`](https://github.com/liberusoftware/module-accounting-payroll-journals-nuxt) (`@liberusoftware/module-accounting-payroll-journals-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Gross pay** | Expose composable and Vue 3 component for `gross pay` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Taxes** | Expose composable and Vue 3 component for `taxes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Deductions** | Expose composable and Vue 3 component for `deductions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Benefits** | Expose composable and Vue 3 component for `benefits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Employer costs** | Expose composable and Vue 3 component for `employer costs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Net pay** | Expose composable and Vue 3 component for `net pay` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Liabilities** | Expose composable and Vue 3 component for `liabilities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Allocation** | Expose composable and Vue 3 component for `allocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Posting** | Expose composable and Vue 3 component for `posting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reversal** | Expose composable and Vue 3 component for `reversal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Corrections** | Expose composable and Vue 3 component for `corrections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payroll-journals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Gross pay**
+- **Taxes**
+- **Deductions**
+- **Benefits**
+- **Employer costs**
+- **Net pay**
+- **Liabilities**
+- **Allocation**
+- **Posting**
+- **Reversal**
+- **Corrections**
 
 ### Observed domain and transport source evidence
 

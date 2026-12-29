@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Test stores/data policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Configuration/catalog snapshots:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dependency comparison:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Staging:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Promotion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rollback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Smoke tests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Test stores/data policy`, `Configuration/catalog snapshots`, `Dependency comparison`, `Staging`, `Promotion`, `Rollback`, `Smoke tests`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `test-stores-data-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `configuration-catalog-snapshots`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dependency-comparison`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `staging`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `promotion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rollback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `smoke-tests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/sandbox-and-release.md) · [API plan](../api/sandbox-and-release.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Test stores/data policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `test stores/data policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Configuration/catalog snapshots** | Expose a focused Livewire 4 component and namespaced Blade default view for `configuration/catalog snapshots` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dependency comparison** | Expose a focused Livewire 4 component and namespaced Blade default view for `dependency comparison` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Staging** | Expose a focused Livewire 4 component and namespaced Blade default view for `staging` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Promotion** | Expose a focused Livewire 4 component and namespaced Blade default view for `promotion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rollback** | Expose a focused Livewire 4 component and namespaced Blade default view for `rollback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Smoke tests** | Expose a focused Livewire 4 component and namespaced Blade default view for `smoke tests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Test stores/data policy**
+- **Configuration/catalog snapshots**
+- **Dependency comparison**
+- **Staging**
+- **Promotion**
+- **Rollback**
+- **Smoke tests**
 
 ### Observed domain and transport source evidence
 

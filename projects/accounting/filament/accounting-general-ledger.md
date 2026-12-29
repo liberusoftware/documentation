@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Journals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Balanced postings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recurring journals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reversals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Corrections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accruals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Prepayments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Balances:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Journals`, `Balanced postings`, `Recurring journals`, `Reversals`, `Corrections`, `Allocations`, `Accruals`, `Prepayments`, `Balances`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `journals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `balanced-postings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recurring-journals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reversals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `corrections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accruals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `prepayments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-general-ledger-filament`](https://github.com/liberusoftware/module-accounting-general-ledger-filament) (`liberusoftware/accounting-general-ledger-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-general-ledger.md) · [API plan](../api/accounting-general-ledger.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Journals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `journals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Balanced postings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `balanced postings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recurring journals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recurring journals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reversals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reversals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Corrections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `corrections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accruals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accruals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Prepayments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `prepayments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Journals**
+- **Balanced postings**
+- **Recurring journals**
+- **Reversals**
+- **Corrections**
+- **Allocations**
+- **Accruals**
+- **Prepayments**
+- **Balances**
 
 ### Observed domain and transport source evidence
 

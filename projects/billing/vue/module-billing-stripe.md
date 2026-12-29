@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Consolidate into shared liberusoftware/payment-stripe:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PaymentIntent and SetupIntent orchestration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment capture and idempotent refunds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Stripe-Signature webhook verification and normalization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dispute defense and settlement reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider references and gateway driver bridge:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consolidate into shared liberusoftware/payment-stripe`, `PaymentIntent and SetupIntent orchestration`, `Payment capture and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Dispute defense and settlement reconciliation`, `Provider references and gateway driver bridge`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `consolidate-into-shared-liberusoftware-payment-stripe`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `paymentintent-and-setupintent-orchestration`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payment-capture-and-idempotent-refunds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `stripe-signature-webhook-verification-and-normalization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `dispute-defense-and-settlement-reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `provider-references-and-gateway-driver-bridge`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-billing-stripe-vue-inertia`](https://github.com/liberusoftware/module-billing-stripe-vue-inertia) (`@liberusoftware/module-billing-stripe-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-billing-stripe.md) · [Core plan](../core/module-billing-stripe.md) · [API plan](../api/module-billing-stripe.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Consolidate into shared liberusoftware/payment-stripe** | Render `consolidate into shared liberusoftware/payment-stripe` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **PaymentIntent and SetupIntent orchestration** | Render `paymentintent and setupintent orchestration` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payment capture and idempotent refunds** | Render `payment capture and idempotent refunds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Stripe-Signature webhook verification and normalization** | Render `stripe-signature webhook verification and normalization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Dispute defense and settlement reconciliation** | Render `dispute defense and settlement reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Provider references and gateway driver bridge** | Render `provider references and gateway driver bridge` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consolidate into shared liberusoftware/payment-stripe**
+- **PaymentIntent and SetupIntent orchestration**
+- **Payment capture and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Dispute defense and settlement reconciliation**
+- **Provider references and gateway driver bridge**
 
 ### Observed domain and transport source evidence
 

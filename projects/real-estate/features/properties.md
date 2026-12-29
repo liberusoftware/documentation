@@ -98,21 +98,19 @@ The Properties module owns Address/location, units, characteristics, tenure, uti
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Address/location** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `address/location`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Units** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `units`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Characteristics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `characteristics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tenure** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tenure`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Utilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `utilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Features** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `features`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **History** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Keys** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `keys`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Address/location**
+- **Units**
+- **Characteristics**
+- **Tenure**
+- **Utilities**
+- **Features**
+- **Status**
+- **History**
+- **Keys**
 
 ### Technology delivery matrix
 

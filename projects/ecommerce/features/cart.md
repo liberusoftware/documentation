@@ -100,22 +100,20 @@ The Cart module owns Guest/customer/company carts, lines, configuration, quantit
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Guest/customer/company carts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `guest/customer/company carts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lines** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lines`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Configuration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `configuration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quantity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quantity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Persistence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `persistence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Merge** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `merge`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sharing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sharing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Estimates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `estimates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recalculation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recalculation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Guest/customer/company carts**
+- **Lines**
+- **Configuration**
+- **Quantity**
+- **Validation**
+- **Persistence**
+- **Merge**
+- **Sharing**
+- **Estimates**
+- **Recalculation**
 
 ### Technology delivery matrix
 

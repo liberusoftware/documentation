@@ -90,21 +90,19 @@ The Crm Email Marketing module owns crm email marketing domain behavior. It is t
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Drag-and-drop and code templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drag-and-drop and code templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Personalization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `personalization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dynamic content** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dynamic content`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Test sends** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `test sends`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inbox previews** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inbox previews`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deliverability controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deliverability controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scheduling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scheduling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Throttling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `throttling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Analytics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `analytics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Drag-and-drop and code templates**
+- **Personalization**
+- **Dynamic content**
+- **Test sends**
+- **Inbox previews**
+- **Deliverability controls**
+- **Scheduling**
+- **Throttling**
+- **Analytics**
 
 ### Technology delivery matrix
 

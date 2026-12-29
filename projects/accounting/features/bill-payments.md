@@ -94,19 +94,17 @@ The Bill Payments module owns Payment proposals, due-date/discount optimization,
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Payment proposals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment proposals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Due-date/discount optimization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `due-date/discount optimization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bank details validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank details validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Maker-checker approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `maker-checker approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Files/APIs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `files/apis`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Remittances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `remittances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Payment proposals**
+- **Due-date/discount optimization**
+- **Bank details validation**
+- **Maker-checker approval**
+- **Files/APIs**
+- **Remittances**
+- **Status**
 
 ### Technology delivery matrix
 

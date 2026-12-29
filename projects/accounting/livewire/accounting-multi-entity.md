@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Entity books:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared master-data policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Access:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Entity switching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Separate periods/tax:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Standardized mappings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reporting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Entity books`, `Shared master-data policy`, `Access`, `Entity switching`, `Separate periods/tax`, `Standardized mappings`, `Reporting`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `entity-books`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-master-data-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `access`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `entity-switching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `separate-periods-tax`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `standardized-mappings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reporting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-multi-entity.md) · [API plan](../api/accounting-multi-entity.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Entity books** | Expose a focused Livewire 4 component and namespaced Blade default view for `entity books` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared master-data policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared master-data policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Access** | Expose a focused Livewire 4 component and namespaced Blade default view for `access` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Entity switching** | Expose a focused Livewire 4 component and namespaced Blade default view for `entity switching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Separate periods/tax** | Expose a focused Livewire 4 component and namespaced Blade default view for `separate periods/tax` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Standardized mappings** | Expose a focused Livewire 4 component and namespaced Blade default view for `standardized mappings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reporting** | Expose a focused Livewire 4 component and namespaced Blade default view for `reporting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Entity books**
+- **Shared master-data policy**
+- **Access**
+- **Entity switching**
+- **Separate periods/tax**
+- **Standardized mappings**
+- **Reporting**
 
 ### Observed domain and transport source evidence
 

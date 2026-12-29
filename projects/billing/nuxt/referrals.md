@@ -19,11 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Referral programs and two-sided reward rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Advocate share links and referral codes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Referred signup and subscription qualification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Duplicate, household, and self-referral prevention:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Automated reward fulfillment and clawback handling:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Referral programs and two-sided reward rules`, `Advocate share links and referral codes`, `Referred signup and subscription qualification`, `Duplicate, household, and self-referral prevention`, `Automated reward fulfillment and clawback handling`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,11 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `referral-programs-and-two-sided-reward-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `advocate-share-links-and-referral-codes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `referred-signup-and-subscription-qualification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `duplicate-household-and-self-referral-prevention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `automated-reward-fulfillment-and-clawback-handling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -54,15 +46,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/referrals.md)) |
 | Capability Nuxt module skeleton | `module-billing-referrals-nuxt` (`@liberusoftware/module-billing-referrals-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Referral programs and two-sided reward rules** | Expose composable and Vue 3 component for `referral programs and two-sided reward rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Advocate share links and referral codes** | Expose composable and Vue 3 component for `advocate share links and referral codes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Referred signup and subscription qualification** | Expose composable and Vue 3 component for `referred signup and subscription qualification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Duplicate, household, and self-referral prevention** | Expose composable and Vue 3 component for `duplicate, household, and self-referral prevention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Automated reward fulfillment and clawback handling** | Expose composable and Vue 3 component for `automated reward fulfillment and clawback handling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and two-sided reward rules**
+- **Advocate share links and referral codes**
+- **Referred signup and subscription qualification**
+- **Duplicate, household, and self-referral prevention**
+- **Automated reward fulfillment and clawback handling**
 
 ### Observed domain and transport source evidence
 

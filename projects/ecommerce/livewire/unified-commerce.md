@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Shared customer:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Loyalty:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gift/store credit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Orders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Returns:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Inventory:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Promotions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fulfillment across online/POS channels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Shared customer`, `Loyalty`, `Gift/store credit`, `Orders`, `Returns`, `Inventory`, `Promotions`, `Fulfillment across online/POS channels`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `shared-customer`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `loyalty`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gift-store-credit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `orders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `returns`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `inventory`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `promotions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fulfillment-across-online-pos-channels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/unified-commerce.md) · [API plan](../api/unified-commerce.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Shared customer** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared customer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Loyalty** | Expose a focused Livewire 4 component and namespaced Blade default view for `loyalty` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gift/store credit** | Expose a focused Livewire 4 component and namespaced Blade default view for `gift/store credit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Orders** | Expose a focused Livewire 4 component and namespaced Blade default view for `orders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Returns** | Expose a focused Livewire 4 component and namespaced Blade default view for `returns` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Inventory** | Expose a focused Livewire 4 component and namespaced Blade default view for `inventory` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Promotions** | Expose a focused Livewire 4 component and namespaced Blade default view for `promotions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fulfillment across online/POS channels** | Expose a focused Livewire 4 component and namespaced Blade default view for `fulfillment across online/pos channels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Shared customer**
+- **Loyalty**
+- **Gift/store credit**
+- **Orders**
+- **Returns**
+- **Inventory**
+- **Promotions**
+- **Fulfillment across online/POS channels**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Source adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mapping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dry run:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transforms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Identity/media/link resolution:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Batches:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Resume:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Source adapters`, `Inventories`, `Mapping`, `Dry run`, `Transforms`, `Identity/media/link resolution`, `Batches`, `Resume`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `source-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mapping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dry-run`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transforms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `identity-media-link-resolution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `batches`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `resume`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-migration-framework-filament`](https://github.com/liberusoftware/module-cms-migration-framework-filament) (`liberusoftware/cms-migration-framework-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-migration-framework.md) · [API plan](../api/module-cms-migration-framework.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Source adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dry run** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dry run`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transforms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transforms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Identity/media/link resolution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `identity/media/link resolution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Batches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `batches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resume** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resume`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Source adapters**
+- **Inventories**
+- **Mapping**
+- **Dry run**
+- **Transforms**
+- **Identity/media/link resolution**
+- **Batches**
+- **Resume**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

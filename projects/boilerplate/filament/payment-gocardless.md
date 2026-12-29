@@ -19,11 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **GoCardless Billing Requests and Instant Bank Pay (Open Banking):** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS):** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bank payment collection, cancellation, retry, and refunds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **GoCardless Webhook-Signature HMAC-SHA256 verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Late failure, chargeback claim, and payout batch reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `GoCardless Billing Requests and Instant Bank Pay (Open Banking)`, `Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)`, `Bank payment collection, cancellation, retry, and refunds`, `GoCardless Webhook-Signature HMAC-SHA256 verification`, `Late failure, chargeback claim, and payout batch reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,11 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `gocardless-billing-requests-and-instant-bank-pay-open-banking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `direct-debit-mandate-lifecycle-bacs-sepa-ach-pad-becs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bank-payment-collection-cancellation-retry-and-refunds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gocardless-webhook-signature-hmac-sha256-verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `late-failure-chargeback-claim-and-payout-batch-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -55,15 +47,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-payment-gocardless-filament` (`liberusoftware/payment-gocardless-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-gocardless.md) · [API plan](../api/payment-gocardless.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **GoCardless Billing Requests and Instant Bank Pay (Open Banking)** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gocardless billing requests and instant bank pay (open banking)`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `direct debit mandate lifecycle (bacs, sepa, ach, pad, becs)`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bank payment collection, cancellation, retry, and refunds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bank payment collection, cancellation, retry, and refunds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **GoCardless Webhook-Signature HMAC-SHA256 verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gocardless webhook-signature hmac-sha256 verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Late failure, chargeback claim, and payout batch reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `late failure, chargeback claim, and payout batch reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GoCardless Billing Requests and Instant Bank Pay (Open Banking)**
+- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)**
+- **Bank payment collection, cancellation, retry, and refunds**
+- **GoCardless Webhook-Signature HMAC-SHA256 verification**
+- **Late failure, chargeback claim, and payout batch reconciliation**
 
 ### Observed domain and transport source evidence
 

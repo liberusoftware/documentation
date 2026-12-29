@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Customer/partner groups:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Spaces:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Memberships:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Posts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Comments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Moderation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gamification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Knowledge links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CRM profile activity:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Customer/partner groups`, `Spaces`, `Memberships`, `Posts`, `Comments`, `Events`, `Moderation`, `Gamification`, `Knowledge links`, `CRM profile activity`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `customer-partner-groups`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `spaces`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `memberships`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `posts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `comments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `moderation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gamification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `knowledge-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `crm-profile-activity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-communities-filament`](https://github.com/liberusoftware/module-crm-communities-filament) (`liberusoftware/crm-communities-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-communities.md) · [API plan](../api/crm-communities.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Customer/partner groups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer/partner groups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Spaces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `spaces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Memberships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `memberships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Posts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `posts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Comments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `comments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Moderation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `moderation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gamification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gamification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Knowledge links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `knowledge links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CRM profile activity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crm profile activity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer/partner groups**
+- **Spaces**
+- **Memberships**
+- **Posts**
+- **Comments**
+- **Events**
+- **Moderation**
+- **Gamification**
+- **Knowledge links**
+- **CRM profile activity**
 
 ### Observed domain and transport source evidence
 

@@ -96,20 +96,18 @@ The Accessibility Assistant module owns Authoring checks for headings, links, ta
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Authoring checks for headings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `authoring checks for headings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tables** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tables`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Alternatives** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `alternatives`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Contrast metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `contrast metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Language** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `language`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Captions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `captions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exceptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exceptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Authoring checks for headings**
+- **Links**
+- **Tables**
+- **Alternatives**
+- **Contrast metadata**
+- **Language**
+- **Captions**
+- **Exceptions**
 
 ### Technology delivery matrix
 

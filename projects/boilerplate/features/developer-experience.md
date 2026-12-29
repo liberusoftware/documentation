@@ -89,20 +89,18 @@ The Developer Experience module owns developer experience domain behavior. It is
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Local setup** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `local setup`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fixtures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fixtures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Factories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `factories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quality scripts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quality scripts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CI** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ci`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Architecture tests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `architecture tests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Docs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `docs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Upgrade automation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `upgrade automation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Local setup**
+- **Fixtures**
+- **Factories**
+- **Quality scripts**
+- **CI**
+- **Architecture tests**
+- **Docs**
+- **Upgrade automation**
 
 ### Technology delivery matrix
 

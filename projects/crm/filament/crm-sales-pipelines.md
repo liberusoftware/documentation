@@ -18,18 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Multiple pipelines:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stages:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Opportunities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Products:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Values:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Probabilities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Close dates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Competitors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dependencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stage history:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rotting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Loss reasons:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Multiple pipelines`, `Stages`, `Opportunities`, `Products`, `Values`, `Probabilities`, `Close dates`, `Competitors`, `Dependencies`, `Stage history`, `Rotting`, `Loss reasons`.
 
 ## 3. Filament 5 implementation
 
@@ -40,18 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `multiple-pipelines`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `opportunities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `products`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `values`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `probabilities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `close-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `competitors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dependencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stage-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rotting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `loss-reasons`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-sales-pipelines-filament`](https://github.com/liberusoftware/module-crm-sales-pipelines-filament) (`liberusoftware/crm-sales-pipelines-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-sales-pipelines.md) · [API plan](../api/crm-sales-pipelines.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Multiple pipelines** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `multiple pipelines`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Opportunities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `opportunities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Products** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `products`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Values** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `values`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Probabilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `probabilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Close dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `close dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Competitors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `competitors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dependencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stage history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stage history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rotting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rotting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Loss reasons** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `loss reasons`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Multiple pipelines**
+- **Stages**
+- **Opportunities**
+- **Products**
+- **Values**
+- **Probabilities**
+- **Close dates**
+- **Competitors**
+- **Dependencies**
+- **Stage history**
+- **Rotting**
+- **Loss reasons**
 
 ### Observed domain and transport source evidence
 

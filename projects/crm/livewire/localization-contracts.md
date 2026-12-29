@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Translation provider interface contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Locale and language-pair value objects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Segment translation request and result DTOs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fallback and quota error contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Catalog synchronization metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Translation provider interface contracts`, `Locale and language-pair value objects`, `Segment translation request and result DTOs`, `Fallback and quota error contracts`, `Catalog synchronization metadata`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `translation-provider-interface-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `locale-and-language-pair-value-objects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `segment-translation-request-and-result-dtos`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fallback-and-quota-error-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `catalog-synchronization-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/localization-contracts.md) · [API plan](../api/localization-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Translation provider interface contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `translation provider interface contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Locale and language-pair value objects** | Expose a focused Livewire 4 component and namespaced Blade default view for `locale and language-pair value objects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Segment translation request and result DTOs** | Expose a focused Livewire 4 component and namespaced Blade default view for `segment translation request and result dtos` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fallback and quota error contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `fallback and quota error contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Catalog synchronization metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `catalog synchronization metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Translation provider interface contracts**
+- **Locale and language-pair value objects**
+- **Segment translation request and result DTOs**
+- **Fallback and quota error contracts**
+- **Catalog synchronization metadata**
 
 ### Observed domain and transport source evidence
 

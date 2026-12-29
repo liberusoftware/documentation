@@ -19,12 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Payment gateway registry and tenant/currency routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment intent orchestration and state machine:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Idempotency locking and immutable transaction ledger:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tokenized payment method vault and mandate directory:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Verified webhook inbox and out-of-order reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dispute management and settlement batch reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment gateway registry and tenant/currency routing`, `Payment intent orchestration and state machine`, `Idempotency locking and immutable transaction ledger`, `Tokenized payment method vault and mandate directory`, `Verified webhook inbox and out-of-order reconciliation`, `Dispute management and settlement batch reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,12 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `payment-gateway-registry-and-tenant-currency-routing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payment-intent-orchestration-and-state-machine`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `idempotency-locking-and-immutable-transaction-ledger`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tokenized-payment-method-vault-and-mandate-directory`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `verified-webhook-inbox-and-out-of-order-reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `dispute-management-and-settlement-batch-reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -70,16 +60,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-payment-core-vue-inertia` (`@liberusoftware/module-payment-core-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/payment-core.md) · [Core plan](../core/payment-core.md) · [API plan](../api/payment-core.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Payment gateway registry and tenant/currency routing** | Render `payment gateway registry and tenant/currency routing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payment intent orchestration and state machine** | Render `payment intent orchestration and state machine` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Idempotency locking and immutable transaction ledger** | Render `idempotency locking and immutable transaction ledger` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tokenized payment method vault and mandate directory** | Render `tokenized payment method vault and mandate directory` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Verified webhook inbox and out-of-order reconciliation** | Render `verified webhook inbox and out-of-order reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Dispute management and settlement batch reconciliation** | Render `dispute management and settlement batch reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment gateway registry and tenant/currency routing**
+- **Payment intent orchestration and state machine**
+- **Idempotency locking and immutable transaction ledger**
+- **Tokenized payment method vault and mandate directory**
+- **Verified webhook inbox and out-of-order reconciliation**
+- **Dispute management and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 
