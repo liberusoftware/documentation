@@ -24,9 +24,17 @@ The native presentation families are separate application hosts, not interchange
 
 See the [Dart implementation guide](../guides/presentation/DART.md), [mobile architecture](../architecture/MOBILE.md), and [Dart standard](../standards/DART.md).
 
-<a id="full-stack-laravel-applications"></a>
 <a id="independent-web-applications"></a>
+## Independent web applications
+
+Next.js and Nuxt applications are independently deployed web clients. They consume the matching product API and own their web routing, rendering, browser accessibility and release lifecycle; they do not become the authority for domain authorization or persistence.
+
 <a id="reusable-module-foundations"></a>
+## Reusable module foundations
+
+Use the matching Composer, npm, pub, Cargo or Go module foundation for reusable capability packages. A package foundation is distinct from an application host and does not imply that every planned capability repository has been published.
+
+<a id="full-stack-laravel-applications"></a>
 ## Laravel applications
 
 Laravel API repositories are shared backends for independent clients. Laravel Rust and Go repositories are self-contained full-stack hosts that reuse Liberu Inertia frontend specifications. See [backend ownership](../guides/LARAVEL-API-BACKENDS.md), [Rust standard](../standards/LARAVEL-RUST.md) and [Go standard](../standards/LARAVEL-GO.md).
@@ -45,7 +53,6 @@ Laravel API repositories are shared backends for independent clients. Laravel Ru
 | Ecommerce | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-api) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-rust) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-go) |
 | Healthcare | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-api) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-php-filament) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-rust) | [Repository](https://github.com/liberusoftware/project-healthcare-laravel-go) |
 | Music Label | [Repository](https://github.com/liberusoftware/project-music-label-laravel-api) | [Repository](https://github.com/liberusoftware/project-music-label-laravel-php-filament) | [Repository](https://github.com/liberusoftware/project-music-label-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-music-label-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-music-label-laravel-rust) | [Repository](https://github.com/liberusoftware/project-music-label-laravel-go) |
-
 | Genealogy | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-api) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-filament) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-rust) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-go) |
 | Liberu Platform | [Repository](https://github.com/liberusoftware/project-liberu-laravel-api) | [Repository](https://github.com/liberusoftware/project-liberu-laravel-filament) | [Repository](https://github.com/liberusoftware/project-liberu-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-liberu-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-liberu-laravel-rust) | [Repository](https://github.com/liberusoftware/project-liberu-laravel-go) |
 | Maintenance | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-api) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-filament) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-rust) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-go) |
