@@ -427,3 +427,24 @@ The programme is complete only when:
 - Tenancy: TENANCY.md
 - Security: SECURITY.md
 - Product repository matrix: ../projects/REPOSITORIES.md
+
+
+## 10. Phase 0 execution tracker
+
+The audit programme is tracked as a Wayfinder map in [documentation issue #32](https://github.com/liberusoftware/documentation/issues/32). It contains the work packages, accountable roles, repository scope, explicit blockers, execution steps and acceptance criteria.
+
+| Issue | Work package | Primary accountable role |
+|---|---|---|
+| [#33](https://github.com/liberusoftware/documentation/issues/33) | Governance, repository inventory and audit register | Programme Architecture Lead |
+| [#34](https://github.com/liberusoftware/documentation/issues/34) | Laravel/PHP package and runtime duplication baseline | PHP Foundation Maintainer |
+| [#35](https://github.com/liberusoftware/documentation/issues/35) | Laravel Filament, Livewire and Boilerplate host audit | Laravel Application/Foundation Maintainer |
+| [#36](https://github.com/liberusoftware/documentation/issues/36) | Laravel API and Inertia React/Vue host audit | API Architecture Maintainer |
+| [#37](https://github.com/liberusoftware/documentation/issues/37) | Next.js, Nuxt and React Native host audit | TypeScript/JavaScript Platform Maintainer |
+| [#38](https://github.com/liberusoftware/documentation/issues/38) | Flutter and Dart desktop/mobile host audit | Dart/Flutter Platform Maintainer |
+| [#39](https://github.com/liberusoftware/documentation/issues/39) | Rust and Go host/module readiness audit | Systems Languages Maintainer |
+| [#40](https://github.com/liberusoftware/documentation/issues/40) | Shared module identity, ownership and release-contract audit | Module Platform Maintainer |
+| [#41](https://github.com/liberusoftware/documentation/issues/41) | Cross-product capability ownership and dependency decisions | Enterprise Domain Architecture Lead |
+| [#42](https://github.com/liberusoftware/documentation/issues/42) | Security, tenancy, module lifecycle and migration-risk audit | Application Security/Platform Reliability Lead |
+| [#43](https://github.com/liberusoftware/documentation/issues/43) | Consolidated Phase 0 findings, ADRs and Phase 1 backlog | Programme Architecture Lead |
+
+The work packages use GitHub task-list references and explicit `Part of` / `Blocked by` relationships as the documented fallback where native sub-issue/dependency operations are unavailable. No package migration or runtime consolidation is authorized by these audit issues. Phase 1 begins only through separately approved implementation issues after the #43 completion gate is met.
