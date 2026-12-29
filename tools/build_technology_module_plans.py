@@ -347,6 +347,8 @@ def main():
                     '',
                     'This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.',
                     '',
+                    'Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.',
+                    '',
                     '### Declared capability scope',
                     '',
                 ]
