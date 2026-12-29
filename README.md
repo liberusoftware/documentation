@@ -135,7 +135,8 @@ These root indexes cover the complete existing module matrix. Select only the ru
 - [Next.js implementations](modules/nextjs/README.md) — React SSR/API-consuming applications.
 - [Nuxt implementations](modules/nuxt/README.md) — Vue SSR/API-consuming applications.
 - [React Native + Expo implementations](modules/react-native/README.md) — iOS and Android clients.
-- [Flutter implementations](modules/flutter/README.md) — Dart/Flutter clients for mobile and desktop platforms.
+- [Flutter implementations](modules/flutter/README.md) — Flutter clients for mobile and desktop platforms.
+- [Dart Desktop implementations](modules/dart-desktop/README.md) · [Dart Mobile implementations](modules/dart-mobile/README.md) — separate native host and pub-package families.
 
 ## Operating and contributing
 
