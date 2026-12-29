@@ -42,12 +42,13 @@ jobs:
       - name: Apply inspected core-module boilerplate compaction
         run: |
           python tools/compact_module_specs.py --apply | tee module-compaction-apply.txt
+          python tools/build_technology_module_plans.py | tee native-adapter-plan-generation.txt
           git diff --check
           if ! git diff --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add projects
-            git commit -m "docs: compact repeated generic core module checklists"
+            git commit -m "docs: generate source-evidence adapter plans and compact core boilerplate"
             git push origin "HEAD:${{ github.head_ref || github.ref_name }}"
           fi
 
@@ -60,4 +61,5 @@ jobs:
             documentation-link-report.json
             module-compaction-dry-run.txt
             module-compaction-apply.txt
+            native-adapter-plan-generation.txt
           if-no-files-found: warn
