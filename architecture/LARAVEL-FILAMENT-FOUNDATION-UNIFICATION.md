@@ -967,3 +967,14 @@ This is a structural inventory only. It does not establish code quality, line co
 CRM's permission catalog explicitly mints snake-case names such as `view_contact`, while `TeamsPermission` looks for colon/case names such as `view:Contact`. The middleware therefore does not find the configured catalog permission and falls through to `$next($request)`. CRM's `EnforcesResourcePermissions` trait separately checks the snake-case catalog and composes with parent resource policies, which may protect resources that use it; however, any resource without that trait relies on the ineffective middleware. In addition, the no-current-team branch allows the request through. Treat this as an active authorization conformance defect in CRM's App panel, not as a proven data breach; enumerate every discovered resource and test denied/allowed actions under real team context.
 
 The CRM App panel explicitly calls `discoverForPanel($panel, 'App')`. That scanner loops every `modules/*/composer.json` and discovers `src/Filament/App/Resources` directories without consulting ModuleInventory. It therefore reaches the Meta/SSO/Twilio resources described above even when their module is not active. CRM's source tree contains a separate `Liberu\\CRM\\Core\\Filament\\Concerns\\EnforcesResourcePermissions` trait, but no `App\\Filament\\Concerns\\EnforcesResourcePermissions` implementation; the integration resources import the latter. This creates a concrete class-loading risk when CRM discovers those resources. Confirm with a real App-panel boot test before treating it as a reproduced fatal.
+
+
+### 21.5 Identity adapter naming/ownership alignment
+
+The provider-neutral `identity-core` package is appropriately independent of Filament and Jetstream. However, `identity-core-filament` does not require `identity-core`; it requires Filament, Livewire and Roles/Permissions, and its primary UI is a User/Role administration surface against the host-configured auth model. Its description also says it is an adapter for the configured identity model.
+
+This may be intentional, but the package name/capability (`foundation.identity.filament`) implies it adapts `identity-core` when it actually adapts the host User model and Roles/Permissions. Decide whether to:
+- rename/reclassify it as a User/Role administration adapter (for example, `users-roles-filament` or `identity-admin-filament`), or
+- make it consume an explicit identity-core contract and implement genuine identity administration behavior.
+
+Do not add an unnecessary identity-core dependency merely to make the name appear consistent. Keep the provider-neutral `users-roles` base model separate; it has no Jetstream or Filament dependency at the inspected ref.
