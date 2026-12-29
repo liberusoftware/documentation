@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FENCE = chr(96)
 INLINE_LINK = re.compile(r'!?\[[^\]\n]*\]\((<[^>]+>|[^\s)]+)(?:\s+"[^"]*")?\)')
 REFERENCE_USE = re.compile(r'!?\[([^\]\n]+)\]\[([^\]\n]*)\]')
-REFERENCE_DEF = re.compile(r'^\s{0,3}\[([^\]]+)\]:\s*<?(\S+?)>?\s*(?:["\'(].*?[\)"\'])?\s*$', re.M)
+REFERENCE_DEF = re.compile(r'^\s{0,3}\[([^\]]+)\]:\s*(?:<([^>]+)>|(\S+))(?:\s+(?:"[^"]*"|'[^']*'|\([^)]*\)))?\s*$', re.M)
 HTML_ANCHOR = re.compile(r'<(?:a\b[^>]*\bid=["\']([^"\']+)["\']|[^>]+\bid=["\']([^"\']+)["\'])', re.I)
 HEADING = re.compile(r'^ {0,3}(#{1,6})\s+(.+?)\s*#*\s*$', re.M)
 
@@ -55,7 +55,7 @@ def main():
     anchors_by_page = {p: anchors_for(content) for p, content in content_by_page.items()}
 
     for page, content in content_by_page.items():
-        refs = {m.group(1).strip().lower(): m.group(2) for m in REFERENCE_DEF.finditer(content)}
+        refs = {m.group(1).strip().lower(): (m.group(2) or m.group(3)) for m in REFERENCE_DEF.finditer(content)}
         for match in INLINE_LINK.finditer(content):
             target = match.group(1).strip('<>')
             if re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:', target) or target.startswith('//'):
@@ -78,24 +78,18 @@ def main():
                     broken_anchors.append({'page': str(page.relative_to(ROOT)), 'target': target,
                                            'line': content[:match.start()].count('\n') + 1})
 
-        for match in REFERENCE_USE.finditer(content):
-            label = (match.group(2) or match.group(1)).strip().lower()
-            if label not in refs:
-                broken_references.append({'page': str(page.relative_to(ROOT)), 'reference': label,
-                                          'line': content[:match.start()].count('\n') + 1})
-                continue
+        for definition in REFERENCE_DEF.finditer(content):
+            target = (definition.group(2) or definition.group(3)).strip()
             reference_checked += 1
-            target = refs[label]
             if re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:', target) or target.startswith('//'):
                 continue
             parsed = urlsplit(target)
-            path = unquote(parsed.path)
+            path, fragment = unquote(parsed.path), unquote(parsed.fragment)
             destination = (ROOT / path.lstrip('/')) if path.startswith('/') else (page.parent / path if path else page)
+            line = content[:definition.start()].count('\n') + 1
             if not destination.exists():
-                missing.append({'page': str(page.relative_to(ROOT)), 'target': target,
-                                'line': content[:match.start()].count('\n') + 1})
+                missing.append({'page': str(page.relative_to(ROOT)), 'target': target, 'line': line})
                 continue
-            fragment = unquote(parsed.fragment)
             if fragment and destination.suffix.lower() == '.md':
                 anchor_checked += 1
                 target_page = destination.resolve()
@@ -103,9 +97,13 @@ def main():
                 if target_anchors is None and target_page.is_file():
                     target_anchors = anchors_for(strip_code(target_page.read_text(encoding='utf-8')))
                 if target_anchors is not None and fragment not in target_anchors:
-                    broken_anchors.append({'page': str(page.relative_to(ROOT)), 'target': target,
-                                           'line': content[:match.start()].count('\n') + 1})
+                    broken_anchors.append({'page': str(page.relative_to(ROOT)), 'target': target, 'line': line})
 
+        for match in REFERENCE_USE.finditer(content):
+            label = (match.group(2) or match.group(1)).strip().lower()
+            if label not in refs:
+                broken_references.append({'page': str(page.relative_to(ROOT)), 'reference': label,
+                                          'line': content[:match.start()].count('\n') + 1})
     baseline = subprocess.check_output(['git', '-C', str(ROOT), 'ls-tree', '-r', '--name-only', 'HEAD', '--',
                                         'projects/ecommerce', 'user-guides/projects/ecommerce'], text=True).splitlines()
     removed = [p for p in baseline if not (ROOT / p).is_file()]
