@@ -93,7 +93,7 @@ def main():
             destination = (ROOT / path.lstrip('/')) if path.startswith('/') else (page.parent / path if path else page)
             if not destination.exists():
                 missing.append({'page': str(page.relative_to(ROOT)), 'target': target,
-                                'line': content[:match.start()].count('\\n') + 1})
+                                'line': content[:match.start()].count('\n') + 1})
                 continue
             fragment = unquote(parsed.fragment)
             if fragment and destination.suffix.lower() == '.md':
@@ -104,7 +104,7 @@ def main():
                     target_anchors = anchors_for(strip_code(target_page.read_text(encoding='utf-8')))
                 if target_anchors is not None and fragment not in target_anchors:
                     broken_anchors.append({'page': str(page.relative_to(ROOT)), 'target': target,
-                                           'line': content[:match.start()].count('\\n') + 1})
+                                           'line': content[:match.start()].count('\n') + 1})
 
     baseline = subprocess.check_output(['git', '-C', str(ROOT), 'ls-tree', '-r', '--name-only', 'HEAD', '--',
                                         'projects/ecommerce', 'user-guides/projects/ecommerce'], text=True).splitlines()
