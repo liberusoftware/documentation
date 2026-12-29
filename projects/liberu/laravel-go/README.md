@@ -8,7 +8,7 @@ This host is an optional full-stack backend alternative for the liberu product. 
 
 ## Implementation references
 
-- [Product scope](../LIBERU.md)
+- [Product scope](../../LIBERU.md)
 - [Laravel Go standard](../../../standards/LARAVEL-GO.md)
 - [Shared Laravel Go wayfinder](../../wayfinders/laravel-go.md)
 - [API architecture](../../../architecture/API.md)
