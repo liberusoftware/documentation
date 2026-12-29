@@ -733,7 +733,7 @@ The full lock comparison finds eight shared Liberu packages with version or sour
 
 | Package | Locked variants | Hosts / significance |
 |---|---|---|
-| `liberusoftware/application` | `2.1.1` (constraint `^2.0`) vs `1.10.3` (constraint `^1.0`) | Control Panel, CRM and Real Estate remain on v1; the other ten Module Manager product hosts inspected use v2. This is a major-version compatibility boundary, not merely patch drift. |
+| `liberusoftware/application` | `2.1.1` (constraint `^2.0`) vs `1.10.3` (constraint `^1.0`) | Control Panel, CRM and Real Estate remain on v1; the other eleven Module Manager product hosts inspected use v2. This is a major-version compatibility boundary, not merely patch drift. |
 | `liberusoftware/identity-core-filament` | `1.8.3` vs `1.8.4` | Accounting ERP, Automation, Billing, Control Panel, CRM, Genealogy, Music DAW and Real Estate use 1.8.3; Boilerplate, Browser Game, Maintenance, SAP and Social Network use 1.8.4. The locked dist refs differ. |
 | `liberusoftware/integrations` | `1.15.3` vs `1.8.4` | Genealogy remains on `~1.8.2` / 1.8.4; the other hosts inspected use 1.15.3. This is substantial version/API drift. |
 | `liberusoftware/localization-core-livewire` | `1.6.2` vs local path `1.4.1` | Real Estate uses a local path fork, described in §20.4. |
