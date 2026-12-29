@@ -56,6 +56,10 @@ Each product can have a dedicated API composition root for independently deploye
 
 The initial application host matrix covers Laravel Filament, Laravel API, Laravel Inertia React/Vue, full-stack Rust and Go, Next.js, Nuxt, React Native/Expo, Flutter mobile, Dart mobile and Dart desktop. Livewire is used within the Laravel administrative host unless a separate application boundary is approved. Full details: [healthcare technology implementation](projects/healthcare/TECHNOLOGY-IMPLEMENTATION.md) and [repository plan](projects/healthcare/REPOSITORIES.md).
 
+## Technology repository implementation status
+
+The technology matrix identifies supported host families, not verified implementation completeness. See the [source-verified host inventory](architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md) and [machine-readable inventory](architecture/technology-implementation-status.json) for repository-by-repository evidence. README-only hosts, generated host scaffolds and registration-only module skeletons must not be described as implemented product capabilities.
+
 ## Shared design rules
 - Domain modules own business rules, persistence, policies, contracts, events, jobs and recovery semantics.
 - Presentation packages consume only public contracts; they do not access private models or another domain's internals.
