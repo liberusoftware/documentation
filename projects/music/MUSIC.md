@@ -60,3 +60,7 @@ The [feature index](features/README.md) defines 22 domain capabilities, each wit
 ## Delivery and acceptance
 
 Follow the [delivery gates](DEVELOPMENT.md). A stage is complete only when its supported surfaces pass audio correctness, recovery, security, accessibility and representative hardware checks. A file count is documentation coverage, not implementation progress. The [architecture](ARCHITECTURE.md) defines the real-time boundary; the [support matrix](PRESENTATION.md) defines each presentation layer's actual responsibility.
+
+## Technical specification authority
+
+The authoritative module-by-module design is maintained in [Independent Module Technical Specifications](MODULE-SPECIFICATIONS.md), alongside this product scope and the [cross-project module ownership and duplication analysis](../../architecture/CROSS-PROJECT-MODULE-REUSE.md). Use those documents when implementing package boundaries, data ownership, public contracts, invariants, dependencies and acceptance tests. A specification is not proof that a package is implemented or released.
