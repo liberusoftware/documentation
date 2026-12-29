@@ -1,0 +1,38 @@
+# Liberu Music Label — Independent Module Technical Specifications
+
+**Initial customer:** Microphone Kennel Productions; its roster limits and policies are tenant configuration, not hard-coded product rules. **Status:** target design; verify package manifests and integrations before claiming implementation.
+
+## Architecture contract
+
+Support multi-label shared deployments and dedicated single-label deployments. Resolve label, imprint, artist and role scope server-side and fail closed. Separate legal identity from stage identity. Rights assertions are evidence-backed, effective-dated and territory/usage-specific; draft claims are not verified ownership. Royalty runs are reproducible from immutable source statements, contract terms, split snapshots, exchange rates, deductions and calculation version. Money uses integer minor units and ISO-4217; splits use fixed-point basis points with deterministic rounding/residual allocation. Masters, stems, artwork and delivery packages are encrypted object assets with immutable versions/checksums, not SQL blobs.
+
+## Independent module contracts
+
+1. **roster-artists** — Owns label relationships, stage identity, legal identity references, bands, managers, producers, songwriters, contributors, onboarding and status. Separate legal/public identities; artists may relate to multiple labels; restrict payout data. Events: ArtistOnboarded, RosterStatusChanged. Test multi-label artist, representative expiry and offboarding revocation.
+2. **ar-demos** — Owns demo submissions, permission evidence, review queues, scoring, feedback, shortlist and signing recommendation. Submission permission is not copyright transfer; quarantine/scan audio; reviewer conflicts controlled. Events: DemoSubmitted, AandRDecisionRecorded. Test missing clearance and reviewer segregation.
+3. **catalog-releases** — Owns works references, sound recordings, versions, tracks, releases/editions, metadata and identifiers. Composition and recording are different rights objects; ISRC/ISWC/UPC/EAN are typed and scoped; delivered metadata is immutable snapshot with correction/takedown lineage. Events: ReleaseSubmittedForReview, ReleaseApproved, ReleaseScheduled. Test duplicate identifier and post-delivery amendment.
+4. **rights-licensing** — Owns interests in compositions, lyrics, masters, artwork, samples, territories, formats, uses and terms; splits and disputes. Distinguish master, publishing, performer and neighboring rights; validate split by right/territory/period; unresolved dispute blocks affected use. Events: RightsClaimRecorded, RightsCleared, RightsDisputed. Test overlapping territories and sample clearance.
+5. **ddex-distribution** — Owns partner profiles, package generation, delivery jobs, acknowledgements, corrections, takedowns and DSR ingestion references. Pin schema/profile; partner capabilities configured, not assumed; reconcile uncertain timeout before retry; retain delivered payload/checksum. Events: DeliveryAccepted, DeliveryRejected, TakedownAcknowledged. Test schema validation, duplicate delivery and correction.
+6. **royalties-statements** — Owns usage/sales statement ingestion, normalization, royalty calculation, advances/recoupment obligations, statements, approval and payout requests. Pin source checksum, contract/split/territory/rate versions; deterministic integer arithmetic/rounding; approved runs never mutate, supersede with traceability. Events: RoyaltyRunCalculated, StatementApproved, PayoutRequested. Depends on Accounting/payment contracts for posting/execution. Test duplicate DSR, split totals, FX provenance and rounding residual.
+7. **contracts-agreements** — Owns templates, parties, deal terms, option periods, advances, recoupment schedules, approvals, signatures, notices and termination. Executed version immutable; executed clauses update rights/royalty terms only through authorized effective-dated commands; legal sufficiency is jurisdiction-specific. Events: AgreementExecuted, AgreementAmended. Test unauthorized execution and amendment lineage.
+8. **marketing-promo** — Owns campaigns, marketing assets, EPKs, press/radio outreach, pre-save campaigns and embargo policy. Enforce embargo/territory on public access; honor contact consent/opt-out; campaign attribution is not royalty evidence. Events: CampaignLaunched, EmbargoChanged. Test embargo leak and opt-out.
+9. **sync-publishing** — Owns sync briefs, pitching, cue sheets, quotes, license grants, usage reports and PRO/CMO references. Clear master and composition separately; quote is not a grant; territory/media/term/exclusivity/fee explicit. Events: SyncLicenseGranted, CueSheetSubmitted. Test missing co-owner clearance and expired license.
+10. **live-touring-merch** — Owns event/appearance planning, venue settlement evidence, merch coordination and pressing-run handoff. Ecommerce owns product/order/fulfilment; Accounting owns GL; Label owns artist/contract settlement calculation and evidence. Events: AppearanceConfirmed, SettlementReconciled. Test cancelled event and settlement variance.
+11. **artist-portal** — Owns portal preferences, delegated access, task acknowledgement and read projections for release/rights/royalty status. Portal is not a second source of truth; show approved data only; payout and unreleased asset access use step-up/audit. Events: ArtistPortalAccessGranted, DelegationRevoked. Test artist separation and manager expiry.
+12. **label-analytics** — Owns derived streaming/territory/playlist/campaign metrics and ROI projections. Distinguish observed usage from forecast; preserve source/period/currency; analytics never replaces source statements or royalty calculation. Event: LabelMetricsRefreshed. Test late statement and duplicate aggregate.
+13. **daw-release-bridge** — Owns handoff request, approved export manifest, import validation and mapping to catalogue draft. One-way/read-only; never writes DAW project/session tables; imported item remains draft until rights and human approval pass. Event: MasterImportedForRelease. Test revoked share, checksum mismatch, stale revision and duplicate import.
+14. **label-governance-audit** — Owns label/imprint hierarchy, delegated authority, approval thresholds, rights-change controls, evidence export and label configuration. Platform tenancy/audit is canonical; this module adds label policy; payout approval is separate from execution. Events: ImprintPolicyChanged, SensitiveChangeApproved. Test cross-imprint concealment and maker/checker.
+
+## Shared Liberu contracts
+
+- **Accounting:** Label calculates royalty obligations; Accounting ERP owns GL/AP/AR and financial posting.
+- **Billing:** Billing owns SaaS subscriptions and generic invoices; Label supplies music-specific line-item context.
+- **CRM:** CRM owns general contacts/pipelines; Label owns artist, repertoire and rights relationships.
+- **Ecommerce:** Ecommerce owns products, orders and fulfilment; Label supplies release/artist context.
+- **CMS:** CMS owns pages/publishing; Label controls embargo and release authorization.
+- **Files Media:** platform owns encrypted bytes, scanning, checksum and access; Label owns rights and release metadata.
+- **Music DAW:** optional read-only handoff only.
+
+## Release and royalty assurance
+
+A release cannot be delivered until identifiers, asset integrity, metadata, rights/territory/term clearance, artwork/audio approval and partner requirements pass. Royalty runs require source reconciliation, pinned contract/split/rate versions, deterministic rounding, review and maker/checker approval. Production requires legal review, partner interoperability, payout reconciliation, tenant isolation, restore and audit evidence.

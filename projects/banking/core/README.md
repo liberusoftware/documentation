@@ -1,6 +1,6 @@
 # Liberu Banking — Core Domain Packages
 
-## Modules
+The [independent module technical specification](../MODULE-SPECIFICATIONS.md) defines ownership, records, commands/events, invariants, dependencies and verification for every module below.\n\n## Modules
 - [Customer Identity, KYC/KYB & Onboarding](customer-kyc-onboarding.md) — `customer-kyc-onboarding` (Identity & Onboarding)
 - [Multi-Currency Accounts, IBANs & Vaults](multi-currency-accounts.md) — `multi-currency-accounts` (Core Banking)
 - [Core Double-Entry Ledger & Balances](double-entry-ledger.md) — `double-entry-ledger` (Core Banking)

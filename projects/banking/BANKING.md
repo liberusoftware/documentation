@@ -11,3 +11,7 @@ Liberu Banking provides the **software technology stack and provider adapter int
 - **Business Customers & Finance Teams:** Multi-user business accounts, dual-approval workflows, corporate cards, bulk payouts, expense management, treasury.
 - **Compliance, Risk & Operations Staff:** KYC/KYB reviewers, AML/fraud analysts, treasury & reconciliation operators (Filament 5 / Desktop workstation).
 - **External Partners & TPPs:** Open Banking AIS/PIS third-party providers, card processors, payment rail gateways, crypto custodians, executing brokers.
+
+## Technical specification authority
+
+The authoritative module-by-module design is maintained in [Independent Module Technical Specifications](MODULE-SPECIFICATIONS.md), alongside this product scope and the [cross-project module ownership and duplication analysis](../../architecture/CROSS-PROJECT-MODULE-REUSE.md). Use those documents when implementing package boundaries, data ownership, public contracts, invariants, dependencies and acceptance tests. A specification is not proof that a package is implemented or released.

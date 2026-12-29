@@ -14,13 +14,13 @@ Liberu Health is Liberu Software's modular healthcare and pharmaceutical enterpr
 
 ## Start here
 1. [Product and functional scope](HEALTHCARE.md)
-2. [Platform architecture and domain boundaries](ARCHITECTURE.md)
-3. [Technology implementation specifications](TECHNOLOGY-IMPLEMENTATION.md)
-4. [Clinical safety, security and UK regulatory approach](SAFETY-AND-REGULATORY.md)
-5. [Implementation roadmap and release gates](IMPLEMENTATION-PLAN.md)
-6. [Repository and technology-host plan](REPOSITORIES.md)
-7. [Development and assurance guide](DEVELOPMENT.md)
-8. [Module and technology specification map](SOURCE-MAPPING.md)
+2. [Platform architecture and domain boundaries](ARCHITECTURE.md)\n3. [Independent module technical specifications](MODULE-SPECIFICATIONS.md)
+4. [Technology implementation specifications](TECHNOLOGY-IMPLEMENTATION.md)
+5. [Clinical safety, security and UK regulatory approach](SAFETY-AND-REGULATORY.md)
+6. [Implementation roadmap and release gates](IMPLEMENTATION-PLAN.md)
+7. [Repository and technology-host plan](REPOSITORIES.md)
+8. [Development and assurance guide](DEVELOPMENT.md)
+9. [Module and technology specification map](SOURCE-MAPPING.md)
 
 ### Module & technology specification directories
 - [Features](features/README.md) · [Core domain](core/README.md) · [API & FHIR](api/README.md) · [Filament 5](filament/README.md) · [Livewire 4](livewire/README.md) · [Inertia React](react/README.md) · [Inertia Vue](vue/README.md) · [Laravel Rust](laravel-rust/README.md) · [Laravel Go](laravel-go/README.md) · [Next.js](nextjs/README.md) · [Nuxt 4](nuxt/README.md) · [React Native](react-native/README.md) · [Flutter & Dart](flutter/README.md)

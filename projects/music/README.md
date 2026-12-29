@@ -4,7 +4,7 @@
 
 **Status: proposed design.** These are requirements and design identifiers, not verified source packages, published artifacts or implemented features.
 
-Start with the [product scope](MUSIC.md), [runtime architecture](ARCHITECTURE.md), [presentation and mobile support](PRESENTATION.md), [foundation adoption](FOUNDATION.md) and [delivery plan](DEVELOPMENT.md).
+Start with the [product scope](MUSIC.md), [independent module technical specifications](MODULE-SPECIFICATIONS.md), [runtime architecture](ARCHITECTURE.md), [presentation and mobile support](PRESENTATION.md), [foundation adoption](FOUNDATION.md) and [delivery plan](DEVELOPMENT.md).
 
 ## Module plans
 

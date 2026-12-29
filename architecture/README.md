@@ -5,7 +5,7 @@ This folder records Liberu’s ecosystem architecture: ownership, package bounda
 ## Core architecture
 
 - [Adoption profiles](ADOPTION.md) — progressive deployment and operating choices for personal users, SMEs, and enterprise organizations.
-- [Modules](MODULES.md) — package boundaries, dependencies, lifecycle, and composition.
+- [Modules](MODULES.md) — package boundaries, dependencies, lifecycle, and composition.\n- [Ecosystem foundation and module unification plan](ECOSYSTEM-FOUNDATION-UNIFICATION-PLAN.md) — portfolio-wide product ownership assessment, duplication evidence, canonical foundation profiles, shared capability candidates and phased consolidation programme.
 - [API](API.md) — full wire-level contracts, OpenAPI 3.1, RFC 9457 Problem Details, authentication, tenancy, idempotency, concurrency, webhooks, and versioning.
 - [Presentation and package boundaries](PRESENTATION.md) — choose a runtime or layer (including Laravel Rust and Laravel Go), share UI/contracts, and preserve transport and domain ownership.
 - [Repositories](REPOSITORIES.md) — repository ownership and README expectations.

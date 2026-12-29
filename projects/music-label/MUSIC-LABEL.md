@@ -8,3 +8,7 @@ Liberu Music Label is **strictly independent** from [Liberu Music DAW](../music/
 
 ## Actors
 Label executives & imprint admins; A&R managers; catalog & release managers; business & legal affairs; royalty accountants; sync & marketing managers; artists, songwriters & managers; external DSP/PRO partners.
+
+## Technical specification authority
+
+The authoritative module-by-module design is maintained in [Independent Module Technical Specifications](MODULE-SPECIFICATIONS.md), alongside this product scope and the [cross-project module ownership and duplication analysis](../../architecture/CROSS-PROJECT-MODULE-REUSE.md). Use those documents when implementing package boundaries, data ownership, public contracts, invariants, dependencies and acceptance tests. A specification is not proof that a package is implemented or released.
