@@ -8,7 +8,7 @@ The Dart Desktop application is a separate native client for Linux, macOS and Wi
 
 ## Implementation references
 
-- [Product scope](../LIBERU.md)
+- [Product scope](../../LIBERU.md)
 - [Dart standard](../../../standards/DART.md)
 - [Dart presentation runbook](../../../guides/presentation/DART.md)
 - [Mobile and desktop architecture](../../../architecture/MOBILE.md)
