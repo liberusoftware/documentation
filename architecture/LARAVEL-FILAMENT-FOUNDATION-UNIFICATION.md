@@ -781,3 +781,31 @@ The local component accepts an optional locale list, validates it against suppor
 5. Standardize Browser Game's host extension contract for Organizations/Teams and Theme Support.
 6. Reconcile or re-home Real Estate's Localization Core Livewire fork.
 7. Add the CSV inventory generation and drift comparison to CI so new source/ref/version drift is visible before release.
+
+
+## 21. Integration packages contain undeclared Filament UI and host dependencies
+
+A deeper adapter pass used the pinned Boilerplate source tree and Composer manifests.
+
+### 21.1 Filament resources inside foundation/provider packages
+
+The `integrations` foundation package contains Filament resources under `src/Filament/App/Resources` (OAuth Configuration and Webhook Delivery), but its Composer requirements do not include `filament/filament`, and its module manifest does not declare a Filament presentation plugin/resources entry. Its service provider only registers `IntegrationRegistry` and loads migrations. These resources are therefore not registered by the Boilerplate's manifest-plugin resolver; CRM/Billing's broad directory scanners can discover them through a separate path.
+
+Similarly, `integrations-meta`, `integrations-sso` and `integrations-twilio` contain Filament resource classes under `src/Filament/App/Resources`, but their Composer requirements do not declare Filament and their module manifests do not declare a presentation plugin. They are provider integration packages carrying optional UI code without an explicit UI adapter contract.
+
+### 21.2 Undeclared host trait dependency masked by test stubs
+
+The Meta, SSO and Twilio Filament resources import `App\\Filament\\Concerns\\EnforcesResourcePermissions`. At the pinned Boilerplate ref there is no production file at `app/Filament/Concerns/EnforcesResourcePermissions.php`; the same trait is supplied by `tests/Stubs/HostStubs.php` for tests. This means test loading can succeed with a host-only stub even though the package has no declared reusable dependency that provides the trait.
+
+A package must not depend on an undeclared `App\\` namespace implementation. Move the authorization behavior into a stable shared Filament authorization contract/trait package or a package-owned policy contract. If these resources are retained, split them into `integrations-meta-filament`, `integrations-sso-filament` and `integrations-twilio-filament` packages that explicitly require Filament and the shared authorization adapter.
+
+### 21.3 Adapter boundary actions
+
+1. Move `integrations` Filament resources into an explicit `integrations-filament` adapter or add a manifest-declared optional presentation adapter with a real Composer dependency.
+2. Split Meta, SSO and Twilio UI resources from provider-neutral API/model/service packages.
+3. Remove all package references to host `App\\` traits unless the host contract is declared and validated; prefer a stable package namespace.
+4. Ensure every Filament resource/page/widget is registered through a package-owned Filament plugin or active-inventory-aware manifest entry.
+5. Add a non-Filament package test proving provider-neutral integration packages load without Filament installed, and a Filament host test proving adapters register only when active.
+6. Add a real host boot test; do not let `tests/Stubs/HostStubs.php` substitute for production services/traits required by shipped package code.
+
+This finding strengthens the recommendation in §17.4: package-wide directory scanning is not a substitute for explicit adapter dependencies and plugin registration.
