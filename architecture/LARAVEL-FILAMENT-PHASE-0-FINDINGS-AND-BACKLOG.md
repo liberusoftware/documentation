@@ -297,3 +297,6 @@ A positive authorization conformance check: all 13 hosts that install Roles/Perm
 
 
 A pinned pass across all 13 Roles/Permissions host User models found that each defines `currentTeam()` but none eager-loads it. CRM is the only inspected host that explicitly registers Tenancy's `SetTenantContext` and `SetPermissionsTeamContext` in `bootstrap/app.php`; those middleware call the relation-load-dependent resolver. The defect is therefore directly relevant to CRM's API and web context setup. Other hosts need a separate proof that non-Filament requests/jobs/commands establish tenant context; package installation alone does not wire the middleware.
+
+
+Tenant resolution must also verify that the authenticated actor is still a member of the resolved team; do not trust a stale/tampered `current_team_id`. Preserve the existing positive behavior where middleware terminators clear TenantContext and Spatie's permission team ID, and retain the queue middleware's restore/clear behavior. Add consecutive-request/job tests to prevent context leakage in long-lived workers.
