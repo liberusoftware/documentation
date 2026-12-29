@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **High-volume statement coding:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bulk rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax/dimensions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payee creation policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Posting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Undo constraints:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `High-volume statement coding`, `Bulk rules`, `Tax/dimensions`, `Payee creation policy`, `Review`, `Posting`, `Undo constraints`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `high-volume-statement-coding`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bulk-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax-dimensions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payee-creation-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `posting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `undo-constraints`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-cash-coding-filament`](https://github.com/liberusoftware/module-accounting-cash-coding-filament) (`liberusoftware/accounting-cash-coding-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-cash-coding.md) · [API plan](../api/accounting-cash-coding.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **High-volume statement coding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `high-volume statement coding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bulk rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bulk rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax/dimensions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax/dimensions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payee creation policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payee creation policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Posting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `posting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Undo constraints** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `undo constraints`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **High-volume statement coding**
+- **Bulk rules**
+- **Tax/dimensions**
+- **Payee creation policy**
+- **Review**
+- **Posting**
+- **Undo constraints**
 
 ### Observed domain and transport source evidence
 

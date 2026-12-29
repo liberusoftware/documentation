@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Intake:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Domain/provider connections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Data import:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Snapshot application:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Verification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Launch checklist:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Training:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Intake`, `Domain/provider connections`, `Data import`, `Snapshot application`, `Verification`, `Launch checklist`, `Training`, `Handoff`, `Health`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `intake`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `domain-provider-connections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `data-import`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `snapshot-application`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `verification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `launch-checklist`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `training`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-client-onboarding.md) · [API plan](../api/crm-client-onboarding.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Intake** | Expose a focused Livewire 4 component and namespaced Blade default view for `intake` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Domain/provider connections** | Expose a focused Livewire 4 component and namespaced Blade default view for `domain/provider connections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Data import** | Expose a focused Livewire 4 component and namespaced Blade default view for `data import` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Snapshot application** | Expose a focused Livewire 4 component and namespaced Blade default view for `snapshot application` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Verification** | Expose a focused Livewire 4 component and namespaced Blade default view for `verification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Launch checklist** | Expose a focused Livewire 4 component and namespaced Blade default view for `launch checklist` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Training** | Expose a focused Livewire 4 component and namespaced Blade default view for `training` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health** | Expose a focused Livewire 4 component and namespaced Blade default view for `health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Intake**
+- **Domain/provider connections**
+- **Data import**
+- **Snapshot application**
+- **Verification**
+- **Launch checklist**
+- **Training**
+- **Handoff**
+- **Health**
 
 ### Observed domain and transport source evidence
 

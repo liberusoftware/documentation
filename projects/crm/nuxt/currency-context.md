@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Currency metadata:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Precision:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Formatting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exchange-rate contracts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Context:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Currency metadata`, `Preferences`, `Precision`, `Formatting`, `Exchange-rate contracts`, `Context`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `currency-metadata`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `precision`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `formatting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exchange-rate-contracts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `context`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/currency-context.md)) |
 | Capability Nuxt module skeleton | [`module-currency-context-nuxt`](https://github.com/liberusoftware/module-currency-context-nuxt) (`@liberusoftware/module-currency-context-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Currency metadata** | Expose composable and Vue 3 component for `currency metadata` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/currency-context.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Preferences** | Expose composable and Vue 3 component for `preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/currency-context.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Precision** | Expose composable and Vue 3 component for `precision` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/currency-context.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Formatting** | Expose composable and Vue 3 component for `formatting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/currency-context.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Exchange-rate contracts** | Expose composable and Vue 3 component for `exchange-rate contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/currency-context.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Context** | Expose composable and Vue 3 component for `context` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/currency-context.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Currency metadata**
+- **Preferences**
+- **Precision**
+- **Formatting**
+- **Exchange-rate contracts**
+- **Context**
 
 ### Observed domain and transport source evidence
 

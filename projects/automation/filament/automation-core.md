@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Workflow definitions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Triggers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **State:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Runs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Variables:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cancellation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compensation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Workflow definitions`, `Versions`, `Triggers`, `State`, `Runs`, `Variables`, `Schedules`, `Retries`, `Cancellation`, `Compensation`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `workflow-definitions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `triggers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `runs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `variables`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cancellation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compensation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-automation-automation-core-filament`](https://github.com/liberusoftware/module-automation-automation-core-filament) (`liberusoftware/automation-automation-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/automation-core.md) · [API plan](../api/automation-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Workflow definitions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `workflow definitions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Triggers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `triggers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **State** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Runs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `runs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Variables** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `variables`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cancellation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cancellation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compensation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compensation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Workflow definitions**
+- **Versions**
+- **Triggers**
+- **State**
+- **Runs**
+- **Variables**
+- **Schedules**
+- **Retries**
+- **Cancellation**
+- **Compensation**
 
 ### Observed domain and transport source evidence
 

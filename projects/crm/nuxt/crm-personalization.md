@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Rules and decisioning for content:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Offer:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Channel:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Send time:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locale:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lifecycle:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Customer attributes with holdouts and fallback:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rules and decisioning for content`, `Offer`, `Channel`, `Send time`, `Locale`, `Lifecycle`, `Customer attributes with holdouts and fallback`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `rules-and-decisioning-for-content`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `offer`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `channel`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `send-time`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locale`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lifecycle`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `customer-attributes-with-holdouts-and-fallback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-personalization.md)) |
 | Capability Nuxt module skeleton | [`module-crm-personalization-nuxt`](https://github.com/liberusoftware/module-crm-personalization-nuxt) (`@liberusoftware/module-crm-personalization-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Rules and decisioning for content** | Expose composable and Vue 3 component for `rules and decisioning for content` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Offer** | Expose composable and Vue 3 component for `offer` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Channel** | Expose composable and Vue 3 component for `channel` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Send time** | Expose composable and Vue 3 component for `send time` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Locale** | Expose composable and Vue 3 component for `locale` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Lifecycle** | Expose composable and Vue 3 component for `lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Customer attributes with holdouts and fallback** | Expose composable and Vue 3 component for `customer attributes with holdouts and fallback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rules and decisioning for content**
+- **Offer**
+- **Channel**
+- **Send time**
+- **Locale**
+- **Lifecycle**
+- **Customer attributes with holdouts and fallback**
 
 ### Observed domain and transport source evidence
 

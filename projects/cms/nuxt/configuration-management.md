@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Exportable versioned CMS configuration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Environment comparison:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dependency validation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Promotion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Secrets exclusion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rollback:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Exportable versioned CMS configuration`, `Environment comparison`, `Dependency validation`, `Promotion`, `Secrets exclusion`, `Rollback`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `exportable-versioned-cms-configuration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `environment-comparison`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dependency-validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `promotion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `secrets-exclusion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rollback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/configuration-management.md)) |
 | Capability Nuxt module skeleton | [`module-cms-configuration-management-nuxt`](https://github.com/liberusoftware/module-cms-configuration-management-nuxt) (`@liberusoftware/module-cms-configuration-management-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Exportable versioned CMS configuration** | Expose composable and Vue 3 component for `exportable versioned cms configuration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/configuration-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Environment comparison** | Expose composable and Vue 3 component for `environment comparison` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/configuration-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Dependency validation** | Expose composable and Vue 3 component for `dependency validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/configuration-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Promotion** | Expose composable and Vue 3 component for `promotion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/configuration-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Secrets exclusion** | Expose composable and Vue 3 component for `secrets exclusion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/configuration-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Rollback** | Expose composable and Vue 3 component for `rollback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/configuration-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Exportable versioned CMS configuration**
+- **Environment comparison**
+- **Dependency validation**
+- **Promotion**
+- **Secrets exclusion**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

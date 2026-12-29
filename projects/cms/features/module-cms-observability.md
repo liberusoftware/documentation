@@ -89,20 +89,18 @@ The Module Cms Observability module owns module cms observability domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Structured logs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `structured logs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Correlation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `correlation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Metrics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `metrics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Traces** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `traces`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exception reporting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exception reporting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Health checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `health checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Redaction** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `redaction`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SLO hooks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `slo hooks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Structured logs**
+- **Correlation**
+- **Metrics**
+- **Traces**
+- **Exception reporting**
+- **Health checks**
+- **Redaction**
+- **SLO hooks**
 
 ### Technology delivery matrix
 

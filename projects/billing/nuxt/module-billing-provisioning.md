@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Service state machine:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider drivers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Queued operations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rollback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Polling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Service state machine`, `Provider drivers`, `Queued operations`, `Rollback`, `Polling`, `Reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `service-state-machine`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-drivers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `queued-operations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rollback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `polling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-provisioning.md)) |
 | Capability Nuxt module skeleton | [`module-billing-provisioning-nuxt`](https://github.com/liberusoftware/module-billing-provisioning-nuxt) (`@liberusoftware/module-billing-provisioning-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Service state machine** | Expose composable and Vue 3 component for `service state machine` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-provisioning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Provider drivers** | Expose composable and Vue 3 component for `provider drivers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-provisioning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Queued operations** | Expose composable and Vue 3 component for `queued operations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-provisioning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Rollback** | Expose composable and Vue 3 component for `rollback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-provisioning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Polling** | Expose composable and Vue 3 component for `polling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-provisioning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-provisioning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Service state machine**
+- **Provider drivers**
+- **Queued operations**
+- **Rollback**
+- **Polling**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

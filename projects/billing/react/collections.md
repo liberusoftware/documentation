@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Retries:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dunning:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reminders:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Promises:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Credit control:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Suspension:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Write-off:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recovery:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Retries`, `Dunning`, `Reminders`, `Promises`, `Credit control`, `Suspension`, `Write-off`, `Recovery`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `retries`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dunning`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reminders`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `promises`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `credit-control`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `suspension`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `write-off`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recovery`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-billing-collections-react-inertia`](https://github.com/liberusoftware/module-billing-collections-react-inertia) (`@liberusoftware/module-billing-collections-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/collections.md) · [Core plan](../core/collections.md) · [API plan](../api/collections.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Retries** | Render `retries` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dunning** | Render `dunning` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reminders** | Render `reminders` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Promises** | Render `promises` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Credit control** | Render `credit control` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Suspension** | Render `suspension` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Write-off** | Render `write-off` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recovery** | Render `recovery` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Retries**
+- **Dunning**
+- **Reminders**
+- **Promises**
+- **Credit control**
+- **Suspension**
+- **Write-off**
+- **Recovery**
 
 ### Observed domain and transport source evidence
 

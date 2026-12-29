@@ -31,15 +31,14 @@ Unplug an active interface, deny microphone permission and verify safe recovery.
 | Capability Filament package | [`module-music-audio-devices-filament`](https://github.com/liberusoftware/module-music-audio-devices-filament) (`liberusoftware/music-audio-devices-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/audio-devices.md) · [API plan](../api/audio-devices.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Device discovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `device discovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Input/output channel mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `input/output channel mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sample rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sample rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Buffer sizes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `buffer sizes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Direct/software monitoring** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `direct/software monitoring`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Device discovery**
+- **Input/output channel mapping**
+- **Sample rates**
+- **Buffer sizes**
+- **Direct/software monitoring**
 
 ### Observed domain and transport source evidence
 

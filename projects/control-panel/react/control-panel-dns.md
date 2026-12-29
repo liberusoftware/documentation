@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Zones:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Records:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **DNSSEC:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Providers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Propagation checks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Zones`, `Records`, `Templates`, `DNSSEC`, `Validation`, `Providers`, `Propagation checks`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `zones`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `records`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `templates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dnssec`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `validation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `providers`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `propagation-checks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-control-panel-dns-react-inertia`](https://github.com/liberusoftware/module-control-panel-dns-react-inertia) (`@liberusoftware/module-control-panel-dns-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/control-panel-dns.md) · [Core plan](../core/control-panel-dns.md) · [API plan](../api/control-panel-dns.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Zones** | Render `zones` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Records** | Render `records` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Templates** | Render `templates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **DNSSEC** | Render `dnssec` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Validation** | Render `validation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Providers** | Render `providers` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Propagation checks** | Render `propagation checks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Zones**
+- **Records**
+- **Templates**
+- **DNSSEC**
+- **Validation**
+- **Providers**
+- **Propagation checks**
 
 ### Observed domain and transport source evidence
 

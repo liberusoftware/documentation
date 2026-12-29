@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Approved expense/mileage liabilities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment batches:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bank export/provider status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Remittance:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Failure:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Approved expense/mileage liabilities`, `Payment batches`, `Bank export/provider status`, `Remittance`, `Failure`, `Reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `approved-expense-mileage-liabilities`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payment-batches`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `bank-export-provider-status`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `remittance`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `failure`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-reimbursements-react-inertia`](https://github.com/liberusoftware/module-accounting-reimbursements-react-inertia) (`@liberusoftware/module-accounting-reimbursements-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-reimbursements.md) · [Core plan](../core/accounting-reimbursements.md) · [API plan](../api/accounting-reimbursements.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Approved expense/mileage liabilities** | Render `approved expense/mileage liabilities` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payment batches** | Render `payment batches` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Bank export/provider status** | Render `bank export/provider status` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Remittance** | Render `remittance` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Failure** | Render `failure` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reconciliation** | Render `reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Approved expense/mileage liabilities**
+- **Payment batches**
+- **Bank export/provider status**
+- **Remittance**
+- **Failure**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

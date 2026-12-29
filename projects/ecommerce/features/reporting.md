@@ -106,25 +106,23 @@ The Reporting module owns Sales, margin, tax, discount, inventory, fulfillment, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Sales** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sales`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Margin** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `margin`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Discount** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `discount`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inventory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inventory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fulfillment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fulfillment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Returns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `returns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Channel** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channel`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Market** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `market`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **B2B** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `b2b`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **POS** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pos`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Seller metrics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `seller metrics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Sales**
+- **Margin**
+- **Tax**
+- **Discount**
+- **Inventory**
+- **Fulfillment**
+- **Returns**
+- **Customer**
+- **Channel**
+- **Market**
+- **B2B**
+- **POS**
+- **Seller metrics**
 
 ### Technology delivery matrix
 

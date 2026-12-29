@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Guided configuration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compatibility rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Price books:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tiers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Discounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Margin guardrails:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Amendments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Renewals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Authoritative pricing adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Guided configuration`, `Compatibility rules`, `Price books`, `Tiers`, `Discounts`, `Approvals`, `Margin guardrails`, `Amendments`, `Renewals`, `Authoritative pricing adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `guided-configuration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compatibility-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `price-books`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tiers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `discounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `margin-guardrails`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `amendments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `renewals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `authoritative-pricing-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cpq.md) · [API plan](../api/cpq.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Guided configuration** | Expose a focused Livewire 4 component and namespaced Blade default view for `guided configuration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compatibility rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `compatibility rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Price books** | Expose a focused Livewire 4 component and namespaced Blade default view for `price books` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tiers** | Expose a focused Livewire 4 component and namespaced Blade default view for `tiers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Discounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `discounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Margin guardrails** | Expose a focused Livewire 4 component and namespaced Blade default view for `margin guardrails` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Amendments** | Expose a focused Livewire 4 component and namespaced Blade default view for `amendments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Renewals** | Expose a focused Livewire 4 component and namespaced Blade default view for `renewals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Authoritative pricing adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `authoritative pricing adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided configuration**
+- **Compatibility rules**
+- **Price books**
+- **Tiers**
+- **Discounts**
+- **Approvals**
+- **Margin guardrails**
+- **Amendments**
+- **Renewals**
+- **Authoritative pricing adapters**
 
 ### Observed domain and transport source evidence
 

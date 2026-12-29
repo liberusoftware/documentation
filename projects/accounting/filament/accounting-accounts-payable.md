@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Supplier subledger:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Open items:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Aging:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Credits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Holds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Control-account reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Supplier subledger`, `Open items`, `Aging`, `Balances`, `Credits`, `Disputes`, `Holds`, `Payment terms`, `Control-account reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `supplier-subledger`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `open-items`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `aging`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `credits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `holds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `control-account-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-accounts-payable-filament`](https://github.com/liberusoftware/module-accounting-accounts-payable-filament) (`liberusoftware/accounting-accounts-payable-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-accounts-payable.md) · [API plan](../api/accounting-accounts-payable.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Supplier subledger** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `supplier subledger`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Open items** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `open items`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Aging** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `aging`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Credits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `credits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Holds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `holds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Control-account reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `control-account reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Supplier subledger**
+- **Open items**
+- **Aging**
+- **Balances**
+- **Credits**
+- **Disputes**
+- **Holds**
+- **Payment terms**
+- **Control-account reconciliation**
 
 ### Observed domain and transport source evidence
 

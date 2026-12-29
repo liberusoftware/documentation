@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Invoice-risk prioritization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reminder drafts/timing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Promise tracking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Outcome feedback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Invoice-risk prioritization`, `Reminder drafts/timing`, `Promise tracking`, `Policy`, `Approval`, `Outcome feedback`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `invoice-risk-prioritization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reminder-drafts-timing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `promise-tracking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `outcome-feedback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-cash-collection-assistant-filament`](https://github.com/liberusoftware/module-accounting-cash-collection-assistant-filament) (`liberusoftware/accounting-cash-collection-assistant-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-cash-collection-assistant.md) · [API plan](../api/accounting-cash-collection-assistant.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Invoice-risk prioritization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invoice-risk prioritization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reminder drafts/timing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reminder drafts/timing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Promise tracking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `promise tracking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Outcome feedback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `outcome feedback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Invoice-risk prioritization**
+- **Reminder drafts/timing**
+- **Promise tracking**
+- **Policy**
+- **Approval**
+- **Outcome feedback**
 
 ### Observed domain and transport source evidence
 

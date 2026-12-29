@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Meter definitions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ingestion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deduplication:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Aggregation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rating:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Corrections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Thresholds:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Meter definitions`, `Ingestion`, `Deduplication`, `Aggregation`, `Rating`, `Corrections`, `Thresholds`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `meter-definitions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ingestion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deduplication`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `aggregation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rating`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `corrections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `thresholds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-usage.md)) |
 | Capability Nuxt module skeleton | [`module-billing-usage-nuxt`](https://github.com/liberusoftware/module-billing-usage-nuxt) (`@liberusoftware/module-billing-usage-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Meter definitions** | Expose composable and Vue 3 component for `meter definitions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-usage.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Ingestion** | Expose composable and Vue 3 component for `ingestion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-usage.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Deduplication** | Expose composable and Vue 3 component for `deduplication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-usage.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Aggregation** | Expose composable and Vue 3 component for `aggregation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-usage.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Rating** | Expose composable and Vue 3 component for `rating` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-usage.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Corrections** | Expose composable and Vue 3 component for `corrections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-usage.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Thresholds** | Expose composable and Vue 3 component for `thresholds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-usage.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Meter definitions**
+- **Ingestion**
+- **Deduplication**
+- **Aggregation**
+- **Rating**
+- **Corrections**
+- **Thresholds**
 
 ### Observed domain and transport source evidence
 

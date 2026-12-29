@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Staff-created carts/orders:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Customer selection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quotes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Negotiated adjustments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Impersonation safeguards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conversion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Staff-created carts/orders`, `Customer selection`, `Quotes`, `Negotiated adjustments`, `Payment links`, `Impersonation safeguards`, `Conversion`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `staff-created-carts-orders`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `customer-selection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `quotes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `negotiated-adjustments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payment-links`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `impersonation-safeguards`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conversion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-draft-and-assisted-orders-react-inertia`](https://github.com/liberusoftware/module-ecommerce-draft-and-assisted-orders-react-inertia) (`@liberusoftware/module-ecommerce-draft-and-assisted-orders-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/draft-and-assisted-orders.md) · [Core plan](../core/draft-and-assisted-orders.md) · [API plan](../api/draft-and-assisted-orders.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Staff-created carts/orders** | Render `staff-created carts/orders` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Customer selection** | Render `customer selection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Quotes** | Render `quotes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Negotiated adjustments** | Render `negotiated adjustments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payment links** | Render `payment links` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Impersonation safeguards** | Render `impersonation safeguards` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conversion** | Render `conversion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Staff-created carts/orders**
+- **Customer selection**
+- **Quotes**
+- **Negotiated adjustments**
+- **Payment links**
+- **Impersonation safeguards**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

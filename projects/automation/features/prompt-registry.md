@@ -92,18 +92,16 @@ The Prompt Registry module owns Versioned prompts, variables, evaluation sets, b
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Versioned prompts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versioned prompts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Variables** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `variables`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evaluation sets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evaluation sets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Brand/tenant overrides** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `brand/tenant overrides`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Versioned prompts**
+- **Variables**
+- **Evaluation sets**
+- **Brand/tenant overrides**
+- **Approvals**
+- **Rollback**
 
 ### Technology delivery matrix
 

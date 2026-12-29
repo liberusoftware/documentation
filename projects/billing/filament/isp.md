@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Access services:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Coverage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Installation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **RADIUS/AAA:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Usage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Equipment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Network adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Access services`, `Coverage`, `Installation`, `RADIUS/AAA`, `Usage`, `Equipment`, `Network adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `access-services`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `coverage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `installation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `radius-aaa`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `usage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `equipment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `network-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-isp-filament`](https://github.com/liberusoftware/module-billing-isp-filament) (`liberusoftware/billing-isp-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/isp.md) · [API plan](../api/isp.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Access services** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access services`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Coverage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `coverage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Installation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `installation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **RADIUS/AAA** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `radius/aaa`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Usage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `usage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Equipment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `equipment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Network adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `network adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Access services**
+- **Coverage**
+- **Installation**
+- **RADIUS/AAA**
+- **Usage**
+- **Equipment**
+- **Network adapters**
 
 ### Observed domain and transport source evidence
 

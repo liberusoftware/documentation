@@ -94,19 +94,17 @@ The Experimentation module owns A/B/multivariate content tests, allocation, goal
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **A/B/multivariate content tests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `a/b/multivariate content tests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Goals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `goals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Guardrails** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `guardrails`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Analysis policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `analysis policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Winner promotion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `winner promotion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **History** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **A/B/multivariate content tests**
+- **Allocation**
+- **Goals**
+- **Guardrails**
+- **Analysis policy**
+- **Winner promotion**
+- **History**
 
 ### Technology delivery matrix
 

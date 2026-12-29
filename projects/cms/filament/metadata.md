@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Arbitrary governed metadata:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Definitions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inheritance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Indexing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **API exposure:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Arbitrary governed metadata`, `Definitions`, `Inheritance`, `Validation`, `Provenance`, `Indexing`, `API exposure`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `arbitrary-governed-metadata`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `definitions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inheritance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `indexing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `api-exposure`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-metadata-filament`](https://github.com/liberusoftware/module-cms-metadata-filament) (`liberusoftware/cms-metadata-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/metadata.md) · [API plan](../api/metadata.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Arbitrary governed metadata** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `arbitrary governed metadata`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Definitions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `definitions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inheritance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inheritance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Indexing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `indexing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **API exposure** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `api exposure`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Arbitrary governed metadata**
+- **Definitions**
+- **Inheritance**
+- **Validation**
+- **Provenance**
+- **Indexing**
+- **API exposure**
 
 ### Observed domain and transport source evidence
 

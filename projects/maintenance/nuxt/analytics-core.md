@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Provider-neutral events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Identity/consent context:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Destinations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deduplication:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery audit:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider-neutral events`, `Identity/consent context`, `Destinations`, `Routing`, `Deduplication`, `Delivery audit`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `provider-neutral-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `identity-consent-context`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `destinations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deduplication`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-audit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-maintenance-laravel-api`](https://github.com/liberusoftware/project-maintenance-laravel-api) (or `/api/v1` parity on `project-maintenance-laravel-go` / `project-maintenance-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/analytics-core.md)) |
 | Capability Nuxt module skeleton | [`module-analytics-core-nuxt`](https://github.com/liberusoftware/module-analytics-core-nuxt) (`@liberusoftware/module-analytics-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Provider-neutral events** | Expose composable and Vue 3 component for `provider-neutral events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Identity/consent context** | Expose composable and Vue 3 component for `identity/consent context` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Destinations** | Expose composable and Vue 3 component for `destinations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Routing** | Expose composable and Vue 3 component for `routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Deduplication** | Expose composable and Vue 3 component for `deduplication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
-| **Delivery audit** | Expose composable and Vue 3 component for `delivery audit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/analytics-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-maintenance-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider-neutral events**
+- **Identity/consent context**
+- **Destinations**
+- **Routing**
+- **Deduplication**
+- **Delivery audit**
 
 ### Observed domain and transport source evidence
 

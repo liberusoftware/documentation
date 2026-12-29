@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Article hierarchies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Versions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Feedback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Review cycles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Search tuning:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Related articles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Support integration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Article hierarchies`, `Versions`, `Feedback`, `Review cycles`, `Search tuning`, `Related articles`, `Support integration`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `article-hierarchies`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `versions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `feedback`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `review-cycles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `search-tuning`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `related-articles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `support-integration`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-knowledge-base-vue-inertia`](https://github.com/liberusoftware/module-cms-knowledge-base-vue-inertia) (`@liberusoftware/module-cms-knowledge-base-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/knowledge-base.md) · [Core plan](../core/knowledge-base.md) · [API plan](../api/knowledge-base.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Article hierarchies** | Render `article hierarchies` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Versions** | Render `versions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Feedback** | Render `feedback` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Review cycles** | Render `review cycles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Search tuning** | Render `search tuning` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Related articles** | Render `related articles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Support integration** | Render `support integration` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Article hierarchies**
+- **Versions**
+- **Feedback**
+- **Review cycles**
+- **Search tuning**
+- **Related articles**
+- **Support integration**
 
 ### Observed domain and transport source evidence
 

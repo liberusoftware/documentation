@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Reminder schedules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Statement runs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Promise-to-pay:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Disputes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Late fees/interest policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Collection stages:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Write-offs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Agency adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reminder schedules`, `Statement runs`, `Promise-to-pay`, `Disputes`, `Late fees/interest policy`, `Collection stages`, `Write-offs`, `Agency adapters`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `reminder-schedules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `statement-runs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `promise-to-pay`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `disputes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `late-fees-interest-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `collection-stages`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `write-offs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `agency-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-collections-react-inertia`](https://github.com/liberusoftware/module-accounting-collections-react-inertia) (`@liberusoftware/module-accounting-collections-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/collections.md) · [Core plan](../core/collections.md) · [API plan](../api/collections.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Reminder schedules** | Render `reminder schedules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Statement runs** | Render `statement runs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Promise-to-pay** | Render `promise-to-pay` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Disputes** | Render `disputes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Late fees/interest policy** | Render `late fees/interest policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Collection stages** | Render `collection stages` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Write-offs** | Render `write-offs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Agency adapters** | Render `agency adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reminder schedules**
+- **Statement runs**
+- **Promise-to-pay**
+- **Disputes**
+- **Late fees/interest policy**
+- **Collection stages**
+- **Write-offs**
+- **Agency adapters**
 
 ### Observed domain and transport source evidence
 

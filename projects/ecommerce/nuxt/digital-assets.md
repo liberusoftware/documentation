@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Commerce media:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Swatches:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Documents:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Manuals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rights:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ordering:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transformations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Videos:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CMS/DAM references:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Commerce media`, `Swatches`, `Documents`, `Manuals`, `Rights`, `Ordering`, `Transformations`, `Videos`, `CMS/DAM references`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `commerce-media`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `swatches`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `documents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `manuals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rights`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ordering`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transformations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `videos`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cms-dam-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/digital-assets.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-digital-assets-nuxt`](https://github.com/liberusoftware/module-ecommerce-digital-assets-nuxt) (`@liberusoftware/module-ecommerce-digital-assets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Commerce media** | Expose composable and Vue 3 component for `commerce media` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Swatches** | Expose composable and Vue 3 component for `swatches` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Documents** | Expose composable and Vue 3 component for `documents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Manuals** | Expose composable and Vue 3 component for `manuals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Rights** | Expose composable and Vue 3 component for `rights` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Ordering** | Expose composable and Vue 3 component for `ordering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Transformations** | Expose composable and Vue 3 component for `transformations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Videos** | Expose composable and Vue 3 component for `videos` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **CMS/DAM references** | Expose composable and Vue 3 component for `cms/dam references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/digital-assets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commerce media**
+- **Swatches**
+- **Documents**
+- **Manuals**
+- **Rights**
+- **Ordering**
+- **Transformations**
+- **Videos**
+- **CMS/DAM references**
 
 ### Observed domain and transport source evidence
 

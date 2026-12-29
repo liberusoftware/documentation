@@ -96,20 +96,18 @@ The Transfers and Replenishment module owns Transfer orders, in-transit stock, m
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Transfer orders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transfer orders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **In-transit stock** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `in-transit stock`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Min/max/reorder** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `min/max/reorder`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Demand signals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `demand signals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Purchase references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `purchase references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Receiving** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receiving`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Discrepancies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `discrepancies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Alerts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `alerts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Transfer orders**
+- **In-transit stock**
+- **Min/max/reorder**
+- **Demand signals**
+- **Purchase references**
+- **Receiving**
+- **Discrepancies**
+- **Alerts**
 
 ### Technology delivery matrix
 

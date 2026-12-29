@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Rule:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Territory:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Skill:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Language:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Availability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Workload:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Value:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SLA:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Round-robin assignment with fallback and acceptance timers:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rule`, `Territory`, `Skill`, `Language`, `Availability`, `Workload`, `Value`, `SLA`, `Round-robin assignment with fallback and acceptance timers`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `rule`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `territory`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `skill`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `language`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `availability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `workload`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `value`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sla`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `round-robin-assignment-with-fallback-and-acceptance-timers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-routing.md)) |
 | Capability Nuxt module skeleton | [`module-crm-routing-nuxt`](https://github.com/liberusoftware/module-crm-routing-nuxt) (`@liberusoftware/module-crm-routing-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Rule** | Expose composable and Vue 3 component for `rule` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Territory** | Expose composable and Vue 3 component for `territory` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Skill** | Expose composable and Vue 3 component for `skill` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Language** | Expose composable and Vue 3 component for `language` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Availability** | Expose composable and Vue 3 component for `availability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Workload** | Expose composable and Vue 3 component for `workload` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Value** | Expose composable and Vue 3 component for `value` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **SLA** | Expose composable and Vue 3 component for `sla` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Round-robin assignment with fallback and acceptance timers** | Expose composable and Vue 3 component for `round-robin assignment with fallback and acceptance timers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-routing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rule**
+- **Territory**
+- **Skill**
+- **Language**
+- **Availability**
+- **Workload**
+- **Value**
+- **SLA**
+- **Round-robin assignment with fallback and acceptance timers**
 
 ### Observed domain and transport source evidence
 

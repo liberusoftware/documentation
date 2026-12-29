@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Brand/domain/email/application settings:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Theme selection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Custom client experience:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider abstraction:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Safe platform attribution policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Brand/domain/email/application settings`, `Theme selection`, `Custom client experience`, `Provider abstraction`, `Safe platform attribution policy`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `brand-domain-email-application-settings`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `theme-selection`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `custom-client-experience`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `provider-abstraction`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `safe-platform-attribution-policy`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-white-label-vue-inertia`](https://github.com/liberusoftware/module-crm-white-label-vue-inertia) (`@liberusoftware/module-crm-white-label-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/white-label.md) · [Core plan](../core/white-label.md) · [API plan](../api/white-label.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Brand/domain/email/application settings** | Render `brand/domain/email/application settings` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Theme selection** | Render `theme selection` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Custom client experience** | Render `custom client experience` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Provider abstraction** | Render `provider abstraction` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Safe platform attribution policy** | Render `safe platform attribution policy` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Brand/domain/email/application settings**
+- **Theme selection**
+- **Custom client experience**
+- **Provider abstraction**
+- **Safe platform attribution policy**
 
 ### Observed domain and transport source evidence
 

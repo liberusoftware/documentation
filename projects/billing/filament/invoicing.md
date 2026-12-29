@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Line generation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Credits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PDFs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Finalization:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Schedules`, `Line generation`, `Tax`, `Credits`, `Adjustments`, `PDFs`, `Delivery`, `Finalization`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `line-generation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `credits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pdfs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `finalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-invoicing-filament`](https://github.com/liberusoftware/module-billing-invoicing-filament) (`liberusoftware/billing-invoicing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/invoicing.md) · [API plan](../api/invoicing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Line generation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `line generation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Credits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `credits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PDFs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pdfs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Finalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `finalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Schedules**
+- **Line generation**
+- **Tax**
+- **Credits**
+- **Adjustments**
+- **PDFs**
+- **Delivery**
+- **Finalization**
 
 ### Observed domain and transport source evidence
 

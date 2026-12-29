@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Immutable product/price/tax/discount/address/terms snapshots:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **State machine:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Documents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Holds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Immutable product/price/tax/discount/address/terms snapshots`, `State machine`, `History`, `Notes`, `Documents`, `Holds`, `Audit`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `immutable-product-price-tax-discount-address-terms-snapshots`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `state-machine`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `holds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-orders-filament`](https://github.com/liberusoftware/module-ecommerce-orders-filament) (`liberusoftware/ecommerce-orders-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/orders.md) · [API plan](../api/orders.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Immutable product/price/tax/discount/address/terms snapshots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `immutable product/price/tax/discount/address/terms snapshots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **State machine** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `state machine`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Holds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `holds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Immutable product/price/tax/discount/address/terms snapshots**
+- **State machine**
+- **History**
+- **Notes**
+- **Documents**
+- **Holds**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Governed pre/post-fulfillment changes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recalculation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment difference:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stock impact:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer notice:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Complete history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed pre/post-fulfillment changes`, `Recalculation`, `Payment difference`, `Stock impact`, `Approvals`, `Customer notice`, `Complete history`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `governed-pre-post-fulfillment-changes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recalculation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-difference`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stock-impact`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer-notice`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `complete-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-order-editing-filament`](https://github.com/liberusoftware/module-ecommerce-order-editing-filament) (`liberusoftware/ecommerce-order-editing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/order-editing.md) · [API plan](../api/order-editing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Governed pre/post-fulfillment changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `governed pre/post-fulfillment changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recalculation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recalculation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment difference** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment difference`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stock impact** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stock impact`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer notice** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer notice`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Complete history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `complete history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed pre/post-fulfillment changes**
+- **Recalculation**
+- **Payment difference**
+- **Stock impact**
+- **Approvals**
+- **Customer notice**
+- **Complete history**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **CRM triggers/actions/conditions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recipes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Enrollment history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Versioning:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Simulation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Approval gates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Generic Automation module adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `CRM triggers/actions/conditions`, `Recipes`, `Enrollment history`, `Versioning`, `Simulation`, `Approval gates`, `Generic Automation module adapters`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `crm-triggers-actions-conditions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recipes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `enrollment-history`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `versioning`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `simulation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `approval-gates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `generic-automation-module-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-automation-pack-react-inertia`](https://github.com/liberusoftware/module-crm-automation-pack-react-inertia) (`@liberusoftware/module-crm-automation-pack-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-automation-pack.md) · [Core plan](../core/crm-automation-pack.md) · [API plan](../api/crm-automation-pack.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **CRM triggers/actions/conditions** | Render `crm triggers/actions/conditions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recipes** | Render `recipes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Enrollment history** | Render `enrollment history` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Versioning** | Render `versioning` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Simulation** | Render `simulation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Approval gates** | Render `approval gates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Generic Automation module adapters** | Render `generic automation module adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **CRM triggers/actions/conditions**
+- **Recipes**
+- **Enrollment history**
+- **Versioning**
+- **Simulation**
+- **Approval gates**
+- **Generic Automation module adapters**
 
 ### Observed domain and transport source evidence
 

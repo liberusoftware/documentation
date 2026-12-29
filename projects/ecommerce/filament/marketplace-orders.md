@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Seller allocation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Acceptance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fulfillment SLA:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Communication:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cancellation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Aggregate customer status:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Seller allocation`, `Acceptance`, `Fulfillment SLA`, `Communication`, `Cancellation`, `Returns`, `Disputes`, `Aggregate customer status`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `seller-allocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `acceptance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fulfillment-sla`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `communication`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cancellation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `aggregate-customer-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-marketplace-orders-filament`](https://github.com/liberusoftware/module-ecommerce-marketplace-orders-filament) (`liberusoftware/ecommerce-marketplace-orders-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/marketplace-orders.md) · [API plan](../api/marketplace-orders.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Seller allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `seller allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Acceptance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `acceptance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fulfillment SLA** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fulfillment sla`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Communication** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `communication`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cancellation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cancellation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Aggregate customer status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `aggregate customer status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Seller allocation**
+- **Acceptance**
+- **Fulfillment SLA**
+- **Communication**
+- **Cancellation**
+- **Returns**
+- **Disputes**
+- **Aggregate customer status**
 
 ### Observed domain and transport source evidence
 

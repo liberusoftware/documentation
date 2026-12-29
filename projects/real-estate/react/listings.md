@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Channel content:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pricing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Availability:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Publication rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Portal feeds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Channel content`, `Pricing`, `Availability`, `Publication rules`, `Portal feeds`, `Reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `channel-content`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pricing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `availability`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `publication-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `portal-feeds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-real-estate-listings-react-inertia`](https://github.com/liberusoftware/module-real-estate-listings-react-inertia) (`@liberusoftware/module-real-estate-listings-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/listings.md) · [Core plan](../core/listings.md) · [API plan](../api/listings.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Channel content** | Render `channel content` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pricing** | Render `pricing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Availability** | Render `availability` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Publication rules** | Render `publication rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Portal feeds** | Render `portal feeds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reconciliation** | Render `reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Channel content**
+- **Pricing**
+- **Availability**
+- **Publication rules**
+- **Portal feeds**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

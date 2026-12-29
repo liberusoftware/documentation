@@ -98,21 +98,19 @@ The B2B Self-Service module owns Company/location switching, users/roles, shared
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Company/location switching** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `company/location switching`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Users/roles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `users/roles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shared addresses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shared addresses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Catalogs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `catalogs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quotes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quotes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Orders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `orders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Invoices references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invoices references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Returns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `returns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reordering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reordering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Company/location switching**
+- **Users/roles**
+- **Shared addresses**
+- **Catalogs**
+- **Quotes**
+- **Orders**
+- **Invoices references**
+- **Returns**
+- **Reordering**
 
 ### Technology delivery matrix
 

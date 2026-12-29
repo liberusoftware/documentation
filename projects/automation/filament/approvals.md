@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Human review queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Separation of duties:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Escalation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delegation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Human review queues`, `Separation of duties`, `Expiry`, `Escalation`, `Delegation`, `Evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `human-review-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `separation-of-duties`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `escalation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delegation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-automation-approvals-filament`](https://github.com/liberusoftware/module-automation-approvals-filament) (`liberusoftware/automation-approvals-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/approvals.md) · [API plan](../api/approvals.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Human review queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `human review queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Separation of duties** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `separation of duties`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Escalation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `escalation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delegation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delegation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Human review queues**
+- **Separation of duties**
+- **Expiry**
+- **Escalation**
+- **Delegation**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

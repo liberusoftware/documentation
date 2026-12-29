@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Destination adapter interface contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Versioned analytics event envelope DTOs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Actor and consent context value objects:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery status and retry result contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Redaction and field-minimization rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Destination adapter interface contracts`, `Versioned analytics event envelope DTOs`, `Actor and consent context value objects`, `Delivery status and retry result contracts`, `Redaction and field-minimization rules`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `destination-adapter-interface-contracts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `versioned-analytics-event-envelope-dtos`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `actor-and-consent-context-value-objects`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `delivery-status-and-retry-result-contracts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `redaction-and-field-minimization-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-analytics-contracts-vue-inertia`](https://github.com/liberusoftware/module-analytics-contracts-vue-inertia) (`@liberusoftware/module-analytics-contracts-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/analytics-contracts.md) · [Core plan](../core/analytics-contracts.md) · [API plan](../api/analytics-contracts.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Destination adapter interface contracts** | Render `destination adapter interface contracts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Versioned analytics event envelope DTOs** | Render `versioned analytics event envelope dtos` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Actor and consent context value objects** | Render `actor and consent context value objects` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Delivery status and retry result contracts** | Render `delivery status and retry result contracts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Redaction and field-minimization rules** | Render `redaction and field-minimization rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Destination adapter interface contracts**
+- **Versioned analytics event envelope DTOs**
+- **Actor and consent context value objects**
+- **Delivery status and retry result contracts**
+- **Redaction and field-minimization rules**
 
 ### Observed domain and transport source evidence
 

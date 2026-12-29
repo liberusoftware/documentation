@@ -66,19 +66,18 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/product-and-engineering.md)) |
 | Capability Nuxt module skeleton | [`module-sap-product-and-engineering-nuxt`](https://github.com/liberusoftware/module-sap-product-and-engineering-nuxt) (`@liberusoftware/module-sap-product-and-engineering-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Products** | Expose composable and Vue 3 component for `products` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Roadmaps** | Expose composable and Vue 3 component for `roadmaps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Requirements** | Expose composable and Vue 3 component for `requirements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Releases** | Expose composable and Vue 3 component for `releases` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Licenses** | Expose composable and Vue 3 component for `licenses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Repositories** | Expose composable and Vue 3 component for `repositories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Issues** | Expose composable and Vue 3 component for `issues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **CI/CD links** | Expose composable and Vue 3 component for `ci/cd links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Support feedback** | Expose composable and Vue 3 component for `support feedback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/product-and-engineering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Products**
+- **Roadmaps**
+- **Requirements**
+- **Releases**
+- **Licenses**
+- **Repositories**
+- **Issues**
+- **CI/CD links**
+- **Support feedback**
 
 ### Observed domain and transport source evidence
 

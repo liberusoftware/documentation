@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Theme regions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reusable widgets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Placement:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ordering:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Visibility by route/context/audience:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Caching:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Theme regions`, `Reusable widgets`, `Placement`, `Ordering`, `Visibility by route/context/audience`, `Schedules`, `Caching`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `theme-regions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reusable-widgets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `placement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ordering`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `visibility-by-route-context-audience`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `caching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cms-regions-and-widgets.md)) |
 | Capability Nuxt module skeleton | [`module-cms-regions-and-widgets-nuxt`](https://github.com/liberusoftware/module-cms-regions-and-widgets-nuxt) (`@liberusoftware/module-cms-regions-and-widgets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Theme regions** | Expose composable and Vue 3 component for `theme regions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-regions-and-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Reusable widgets** | Expose composable and Vue 3 component for `reusable widgets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-regions-and-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Placement** | Expose composable and Vue 3 component for `placement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-regions-and-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Ordering** | Expose composable and Vue 3 component for `ordering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-regions-and-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Visibility by route/context/audience** | Expose composable and Vue 3 component for `visibility by route/context/audience` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-regions-and-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Schedules** | Expose composable and Vue 3 component for `schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-regions-and-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Caching** | Expose composable and Vue 3 component for `caching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-regions-and-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme regions**
+- **Reusable widgets**
+- **Placement**
+- **Ordering**
+- **Visibility by route/context/audience**
+- **Schedules**
+- **Caching**
 
 ### Observed domain and transport source evidence
 

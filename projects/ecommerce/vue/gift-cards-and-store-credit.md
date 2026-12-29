@@ -18,17 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Issue:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Activate:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Send:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Redeem:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Partial use:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Balances:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Expiry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Refund:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Transfer policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Liabilities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Immutable ledger:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Issue`, `Activate`, `Send`, `Redeem`, `Partial use`, `Balances`, `Expiry`, `Refund`, `Transfer policy`, `Liabilities`, `Immutable ledger`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `issue`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `activate`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `send`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `redeem`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `partial-use`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `balances`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `expiry`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `refund`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `transfer-policy`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `liabilities`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `immutable-ledger`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-gift-cards-and-store-credit-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-gift-cards-and-store-credit-vue-inertia) (`@liberusoftware/module-ecommerce-gift-cards-and-store-credit-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/gift-cards-and-store-credit.md) · [Core plan](../core/gift-cards-and-store-credit.md) · [API plan](../api/gift-cards-and-store-credit.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Issue** | Render `issue` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Activate** | Render `activate` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Send** | Render `send` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Redeem** | Render `redeem` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Partial use** | Render `partial use` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Balances** | Render `balances` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Expiry** | Render `expiry` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Refund** | Render `refund` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Transfer policy** | Render `transfer policy` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Liabilities** | Render `liabilities` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Immutable ledger** | Render `immutable ledger` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Issue**
+- **Activate**
+- **Send**
+- **Redeem**
+- **Partial use**
+- **Balances**
+- **Expiry**
+- **Refund**
+- **Transfer policy**
+- **Liabilities**
+- **Immutable ledger**
 
 ### Observed domain and transport source evidence
 

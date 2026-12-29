@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Upload/remote media:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transcoding adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Posters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Chapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Captions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transcripts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Streaming:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Playback metadata:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Upload/remote media`, `Transcoding adapters`, `Posters`, `Chapters`, `Captions`, `Transcripts`, `Streaming`, `Playback metadata`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `upload-remote-media`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transcoding-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `posters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `chapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `captions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transcripts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `streaming`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `playback-metadata`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-video-and-audio-filament`](https://github.com/liberusoftware/module-cms-video-and-audio-filament) (`liberusoftware/cms-video-and-audio-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-video-and-audio.md) · [API plan](../api/cms-video-and-audio.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Upload/remote media** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `upload/remote media`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transcoding adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transcoding adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Posters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `posters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Chapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Captions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `captions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transcripts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transcripts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Streaming** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `streaming`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Playback metadata** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `playback metadata`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Upload/remote media**
+- **Transcoding adapters**
+- **Posters**
+- **Chapters**
+- **Captions**
+- **Transcripts**
+- **Streaming**
+- **Playback metadata**
 
 ### Observed domain and transport source evidence
 

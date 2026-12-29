@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Provider usage imports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Wallets/credits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Threshold reloads:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cost/markup rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Client charges:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exceptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Billing/Accounting handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Provider usage imports`, `Wallets/credits`, `Threshold reloads`, `Cost/markup rules`, `Client charges`, `Exceptions`, `Reconciliation`, `Billing/Accounting handoff`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `provider-usage-imports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `wallets-credits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `threshold-reloads`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cost-markup-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `client-charges`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exceptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `billing-accounting-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/usage-wallet-and-rebilling.md) · [API plan](../api/usage-wallet-and-rebilling.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Provider usage imports** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider usage imports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Wallets/credits** | Expose a focused Livewire 4 component and namespaced Blade default view for `wallets/credits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Threshold reloads** | Expose a focused Livewire 4 component and namespaced Blade default view for `threshold reloads` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cost/markup rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `cost/markup rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Client charges** | Expose a focused Livewire 4 component and namespaced Blade default view for `client charges` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exceptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `exceptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Billing/Accounting handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `billing/accounting handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider usage imports**
+- **Wallets/credits**
+- **Threshold reloads**
+- **Cost/markup rules**
+- **Client charges**
+- **Exceptions**
+- **Reconciliation**
+- **Billing/Accounting handoff**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Authenticated triggers/actions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Webhooks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rate limits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cursor sync:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Replay:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Authenticated triggers/actions`, `Webhooks`, `Rate limits`, `Cursor sync`, `Replay`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `authenticated-triggers-actions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `webhooks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rate-limits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cursor-sync`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `replay`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-automation-connectors-filament`](https://github.com/liberusoftware/module-automation-connectors-filament) (`liberusoftware/automation-connectors-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-automation-connectors.md) · [API plan](../api/module-automation-connectors.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Authenticated triggers/actions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authenticated triggers/actions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Webhooks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `webhooks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rate limits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rate limits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cursor sync** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cursor sync`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Replay** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `replay`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Authenticated triggers/actions**
+- **Webhooks**
+- **Rate limits**
+- **Cursor sync**
+- **Replay**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

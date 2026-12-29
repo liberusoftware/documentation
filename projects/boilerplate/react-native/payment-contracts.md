@@ -37,16 +37,15 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [PAYMENT
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-contracts.md)) |
 | Capability React Native module skeleton | `module-payment-contracts-react-native` (`@liberusoftware/module-payment-contracts-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **PaymentGatewayAdapterContract and capability descriptors** | Progressive mobile list/detail/sheet flow for `paymentgatewayadaptercontract and capability descriptors` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **PaymentIntentServiceContract and 3DS/SCA client actions** | Progressive mobile list/detail/sheet flow for `paymentintentservicecontract and 3ds/sca client actions` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **PaymentCaptureAndRefundContract with idempotency** | Progressive mobile list/detail/sheet flow for `paymentcaptureandrefundcontract with idempotency` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **SavedPaymentMethodVaultContract and mandates** | Progressive mobile list/detail/sheet flow for `savedpaymentmethodvaultcontract and mandates` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **MerchantWebhookVerifierContract** | Progressive mobile list/detail/sheet flow for `merchantwebhookverifiercontract` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract** | Progressive mobile list/detail/sheet flow for `disputeandchargebackhandlercontract and payoutandsettlementreconcilercontract` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PaymentGatewayAdapterContract and capability descriptors**
+- **PaymentIntentServiceContract and 3DS/SCA client actions**
+- **PaymentCaptureAndRefundContract with idempotency**
+- **SavedPaymentMethodVaultContract and mandates**
+- **MerchantWebhookVerifierContract**
+- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract**
 
 ### Observed domain and transport source evidence
 

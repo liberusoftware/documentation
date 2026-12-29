@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Cart/checkout state:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent-aware reminders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recovery links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Incentives:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suppression:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conversion reporting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Cart/checkout state`, `Consent-aware reminders`, `Recovery links`, `Incentives`, `Suppression`, `Attribution`, `Expiry`, `Conversion reporting`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `cart-checkout-state`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent-aware-reminders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recovery-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `incentives`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suppression`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conversion-reporting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/abandoned-checkout.md) · [API plan](../api/abandoned-checkout.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Cart/checkout state** | Expose a focused Livewire 4 component and namespaced Blade default view for `cart/checkout state` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent-aware reminders** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent-aware reminders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recovery links** | Expose a focused Livewire 4 component and namespaced Blade default view for `recovery links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Incentives** | Expose a focused Livewire 4 component and namespaced Blade default view for `incentives` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suppression** | Expose a focused Livewire 4 component and namespaced Blade default view for `suppression` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conversion reporting** | Expose a focused Livewire 4 component and namespaced Blade default view for `conversion reporting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cart/checkout state**
+- **Consent-aware reminders**
+- **Recovery links**
+- **Incentives**
+- **Suppression**
+- **Attribution**
+- **Expiry**
+- **Conversion reporting**
 
 ### Observed domain and transport source evidence
 

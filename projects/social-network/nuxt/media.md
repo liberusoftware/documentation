@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Images:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Video:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audio:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Files:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Processing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Alt text:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Captions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rights:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Images`, `Video`, `Audio`, `Files`, `Processing`, `Alt text`, `Captions`, `Rights`, `Delivery`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `images`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `video`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audio`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `files`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `processing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `alt-text`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `captions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rights`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-social-network-laravel-api`](https://github.com/liberusoftware/project-social-network-laravel-api) (or `/api/v1` parity on `project-social-network-laravel-go` / `project-social-network-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/media.md)) |
 | Capability Nuxt module skeleton | [`module-social-network-media-nuxt`](https://github.com/liberusoftware/module-social-network-media-nuxt) (`@liberusoftware/module-social-network-media-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Images** | Expose composable and Vue 3 component for `images` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Video** | Expose composable and Vue 3 component for `video` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Audio** | Expose composable and Vue 3 component for `audio` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Files** | Expose composable and Vue 3 component for `files` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Processing** | Expose composable and Vue 3 component for `processing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Alt text** | Expose composable and Vue 3 component for `alt text` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Captions** | Expose composable and Vue 3 component for `captions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Rights** | Expose composable and Vue 3 component for `rights` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Delivery** | Expose composable and Vue 3 component for `delivery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/media.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Images**
+- **Video**
+- **Audio**
+- **Files**
+- **Processing**
+- **Alt text**
+- **Captions**
+- **Rights**
+- **Delivery**
 
 ### Observed domain and transport source evidence
 

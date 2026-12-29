@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Agencies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Branches:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Teams:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Territories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Terminology:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statuses:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Numbering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Agencies`, `Branches`, `Teams`, `Territories`, `Terminology`, `Statuses`, `Numbering`, `Audit`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `agencies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `branches`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `teams`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `territories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `terminology`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statuses`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `numbering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/real-estate-core.md) · [API plan](../api/real-estate-core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Agencies** | Expose a focused Livewire 4 component and namespaced Blade default view for `agencies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Branches** | Expose a focused Livewire 4 component and namespaced Blade default view for `branches` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Teams** | Expose a focused Livewire 4 component and namespaced Blade default view for `teams` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Territories** | Expose a focused Livewire 4 component and namespaced Blade default view for `territories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Terminology** | Expose a focused Livewire 4 component and namespaced Blade default view for `terminology` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statuses** | Expose a focused Livewire 4 component and namespaced Blade default view for `statuses` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Numbering** | Expose a focused Livewire 4 component and namespaced Blade default view for `numbering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audit** | Expose a focused Livewire 4 component and namespaced Blade default view for `audit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agencies**
+- **Branches**
+- **Teams**
+- **Territories**
+- **Terminology**
+- **Statuses**
+- **Numbering**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

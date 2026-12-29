@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Jetstream-compatible profile:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Security:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Team:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Token:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Session:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account-deletion action contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Jetstream-compatible profile`, `Security`, `Team`, `Token`, `Session`, `Account-deletion action contracts`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `jetstream-compatible-profile`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `security`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `team`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `token`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `session`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-deletion-action-contracts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-jetstream-bridge-react-inertia`](https://github.com/liberusoftware/module-jetstream-bridge-react-inertia) (`@liberusoftware/module-jetstream-bridge-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/jetstream-bridge.md) · [Core plan](../core/jetstream-bridge.md) · [API plan](../api/jetstream-bridge.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Jetstream-compatible profile** | Render `jetstream-compatible profile` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Security** | Render `security` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Team** | Render `team` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Token** | Render `token` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Session** | Render `session` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account-deletion action contracts** | Render `account-deletion action contracts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Jetstream-compatible profile**
+- **Security**
+- **Team**
+- **Token**
+- **Session**
+- **Account-deletion action contracts**
 
 ### Observed domain and transport source evidence
 

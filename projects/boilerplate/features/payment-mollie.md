@@ -93,17 +93,15 @@ The Payment Mollie Adapter module owns Mollie European and multi-method payment 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Mollie Payments API, Components, and APM redirects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mollie payments api, components, and apm redirects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mollie Customers and SEPA/card recurring Mandates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mollie customers and sepa/card recurring mandates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Authorized payment capture, release, and partial refunds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `authorized payment capture, release, and partial refunds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mollie webhook verification and authoritative state fetch** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mollie webhook verification and authoritative state fetch`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Chargeback handling and Settlements API reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chargeback handling and settlements api reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Mollie Payments API, Components, and APM redirects**
+- **Mollie Customers and SEPA/card recurring Mandates**
+- **Authorized payment capture, release, and partial refunds**
+- **Mollie webhook verification and authoritative state fetch**
+- **Chargeback handling and Settlements API reconciliation**
 
 ### Technology delivery matrix
 

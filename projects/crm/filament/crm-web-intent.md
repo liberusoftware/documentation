@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **First-party visits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Account identification adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Page/content engagement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scoring signals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alerts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Buyer intent:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lead/account conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `First-party visits`, `Account identification adapters`, `Page/content engagement`, `Scoring signals`, `Alerts`, `Buyer intent`, `Consent`, `Lead/account conversion`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `first-party-visits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `account-identification-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `page-content-engagement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scoring-signals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alerts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `buyer-intent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lead-account-conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-web-intent-filament`](https://github.com/liberusoftware/module-crm-web-intent-filament) (`liberusoftware/crm-web-intent-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-web-intent.md) · [API plan](../api/crm-web-intent.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **First-party visits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `first-party visits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Account identification adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account identification adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Page/content engagement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `page/content engagement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scoring signals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scoring signals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alerts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alerts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Buyer intent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `buyer intent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lead/account conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lead/account conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **First-party visits**
+- **Account identification adapters**
+- **Page/content engagement**
+- **Scoring signals**
+- **Alerts**
+- **Buyer intent**
+- **Consent**
+- **Lead/account conversion**
 
 ### Observed domain and transport source evidence
 

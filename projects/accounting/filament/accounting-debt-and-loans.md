@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Facilities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drawdowns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Repayments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Interest/fees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Covenants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Current/non-current split:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Facilities`, `Drawdowns`, `Repayments`, `Interest/fees`, `Schedules`, `Covenants`, `Current/non-current split`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `facilities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drawdowns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `repayments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `interest-fees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `covenants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `current-non-current-split`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-debt-and-loans-filament`](https://github.com/liberusoftware/module-accounting-debt-and-loans-filament) (`liberusoftware/accounting-debt-and-loans-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-debt-and-loans.md) · [API plan](../api/accounting-debt-and-loans.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Facilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `facilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drawdowns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drawdowns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Repayments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `repayments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Interest/fees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `interest/fees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Covenants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `covenants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Current/non-current split** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `current/non-current split`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Facilities**
+- **Drawdowns**
+- **Repayments**
+- **Interest/fees**
+- **Schedules**
+- **Covenants**
+- **Current/non-current split**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

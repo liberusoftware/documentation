@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Contractor records:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Status/evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Withholding schemes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CIS/1099-style classifications:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deductions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Regional exports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Contractor records`, `Status/evidence`, `Withholding schemes`, `CIS/1099-style classifications`, `Deductions`, `Statements`, `Regional exports`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `contractor-records`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `status-evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `withholding-schemes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cis-1099-style-classifications`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deductions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `regional-exports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/contractor-compliance.md) · [API plan](../api/contractor-compliance.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Contractor records** | Expose a focused Livewire 4 component and namespaced Blade default view for `contractor records` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Status/evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `status/evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Withholding schemes** | Expose a focused Livewire 4 component and namespaced Blade default view for `withholding schemes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CIS/1099-style classifications** | Expose a focused Livewire 4 component and namespaced Blade default view for `cis/1099-style classifications` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deductions** | Expose a focused Livewire 4 component and namespaced Blade default view for `deductions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statements** | Expose a focused Livewire 4 component and namespaced Blade default view for `statements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Regional exports** | Expose a focused Livewire 4 component and namespaced Blade default view for `regional exports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contractor records**
+- **Status/evidence**
+- **Withholding schemes**
+- **CIS/1099-style classifications**
+- **Deductions**
+- **Statements**
+- **Regional exports**
 
 ### Observed domain and transport source evidence
 

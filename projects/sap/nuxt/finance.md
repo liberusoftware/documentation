@@ -66,21 +66,20 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/finance.md)) |
 | Capability Nuxt module skeleton | [`module-sap-finance-nuxt`](https://github.com/liberusoftware/module-sap-finance-nuxt) (`@liberusoftware/module-sap-finance-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **General ledger** | Expose composable and Vue 3 component for `general ledger` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Receivables** | Expose composable and Vue 3 component for `receivables` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Payables** | Expose composable and Vue 3 component for `payables` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Banking** | Expose composable and Vue 3 component for `banking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Tax** | Expose composable and Vue 3 component for `tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Assets** | Expose composable and Vue 3 component for `assets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Budgets** | Expose composable and Vue 3 component for `budgets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Treasury** | Expose composable and Vue 3 component for `treasury` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Consolidation** | Expose composable and Vue 3 component for `consolidation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Close** | Expose composable and Vue 3 component for `close` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Statements** | Expose composable and Vue 3 component for `statements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/finance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **General ledger**
+- **Receivables**
+- **Payables**
+- **Banking**
+- **Tax**
+- **Assets**
+- **Budgets**
+- **Treasury**
+- **Consolidation**
+- **Close**
+- **Statements**
 
 ### Observed domain and transport source evidence
 

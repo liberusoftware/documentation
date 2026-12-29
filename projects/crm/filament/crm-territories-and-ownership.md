@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Territories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Books of business:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Teams:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assignment rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Round-robin/capacity routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Temporary coverage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Territories`, `Books of business`, `Teams`, `Queues`, `Assignment rules`, `Round-robin/capacity routing`, `Temporary coverage`, `Ownership history`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `territories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `books-of-business`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `teams`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assignment-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `round-robin-capacity-routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `temporary-coverage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-territories-and-ownership-filament`](https://github.com/liberusoftware/module-crm-territories-and-ownership-filament) (`liberusoftware/crm-territories-and-ownership-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-territories-and-ownership.md) · [API plan](../api/crm-territories-and-ownership.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Territories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `territories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Books of business** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `books of business`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Teams** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `teams`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assignment rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assignment rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Round-robin/capacity routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `round-robin/capacity routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Temporary coverage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `temporary coverage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Territories**
+- **Books of business**
+- **Teams**
+- **Queues**
+- **Assignment rules**
+- **Round-robin/capacity routing**
+- **Temporary coverage**
+- **Ownership history**
 
 ### Observed domain and transport source evidence
 

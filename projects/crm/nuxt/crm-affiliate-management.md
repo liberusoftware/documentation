@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Affiliates and partner profiles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Applications and onboarding approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Links, campaigns, and clicks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Conversions and commission rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payout approvals/exports, disputes, assets, and portal:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Affiliates and partner profiles`, `Applications and onboarding approval`, `Links, campaigns, and clicks`, `Conversions and commission rules`, `Payout approvals/exports, disputes, assets, and portal`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `affiliates-and-partner-profiles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `applications-and-onboarding-approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `links-campaigns-and-clicks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conversions-and-commission-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payout-approvals-exports-disputes-assets-and-portal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-affiliate-management.md)) |
 | Capability Nuxt module skeleton | [`module-crm-affiliate-management-nuxt`](https://github.com/liberusoftware/module-crm-affiliate-management-nuxt) (`@liberusoftware/module-crm-affiliate-management-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Affiliates and partner profiles** | Expose composable and Vue 3 component for `affiliates and partner profiles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-affiliate-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Applications and onboarding approval** | Expose composable and Vue 3 component for `applications and onboarding approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-affiliate-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Links, campaigns, and clicks** | Expose composable and Vue 3 component for `links, campaigns, and clicks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-affiliate-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Conversions and commission rules** | Expose composable and Vue 3 component for `conversions and commission rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-affiliate-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Payout approvals/exports, disputes, assets, and portal** | Expose composable and Vue 3 component for `payout approvals/exports, disputes, assets, and portal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-affiliate-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliates and partner profiles**
+- **Applications and onboarding approval**
+- **Links, campaigns, and clicks**
+- **Conversions and commission rules**
+- **Payout approvals/exports, disputes, assets, and portal**
 
 ### Observed domain and transport source evidence
 

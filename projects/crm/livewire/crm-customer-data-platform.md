@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Source profiles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Identity resolution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Unified profiles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audience activation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Event ingestion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Consent-aware calculated attributes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Profile lineage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Source profiles`, `Identity resolution`, `Unified profiles`, `Audience activation`, `Event ingestion`, `Consent-aware calculated attributes`, `Profile lineage`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `source-profiles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `identity-resolution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `unified-profiles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audience-activation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `event-ingestion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `consent-aware-calculated-attributes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `profile-lineage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-customer-data-platform.md) · [API plan](../api/crm-customer-data-platform.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Source profiles** | Expose a focused Livewire 4 component and namespaced Blade default view for `source profiles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Identity resolution** | Expose a focused Livewire 4 component and namespaced Blade default view for `identity resolution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Unified profiles** | Expose a focused Livewire 4 component and namespaced Blade default view for `unified profiles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audience activation** | Expose a focused Livewire 4 component and namespaced Blade default view for `audience activation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Event ingestion** | Expose a focused Livewire 4 component and namespaced Blade default view for `event ingestion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Consent-aware calculated attributes** | Expose a focused Livewire 4 component and namespaced Blade default view for `consent-aware calculated attributes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Profile lineage** | Expose a focused Livewire 4 component and namespaced Blade default view for `profile lineage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Source profiles**
+- **Identity resolution**
+- **Unified profiles**
+- **Audience activation**
+- **Event ingestion**
+- **Consent-aware calculated attributes**
+- **Profile lineage**
 
 ### Observed domain and transport source evidence
 

@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Contact:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Addresses:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery/pickup:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Discounts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Gift/store credit:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Consent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Review:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Idempotency:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order placement:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Contact`, `Addresses`, `Delivery/pickup`, `Tax`, `Discounts`, `Gift/store credit`, `Payment`, `Consent`, `Review`, `Idempotency`, `Order placement`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `contact`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `addresses`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-pickup`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `discounts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gift-store-credit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `consent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `review`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `idempotency`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-placement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/checkout.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-checkout-nuxt`](https://github.com/liberusoftware/module-ecommerce-checkout-nuxt) (`@liberusoftware/module-ecommerce-checkout-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Contact** | Expose composable and Vue 3 component for `contact` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Addresses** | Expose composable and Vue 3 component for `addresses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Delivery/pickup** | Expose composable and Vue 3 component for `delivery/pickup` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Tax** | Expose composable and Vue 3 component for `tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Discounts** | Expose composable and Vue 3 component for `discounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Gift/store credit** | Expose composable and Vue 3 component for `gift/store credit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Payment** | Expose composable and Vue 3 component for `payment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Consent** | Expose composable and Vue 3 component for `consent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Review** | Expose composable and Vue 3 component for `review` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Idempotency** | Expose composable and Vue 3 component for `idempotency` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Order placement** | Expose composable and Vue 3 component for `order placement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/checkout.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contact**
+- **Addresses**
+- **Delivery/pickup**
+- **Tax**
+- **Discounts**
+- **Gift/store credit**
+- **Payment**
+- **Consent**
+- **Review**
+- **Idempotency**
+- **Order placement**
 
 ### Observed domain and transport source evidence
 

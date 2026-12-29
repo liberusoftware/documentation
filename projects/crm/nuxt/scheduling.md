@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Personal/team/round-robin links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Availability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Buffers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Minimum notice:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Questions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reminders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reschedule/cancel:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **No-show:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Calendar adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Personal/team/round-robin links`, `Availability`, `Buffers`, `Minimum notice`, `Questions`, `Reminders`, `Reschedule/cancel`, `No-show`, `Routing`, `Calendar adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `personal-team-round-robin-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `availability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `buffers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `minimum-notice`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `questions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reminders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reschedule-cancel`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `no-show`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `calendar-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/scheduling.md)) |
 | Capability Nuxt module skeleton | [`module-crm-scheduling-nuxt`](https://github.com/liberusoftware/module-crm-scheduling-nuxt) (`@liberusoftware/module-crm-scheduling-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Personal/team/round-robin links** | Expose composable and Vue 3 component for `personal/team/round-robin links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Availability** | Expose composable and Vue 3 component for `availability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Buffers** | Expose composable and Vue 3 component for `buffers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Minimum notice** | Expose composable and Vue 3 component for `minimum notice` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Questions** | Expose composable and Vue 3 component for `questions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reminders** | Expose composable and Vue 3 component for `reminders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reschedule/cancel** | Expose composable and Vue 3 component for `reschedule/cancel` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **No-show** | Expose composable and Vue 3 component for `no-show` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Routing** | Expose composable and Vue 3 component for `routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Calendar adapters** | Expose composable and Vue 3 component for `calendar adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Personal/team/round-robin links**
+- **Availability**
+- **Buffers**
+- **Minimum notice**
+- **Questions**
+- **Reminders**
+- **Reschedule/cancel**
+- **No-show**
+- **Routing**
+- **Calendar adapters**
 
 ### Observed domain and transport source evidence
 

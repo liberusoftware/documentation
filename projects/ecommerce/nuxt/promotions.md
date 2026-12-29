@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Codes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Automatic discounts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Buy-X-get-Y:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bundles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Free shipping/gifts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Customer/product eligibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Limits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attribution:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fraud controls:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Codes`, `Automatic discounts`, `Buy-X-get-Y`, `Bundles`, `Free shipping/gifts`, `Customer/product eligibility`, `Limits`, `Attribution`, `Fraud controls`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `codes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `automatic-discounts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `buy-x-get-y`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bundles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `free-shipping-gifts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `customer-product-eligibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `limits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attribution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fraud-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/promotions.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-promotions-nuxt`](https://github.com/liberusoftware/module-ecommerce-promotions-nuxt) (`@liberusoftware/module-ecommerce-promotions-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Codes** | Expose composable and Vue 3 component for `codes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Automatic discounts** | Expose composable and Vue 3 component for `automatic discounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Buy-X-get-Y** | Expose composable and Vue 3 component for `buy-x-get-y` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Bundles** | Expose composable and Vue 3 component for `bundles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Free shipping/gifts** | Expose composable and Vue 3 component for `free shipping/gifts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Customer/product eligibility** | Expose composable and Vue 3 component for `customer/product eligibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Limits** | Expose composable and Vue 3 component for `limits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Attribution** | Expose composable and Vue 3 component for `attribution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fraud controls** | Expose composable and Vue 3 component for `fraud controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/promotions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Codes**
+- **Automatic discounts**
+- **Buy-X-get-Y**
+- **Bundles**
+- **Free shipping/gifts**
+- **Customer/product eligibility**
+- **Limits**
+- **Attribution**
+- **Fraud controls**
 
 ### Observed domain and transport source evidence
 

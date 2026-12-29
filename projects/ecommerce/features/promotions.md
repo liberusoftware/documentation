@@ -98,21 +98,19 @@ The Promotions module owns Codes, automatic discounts, buy-X-get-Y, bundles, fre
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Codes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `codes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Automatic discounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `automatic discounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Buy-X-get-Y** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `buy-x-get-y`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bundles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bundles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Free shipping/gifts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `free shipping/gifts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer/product eligibility** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer/product eligibility`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Limits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `limits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fraud controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fraud controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Codes**
+- **Automatic discounts**
+- **Buy-X-get-Y**
+- **Bundles**
+- **Free shipping/gifts**
+- **Customer/product eligibility**
+- **Limits**
+- **Attribution**
+- **Fraud controls**
 
 ### Technology delivery matrix
 

@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Reusable records:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Directories:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **FAQs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Testimonials:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Profiles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Locations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Datasets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Custom collection types:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reusable records`, `Directories`, `FAQs`, `Testimonials`, `Profiles`, `Locations`, `Datasets`, `Custom collection types`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `reusable-records`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `directories`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `faqs`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `testimonials`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `profiles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `locations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `datasets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `custom-collection-types`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-structured-collections-vue-inertia`](https://github.com/liberusoftware/module-cms-structured-collections-vue-inertia) (`@liberusoftware/module-cms-structured-collections-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/cms-structured-collections.md) · [Core plan](../core/cms-structured-collections.md) · [API plan](../api/cms-structured-collections.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Reusable records** | Render `reusable records` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Directories** | Render `directories` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **FAQs** | Render `faqs` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Testimonials** | Render `testimonials` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Profiles** | Render `profiles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Locations** | Render `locations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Datasets** | Render `datasets` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Custom collection types** | Render `custom collection types` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reusable records**
+- **Directories**
+- **FAQs**
+- **Testimonials**
+- **Profiles**
+- **Locations**
+- **Datasets**
+- **Custom collection types**
 
 ### Observed domain and transport source evidence
 

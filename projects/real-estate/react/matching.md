@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Applicant requirements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Affordability:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preferences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scoring:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Alerts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Feedback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exclusions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Applicant requirements`, `Affordability`, `Preferences`, `Scoring`, `Alerts`, `Feedback`, `Exclusions`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `applicant-requirements`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `affordability`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `preferences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scoring`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `alerts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `feedback`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exclusions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-real-estate-matching-react-inertia`](https://github.com/liberusoftware/module-real-estate-matching-react-inertia) (`@liberusoftware/module-real-estate-matching-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/matching.md) · [Core plan](../core/matching.md) · [API plan](../api/matching.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Applicant requirements** | Render `applicant requirements` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Affordability** | Render `affordability` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Preferences** | Render `preferences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scoring** | Render `scoring` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Alerts** | Render `alerts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Feedback** | Render `feedback` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exclusions** | Render `exclusions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Applicant requirements**
+- **Affordability**
+- **Preferences**
+- **Scoring**
+- **Alerts**
+- **Feedback**
+- **Exclusions**
 
 ### Observed domain and transport source evidence
 

@@ -31,17 +31,16 @@ The package is optional and installable independently. Applications may omit it,
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/application-core.md)) |
 | Capability Nuxt module skeleton | [`module-application-nuxt`](https://github.com/liberusoftware/module-application-nuxt) (`@liberusoftware/module-application-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Environment validation** | Expose composable and Vue 3 component for `environment validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/application-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Application metadata** | Expose composable and Vue 3 component for `application metadata` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/application-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Health/readiness** | Expose composable and Vue 3 component for `health/readiness` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/application-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Maintenance mode** | Expose composable and Vue 3 component for `maintenance mode` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/application-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Identifiers** | Expose composable and Vue 3 component for `identifiers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/application-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Clocks** | Expose composable and Vue 3 component for `clocks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/application-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Shared service contracts** | Expose composable and Vue 3 component for `shared service contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/application-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Environment validation**
+- **Application metadata**
+- **Health/readiness**
+- **Maintenance mode**
+- **Identifiers**
+- **Clocks**
+- **Shared service contracts**
 
 ### Observed domain and transport source evidence
 

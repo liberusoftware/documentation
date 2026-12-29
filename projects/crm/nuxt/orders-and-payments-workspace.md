@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Payment links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deposits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order/subscription references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Invoice/payment status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Refunds/disputes visibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Billing/Ecommerce handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment links`, `Deposits`, `Order/subscription references`, `Invoice/payment status`, `Refunds/disputes visibility`, `Billing/Ecommerce handoff`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `payment-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deposits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-subscription-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `invoice-payment-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `refunds-disputes-visibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `billing-ecommerce-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/orders-and-payments-workspace.md)) |
 | Capability Nuxt module skeleton | [`module-crm-orders-and-payments-workspace-nuxt`](https://github.com/liberusoftware/module-crm-orders-and-payments-workspace-nuxt) (`@liberusoftware/module-crm-orders-and-payments-workspace-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Payment links** | Expose composable and Vue 3 component for `payment links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders-and-payments-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Deposits** | Expose composable and Vue 3 component for `deposits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders-and-payments-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Order/subscription references** | Expose composable and Vue 3 component for `order/subscription references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders-and-payments-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Invoice/payment status** | Expose composable and Vue 3 component for `invoice/payment status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders-and-payments-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Refunds/disputes visibility** | Expose composable and Vue 3 component for `refunds/disputes visibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders-and-payments-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Billing/Ecommerce handoff** | Expose composable and Vue 3 component for `billing/ecommerce handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/orders-and-payments-workspace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment links**
+- **Deposits**
+- **Order/subscription references**
+- **Invoice/payment status**
+- **Refunds/disputes visibility**
+- **Billing/Ecommerce handoff**
 
 ### Observed domain and transport source evidence
 

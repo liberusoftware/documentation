@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Shared payment-contracts and payment-core integration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tender selection and dynamic capability routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Authorize/capture/void/refund references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Saved payment method vault and 3DS/SCA continuation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment status projection and settlement reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Shared payment-contracts and payment-core integration`, `Tender selection and dynamic capability routing`, `Authorize/capture/void/refund references`, `Saved payment method vault and 3DS/SCA continuation`, `Payment status projection and settlement reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `shared-payment-contracts-and-payment-core-integration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tender-selection-and-dynamic-capability-routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `authorize-capture-void-refund-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `saved-payment-method-vault-and-3ds-sca-continuation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment-status-projection-and-settlement-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payments.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-payments-nuxt`](https://github.com/liberusoftware/module-ecommerce-payments-nuxt) (`@liberusoftware/module-ecommerce-payments-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Shared payment-contracts and payment-core integration** | Expose composable and Vue 3 component for `shared payment-contracts and payment-core integration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Tender selection and dynamic capability routing** | Expose composable and Vue 3 component for `tender selection and dynamic capability routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Authorize/capture/void/refund references** | Expose composable and Vue 3 component for `authorize/capture/void/refund references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Saved payment method vault and 3DS/SCA continuation** | Expose composable and Vue 3 component for `saved payment method vault and 3ds/sca continuation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Payment status projection and settlement reconciliation** | Expose composable and Vue 3 component for `payment status projection and settlement reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Shared payment-contracts and payment-core integration**
+- **Tender selection and dynamic capability routing**
+- **Authorize/capture/void/refund references**
+- **Saved payment method vault and 3DS/SCA continuation**
+- **Payment status projection and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

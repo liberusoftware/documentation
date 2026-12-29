@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Actor:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tenant:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Request context:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Material changes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Privileged actions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retention:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tamper evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Actor`, `Tenant`, `Request context`, `Material changes`, `Privileged actions`, `Retention`, `Tamper evidence`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `actor`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tenant`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `request-context`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `material-changes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `privileged-actions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tamper-evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-automation-laravel-api`](https://github.com/liberusoftware/project-automation-laravel-api) (or `/api/v1` parity on `project-automation-laravel-go` / `project-automation-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/audit.md)) |
 | Capability Nuxt module skeleton | [`module-audit-nuxt`](https://github.com/liberusoftware/module-audit-nuxt) (`@liberusoftware/module-audit-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Actor** | Expose composable and Vue 3 component for `actor` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Tenant** | Expose composable and Vue 3 component for `tenant` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Request context** | Expose composable and Vue 3 component for `request context` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Material changes** | Expose composable and Vue 3 component for `material changes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Privileged actions** | Expose composable and Vue 3 component for `privileged actions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Retention** | Expose composable and Vue 3 component for `retention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Tamper evidence** | Expose composable and Vue 3 component for `tamper evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audit.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Actor**
+- **Tenant**
+- **Request context**
+- **Material changes**
+- **Privileged actions**
+- **Retention**
+- **Tamper evidence**
 
 ### Observed domain and transport source evidence
 

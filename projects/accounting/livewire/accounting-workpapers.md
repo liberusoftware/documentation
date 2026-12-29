@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Lead schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **References:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attachments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Procedures:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conclusions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preparer/reviewer:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rollover:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Export:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Lead schedules`, `References`, `Attachments`, `Procedures`, `Conclusions`, `Preparer/reviewer`, `Rollover`, `Export`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `lead-schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attachments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `procedures`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conclusions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preparer-reviewer`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rollover`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `export`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-workpapers.md) · [API plan](../api/accounting-workpapers.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Lead schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `lead schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **References** | Expose a focused Livewire 4 component and namespaced Blade default view for `references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attachments** | Expose a focused Livewire 4 component and namespaced Blade default view for `attachments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Procedures** | Expose a focused Livewire 4 component and namespaced Blade default view for `procedures` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conclusions** | Expose a focused Livewire 4 component and namespaced Blade default view for `conclusions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preparer/reviewer** | Expose a focused Livewire 4 component and namespaced Blade default view for `preparer/reviewer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rollover** | Expose a focused Livewire 4 component and namespaced Blade default view for `rollover` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Export** | Expose a focused Livewire 4 component and namespaced Blade default view for `export` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lead schedules**
+- **References**
+- **Attachments**
+- **Procedures**
+- **Conclusions**
+- **Preparer/reviewer**
+- **Rollover**
+- **Export**
 
 ### Observed domain and transport source evidence
 

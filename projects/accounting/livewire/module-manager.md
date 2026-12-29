@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Manifest discovery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dependency resolution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Enablement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compatibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Registry caching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Diagnostics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Manifest discovery`, `Dependency resolution`, `Enablement`, `Lifecycle`, `Compatibility`, `Registry caching`, `Diagnostics`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `manifest-discovery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dependency-resolution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `enablement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compatibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `registry-caching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `diagnostics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-manager.md) · [API plan](../api/module-manager.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Manifest discovery** | Expose a focused Livewire 4 component and namespaced Blade default view for `manifest discovery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dependency resolution** | Expose a focused Livewire 4 component and namespaced Blade default view for `dependency resolution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Enablement** | Expose a focused Livewire 4 component and namespaced Blade default view for `enablement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compatibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `compatibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Registry caching** | Expose a focused Livewire 4 component and namespaced Blade default view for `registry caching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Diagnostics** | Expose a focused Livewire 4 component and namespaced Blade default view for `diagnostics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Manifest discovery**
+- **Dependency resolution**
+- **Enablement**
+- **Lifecycle**
+- **Compatibility**
+- **Registry caching**
+- **Diagnostics**
 
 ### Observed domain and transport source evidence
 

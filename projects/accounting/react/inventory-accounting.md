@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Perpetual/periodic methods:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Valuation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cost layers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cost of sales:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Landed cost:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Adjustments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Write-downs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Subledger reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Perpetual/periodic methods`, `Valuation`, `Cost layers`, `Cost of sales`, `Landed cost`, `Adjustments`, `Write-downs`, `Subledger reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `perpetual-periodic-methods`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `valuation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cost-layers`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cost-of-sales`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `landed-cost`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `adjustments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `write-downs`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `subledger-reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-inventory-accounting-react-inertia`](https://github.com/liberusoftware/module-accounting-inventory-accounting-react-inertia) (`@liberusoftware/module-accounting-inventory-accounting-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/inventory-accounting.md) · [Core plan](../core/inventory-accounting.md) · [API plan](../api/inventory-accounting.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Perpetual/periodic methods** | Render `perpetual/periodic methods` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Valuation** | Render `valuation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cost layers** | Render `cost layers` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cost of sales** | Render `cost of sales` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Landed cost** | Render `landed cost` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Adjustments** | Render `adjustments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Write-downs** | Render `write-downs` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Subledger reconciliation** | Render `subledger reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Perpetual/periodic methods**
+- **Valuation**
+- **Cost layers**
+- **Cost of sales**
+- **Landed cost**
+- **Adjustments**
+- **Write-downs**
+- **Subledger reconciliation**
 
 ### Observed domain and transport source evidence
 

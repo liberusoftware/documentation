@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Canonical route rendering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Response metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cache tags:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preview mode:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Redirects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Errors:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maintenance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Edge invalidation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Canonical route rendering`, `Response metadata`, `Cache tags`, `Preview mode`, `Redirects`, `Errors`, `Maintenance`, `Edge invalidation`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `canonical-route-rendering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `response-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cache-tags`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preview-mode`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `redirects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `errors`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maintenance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `edge-invalidation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/web-delivery.md) · [API plan](../api/web-delivery.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Canonical route rendering** | Expose a focused Livewire 4 component and namespaced Blade default view for `canonical route rendering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Response metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `response metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cache tags** | Expose a focused Livewire 4 component and namespaced Blade default view for `cache tags` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preview mode** | Expose a focused Livewire 4 component and namespaced Blade default view for `preview mode` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Redirects** | Expose a focused Livewire 4 component and namespaced Blade default view for `redirects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Errors** | Expose a focused Livewire 4 component and namespaced Blade default view for `errors` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maintenance** | Expose a focused Livewire 4 component and namespaced Blade default view for `maintenance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Edge invalidation** | Expose a focused Livewire 4 component and namespaced Blade default view for `edge invalidation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Canonical route rendering**
+- **Response metadata**
+- **Cache tags**
+- **Preview mode**
+- **Redirects**
+- **Errors**
+- **Maintenance**
+- **Edge invalidation**
 
 ### Observed domain and transport source evidence
 

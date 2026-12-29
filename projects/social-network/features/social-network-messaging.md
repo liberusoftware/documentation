@@ -88,19 +88,17 @@ The Social Network Messaging module owns social network messaging domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Conversations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conversations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Membership** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `membership`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery/read state** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery/read state`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attachments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attachments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Requests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `requests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Safety** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `safety`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Conversations**
+- **Membership**
+- **Delivery/read state**
+- **Attachments**
+- **Requests**
+- **Safety**
+- **Retention**
 
 ### Technology delivery matrix
 

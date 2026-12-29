@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Group hierarchy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mappings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Currency translation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Intercompany eliminations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ownership/minority interests:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adjustments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Group close:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Group hierarchy`, `Mappings`, `Currency translation`, `Intercompany eliminations`, `Ownership/minority interests`, `Adjustments`, `Group close`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `group-hierarchy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mappings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `currency-translation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `intercompany-eliminations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ownership-minority-interests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adjustments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `group-close`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/consolidation.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-consolidation-nuxt`](https://github.com/liberusoftware/module-accounting-consolidation-nuxt) (`@liberusoftware/module-accounting-consolidation-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Group hierarchy** | Expose composable and Vue 3 component for `group hierarchy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/consolidation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Mappings** | Expose composable and Vue 3 component for `mappings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/consolidation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Currency translation** | Expose composable and Vue 3 component for `currency translation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/consolidation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Intercompany eliminations** | Expose composable and Vue 3 component for `intercompany eliminations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/consolidation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Ownership/minority interests** | Expose composable and Vue 3 component for `ownership/minority interests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/consolidation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Adjustments** | Expose composable and Vue 3 component for `adjustments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/consolidation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Group close** | Expose composable and Vue 3 component for `group close` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/consolidation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Group hierarchy**
+- **Mappings**
+- **Currency translation**
+- **Intercompany eliminations**
+- **Ownership/minority interests**
+- **Adjustments**
+- **Group close**
 
 ### Observed domain and transport source evidence
 

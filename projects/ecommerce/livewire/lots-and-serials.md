@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Lot/batch/serial identity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Traceability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Allocation policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recall:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Warranty links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fulfillment/return capture:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Lot/batch/serial identity`, `Expiry`, `Traceability`, `Allocation policy`, `Recall`, `Warranty links`, `Fulfillment/return capture`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `lot-batch-serial-identity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `traceability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `allocation-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recall`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `warranty-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fulfillment-return-capture`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/lots-and-serials.md) · [API plan](../api/lots-and-serials.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Lot/batch/serial identity** | Expose a focused Livewire 4 component and namespaced Blade default view for `lot/batch/serial identity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Traceability** | Expose a focused Livewire 4 component and namespaced Blade default view for `traceability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Allocation policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `allocation policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recall** | Expose a focused Livewire 4 component and namespaced Blade default view for `recall` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Warranty links** | Expose a focused Livewire 4 component and namespaced Blade default view for `warranty links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fulfillment/return capture** | Expose a focused Livewire 4 component and namespaced Blade default view for `fulfillment/return capture` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lot/batch/serial identity**
+- **Expiry**
+- **Traceability**
+- **Allocation policy**
+- **Recall**
+- **Warranty links**
+- **Fulfillment/return capture**
 
 ### Observed domain and transport source evidence
 

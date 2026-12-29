@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Questions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Branching:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Anonymous/authenticated response policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Results:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Privacy controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Questions`, `Branching`, `Anonymous/authenticated response policy`, `Schedules`, `Results`, `Exports`, `Privacy controls`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `questions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `branching`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `anonymous-authenticated-response-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `results`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `privacy-controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-polls-and-surveys.md) · [API plan](../api/cms-polls-and-surveys.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Questions** | Expose a focused Livewire 4 component and namespaced Blade default view for `questions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Branching** | Expose a focused Livewire 4 component and namespaced Blade default view for `branching` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Anonymous/authenticated response policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `anonymous/authenticated response policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Results** | Expose a focused Livewire 4 component and namespaced Blade default view for `results` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exports** | Expose a focused Livewire 4 component and namespaced Blade default view for `exports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Privacy controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `privacy controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Questions**
+- **Branching**
+- **Anonymous/authenticated response policy**
+- **Schedules**
+- **Results**
+- **Exports**
+- **Privacy controls**
 
 ### Observed domain and transport source evidence
 

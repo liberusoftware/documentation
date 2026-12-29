@@ -35,16 +35,15 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-operations.md)) |
 | Capability React Native module skeleton | [`module-ecommerce-payment-operations-react-native`](https://github.com/liberusoftware/module-ecommerce-payment-operations-react-native) (`@liberusoftware/module-ecommerce-payment-operations-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Capture/refund queues over payment-contracts** | Progressive mobile list/detail/sheet flow for `capture/refund queues over payment-contracts` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Disputes/chargebacks via DisputeAndChargebackHandlerContract** | Progressive mobile list/detail/sheet flow for `disputes/chargebacks via disputeandchargebackhandlercontract` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Manual review and fraud-hold release** | Progressive mobile list/detail/sheet flow for `manual review and fraud-hold release` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Verified provider webhooks via MerchantWebhookVerifierContract** | Progressive mobile list/detail/sheet flow for `verified provider webhooks via merchantwebhookverifiercontract` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Settlement reconciliation via PayoutAndSettlementReconcilerContract** | Progressive mobile list/detail/sheet flow for `settlement reconciliation via payoutandsettlementreconcilercontract` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Exception handling and operator replay** | Progressive mobile list/detail/sheet flow for `exception handling and operator replay` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-ecommerce-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Capture/refund queues over payment-contracts**
+- **Disputes/chargebacks via DisputeAndChargebackHandlerContract**
+- **Manual review and fraud-hold release**
+- **Verified provider webhooks via MerchantWebhookVerifierContract**
+- **Settlement reconciliation via PayoutAndSettlementReconcilerContract**
+- **Exception handling and operator replay**
 
 ### Observed domain and transport source evidence
 

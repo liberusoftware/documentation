@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Environment validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Application metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health/readiness:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maintenance mode:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Identifiers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Clocks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared service contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Environment validation`, `Application metadata`, `Health/readiness`, `Maintenance mode`, `Identifiers`, `Clocks`, `Shared service contracts`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `environment-validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `application-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health-readiness`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maintenance-mode`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `identifiers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `clocks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-service-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/application.md) · [API plan](../api/application.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Environment validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `environment validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Application metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `application metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health/readiness** | Expose a focused Livewire 4 component and namespaced Blade default view for `health/readiness` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maintenance mode** | Expose a focused Livewire 4 component and namespaced Blade default view for `maintenance mode` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Identifiers** | Expose a focused Livewire 4 component and namespaced Blade default view for `identifiers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Clocks** | Expose a focused Livewire 4 component and namespaced Blade default view for `clocks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared service contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared service contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Environment validation**
+- **Application metadata**
+- **Health/readiness**
+- **Maintenance mode**
+- **Identifiers**
+- **Clocks**
+- **Shared service contracts**
 
 ### Observed domain and transport source evidence
 

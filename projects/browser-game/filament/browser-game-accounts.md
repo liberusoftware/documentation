@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Player identity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sessions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Age/region policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recovery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Privacy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Account lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Player identity`, `Sessions`, `Age/region policy`, `Bans`, `Recovery`, `Privacy`, `Account lifecycle`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `player-identity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sessions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `age-region-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recovery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `privacy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `account-lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-accounts-filament`](https://github.com/liberusoftware/module-browser-game-accounts-filament) (`liberusoftware/browser-game-accounts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/browser-game-accounts.md) · [API plan](../api/browser-game-accounts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Player identity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `player identity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sessions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sessions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Age/region policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `age/region policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privacy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privacy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Account lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Player identity**
+- **Sessions**
+- **Age/region policy**
+- **Bans**
+- **Recovery**
+- **Privacy**
+- **Account lifecycle**
 
 ### Observed domain and transport source evidence
 

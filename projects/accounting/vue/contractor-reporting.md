@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **1099-style thresholds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Classifications:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payee validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Forms:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Electronic filing adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Corrections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `1099-style thresholds`, `Classifications`, `Payee validation`, `Forms`, `Electronic filing adapters`, `Corrections`, `Evidence`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `1099-style-thresholds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `classifications`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payee-validation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `forms`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `electronic-filing-adapters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `corrections`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `evidence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-contractor-reporting-vue-inertia`](https://github.com/liberusoftware/module-accounting-contractor-reporting-vue-inertia) (`@liberusoftware/module-accounting-contractor-reporting-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/contractor-reporting.md) · [Core plan](../core/contractor-reporting.md) · [API plan](../api/contractor-reporting.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **1099-style thresholds** | Render `1099-style thresholds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Classifications** | Render `classifications` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payee validation** | Render `payee validation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Forms** | Render `forms` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Electronic filing adapters** | Render `electronic filing adapters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Corrections** | Render `corrections` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Evidence** | Render `evidence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **1099-style thresholds**
+- **Classifications**
+- **Payee validation**
+- **Forms**
+- **Electronic filing adapters**
+- **Corrections**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

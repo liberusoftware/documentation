@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Minimum/maximum/increment quantities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Case packs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order thresholds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payment/shipping methods:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deposits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **PO numbers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Minimum/maximum/increment quantities`, `Case packs`, `Order thresholds`, `Payment/shipping methods`, `Deposits`, `PO numbers`, `Approvals`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `minimum-maximum-increment-quantities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `case-packs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-thresholds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payment-shipping-methods`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deposits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `po-numbers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/b2b-purchasing-rules.md) · [API plan](../api/b2b-purchasing-rules.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Minimum/maximum/increment quantities** | Expose a focused Livewire 4 component and namespaced Blade default view for `minimum/maximum/increment quantities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Case packs** | Expose a focused Livewire 4 component and namespaced Blade default view for `case packs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order thresholds** | Expose a focused Livewire 4 component and namespaced Blade default view for `order thresholds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payment/shipping methods** | Expose a focused Livewire 4 component and namespaced Blade default view for `payment/shipping methods` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deposits** | Expose a focused Livewire 4 component and namespaced Blade default view for `deposits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **PO numbers** | Expose a focused Livewire 4 component and namespaced Blade default view for `po numbers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Minimum/maximum/increment quantities**
+- **Case packs**
+- **Order thresholds**
+- **Payment/shipping methods**
+- **Deposits**
+- **PO numbers**
+- **Approvals**
 
 ### Observed domain and transport source evidence
 

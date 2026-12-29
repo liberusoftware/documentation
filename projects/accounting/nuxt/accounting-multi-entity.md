@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Entity books:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Shared master-data policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Access:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Entity switching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Separate periods/tax:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Standardized mappings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reporting:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Entity books`, `Shared master-data policy`, `Access`, `Entity switching`, `Separate periods/tax`, `Standardized mappings`, `Reporting`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `entity-books`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `shared-master-data-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `access`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `entity-switching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `separate-periods-tax`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `standardized-mappings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reporting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-multi-entity.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-multi-entity-nuxt`](https://github.com/liberusoftware/module-accounting-multi-entity-nuxt) (`@liberusoftware/module-accounting-multi-entity-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Entity books** | Expose composable and Vue 3 component for `entity books` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-multi-entity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Shared master-data policy** | Expose composable and Vue 3 component for `shared master-data policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-multi-entity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Access** | Expose composable and Vue 3 component for `access` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-multi-entity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Entity switching** | Expose composable and Vue 3 component for `entity switching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-multi-entity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Separate periods/tax** | Expose composable and Vue 3 component for `separate periods/tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-multi-entity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Standardized mappings** | Expose composable and Vue 3 component for `standardized mappings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-multi-entity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reporting** | Expose composable and Vue 3 component for `reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-multi-entity.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Entity books**
+- **Shared master-data policy**
+- **Access**
+- **Entity switching**
+- **Separate periods/tax**
+- **Standardized mappings**
+- **Reporting**
 
 ### Observed domain and transport source evidence
 

@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Permission-bounded product/order/customer search:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Summaries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Catalog assistance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Safe operational actions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Confirmation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Permission-bounded product/order/customer search`, `Summaries`, `Catalog assistance`, `Safe operational actions`, `Confirmation`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `permission-bounded-product-order-customer-search`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `summaries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `catalog-assistance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `safe-operational-actions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `confirmation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/commerce-copilot.md) · [API plan](../api/commerce-copilot.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Permission-bounded product/order/customer search** | Expose a focused Livewire 4 component and namespaced Blade default view for `permission-bounded product/order/customer search` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Summaries** | Expose a focused Livewire 4 component and namespaced Blade default view for `summaries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Catalog assistance** | Expose a focused Livewire 4 component and namespaced Blade default view for `catalog assistance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Safe operational actions** | Expose a focused Livewire 4 component and namespaced Blade default view for `safe operational actions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Confirmation** | Expose a focused Livewire 4 component and namespaced Blade default view for `confirmation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded product/order/customer search**
+- **Summaries**
+- **Catalog assistance**
+- **Safe operational actions**
+- **Confirmation**
 
 ### Observed domain and transport source evidence
 

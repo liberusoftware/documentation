@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Clusters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Nodes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Namespaces:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **RBAC:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Workloads:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ingress:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Helm:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Storage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Autoscaling:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Upgrades:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Multi-cluster views:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Clusters`, `Nodes`, `Namespaces`, `RBAC`, `Workloads`, `Ingress`, `Helm`, `Storage`, `Autoscaling`, `Upgrades`, `Multi-cluster views`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `clusters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `nodes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `namespaces`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rbac`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `workloads`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ingress`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `helm`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `storage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `autoscaling`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `upgrades`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `multi-cluster-views`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/control-panel-kubernetes.md) · [API plan](../api/control-panel-kubernetes.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Clusters** | Expose a focused Livewire 4 component and namespaced Blade default view for `clusters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Nodes** | Expose a focused Livewire 4 component and namespaced Blade default view for `nodes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Namespaces** | Expose a focused Livewire 4 component and namespaced Blade default view for `namespaces` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **RBAC** | Expose a focused Livewire 4 component and namespaced Blade default view for `rbac` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Workloads** | Expose a focused Livewire 4 component and namespaced Blade default view for `workloads` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ingress** | Expose a focused Livewire 4 component and namespaced Blade default view for `ingress` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Helm** | Expose a focused Livewire 4 component and namespaced Blade default view for `helm` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Storage** | Expose a focused Livewire 4 component and namespaced Blade default view for `storage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Autoscaling** | Expose a focused Livewire 4 component and namespaced Blade default view for `autoscaling` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Upgrades** | Expose a focused Livewire 4 component and namespaced Blade default view for `upgrades` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Multi-cluster views** | Expose a focused Livewire 4 component and namespaced Blade default view for `multi-cluster views` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Clusters**
+- **Nodes**
+- **Namespaces**
+- **RBAC**
+- **Workloads**
+- **Ingress**
+- **Helm**
+- **Storage**
+- **Autoscaling**
+- **Upgrades**
+- **Multi-cluster views**
 
 ### Observed domain and transport source evidence
 

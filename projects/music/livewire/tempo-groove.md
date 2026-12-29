@@ -31,16 +31,15 @@ Check conversion round trips, ramp integration and metronome alignment. Verify t
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/tempo-groove.md) · [API plan](../api/tempo-groove.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Tempo maps** | Expose a focused Livewire 4 component and namespaced Blade default view for `tempo maps` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Meter changes** | Expose a focused Livewire 4 component and namespaced Blade default view for `meter changes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Groove templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `groove templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Swing** | Expose a focused Livewire 4 component and namespaced Blade default view for `swing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Metronome** | Expose a focused Livewire 4 component and namespaced Blade default view for `metronome` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Musical/sample-time conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `musical/sample-time conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tempo maps**
+- **Meter changes**
+- **Groove templates**
+- **Swing**
+- **Metronome**
+- **Musical/sample-time conversion**
 
 ### Observed domain and transport source evidence
 

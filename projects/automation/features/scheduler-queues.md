@@ -88,19 +88,17 @@ The Scheduler Queues module owns scheduler queues domain behavior. It is the aut
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Queue conventions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `queue conventions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Unique/idempotent jobs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `unique/idempotent jobs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Failures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `failures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Graceful deployment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `graceful deployment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Queue conventions**
+- **Unique/idempotent jobs**
+- **Schedules**
+- **Locks**
+- **Retries**
+- **Failures**
+- **Graceful deployment**
 
 ### Technology delivery matrix
 

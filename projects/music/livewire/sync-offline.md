@@ -31,15 +31,14 @@ Test expired credentials, interrupted uploads, full disk and divergent offline r
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/sync-offline.md) · [API plan](../api/sync-offline.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Local journals** | Expose a focused Livewire 4 component and namespaced Blade default view for `local journals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pinned assets** | Expose a focused Livewire 4 component and namespaced Blade default view for `pinned assets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Resumable transfer** | Expose a focused Livewire 4 component and namespaced Blade default view for `resumable transfer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Revision reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `revision reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Storage quotas** | Expose a focused Livewire 4 component and namespaced Blade default view for `storage quotas` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local journals**
+- **Pinned assets**
+- **Resumable transfer**
+- **Revision reconciliation**
+- **Storage quotas**
 
 ### Observed domain and transport source evidence
 

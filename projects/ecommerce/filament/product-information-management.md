@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Product masters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attributes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attribute sets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Completeness:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Translations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Relationships:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bulk enrichment:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Product masters`, `Attributes`, `Attribute sets`, `Completeness`, `Lifecycle`, `Translations`, `Relationships`, `Provenance`, `Bulk enrichment`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `product-masters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attributes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attribute-sets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `completeness`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `translations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `relationships`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bulk-enrichment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-product-information-management-filament`](https://github.com/liberusoftware/module-ecommerce-product-information-management-filament) (`liberusoftware/ecommerce-product-information-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/product-information-management.md) · [API plan](../api/product-information-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Product masters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `product masters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attributes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attributes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attribute sets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attribute sets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Completeness** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `completeness`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Translations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `translations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Relationships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `relationships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bulk enrichment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bulk enrichment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Product masters**
+- **Attributes**
+- **Attribute sets**
+- **Completeness**
+- **Lifecycle**
+- **Translations**
+- **Relationships**
+- **Provenance**
+- **Bulk enrichment**
 
 ### Observed domain and transport source evidence
 

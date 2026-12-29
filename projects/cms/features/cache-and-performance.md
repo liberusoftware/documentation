@@ -92,18 +92,16 @@ The Cache and Performance module owns Page/render/query/object cache contracts, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Page/render/query/object cache contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `page/render/query/object cache contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cache tags** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cache tags`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Warming** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `warming`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Invalidation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invalidation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Asset optimization hooks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `asset optimization hooks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Diagnostics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `diagnostics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Page/render/query/object cache contracts**
+- **Cache tags**
+- **Warming**
+- **Invalidation**
+- **Asset optimization hooks**
+- **Diagnostics**
 
 ### Technology delivery matrix
 

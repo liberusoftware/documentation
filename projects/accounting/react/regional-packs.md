@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Country-specific tax:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Document formats:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Filing calendars:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Terminology:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Compliance tests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Country-specific tax`, `Reports`, `Document formats`, `Filing calendars`, `Account templates`, `Terminology`, `Compliance tests`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `country-specific-tax`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `document-formats`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `filing-calendars`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `account-templates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `terminology`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `compliance-tests`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-regional-packs-react-inertia`](https://github.com/liberusoftware/module-accounting-regional-packs-react-inertia) (`@liberusoftware/module-accounting-regional-packs-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/regional-packs.md) · [Core plan](../core/regional-packs.md) · [API plan](../api/regional-packs.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Country-specific tax** | Render `country-specific tax` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reports** | Render `reports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Document formats** | Render `document formats` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Filing calendars** | Render `filing calendars` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Account templates** | Render `account templates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Terminology** | Render `terminology` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Compliance tests** | Render `compliance tests` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Country-specific tax**
+- **Reports**
+- **Document formats**
+- **Filing calendars**
+- **Account templates**
+- **Terminology**
+- **Compliance tests**
 
 ### Observed domain and transport source evidence
 

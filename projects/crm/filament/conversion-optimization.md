@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **A/B and multivariate tests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Traffic allocation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Goals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statistical policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Popups:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Banners:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CTAs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Personalization rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Experiment reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `A/B and multivariate tests`, `Traffic allocation`, `Goals`, `Statistical policy`, `Popups`, `Banners`, `CTAs`, `Personalization rules`, `Experiment reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `a-b-and-multivariate-tests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `traffic-allocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `goals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statistical-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `popups`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `banners`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ctas`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `personalization-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `experiment-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-conversion-optimization-filament`](https://github.com/liberusoftware/module-crm-conversion-optimization-filament) (`liberusoftware/crm-conversion-optimization-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/conversion-optimization.md) · [API plan](../api/conversion-optimization.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **A/B and multivariate tests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `a/b and multivariate tests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Traffic allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `traffic allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Goals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `goals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statistical policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statistical policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Popups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `popups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Banners** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `banners`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CTAs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ctas`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Personalization rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `personalization rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Experiment reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `experiment reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **A/B and multivariate tests**
+- **Traffic allocation**
+- **Goals**
+- **Statistical policy**
+- **Popups**
+- **Banners**
+- **CTAs**
+- **Personalization rules**
+- **Experiment reporting**
 
 ### Observed domain and transport source evidence
 

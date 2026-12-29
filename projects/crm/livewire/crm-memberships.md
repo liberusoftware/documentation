@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Membership plans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gated resources:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Access grants:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Renewal references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Community/course bundles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Member portal:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Membership plans`, `Gated resources`, `Lifecycle`, `Access grants`, `Renewal references`, `Community/course bundles`, `Member portal`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `membership-plans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gated-resources`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `access-grants`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `renewal-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `community-course-bundles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `member-portal`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-memberships.md) · [API plan](../api/crm-memberships.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Membership plans** | Expose a focused Livewire 4 component and namespaced Blade default view for `membership plans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gated resources** | Expose a focused Livewire 4 component and namespaced Blade default view for `gated resources` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Access grants** | Expose a focused Livewire 4 component and namespaced Blade default view for `access grants` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Renewal references** | Expose a focused Livewire 4 component and namespaced Blade default view for `renewal references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Community/course bundles** | Expose a focused Livewire 4 component and namespaced Blade default view for `community/course bundles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Member portal** | Expose a focused Livewire 4 component and namespaced Blade default view for `member portal` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Membership plans**
+- **Gated resources**
+- **Lifecycle**
+- **Access grants**
+- **Renewal references**
+- **Community/course bundles**
+- **Member portal**
 
 ### Observed domain and transport source evidence
 

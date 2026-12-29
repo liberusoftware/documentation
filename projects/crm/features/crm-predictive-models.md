@@ -90,21 +90,19 @@ The Crm Predictive Models module owns crm predictive models domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Lead/opportunity scoring** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lead/opportunity scoring`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Churn/renewal risk** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `churn/renewal risk`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Next action/product** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `next action/product`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Forecast** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `forecast`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Model registry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `model registry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evaluation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evaluation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drift** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drift`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Explanations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `explanations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Lead/opportunity scoring**
+- **Churn/renewal risk**
+- **Next action/product**
+- **Forecast**
+- **Routing**
+- **Model registry**
+- **Evaluation**
+- **Drift**
+- **Explanations**
 
 ### Technology delivery matrix
 

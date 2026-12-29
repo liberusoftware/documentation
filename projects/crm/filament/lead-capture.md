@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Leads inbox:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Manual/import/API capture:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Forms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Surveys:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **QR codes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Chat:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Calls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Advertisements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Referrals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source metadata:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Leads inbox`, `Manual/import/API capture`, `Forms`, `Surveys`, `QR codes`, `Chat`, `Calls`, `Advertisements`, `Events`, `Referrals`, `Source metadata`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `leads-inbox`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `manual-import-api-capture`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `forms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `surveys`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qr-codes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `chat`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `calls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `advertisements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `referrals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source-metadata`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-lead-capture-filament`](https://github.com/liberusoftware/module-crm-lead-capture-filament) (`liberusoftware/crm-lead-capture-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/lead-capture.md) · [API plan](../api/lead-capture.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Leads inbox** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `leads inbox`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Manual/import/API capture** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `manual/import/api capture`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Forms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Surveys** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `surveys`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **QR codes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qr codes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Chat** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chat`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Calls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `calls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Advertisements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `advertisements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Referrals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `referrals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source metadata** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source metadata`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Leads inbox**
+- **Manual/import/API capture**
+- **Forms**
+- **Surveys**
+- **QR codes**
+- **Chat**
+- **Calls**
+- **Advertisements**
+- **Events**
+- **Referrals**
+- **Source metadata**
 
 ### Observed domain and transport source evidence
 

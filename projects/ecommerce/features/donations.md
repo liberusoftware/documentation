@@ -94,19 +94,17 @@ The Donations module owns Funds/campaigns, one-time/recurring gifts, suggested/c
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Funds/campaigns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `funds/campaigns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **One-time/recurring gifts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `one-time/recurring gifts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Suggested/custom amount** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `suggested/custom amount`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Donor preferences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `donor preferences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Receipts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receipts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Anonymity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `anonymity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CRM/accounting references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `crm/accounting references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Funds/campaigns**
+- **One-time/recurring gifts**
+- **Suggested/custom amount**
+- **Donor preferences**
+- **Receipts**
+- **Anonymity**
+- **CRM/accounting references**
 
 ### Technology delivery matrix
 

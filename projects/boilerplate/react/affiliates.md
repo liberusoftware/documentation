@@ -19,13 +19,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Affiliate program and commission tier rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Partner applications, KYC/tax readiness, and approval:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tracking links, campaign parameters, and promo codes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Authoritative conversion ingestion and hold ledger:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Automated refund, cancellation, and dispute clawbacks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Self-referral, velocity, and fraud screening:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payout approval batches and settlement handoff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Affiliate program and commission tier rules`, `Partner applications, KYC/tax readiness, and approval`, `Tracking links, campaign parameters, and promo codes`, `Authoritative conversion ingestion and hold ledger`, `Automated refund, cancellation, and dispute clawbacks`, `Self-referral, velocity, and fraud screening`, `Payout approval batches and settlement handoff`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,13 +30,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `affiliate-program-and-commission-tier-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `partner-applications-kyc-tax-readiness-and-approval`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `tracking-links-campaign-parameters-and-promo-codes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `authoritative-conversion-ingestion-and-hold-ledger`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `automated-refund-cancellation-and-dispute-clawbacks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `self-referral-velocity-and-fraud-screening`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payout-approval-batches-and-settlement-handoff`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -72,17 +60,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | `module-affiliates-react-inertia` (`@liberusoftware/module-affiliates-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/affiliates.md) · [Core plan](../core/affiliates.md) · [API plan](../api/affiliates.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Affiliate program and commission tier rules** | Render `affiliate program and commission tier rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Partner applications, KYC/tax readiness, and approval** | Render `partner applications, kyc/tax readiness, and approval` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Tracking links, campaign parameters, and promo codes** | Render `tracking links, campaign parameters, and promo codes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Authoritative conversion ingestion and hold ledger** | Render `authoritative conversion ingestion and hold ledger` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Automated refund, cancellation, and dispute clawbacks** | Render `automated refund, cancellation, and dispute clawbacks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Self-referral, velocity, and fraud screening** | Render `self-referral, velocity, and fraud screening` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payout approval batches and settlement handoff** | Render `payout approval batches and settlement handoff` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliate program and commission tier rules**
+- **Partner applications, KYC/tax readiness, and approval**
+- **Tracking links, campaign parameters, and promo codes**
+- **Authoritative conversion ingestion and hold ledger**
+- **Automated refund, cancellation, and dispute clawbacks**
+- **Self-referral, velocity, and fraud screening**
+- **Payout approval batches and settlement handoff**
 
 ### Observed domain and transport source evidence
 

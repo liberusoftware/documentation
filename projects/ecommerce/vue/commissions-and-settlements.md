@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Commission rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fees:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Split references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reserves:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Adjustments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Seller statements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payout approval/export:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Commission rules`, `Fees`, `Split references`, `Reserves`, `Adjustments`, `Seller statements`, `Payout approval/export`, `Reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `commission-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `fees`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `split-references`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reserves`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `adjustments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `seller-statements`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payout-approval-export`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-commissions-and-settlements-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-commissions-and-settlements-vue-inertia) (`@liberusoftware/module-ecommerce-commissions-and-settlements-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/commissions-and-settlements.md) · [Core plan](../core/commissions-and-settlements.md) · [API plan](../api/commissions-and-settlements.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Commission rules** | Render `commission rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Fees** | Render `fees` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Split references** | Render `split references` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reserves** | Render `reserves` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Adjustments** | Render `adjustments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Seller statements** | Render `seller statements` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payout approval/export** | Render `payout approval/export` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reconciliation** | Render `reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commission rules**
+- **Fees**
+- **Split references**
+- **Reserves**
+- **Adjustments**
+- **Seller statements**
+- **Payout approval/export**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

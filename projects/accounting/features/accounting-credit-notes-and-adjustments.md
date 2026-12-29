@@ -88,19 +88,17 @@ The Accounting Credit Notes And Adjustments module owns accounting credit notes 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Full/partial credits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `full/partial credits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reasons** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reasons`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Invoice allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invoice allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Refund/store-credit references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `refund/store-credit references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax correction** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax correction`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audit** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audit`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Full/partial credits**
+- **Reasons**
+- **Approval**
+- **Invoice allocation**
+- **Refund/store-credit references**
+- **Tax correction**
+- **Audit**
 
 ### Technology delivery matrix
 

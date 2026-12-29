@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Audience/market/customer context:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Catalog/content/offer variants:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Eligibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Consent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fallback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Holdouts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Decision history:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Audience/market/customer context`, `Catalog/content/offer variants`, `Eligibility`, `Consent`, `Fallback`, `Holdouts`, `Decision history`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `audience-market-customer-context`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `catalog-content-offer-variants`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `eligibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `consent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fallback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `holdouts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `decision-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/personalization.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-personalization-nuxt`](https://github.com/liberusoftware/module-ecommerce-personalization-nuxt) (`@liberusoftware/module-ecommerce-personalization-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Audience/market/customer context** | Expose composable and Vue 3 component for `audience/market/customer context` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Catalog/content/offer variants** | Expose composable and Vue 3 component for `catalog/content/offer variants` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Eligibility** | Expose composable and Vue 3 component for `eligibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Consent** | Expose composable and Vue 3 component for `consent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fallback** | Expose composable and Vue 3 component for `fallback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Holdouts** | Expose composable and Vue 3 component for `holdouts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Decision history** | Expose composable and Vue 3 component for `decision history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/personalization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Audience/market/customer context**
+- **Catalog/content/offer variants**
+- **Eligibility**
+- **Consent**
+- **Fallback**
+- **Holdouts**
+- **Decision history**
 
 ### Observed domain and transport source evidence
 

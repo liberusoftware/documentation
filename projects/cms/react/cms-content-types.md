@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Content type definitions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Typed field groups and repeaters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Validation and reference rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Schema versioning and migrations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **API projection rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content type definitions`, `Typed field groups and repeaters`, `Validation and reference rules`, `Schema versioning and migrations`, `API projection rules`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `content-type-definitions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `typed-field-groups-and-repeaters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `validation-and-reference-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `schema-versioning-and-migrations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `api-projection-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-content-types-react-inertia`](https://github.com/liberusoftware/module-cms-content-types-react-inertia) (`@liberusoftware/module-cms-content-types-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/cms-content-types.md) · [Core plan](../core/cms-content-types.md) · [API plan](../api/cms-content-types.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Content type definitions** | Render `content type definitions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Typed field groups and repeaters** | Render `typed field groups and repeaters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Validation and reference rules** | Render `validation and reference rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Schema versioning and migrations** | Render `schema versioning and migrations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **API projection rules** | Render `api projection rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content type definitions**
+- **Typed field groups and repeaters**
+- **Validation and reference rules**
+- **Schema versioning and migrations**
+- **API projection rules**
 
 ### Observed domain and transport source evidence
 

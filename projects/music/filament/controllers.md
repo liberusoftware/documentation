@@ -31,15 +31,14 @@ Check disconnect, MIDI feedback loops, clock jitter and reconnect mappings. Veri
 | Capability Filament package | [`module-music-controllers-filament`](https://github.com/liberusoftware/module-music-controllers-filament) (`liberusoftware/music-controllers-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/controllers.md) · [API plan](../api/controllers.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **MIDI port mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `midi port mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Controller learn** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `controller learn`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Control surfaces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `control surfaces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Feedback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `feedback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **External clock synchronization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `external clock synchronization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **MIDI port mapping**
+- **Controller learn**
+- **Control surfaces**
+- **Feedback**
+- **External clock synchronization**
 
 ### Observed domain and transport source evidence
 

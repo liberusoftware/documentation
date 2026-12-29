@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Locations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Availability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Slots:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preparation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ready-for-pickup:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Verification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Curbside:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Routes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Proof:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **No-collection policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Locations`, `Availability`, `Slots`, `Preparation`, `Ready-for-pickup`, `Verification`, `Curbside`, `Routes`, `Proof`, `No-collection policy`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `locations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `availability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `slots`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preparation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ready-for-pickup`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `verification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `curbside`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `routes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `proof`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `no-collection-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/pickup-and-local-delivery.md) · [API plan](../api/pickup-and-local-delivery.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Locations** | Expose a focused Livewire 4 component and namespaced Blade default view for `locations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Availability** | Expose a focused Livewire 4 component and namespaced Blade default view for `availability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Slots** | Expose a focused Livewire 4 component and namespaced Blade default view for `slots` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preparation** | Expose a focused Livewire 4 component and namespaced Blade default view for `preparation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ready-for-pickup** | Expose a focused Livewire 4 component and namespaced Blade default view for `ready-for-pickup` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Verification** | Expose a focused Livewire 4 component and namespaced Blade default view for `verification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Curbside** | Expose a focused Livewire 4 component and namespaced Blade default view for `curbside` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Routes** | Expose a focused Livewire 4 component and namespaced Blade default view for `routes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Proof** | Expose a focused Livewire 4 component and namespaced Blade default view for `proof` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **No-collection policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `no-collection policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Locations**
+- **Availability**
+- **Slots**
+- **Preparation**
+- **Ready-for-pickup**
+- **Verification**
+- **Curbside**
+- **Routes**
+- **Proof**
+- **No-collection policy**
 
 ### Observed domain and transport source evidence
 

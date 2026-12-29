@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Environment validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Application metadata:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Health/readiness:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Maintenance mode:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Identifiers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Clocks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shared service contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Environment validation`, `Application metadata`, `Health/readiness`, `Maintenance mode`, `Identifiers`, `Clocks`, `Shared service contracts`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `environment-validation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `application-metadata`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `health-readiness`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `maintenance-mode`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `identifiers`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `clocks`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `shared-service-contracts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-application-vue-inertia`](https://github.com/liberusoftware/module-application-vue-inertia) (`@liberusoftware/module-application-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/application.md) · [Core plan](../core/application.md) · [API plan](../api/application.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Environment validation** | Render `environment validation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Application metadata** | Render `application metadata` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Health/readiness** | Render `health/readiness` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Maintenance mode** | Render `maintenance mode` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Identifiers** | Render `identifiers` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Clocks** | Render `clocks` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Shared service contracts** | Render `shared service contracts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Environment validation**
+- **Application metadata**
+- **Health/readiness**
+- **Maintenance mode**
+- **Identifiers**
+- **Clocks**
+- **Shared service contracts**
 
 ### Observed domain and transport source evidence
 

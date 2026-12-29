@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Channel registry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Assortment/pricing/inventory/order mappings:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Publication:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sync cursors:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conflicts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Health:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Channel registry`, `Assortment/pricing/inventory/order mappings`, `Publication`, `Sync cursors`, `Conflicts`, `Health`, `Reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `channel-registry`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `assortment-pricing-inventory-order-mappings`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `publication`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sync-cursors`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `conflicts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `health`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-sales-channels-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-sales-channels-vue-inertia) (`@liberusoftware/module-ecommerce-sales-channels-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/sales-channels.md) · [Core plan](../core/sales-channels.md) · [API plan](../api/sales-channels.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Channel registry** | Render `channel registry` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Assortment/pricing/inventory/order mappings** | Render `assortment/pricing/inventory/order mappings` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Publication** | Render `publication` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sync cursors** | Render `sync cursors` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Conflicts** | Render `conflicts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Health** | Render `health` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reconciliation** | Render `reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Channel registry**
+- **Assortment/pricing/inventory/order mappings**
+- **Publication**
+- **Sync cursors**
+- **Conflicts**
+- **Health**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

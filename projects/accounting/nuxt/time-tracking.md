@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Timesheets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Timers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Employees/contractors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Customers/projects/tasks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Billable/cost rates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payroll/invoice export:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Corrections:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Timesheets`, `Timers`, `Employees/contractors`, `Customers/projects/tasks`, `Billable/cost rates`, `Approval`, `Payroll/invoice export`, `Corrections`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `timesheets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `timers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `employees-contractors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `customers-projects-tasks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `billable-cost-rates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payroll-invoice-export`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `corrections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/time-tracking.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-time-tracking-nuxt`](https://github.com/liberusoftware/module-accounting-time-tracking-nuxt) (`@liberusoftware/module-accounting-time-tracking-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Timesheets** | Expose composable and Vue 3 component for `timesheets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Timers** | Expose composable and Vue 3 component for `timers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Employees/contractors** | Expose composable and Vue 3 component for `employees/contractors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Customers/projects/tasks** | Expose composable and Vue 3 component for `customers/projects/tasks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Billable/cost rates** | Expose composable and Vue 3 component for `billable/cost rates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Payroll/invoice export** | Expose composable and Vue 3 component for `payroll/invoice export` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Corrections** | Expose composable and Vue 3 component for `corrections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/time-tracking.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Timesheets**
+- **Timers**
+- **Employees/contractors**
+- **Customers/projects/tasks**
+- **Billable/cost rates**
+- **Approval**
+- **Payroll/invoice export**
+- **Corrections**
 
 ### Observed domain and transport source evidence
 

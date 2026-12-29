@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Draft translations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Glossary/style enforcement:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Confidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Review:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider/model provenance:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft translations`, `Glossary/style enforcement`, `Confidence`, `Review`, `Provider/model provenance`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `draft-translations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `glossary-style-enforcement`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `confidence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `review`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `provider-model-provenance`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-translation-assistant-vue-inertia`](https://github.com/liberusoftware/module-cms-translation-assistant-vue-inertia) (`@liberusoftware/module-cms-translation-assistant-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-cms-translation-assistant.md) · [Core plan](../core/module-cms-translation-assistant.md) · [API plan](../api/module-cms-translation-assistant.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Draft translations** | Render `draft translations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Glossary/style enforcement** | Render `glossary/style enforcement` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Confidence** | Render `confidence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Review** | Render `review` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Provider/model provenance** | Render `provider/model provenance` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft translations**
+- **Glossary/style enforcement**
+- **Confidence**
+- **Review**
+- **Provider/model provenance**
 
 ### Observed domain and transport source evidence
 

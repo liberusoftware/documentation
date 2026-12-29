@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Creation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Race/class/background:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statistics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Skills:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Experience:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Level:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Respec:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Creation`, `Race/class/background`, `Statistics`, `Skills`, `Experience`, `Level`, `Health`, `Respec`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `creation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `race-class-background`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statistics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `skills`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `experience`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `level`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `respec`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/characters.md) · [API plan](../api/characters.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Creation** | Expose a focused Livewire 4 component and namespaced Blade default view for `creation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Race/class/background** | Expose a focused Livewire 4 component and namespaced Blade default view for `race/class/background` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statistics** | Expose a focused Livewire 4 component and namespaced Blade default view for `statistics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Skills** | Expose a focused Livewire 4 component and namespaced Blade default view for `skills` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Experience** | Expose a focused Livewire 4 component and namespaced Blade default view for `experience` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Level** | Expose a focused Livewire 4 component and namespaced Blade default view for `level` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health** | Expose a focused Livewire 4 component and namespaced Blade default view for `health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Respec** | Expose a focused Livewire 4 component and namespaced Blade default view for `respec` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Creation**
+- **Race/class/background**
+- **Statistics**
+- **Skills**
+- **Experience**
+- **Level**
+- **Health**
+- **Respec**
 
 ### Observed domain and transport source evidence
 

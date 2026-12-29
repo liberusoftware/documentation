@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Dependencies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Split/routing decisions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Holds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Releases:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Backorders:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Partial operations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fallout queues:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Compensation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Status aggregation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Dependencies`, `Split/routing decisions`, `Holds`, `Releases`, `Backorders`, `Partial operations`, `Fallout queues`, `Compensation`, `Status aggregation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `dependencies`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `split-routing-decisions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `holds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `releases`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `backorders`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `partial-operations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fallout-queues`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `compensation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `status-aggregation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-order-orchestration-react-inertia`](https://github.com/liberusoftware/module-ecommerce-order-orchestration-react-inertia) (`@liberusoftware/module-ecommerce-order-orchestration-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/order-orchestration.md) · [Core plan](../core/order-orchestration.md) · [API plan](../api/order-orchestration.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Dependencies** | Render `dependencies` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Split/routing decisions** | Render `split/routing decisions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Holds** | Render `holds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Releases** | Render `releases` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Backorders** | Render `backorders` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Partial operations** | Render `partial operations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fallout queues** | Render `fallout queues` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Compensation** | Render `compensation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Status aggregation** | Render `status aggregation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Dependencies**
+- **Split/routing decisions**
+- **Holds**
+- **Releases**
+- **Backorders**
+- **Partial operations**
+- **Fallout queues**
+- **Compensation**
+- **Status aggregation**
 
 ### Observed domain and transport source evidence
 

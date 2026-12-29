@@ -98,21 +98,19 @@ The Chat and Bots module owns Web chat, bot/playbook builder, qualification, kno
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Web chat** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `web chat`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bot/playbook builder** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bot/playbook builder`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Qualification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `qualification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Knowledge answers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `knowledge answers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Meeting booking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `meeting booking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Live-agent handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `live-agent handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Office hours** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `office hours`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transcripts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transcripts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Channel identity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channel identity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Web chat**
+- **Bot/playbook builder**
+- **Qualification**
+- **Knowledge answers**
+- **Meeting booking**
+- **Live-agent handoff**
+- **Office hours**
+- **Transcripts**
+- **Channel identity**
 
 ### Technology delivery matrix
 

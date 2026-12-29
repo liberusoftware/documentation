@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Omnichannel threads:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Participants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Identity matching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assignments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Collision detection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drafts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Internal notes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attachments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery/read state:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Timeline:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Omnichannel threads`, `Participants`, `Identity matching`, `Assignments`, `Collision detection`, `Drafts`, `Internal notes`, `Attachments`, `Delivery/read state`, `Timeline`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `omnichannel-threads`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `participants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `identity-matching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assignments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `collision-detection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drafts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `internal-notes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attachments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-read-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `timeline`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-unified-conversations-filament`](https://github.com/liberusoftware/module-crm-unified-conversations-filament) (`liberusoftware/crm-unified-conversations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-unified-conversations.md) · [API plan](../api/crm-unified-conversations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Omnichannel threads** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `omnichannel threads`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Participants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `participants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Identity matching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `identity matching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assignments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assignments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collision detection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collision detection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drafts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drafts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Internal notes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `internal notes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attachments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attachments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery/read state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery/read state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Timeline** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `timeline`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Omnichannel threads**
+- **Participants**
+- **Identity matching**
+- **Assignments**
+- **Collision detection**
+- **Drafts**
+- **Internal notes**
+- **Attachments**
+- **Delivery/read state**
+- **Timeline**
 
 ### Observed domain and transport source evidence
 

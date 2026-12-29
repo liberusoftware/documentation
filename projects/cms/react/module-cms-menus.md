@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Menu locations and trees:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Internal and external link targets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Visibility and audience rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Breadcrumbs and active state:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Localized navigation structures:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Menu locations and trees`, `Internal and external link targets`, `Visibility and audience rules`, `Breadcrumbs and active state`, `Localized navigation structures`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `menu-locations-and-trees`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `internal-and-external-link-targets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `visibility-and-audience-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `breadcrumbs-and-active-state`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `localized-navigation-structures`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-menus-react-inertia`](https://github.com/liberusoftware/module-cms-menus-react-inertia) (`@liberusoftware/module-cms-menus-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-menus.md) · [Core plan](../core/module-cms-menus.md) · [API plan](../api/module-cms-menus.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Menu locations and trees** | Render `menu locations and trees` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Internal and external link targets** | Render `internal and external link targets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Visibility and audience rules** | Render `visibility and audience rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Breadcrumbs and active state** | Render `breadcrumbs and active state` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Localized navigation structures** | Render `localized navigation structures` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Menu locations and trees**
+- **Internal and external link targets**
+- **Visibility and audience rules**
+- **Breadcrumbs and active state**
+- **Localized navigation structures**
 
 ### Observed domain and transport source evidence
 

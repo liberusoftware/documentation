@@ -97,19 +97,17 @@ The Referrals module owns Referral programs, links/codes, advocates, prospects, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Referral programs extending AffiliateProgramContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `referral programs extending affiliateprogramcontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Links/codes via ReferralAttributionContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `links/codes via referralattributioncontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Advocates and referred prospects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `advocates and referred prospects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Qualification via ConversionRecorderContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `qualification via conversionrecordercontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rewards via RewardFulfillmentContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rewards via rewardfulfillmentcontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fraud/duplicate controls via fraudandselfreferralpolicycontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status and multi-touch attribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status and multi-touch attribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Referral programs extending AffiliateProgramContract**
+- **Links/codes via ReferralAttributionContract**
+- **Advocates and referred prospects**
+- **Qualification via ConversionRecorderContract**
+- **Rewards via RewardFulfillmentContract**
+- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract**
+- **Status and multi-touch attribution**
 
 ### Technology delivery matrix
 

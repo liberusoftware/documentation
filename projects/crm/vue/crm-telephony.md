@@ -18,19 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Numbers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Caller ID:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **IVR:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Queues:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Business hours:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Skills:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recording:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Voicemail:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Transfers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dispositions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Click-to-call:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Call logging:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Numbers`, `Caller ID`, `IVR`, `Queues`, `Business hours`, `Skills`, `Recording`, `Voicemail`, `Transfers`, `Dispositions`, `Click-to-call`, `Call logging`, `Provider adapters`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -41,19 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `numbers`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `caller-id`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `ivr`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `queues`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `business-hours`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `skills`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `recording`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `voicemail`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `transfers`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `dispositions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `click-to-call`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `call-logging`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `provider-adapters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -96,23 +72,22 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-telephony-vue-inertia`](https://github.com/liberusoftware/module-crm-telephony-vue-inertia) (`@liberusoftware/module-crm-telephony-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/crm-telephony.md) · [Core plan](../core/crm-telephony.md) · [API plan](../api/crm-telephony.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Numbers** | Render `numbers` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Caller ID** | Render `caller id` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **IVR** | Render `ivr` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Queues** | Render `queues` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Business hours** | Render `business hours` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Skills** | Render `skills` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Recording** | Render `recording` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Voicemail** | Render `voicemail` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Transfers** | Render `transfers` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Dispositions** | Render `dispositions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Click-to-call** | Render `click-to-call` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Call logging** | Render `call logging` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Provider adapters** | Render `provider adapters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Numbers**
+- **Caller ID**
+- **IVR**
+- **Queues**
+- **Business hours**
+- **Skills**
+- **Recording**
+- **Voicemail**
+- **Transfers**
+- **Dispositions**
+- **Click-to-call**
+- **Call logging**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

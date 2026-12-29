@@ -31,16 +31,15 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-integrations-filament`](https://github.com/liberusoftware/module-integrations-filament) (`liberusoftware/integrations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/integrations.md) · [API plan](../api/integrations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Provider credentials** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider credentials`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capabilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capabilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **OAuth callbacks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `oauth callbacks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Secret rotation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `secret rotation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Connection tests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `connection tests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sync** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sync`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider credentials**
+- **Capabilities**
+- **OAuth callbacks**
+- **Secret rotation**
+- **Connection tests**
+- **Sync**
 
 ### Observed domain and transport source evidence
 

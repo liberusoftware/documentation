@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Sales/service files:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Folders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Engagement tracking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versioning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retention:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **External-storage adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sales/service files`, `Templates`, `Folders`, `Links`, `Access`, `Engagement tracking`, `Versioning`, `Retention`, `External-storage adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `sales-service-files`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `folders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `engagement-tracking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `external-storage-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-documents-filament`](https://github.com/liberusoftware/module-crm-documents-filament) (`liberusoftware/crm-documents-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-documents.md) · [API plan](../api/crm-documents.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Sales/service files** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sales/service files`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Folders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `folders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Engagement tracking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `engagement tracking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **External-storage adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `external-storage adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sales/service files**
+- **Templates**
+- **Folders**
+- **Links**
+- **Access**
+- **Engagement tracking**
+- **Versioning**
+- **Retention**
+- **External-storage adapters**
 
 ### Observed domain and transport source evidence
 

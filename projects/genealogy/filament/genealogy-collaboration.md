@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Invitations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Roles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Branch/change proposals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discussions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Watch lists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Invitations`, `Roles`, `Branch/change proposals`, `Review`, `Discussions`, `Watch lists`, `Attribution`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `invitations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `roles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `branch-change-proposals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discussions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `watch-lists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-genealogy-collaboration-filament`](https://github.com/liberusoftware/module-genealogy-collaboration-filament) (`liberusoftware/genealogy-collaboration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/genealogy-collaboration.md) · [API plan](../api/genealogy-collaboration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Invitations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invitations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Roles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `roles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Branch/change proposals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `branch/change proposals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discussions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discussions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Watch lists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `watch lists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Invitations**
+- **Roles**
+- **Branch/change proposals**
+- **Review**
+- **Discussions**
+- **Watch lists**
+- **Attribution**
 
 ### Observed domain and transport source evidence
 

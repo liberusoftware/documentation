@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Preferences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **In-app/email/push delivery:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Grouping:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Digests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quiet hours:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Read state:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Preferences`, `In-app/email/push delivery`, `Grouping`, `Digests`, `Quiet hours`, `Read state`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `preferences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `in-app-email-push-delivery`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `grouping`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `digests`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `quiet-hours`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `read-state`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-notifications-react-inertia`](https://github.com/liberusoftware/module-notifications-react-inertia) (`@liberusoftware/module-notifications-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/notifications.md) · [Core plan](../core/notifications.md) · [API plan](../api/notifications.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Preferences** | Render `preferences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **In-app/email/push delivery** | Render `in-app/email/push delivery` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Grouping** | Render `grouping` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Digests** | Render `digests` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Quiet hours** | Render `quiet hours` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Read state** | Render `read state` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Preferences**
+- **In-app/email/push delivery**
+- **Grouping**
+- **Digests**
+- **Quiet hours**
+- **Read state**
 
 ### Observed domain and transport source evidence
 

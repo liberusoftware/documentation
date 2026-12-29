@@ -100,22 +100,20 @@ The Loyalty module owns Programs, tiers, points ledger, earn/redeem, rewards, ex
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Programs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `programs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tiers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tiers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Points ledger** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `points ledger`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Earn/redeem** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `earn/redeem`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rewards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rewards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expiry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expiry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Referrals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `referrals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fraud controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fraud controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Liabilities export** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `liabilities export`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer statements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer statements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Programs**
+- **Tiers**
+- **Points ledger**
+- **Earn/redeem**
+- **Rewards**
+- **Expiry**
+- **Referrals**
+- **Fraud controls**
+- **Liabilities export**
+- **Customer statements**
 
 ### Technology delivery matrix
 

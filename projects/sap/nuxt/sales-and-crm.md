@@ -66,19 +66,18 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sales-and-crm.md)) |
 | Capability Nuxt module skeleton | [`module-sap-sales-and-crm-nuxt`](https://github.com/liberusoftware/module-sap-sales-and-crm-nuxt) (`@liberusoftware/module-sap-sales-and-crm-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Accounts** | Expose composable and Vue 3 component for `accounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Leads** | Expose composable and Vue 3 component for `leads` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Opportunities** | Expose composable and Vue 3 component for `opportunities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Quotes** | Expose composable and Vue 3 component for `quotes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Contracts** | Expose composable and Vue 3 component for `contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Orders** | Expose composable and Vue 3 component for `orders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Customer success** | Expose composable and Vue 3 component for `customer success` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Communications** | Expose composable and Vue 3 component for `communications` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Forecasts** | Expose composable and Vue 3 component for `forecasts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sales-and-crm.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Accounts**
+- **Leads**
+- **Opportunities**
+- **Quotes**
+- **Contracts**
+- **Orders**
+- **Customer success**
+- **Communications**
+- **Forecasts**
 
 ### Observed domain and transport source evidence
 

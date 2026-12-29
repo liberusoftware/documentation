@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Multi-step funnels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Landing/thank-you pages:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Domains:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **SEO metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Personalization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Forms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preview:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Publish:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conversion tracking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Multi-step funnels`, `Landing/thank-you pages`, `Templates`, `Domains`, `SEO metadata`, `Personalization`, `Forms`, `Order links`, `Preview`, `Publish`, `Conversion tracking`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `multi-step-funnels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `landing-thank-you-pages`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `domains`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `seo-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `personalization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `forms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preview`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `publish`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conversion-tracking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-landing-pages-and-funnels.md) · [API plan](../api/crm-landing-pages-and-funnels.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Multi-step funnels** | Expose a focused Livewire 4 component and namespaced Blade default view for `multi-step funnels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Landing/thank-you pages** | Expose a focused Livewire 4 component and namespaced Blade default view for `landing/thank-you pages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Domains** | Expose a focused Livewire 4 component and namespaced Blade default view for `domains` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **SEO metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `seo metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Personalization** | Expose a focused Livewire 4 component and namespaced Blade default view for `personalization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Forms** | Expose a focused Livewire 4 component and namespaced Blade default view for `forms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order links** | Expose a focused Livewire 4 component and namespaced Blade default view for `order links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preview** | Expose a focused Livewire 4 component and namespaced Blade default view for `preview` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Publish** | Expose a focused Livewire 4 component and namespaced Blade default view for `publish` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conversion tracking** | Expose a focused Livewire 4 component and namespaced Blade default view for `conversion tracking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Multi-step funnels**
+- **Landing/thank-you pages**
+- **Templates**
+- **Domains**
+- **SEO metadata**
+- **Personalization**
+- **Forms**
+- **Order links**
+- **Preview**
+- **Publish**
+- **Conversion tracking**
 
 ### Observed domain and transport source evidence
 

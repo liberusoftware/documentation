@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Perpetual/periodic methods:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Valuation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost layers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost of sales:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Landed cost:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Write-downs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Subledger reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Perpetual/periodic methods`, `Valuation`, `Cost layers`, `Cost of sales`, `Landed cost`, `Adjustments`, `Write-downs`, `Subledger reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `perpetual-periodic-methods`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `valuation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-layers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-of-sales`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `landed-cost`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `write-downs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `subledger-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-inventory-accounting-filament`](https://github.com/liberusoftware/module-accounting-inventory-accounting-filament) (`liberusoftware/accounting-inventory-accounting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-inventory-accounting.md) · [API plan](../api/accounting-inventory-accounting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Perpetual/periodic methods** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `perpetual/periodic methods`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Valuation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `valuation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost layers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost layers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost of sales** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost of sales`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Landed cost** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `landed cost`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Write-downs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `write-downs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Subledger reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `subledger reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Perpetual/periodic methods**
+- **Valuation**
+- **Cost layers**
+- **Cost of sales**
+- **Landed cost**
+- **Adjustments**
+- **Write-downs**
+- **Subledger reconciliation**
 
 ### Observed domain and transport source evidence
 

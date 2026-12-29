@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Call/meeting recording:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transcription:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Summaries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Topics:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Questions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Objections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Competitors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sentiment policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Action items:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Highlights:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Searchable evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Call/meeting recording`, `Transcription`, `Summaries`, `Topics`, `Questions`, `Objections`, `Competitors`, `Sentiment policy`, `Action items`, `Highlights`, `Searchable evidence`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `call-meeting-recording`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transcription`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `summaries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `topics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `questions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `objections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `competitors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sentiment-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `action-items`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `highlights`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `searchable-evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-conversation-intelligence.md)) |
 | Capability Nuxt module skeleton | [`module-crm-conversation-intelligence-nuxt`](https://github.com/liberusoftware/module-crm-conversation-intelligence-nuxt) (`@liberusoftware/module-crm-conversation-intelligence-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Call/meeting recording** | Expose composable and Vue 3 component for `call/meeting recording` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Transcription** | Expose composable and Vue 3 component for `transcription` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Summaries** | Expose composable and Vue 3 component for `summaries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Topics** | Expose composable and Vue 3 component for `topics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Questions** | Expose composable and Vue 3 component for `questions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Objections** | Expose composable and Vue 3 component for `objections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Competitors** | Expose composable and Vue 3 component for `competitors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Sentiment policy** | Expose composable and Vue 3 component for `sentiment policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Action items** | Expose composable and Vue 3 component for `action items` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Highlights** | Expose composable and Vue 3 component for `highlights` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Searchable evidence** | Expose composable and Vue 3 component for `searchable evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-conversation-intelligence.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Call/meeting recording**
+- **Transcription**
+- **Summaries**
+- **Topics**
+- **Questions**
+- **Objections**
+- **Competitors**
+- **Sentiment policy**
+- **Action items**
+- **Highlights**
+- **Searchable evidence**
 
 ### Observed domain and transport source evidence
 

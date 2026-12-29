@@ -18,9 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Referral programs and links/codes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Advocates, prospects, and qualification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rewards, fraud/duplicate controls, status, and attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Referral programs and links/codes`, `Advocates, prospects, and qualification`, `Rewards, fraud/duplicate controls, status, and attribution`.
 
 ## 3. Livewire 4 implementation
 
@@ -31,9 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `referral-programs-and-links-codes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `advocates-prospects-and-qualification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rewards-fraud-duplicate-controls-status-and-attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,13 +52,12 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-referrals.md) · [API plan](../api/crm-referrals.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Referral programs and links/codes** | Expose a focused Livewire 4 component and namespaced Blade default view for `referral programs and links/codes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Advocates, prospects, and qualification** | Expose a focused Livewire 4 component and namespaced Blade default view for `advocates, prospects, and qualification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rewards, fraud/duplicate controls, status, and attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `rewards, fraud/duplicate controls, status, and attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and links/codes**
+- **Advocates, prospects, and qualification**
+- **Rewards, fraud/duplicate controls, status, and attribution**
 
 ### Observed domain and transport source evidence
 

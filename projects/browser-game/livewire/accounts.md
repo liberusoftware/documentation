@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Player identity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sessions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Age/region policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recovery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Privacy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Account lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Player identity`, `Sessions`, `Age/region policy`, `Bans`, `Recovery`, `Privacy`, `Account lifecycle`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `player-identity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sessions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `age-region-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recovery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `privacy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `account-lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounts.md) · [API plan](../api/accounts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Player identity** | Expose a focused Livewire 4 component and namespaced Blade default view for `player identity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sessions** | Expose a focused Livewire 4 component and namespaced Blade default view for `sessions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Age/region policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `age/region policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bans** | Expose a focused Livewire 4 component and namespaced Blade default view for `bans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recovery** | Expose a focused Livewire 4 component and namespaced Blade default view for `recovery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Privacy** | Expose a focused Livewire 4 component and namespaced Blade default view for `privacy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Account lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `account lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Player identity**
+- **Sessions**
+- **Age/region policy**
+- **Bans**
+- **Recovery**
+- **Privacy**
+- **Account lifecycle**
 
 ### Observed domain and transport source evidence
 

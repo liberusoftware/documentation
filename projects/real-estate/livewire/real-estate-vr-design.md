@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Design styles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Furniture placement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Room layouts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Materials and lighting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Public templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Thumbnail uploads:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **VR exports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Design styles`, `Furniture placement`, `Room layouts`, `Materials and lighting`, `Public templates`, `Thumbnail uploads`, `VR exports`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `design-styles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `furniture-placement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `room-layouts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `materials-and-lighting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `public-templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `thumbnail-uploads`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `vr-exports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/real-estate-vr-design.md) · [API plan](../api/real-estate-vr-design.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Design styles** | Expose a focused Livewire 4 component and namespaced Blade default view for `design styles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Furniture placement** | Expose a focused Livewire 4 component and namespaced Blade default view for `furniture placement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Room layouts** | Expose a focused Livewire 4 component and namespaced Blade default view for `room layouts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Materials and lighting** | Expose a focused Livewire 4 component and namespaced Blade default view for `materials and lighting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Public templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `public templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Thumbnail uploads** | Expose a focused Livewire 4 component and namespaced Blade default view for `thumbnail uploads` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **VR exports** | Expose a focused Livewire 4 component and namespaced Blade default view for `vr exports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Design styles**
+- **Furniture placement**
+- **Room layouts**
+- **Materials and lighting**
+- **Public templates**
+- **Thumbnail uploads**
+- **VR exports**
 
 ### Observed domain and transport source evidence
 

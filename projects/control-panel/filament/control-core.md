@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Nodes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capabilities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Credentials:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Task engine:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Desired state:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Nodes`, `Capabilities`, `Credentials`, `Task engine`, `Inventory`, `Desired state`, `Locks`, `Audit`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `nodes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capabilities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `credentials`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `task-engine`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `desired-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-control-core-filament`](https://github.com/liberusoftware/module-control-panel-control-core-filament) (`liberusoftware/control-panel-control-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/control-core.md) · [API plan](../api/control-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Nodes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nodes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capabilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capabilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Credentials** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `credentials`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Task engine** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `task engine`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Desired state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `desired state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Nodes**
+- **Capabilities**
+- **Credentials**
+- **Task engine**
+- **Inventory**
+- **Desired state**
+- **Locks**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

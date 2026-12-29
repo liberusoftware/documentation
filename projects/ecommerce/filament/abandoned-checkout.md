@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Cart/checkout state:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent-aware reminders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recovery links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Incentives:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Suppression:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Cart/checkout state`, `Consent-aware reminders`, `Recovery links`, `Incentives`, `Suppression`, `Attribution`, `Expiry`, `Conversion reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `cart-checkout-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent-aware-reminders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recovery-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `incentives`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `suppression`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-abandoned-checkout-filament`](https://github.com/liberusoftware/module-ecommerce-abandoned-checkout-filament) (`liberusoftware/ecommerce-abandoned-checkout-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/abandoned-checkout.md) · [API plan](../api/abandoned-checkout.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Cart/checkout state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cart/checkout state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent-aware reminders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent-aware reminders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recovery links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recovery links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Incentives** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `incentives`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Suppression** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suppression`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cart/checkout state**
+- **Consent-aware reminders**
+- **Recovery links**
+- **Incentives**
+- **Suppression**
+- **Attribution**
+- **Expiry**
+- **Conversion reporting**
 
 ### Observed domain and transport source evidence
 

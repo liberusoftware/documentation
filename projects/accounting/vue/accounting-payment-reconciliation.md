@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Gateway/merchant settlement imports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Gross-to-net fees/refunds/disputes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Matching:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Missing items:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Provider drift:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Gateway/merchant settlement imports`, `Gross-to-net fees/refunds/disputes`, `Matching`, `Missing items`, `Provider drift`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `gateway-merchant-settlement-imports`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `gross-to-net-fees-refunds-disputes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `matching`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `missing-items`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `provider-drift`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-payment-reconciliation-vue-inertia`](https://github.com/liberusoftware/module-accounting-payment-reconciliation-vue-inertia) (`@liberusoftware/module-accounting-payment-reconciliation-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-payment-reconciliation.md) · [Core plan](../core/accounting-payment-reconciliation.md) · [API plan](../api/accounting-payment-reconciliation.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Gateway/merchant settlement imports** | Render `gateway/merchant settlement imports` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Gross-to-net fees/refunds/disputes** | Render `gross-to-net fees/refunds/disputes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Matching** | Render `matching` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Missing items** | Render `missing items` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Provider drift** | Render `provider drift` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Gateway/merchant settlement imports**
+- **Gross-to-net fees/refunds/disputes**
+- **Matching**
+- **Missing items**
+- **Provider drift**
 
 ### Observed domain and transport source evidence
 

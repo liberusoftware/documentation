@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Leads inbox:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Manual/import/API capture:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Forms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Surveys:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **QR codes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Chat:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Advertisements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Referrals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Source metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Leads inbox`, `Manual/import/API capture`, `Forms`, `Surveys`, `QR codes`, `Chat`, `Calls`, `Advertisements`, `Events`, `Referrals`, `Source metadata`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `leads-inbox`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `manual-import-api-capture`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `forms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `surveys`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `qr-codes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `chat`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `advertisements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `referrals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `source-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-lead-capture.md) · [API plan](../api/crm-lead-capture.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Leads inbox** | Expose a focused Livewire 4 component and namespaced Blade default view for `leads inbox` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Manual/import/API capture** | Expose a focused Livewire 4 component and namespaced Blade default view for `manual/import/api capture` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Forms** | Expose a focused Livewire 4 component and namespaced Blade default view for `forms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Surveys** | Expose a focused Livewire 4 component and namespaced Blade default view for `surveys` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **QR codes** | Expose a focused Livewire 4 component and namespaced Blade default view for `qr codes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Chat** | Expose a focused Livewire 4 component and namespaced Blade default view for `chat` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calls** | Expose a focused Livewire 4 component and namespaced Blade default view for `calls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Advertisements** | Expose a focused Livewire 4 component and namespaced Blade default view for `advertisements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Events** | Expose a focused Livewire 4 component and namespaced Blade default view for `events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Referrals** | Expose a focused Livewire 4 component and namespaced Blade default view for `referrals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Source metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `source metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Leads inbox**
+- **Manual/import/API capture**
+- **Forms**
+- **Surveys**
+- **QR codes**
+- **Chat**
+- **Calls**
+- **Advertisements**
+- **Events**
+- **Referrals**
+- **Source metadata**
 
 ### Observed domain and transport source evidence
 

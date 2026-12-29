@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Power/preview/progressive dialing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Prioritized lists:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scripts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Local-time policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Retries:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Voicemail drop:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Answer detection adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Outcomes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Compliance controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Power/preview/progressive dialing`, `Prioritized lists`, `Scripts`, `Local-time policy`, `Retries`, `Voicemail drop`, `Answer detection adapters`, `Outcomes`, `Compliance controls`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `power-preview-progressive-dialing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `prioritized-lists`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scripts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `local-time-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `retries`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `voicemail-drop`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `answer-detection-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `outcomes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `compliance-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-dialer-and-outreach-react-inertia`](https://github.com/liberusoftware/module-crm-dialer-and-outreach-react-inertia) (`@liberusoftware/module-crm-dialer-and-outreach-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-dialer-and-outreach.md) · [Core plan](../core/crm-dialer-and-outreach.md) · [API plan](../api/crm-dialer-and-outreach.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Power/preview/progressive dialing** | Render `power/preview/progressive dialing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Prioritized lists** | Render `prioritized lists` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scripts** | Render `scripts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Local-time policy** | Render `local-time policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Retries** | Render `retries` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Voicemail drop** | Render `voicemail drop` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Answer detection adapters** | Render `answer detection adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Outcomes** | Render `outcomes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Compliance controls** | Render `compliance controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Power/preview/progressive dialing**
+- **Prioritized lists**
+- **Scripts**
+- **Local-time policy**
+- **Retries**
+- **Voicemail drop**
+- **Answer detection adapters**
+- **Outcomes**
+- **Compliance controls**
 
 ### Observed domain and transport source evidence
 

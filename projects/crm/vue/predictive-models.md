@@ -18,15 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Lead/opportunity scoring:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Churn/renewal risk:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Next action/product:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Forecast:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Model registry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Evaluation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Drift:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Explanations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lead/opportunity scoring`, `Churn/renewal risk`, `Next action/product`, `Forecast`, `Routing`, `Model registry`, `Evaluation`, `Drift`, `Explanations`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `lead-opportunity-scoring`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `churn-renewal-risk`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `next-action-product`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `forecast`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `routing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `model-registry`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `evaluation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `drift`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `explanations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-predictive-models-vue-inertia`](https://github.com/liberusoftware/module-crm-predictive-models-vue-inertia) (`@liberusoftware/module-crm-predictive-models-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/predictive-models.md) · [Core plan](../core/predictive-models.md) · [API plan](../api/predictive-models.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Lead/opportunity scoring** | Render `lead/opportunity scoring` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Churn/renewal risk** | Render `churn/renewal risk` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Next action/product** | Render `next action/product` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Forecast** | Render `forecast` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Routing** | Render `routing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Model registry** | Render `model registry` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Evaluation** | Render `evaluation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Drift** | Render `drift` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Explanations** | Render `explanations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lead/opportunity scoring**
+- **Churn/renewal risk**
+- **Next action/product**
+- **Forecast**
+- **Routing**
+- **Model registry**
+- **Evaluation**
+- **Drift**
+- **Explanations**
 
 ### Observed domain and transport source evidence
 

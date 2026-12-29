@@ -18,18 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Tasks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Meetings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Emails:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deadlines:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recurrence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bulk completion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reminders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Outcomes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Goals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Activity reporting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Tasks`, `Calls`, `Meetings`, `Emails`, `Deadlines`, `Recurrence`, `Queues`, `Bulk completion`, `Reminders`, `Outcomes`, `Goals`, `Activity reporting`.
 
 ## 3. Livewire 4 implementation
 
@@ -40,18 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `tasks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `meetings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `emails`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deadlines`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recurrence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bulk-completion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reminders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `outcomes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `goals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `activity-reporting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/activities.md) · [API plan](../api/activities.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Tasks** | Expose a focused Livewire 4 component and namespaced Blade default view for `tasks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calls** | Expose a focused Livewire 4 component and namespaced Blade default view for `calls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Meetings** | Expose a focused Livewire 4 component and namespaced Blade default view for `meetings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Emails** | Expose a focused Livewire 4 component and namespaced Blade default view for `emails` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deadlines** | Expose a focused Livewire 4 component and namespaced Blade default view for `deadlines` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recurrence** | Expose a focused Livewire 4 component and namespaced Blade default view for `recurrence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bulk completion** | Expose a focused Livewire 4 component and namespaced Blade default view for `bulk completion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reminders** | Expose a focused Livewire 4 component and namespaced Blade default view for `reminders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Outcomes** | Expose a focused Livewire 4 component and namespaced Blade default view for `outcomes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Goals** | Expose a focused Livewire 4 component and namespaced Blade default view for `goals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Activity reporting** | Expose a focused Livewire 4 component and namespaced Blade default view for `activity reporting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tasks**
+- **Calls**
+- **Meetings**
+- **Emails**
+- **Deadlines**
+- **Recurrence**
+- **Queues**
+- **Bulk completion**
+- **Reminders**
+- **Outcomes**
+- **Goals**
+- **Activity reporting**
 
 ### Observed domain and transport source evidence
 

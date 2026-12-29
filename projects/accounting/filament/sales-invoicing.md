@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Draft/approved/final invoices:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Line items:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deposits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recurring sources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Branding:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PDFs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Immutability:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft/approved/final invoices`, `Line items`, `Tax`, `Discounts`, `Deposits`, `Recurring sources`, `Branding`, `PDFs`, `Delivery`, `Immutability`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `draft-approved-final-invoices`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `line-items`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deposits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recurring-sources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `branding`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pdfs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `immutability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-sales-invoicing-filament`](https://github.com/liberusoftware/module-accounting-sales-invoicing-filament) (`liberusoftware/accounting-sales-invoicing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/sales-invoicing.md) · [API plan](../api/sales-invoicing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Draft/approved/final invoices** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `draft/approved/final invoices`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Line items** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `line items`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deposits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deposits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recurring sources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recurring sources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Branding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `branding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PDFs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pdfs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Immutability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `immutability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft/approved/final invoices**
+- **Line items**
+- **Tax**
+- **Discounts**
+- **Deposits**
+- **Recurring sources**
+- **Branding**
+- **PDFs**
+- **Delivery**
+- **Immutability**
 
 ### Observed domain and transport source evidence
 

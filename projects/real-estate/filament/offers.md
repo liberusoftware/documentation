@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Qualification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Negotiation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Proof:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Decision history:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accepted-offer controls:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Terms`, `Qualification`, `Negotiation`, `Proof`, `Decision history`, `Accepted-offer controls`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qualification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `negotiation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `proof`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `decision-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accepted-offer-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-offers-filament`](https://github.com/liberusoftware/module-real-estate-offers-filament) (`liberusoftware/real-estate-offers-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/offers.md) · [API plan](../api/offers.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Qualification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qualification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Negotiation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `negotiation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Proof** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `proof`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Decision history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `decision history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accepted-offer controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accepted-offer controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Terms**
+- **Qualification**
+- **Negotiation**
+- **Proof**
+- **Decision history**
+- **Accepted-offer controls**
 
 ### Observed domain and transport source evidence
 

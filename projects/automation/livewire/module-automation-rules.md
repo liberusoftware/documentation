@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Typed conditions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expressions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Simulation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reusable decision tables:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Typed conditions`, `Expressions`, `Validation`, `Simulation`, `Reusable decision tables`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `typed-conditions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expressions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `simulation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reusable-decision-tables`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-automation-rules.md) · [API plan](../api/module-automation-rules.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Typed conditions** | Expose a focused Livewire 4 component and namespaced Blade default view for `typed conditions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expressions** | Expose a focused Livewire 4 component and namespaced Blade default view for `expressions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Simulation** | Expose a focused Livewire 4 component and namespaced Blade default view for `simulation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reusable decision tables** | Expose a focused Livewire 4 component and namespaced Blade default view for `reusable decision tables` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Typed conditions**
+- **Expressions**
+- **Validation**
+- **Simulation**
+- **Reusable decision tables**
 
 ### Observed domain and transport source evidence
 

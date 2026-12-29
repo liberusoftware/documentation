@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Permission-safe listings from content/fields/relationships with filters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sorting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Grouping:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exposed filters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pagination:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Feeds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Displays:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-safe listings from content/fields/relationships with filters`, `Sorting`, `Grouping`, `Exposed filters`, `Pagination`, `Feeds`, `Displays`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `permission-safe-listings-from-content-fields-relationships-with-filters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sorting`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `grouping`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `exposed-filters`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `pagination`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `feeds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `displays`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-views-and-query-builder-vue-inertia`](https://github.com/liberusoftware/module-cms-views-and-query-builder-vue-inertia) (`@liberusoftware/module-cms-views-and-query-builder-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/cms-views-and-query-builder.md) · [Core plan](../core/cms-views-and-query-builder.md) · [API plan](../api/cms-views-and-query-builder.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Permission-safe listings from content/fields/relationships with filters** | Render `permission-safe listings from content/fields/relationships with filters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sorting** | Render `sorting` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Grouping** | Render `grouping` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Exposed filters** | Render `exposed filters` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Pagination** | Render `pagination` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Feeds** | Render `feeds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Displays** | Render `displays` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-safe listings from content/fields/relationships with filters**
+- **Sorting**
+- **Grouping**
+- **Exposed filters**
+- **Pagination**
+- **Feeds**
+- **Displays**
 
 ### Observed domain and transport source evidence
 

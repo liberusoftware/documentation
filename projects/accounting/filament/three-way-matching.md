@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **PO/receipt/bill matching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quantity/price/tax tolerances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partial matching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `PO/receipt/bill matching`, `Quantity/price/tax tolerances`, `Exceptions`, `Approval`, `Partial matching`, `Evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `po-receipt-bill-matching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quantity-price-tax-tolerances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partial-matching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-three-way-matching-filament`](https://github.com/liberusoftware/module-accounting-three-way-matching-filament) (`liberusoftware/accounting-three-way-matching-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/three-way-matching.md) · [API plan](../api/three-way-matching.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **PO/receipt/bill matching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `po/receipt/bill matching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quantity/price/tax tolerances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quantity/price/tax tolerances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partial matching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partial matching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PO/receipt/bill matching**
+- **Quantity/price/tax tolerances**
+- **Exceptions**
+- **Approval**
+- **Partial matching**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

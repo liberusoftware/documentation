@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Guided configuration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compatibility rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Price books:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tiers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Discounts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Margin guardrails:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Amendments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Renewals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Authoritative pricing adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guided configuration`, `Compatibility rules`, `Price books`, `Tiers`, `Discounts`, `Approvals`, `Margin guardrails`, `Amendments`, `Renewals`, `Authoritative pricing adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `guided-configuration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compatibility-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `price-books`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tiers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `discounts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `margin-guardrails`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `amendments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `renewals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `authoritative-pricing-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cpq.md)) |
 | Capability Nuxt module skeleton | [`module-crm-cpq-nuxt`](https://github.com/liberusoftware/module-crm-cpq-nuxt) (`@liberusoftware/module-crm-cpq-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Guided configuration** | Expose composable and Vue 3 component for `guided configuration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Compatibility rules** | Expose composable and Vue 3 component for `compatibility rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Price books** | Expose composable and Vue 3 component for `price books` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Tiers** | Expose composable and Vue 3 component for `tiers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Discounts** | Expose composable and Vue 3 component for `discounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Approvals** | Expose composable and Vue 3 component for `approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Margin guardrails** | Expose composable and Vue 3 component for `margin guardrails` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Amendments** | Expose composable and Vue 3 component for `amendments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Renewals** | Expose composable and Vue 3 component for `renewals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Authoritative pricing adapters** | Expose composable and Vue 3 component for `authoritative pricing adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cpq.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided configuration**
+- **Compatibility rules**
+- **Price books**
+- **Tiers**
+- **Discounts**
+- **Approvals**
+- **Margin guardrails**
+- **Amendments**
+- **Renewals**
+- **Authoritative pricing adapters**
 
 ### Observed domain and transport source evidence
 

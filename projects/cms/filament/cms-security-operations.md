@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Update inventory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Extension provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Content integrity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Upload scanning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Security headers integration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Advisories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Incident aids:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Update inventory`, `Extension provenance`, `Content integrity`, `Upload scanning`, `Security headers integration`, `Advisories`, `Incident aids`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `update-inventory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `extension-provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `content-integrity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `upload-scanning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `security-headers-integration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `advisories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `incident-aids`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-security-operations-filament`](https://github.com/liberusoftware/module-cms-security-operations-filament) (`liberusoftware/cms-security-operations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-security-operations.md) · [API plan](../api/cms-security-operations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Update inventory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `update inventory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Extension provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `extension provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Content integrity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content integrity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Upload scanning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `upload scanning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Security headers integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `security headers integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Advisories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `advisories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Incident aids** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `incident aids`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Update inventory**
+- **Extension provenance**
+- **Content integrity**
+- **Upload scanning**
+- **Security headers integration**
+- **Advisories**
+- **Incident aids**
 
 ### Observed domain and transport source evidence
 

@@ -86,17 +86,15 @@ The Module Cms Themes module owns module cms themes domain behavior. It is the a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Theme manifests and parent inheritance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `theme manifests and parent inheritance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Design tokens and typography** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `design tokens and typography`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Template and layout overrides** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `template and layout overrides`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Safe asset compilation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `safe asset compilation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preview and activation checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preview and activation checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Theme manifests and parent inheritance**
+- **Design tokens and typography**
+- **Template and layout overrides**
+- **Safe asset compilation**
+- **Preview and activation checks**
 
 ### Technology delivery matrix
 

@@ -94,19 +94,17 @@ The Knowledge Base module owns Article hierarchies, versions, feedback, review c
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Article hierarchies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `article hierarchies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Feedback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `feedback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review cycles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review cycles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Search tuning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `search tuning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Related articles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `related articles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Support integration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `support integration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Article hierarchies**
+- **Versions**
+- **Feedback**
+- **Review cycles**
+- **Search tuning**
+- **Related articles**
+- **Support integration**
 
 ### Technology delivery matrix
 

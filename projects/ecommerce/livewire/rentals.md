@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Inventory units:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Availability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reservation periods:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deposits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pickup/return:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Late/damage charges:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Inspection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maintenance blocks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Inventory units`, `Availability`, `Reservation periods`, `Deposits`, `Pickup/return`, `Late/damage charges`, `Inspection`, `Maintenance blocks`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `inventory-units`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `availability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reservation-periods`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deposits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pickup-return`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `late-damage-charges`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `inspection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maintenance-blocks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/rentals.md) · [API plan](../api/rentals.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Inventory units** | Expose a focused Livewire 4 component and namespaced Blade default view for `inventory units` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Availability** | Expose a focused Livewire 4 component and namespaced Blade default view for `availability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reservation periods** | Expose a focused Livewire 4 component and namespaced Blade default view for `reservation periods` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deposits** | Expose a focused Livewire 4 component and namespaced Blade default view for `deposits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pickup/return** | Expose a focused Livewire 4 component and namespaced Blade default view for `pickup/return` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Late/damage charges** | Expose a focused Livewire 4 component and namespaced Blade default view for `late/damage charges` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Inspection** | Expose a focused Livewire 4 component and namespaced Blade default view for `inspection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maintenance blocks** | Expose a focused Livewire 4 component and namespaced Blade default view for `maintenance blocks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Inventory units**
+- **Availability**
+- **Reservation periods**
+- **Deposits**
+- **Pickup/return**
+- **Late/damage charges**
+- **Inspection**
+- **Maintenance blocks**
 
 ### Observed domain and transport source evidence
 

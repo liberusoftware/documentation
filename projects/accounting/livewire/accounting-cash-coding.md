@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **High-volume statement coding:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bulk rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax/dimensions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payee creation policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Review:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Posting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Undo constraints:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `High-volume statement coding`, `Bulk rules`, `Tax/dimensions`, `Payee creation policy`, `Review`, `Posting`, `Undo constraints`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `high-volume-statement-coding`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bulk-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax-dimensions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payee-creation-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `review`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `posting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `undo-constraints`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-cash-coding.md) · [API plan](../api/accounting-cash-coding.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **High-volume statement coding** | Expose a focused Livewire 4 component and namespaced Blade default view for `high-volume statement coding` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bulk rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `bulk rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax/dimensions** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax/dimensions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payee creation policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `payee creation policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Review** | Expose a focused Livewire 4 component and namespaced Blade default view for `review` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Posting** | Expose a focused Livewire 4 component and namespaced Blade default view for `posting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Undo constraints** | Expose a focused Livewire 4 component and namespaced Blade default view for `undo constraints` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **High-volume statement coding**
+- **Bulk rules**
+- **Tax/dimensions**
+- **Payee creation policy**
+- **Review**
+- **Posting**
+- **Undo constraints**
 
 ### Observed domain and transport source evidence
 

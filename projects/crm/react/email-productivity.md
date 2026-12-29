@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Mailbox sync:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Send/log:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Snippets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scheduling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Open/click/reply tracking policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shared/team inbox:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Signatures:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sidebars:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Gmail/Outlook adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Mailbox sync`, `Send/log`, `Templates`, `Snippets`, `Scheduling`, `Open/click/reply tracking policy`, `Shared/team inbox`, `Signatures`, `Sidebars`, `Gmail/Outlook adapters`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `mailbox-sync`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `send-log`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `templates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `snippets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scheduling`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `open-click-reply-tracking-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `shared-team-inbox`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `signatures`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `sidebars`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `gmail-outlook-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-email-productivity-react-inertia`](https://github.com/liberusoftware/module-crm-email-productivity-react-inertia) (`@liberusoftware/module-crm-email-productivity-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/email-productivity.md) · [Core plan](../core/email-productivity.md) · [API plan](../api/email-productivity.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Mailbox sync** | Render `mailbox sync` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Send/log** | Render `send/log` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Templates** | Render `templates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Snippets** | Render `snippets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scheduling** | Render `scheduling` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Open/click/reply tracking policy** | Render `open/click/reply tracking policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Shared/team inbox** | Render `shared/team inbox` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Signatures** | Render `signatures` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Sidebars** | Render `sidebars` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Gmail/Outlook adapters** | Render `gmail/outlook adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Mailbox sync**
+- **Send/log**
+- **Templates**
+- **Snippets**
+- **Scheduling**
+- **Open/click/reply tracking policy**
+- **Shared/team inbox**
+- **Signatures**
+- **Sidebars**
+- **Gmail/Outlook adapters**
 
 ### Observed domain and transport source evidence
 

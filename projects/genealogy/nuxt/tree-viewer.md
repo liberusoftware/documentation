@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Pedigree:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Descendants:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fan/chart views:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Navigation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Filters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Large-tree rendering:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Pedigree`, `Descendants`, `Fan/chart views`, `Navigation`, `Filters`, `Large-tree rendering`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `pedigree`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `descendants`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fan-chart-views`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `navigation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `filters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `large-tree-rendering`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-genealogy-laravel-api`](https://github.com/liberusoftware/project-genealogy-laravel-api) (or `/api/v1` parity on `project-genealogy-laravel-go` / `project-genealogy-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/tree-viewer.md)) |
 | Capability Nuxt module skeleton | [`module-genealogy-tree-viewer-nuxt`](https://github.com/liberusoftware/module-genealogy-tree-viewer-nuxt) (`@liberusoftware/module-genealogy-tree-viewer-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Pedigree** | Expose composable and Vue 3 component for `pedigree` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tree-viewer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Descendants** | Expose composable and Vue 3 component for `descendants` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tree-viewer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Fan/chart views** | Expose composable and Vue 3 component for `fan/chart views` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tree-viewer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Navigation** | Expose composable and Vue 3 component for `navigation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tree-viewer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Filters** | Expose composable and Vue 3 component for `filters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tree-viewer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Large-tree rendering** | Expose composable and Vue 3 component for `large-tree rendering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/tree-viewer.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Pedigree**
+- **Descendants**
+- **Fan/chart views**
+- **Navigation**
+- **Filters**
+- **Large-tree rendering**
 
 ### Observed domain and transport source evidence
 

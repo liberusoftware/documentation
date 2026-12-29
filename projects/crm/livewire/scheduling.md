@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Personal/team/round-robin links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Availability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Buffers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Minimum notice:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Questions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reminders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reschedule/cancel:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **No-show:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calendar adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Personal/team/round-robin links`, `Availability`, `Buffers`, `Minimum notice`, `Questions`, `Reminders`, `Reschedule/cancel`, `No-show`, `Routing`, `Calendar adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `personal-team-round-robin-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `availability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `buffers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `minimum-notice`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `questions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reminders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reschedule-cancel`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `no-show`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calendar-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/scheduling.md) · [API plan](../api/scheduling.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Personal/team/round-robin links** | Expose a focused Livewire 4 component and namespaced Blade default view for `personal/team/round-robin links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Availability** | Expose a focused Livewire 4 component and namespaced Blade default view for `availability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Buffers** | Expose a focused Livewire 4 component and namespaced Blade default view for `buffers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Minimum notice** | Expose a focused Livewire 4 component and namespaced Blade default view for `minimum notice` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Questions** | Expose a focused Livewire 4 component and namespaced Blade default view for `questions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reminders** | Expose a focused Livewire 4 component and namespaced Blade default view for `reminders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reschedule/cancel** | Expose a focused Livewire 4 component and namespaced Blade default view for `reschedule/cancel` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **No-show** | Expose a focused Livewire 4 component and namespaced Blade default view for `no-show` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calendar adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `calendar adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Personal/team/round-robin links**
+- **Availability**
+- **Buffers**
+- **Minimum notice**
+- **Questions**
+- **Reminders**
+- **Reschedule/cancel**
+- **No-show**
+- **Routing**
+- **Calendar adapters**
 
 ### Observed domain and transport source evidence
 

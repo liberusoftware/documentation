@@ -35,16 +35,15 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-stripe.md)) |
 | Capability React Native module skeleton | [`module-billing-stripe-react-native`](https://github.com/liberusoftware/module-billing-stripe-react-native) (`@liberusoftware/module-billing-stripe-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Consolidate into shared liberusoftware/payment-stripe** | Progressive mobile list/detail/sheet flow for `consolidate into shared liberusoftware/payment-stripe` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **PaymentIntent and SetupIntent orchestration** | Progressive mobile list/detail/sheet flow for `paymentintent and setupintent orchestration` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Payment capture and idempotent refunds** | Progressive mobile list/detail/sheet flow for `payment capture and idempotent refunds` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Stripe-Signature webhook verification and normalization** | Progressive mobile list/detail/sheet flow for `stripe-signature webhook verification and normalization` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Dispute defense and settlement reconciliation** | Progressive mobile list/detail/sheet flow for `dispute defense and settlement reconciliation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Provider references and gateway driver bridge** | Progressive mobile list/detail/sheet flow for `provider references and gateway driver bridge` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consolidate into shared liberusoftware/payment-stripe**
+- **PaymentIntent and SetupIntent orchestration**
+- **Payment capture and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Dispute defense and settlement reconciliation**
+- **Provider references and gateway driver bridge**
 
 ### Observed domain and transport source evidence
 

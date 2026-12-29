@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Authenticated triggers/actions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Webhooks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rate limits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cursor sync:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Replay:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Authenticated triggers/actions`, `Webhooks`, `Rate limits`, `Cursor sync`, `Replay`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `authenticated-triggers-actions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `webhooks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rate-limits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cursor-sync`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `replay`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/connectors.md) · [API plan](../api/connectors.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Authenticated triggers/actions** | Expose a focused Livewire 4 component and namespaced Blade default view for `authenticated triggers/actions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Webhooks** | Expose a focused Livewire 4 component and namespaced Blade default view for `webhooks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rate limits** | Expose a focused Livewire 4 component and namespaced Blade default view for `rate limits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cursor sync** | Expose a focused Livewire 4 component and namespaced Blade default view for `cursor sync` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Replay** | Expose a focused Livewire 4 component and namespaced Blade default view for `replay` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Authenticated triggers/actions**
+- **Webhooks**
+- **Rate limits**
+- **Cursor sync**
+- **Replay**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

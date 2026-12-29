@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **WooCommerce:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Magento/Adobe Commerce:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shopify:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Generic source adapters with mappings:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dry run:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Batches:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Resume:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Media:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Redirects:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `WooCommerce`, `Magento/Adobe Commerce`, `Shopify`, `Generic source adapters with mappings`, `Dry run`, `Batches`, `Resume`, `Media`, `Redirects`, `Reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `woocommerce`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `magento-adobe-commerce`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `shopify`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `generic-source-adapters-with-mappings`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dry-run`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `batches`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `resume`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `media`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `redirects`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-migration-framework-react-inertia`](https://github.com/liberusoftware/module-ecommerce-migration-framework-react-inertia) (`@liberusoftware/module-ecommerce-migration-framework-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/migration-framework.md) · [Core plan](../core/migration-framework.md) · [API plan](../api/migration-framework.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **WooCommerce** | Render `woocommerce` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Magento/Adobe Commerce** | Render `magento/adobe commerce` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Shopify** | Render `shopify` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Generic source adapters with mappings** | Render `generic source adapters with mappings` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dry run** | Render `dry run` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Batches** | Render `batches` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Resume** | Render `resume` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Media** | Render `media` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Redirects** | Render `redirects` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reconciliation** | Render `reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WooCommerce**
+- **Magento/Adobe Commerce**
+- **Shopify**
+- **Generic source adapters with mappings**
+- **Dry run**
+- **Batches**
+- **Resume**
+- **Media**
+- **Redirects**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

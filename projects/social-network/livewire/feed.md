@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Candidate generation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ranking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Chronological mode:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pagination:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Explanations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Candidate generation`, `Ranking`, `Chronological mode`, `Filters`, `Pagination`, `Explanations`, `Controls`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `candidate-generation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ranking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `chronological-mode`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pagination`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `explanations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/feed.md) · [API plan](../api/feed.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Candidate generation** | Expose a focused Livewire 4 component and namespaced Blade default view for `candidate generation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ranking** | Expose a focused Livewire 4 component and namespaced Blade default view for `ranking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Chronological mode** | Expose a focused Livewire 4 component and namespaced Blade default view for `chronological mode` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pagination** | Expose a focused Livewire 4 component and namespaced Blade default view for `pagination` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Explanations** | Expose a focused Livewire 4 component and namespaced Blade default view for `explanations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Candidate generation**
+- **Ranking**
+- **Chronological mode**
+- **Filters**
+- **Pagination**
+- **Explanations**
+- **Controls**
 
 ### Observed domain and transport source evidence
 

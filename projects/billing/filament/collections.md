@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Retries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dunning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reminders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Promises:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Credit control:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Suspension:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Write-off:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recovery:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Retries`, `Dunning`, `Reminders`, `Promises`, `Credit control`, `Suspension`, `Write-off`, `Recovery`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `retries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dunning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reminders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `promises`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `credit-control`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `suspension`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `write-off`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recovery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-collections-filament`](https://github.com/liberusoftware/module-billing-collections-filament) (`liberusoftware/billing-collections-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/collections.md) · [API plan](../api/collections.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Retries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dunning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dunning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reminders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reminders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Promises** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `promises`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Credit control** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `credit control`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Suspension** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suspension`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Write-off** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `write-off`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Retries**
+- **Dunning**
+- **Reminders**
+- **Promises**
+- **Credit control**
+- **Suspension**
+- **Write-off**
+- **Recovery**
 
 ### Observed domain and transport source evidence
 

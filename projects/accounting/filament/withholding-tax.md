@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Certificates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Supplier/customer deductions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Liabilities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Remittance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Regional filing adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rules`, `Certificates`, `Supplier/customer deductions`, `Liabilities`, `Remittance`, `Statements`, `Regional filing adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `certificates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `supplier-customer-deductions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `liabilities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `remittance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `regional-filing-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-withholding-tax-filament`](https://github.com/liberusoftware/module-accounting-withholding-tax-filament) (`liberusoftware/accounting-withholding-tax-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/withholding-tax.md) · [API plan](../api/withholding-tax.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Certificates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `certificates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Supplier/customer deductions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `supplier/customer deductions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Liabilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `liabilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Remittance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `remittance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Regional filing adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `regional filing adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rules**
+- **Certificates**
+- **Supplier/customer deductions**
+- **Liabilities**
+- **Remittance**
+- **Statements**
+- **Regional filing adapters**
 
 ### Observed domain and transport source evidence
 

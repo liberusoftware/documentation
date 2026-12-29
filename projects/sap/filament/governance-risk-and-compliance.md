@@ -66,20 +66,19 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Capability Filament package | [`module-sap-governance-risk-and-compliance-filament`](https://github.com/liberusoftware/module-sap-governance-risk-and-compliance-filament) (`liberusoftware/sap-governance-risk-and-compliance-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/governance-risk-and-compliance.md) · [API plan](../api/governance-risk-and-compliance.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Policies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Risks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `risks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Incidents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `incidents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privacy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privacy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Security** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `security`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Continuity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `continuity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Regulatory obligations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `regulatory obligations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Policies**
+- **Controls**
+- **Risks**
+- **Audits**
+- **Evidence**
+- **Incidents**
+- **Privacy**
+- **Security**
+- **Continuity**
+- **Regulatory obligations**
 
 ### Observed domain and transport source evidence
 

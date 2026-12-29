@@ -16,10 +16,7 @@ This optional API presentation package exposes approved HTTP operations for the 
 
 The domain capability includes:
 
-- Team context
-- Tenant model scopes
-- Request context
-- Permission team switching
+- Tenancy
 
 Installation does not expose every capability automatically. The host application selects this package, API version, audiences, route groups, and operations in its API manifest.
 

@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Audience/market/customer context:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Catalog/content/offer variants:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Eligibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Consent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fallback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Holdouts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Decision history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Audience/market/customer context`, `Catalog/content/offer variants`, `Eligibility`, `Consent`, `Fallback`, `Holdouts`, `Decision history`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `audience-market-customer-context`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `catalog-content-offer-variants`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `eligibility`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `consent`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `fallback`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `holdouts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `decision-history`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-personalization-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-personalization-vue-inertia) (`@liberusoftware/module-ecommerce-personalization-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/personalization.md) · [Core plan](../core/personalization.md) · [API plan](../api/personalization.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Audience/market/customer context** | Render `audience/market/customer context` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Catalog/content/offer variants** | Render `catalog/content/offer variants` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Eligibility** | Render `eligibility` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Consent** | Render `consent` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Fallback** | Render `fallback` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Holdouts** | Render `holdouts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Decision history** | Render `decision history` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Audience/market/customer context**
+- **Catalog/content/offer variants**
+- **Eligibility**
+- **Consent**
+- **Fallback**
+- **Holdouts**
+- **Decision history**
 
 ### Observed domain and transport source evidence
 

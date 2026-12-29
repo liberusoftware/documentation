@@ -94,19 +94,17 @@ The Multi-Entity module owns Entity books, shared master-data policy, access, en
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Entity books** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `entity books`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shared master-data policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shared master-data policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Access** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `access`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Entity switching** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `entity switching`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Separate periods/tax** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `separate periods/tax`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Standardized mappings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `standardized mappings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reporting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reporting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Entity books**
+- **Shared master-data policy**
+- **Access**
+- **Entity switching**
+- **Separate periods/tax**
+- **Standardized mappings**
+- **Reporting**
 
 ### Technology delivery matrix
 

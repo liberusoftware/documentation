@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Backlog:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Response:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **First-time fix:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Downtime:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Utilization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stock:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SLA:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compliance metrics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Backlog`, `Response`, `First-time fix`, `Downtime`, `Cost`, `Utilization`, `Stock`, `SLA`, `Compliance metrics`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `backlog`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `response`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `first-time-fix`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `downtime`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `utilization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stock`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sla`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compliance-metrics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-reporting-filament`](https://github.com/liberusoftware/module-maintenance-reporting-filament) (`liberusoftware/maintenance-reporting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-maintenance-reporting.md) · [API plan](../api/module-maintenance-reporting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Backlog** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `backlog`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Response** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `response`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **First-time fix** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `first-time fix`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Downtime** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `downtime`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Utilization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `utilization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stock** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stock`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SLA** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sla`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compliance metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compliance metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Backlog**
+- **Response**
+- **First-time fix**
+- **Downtime**
+- **Cost**
+- **Utilization**
+- **Stock**
+- **SLA**
+- **Compliance metrics**
 
 ### Observed domain and transport source evidence
 

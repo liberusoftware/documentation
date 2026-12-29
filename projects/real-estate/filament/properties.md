@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Address/location:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Units:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Characteristics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tenure:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Utilities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Features:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Keys:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Address/location`, `Units`, `Characteristics`, `Tenure`, `Utilities`, `Features`, `Status`, `History`, `Keys`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `address-location`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `units`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `characteristics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tenure`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `utilities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `features`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `keys`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-properties-filament`](https://github.com/liberusoftware/module-real-estate-properties-filament) (`liberusoftware/real-estate-properties-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/properties.md) · [API plan](../api/properties.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Address/location** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `address/location`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Units** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `units`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Characteristics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `characteristics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tenure** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tenure`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Utilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `utilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Features** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `features`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Keys** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `keys`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Address/location**
+- **Units**
+- **Characteristics**
+- **Tenure**
+- **Utilities**
+- **Features**
+- **Status**
+- **History**
+- **Keys**
 
 ### Observed domain and transport source evidence
 

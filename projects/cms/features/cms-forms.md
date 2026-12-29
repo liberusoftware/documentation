@@ -86,17 +86,15 @@ The Cms Forms module owns cms forms domain behavior. It is the authoritative bou
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Form schema builder** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `form schema builder`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Multi-step and conditional fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `multi-step and conditional fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Spam and rate-limit protection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `spam and rate-limit protection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent and retention tracking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent and retention tracking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Submission inbox and exports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `submission inbox and exports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Form schema builder**
+- **Multi-step and conditional fields**
+- **Spam and rate-limit protection**
+- **Consent and retention tracking**
+- **Submission inbox and exports**
 
 ### Technology delivery matrix
 

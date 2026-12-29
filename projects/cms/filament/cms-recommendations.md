@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Popular/latest/related/trending/editorial lists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pluggable ranking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audience context:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exclusions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Explanation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Popular/latest/related/trending/editorial lists`, `Pluggable ranking`, `Audience context`, `Exclusions`, `Explanation`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `popular-latest-related-trending-editorial-lists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pluggable-ranking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audience-context`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exclusions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `explanation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-recommendations-filament`](https://github.com/liberusoftware/module-cms-recommendations-filament) (`liberusoftware/cms-recommendations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-recommendations.md) · [API plan](../api/cms-recommendations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Popular/latest/related/trending/editorial lists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `popular/latest/related/trending/editorial lists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pluggable ranking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pluggable ranking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audience context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audience context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exclusions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exclusions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Explanation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `explanation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Popular/latest/related/trending/editorial lists**
+- **Pluggable ranking**
+- **Audience context**
+- **Exclusions**
+- **Explanation**
 
 ### Observed domain and transport source evidence
 

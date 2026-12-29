@@ -55,15 +55,14 @@ This optional Nuxt 4 package presents exactly one new Liberu cross-product modul
 | Shared product API backend | [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) (or `/api/v1` parity on `project-liberu-official-laravel-go` / `project-liberu-official-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/business-workflow-reconciliation.md)) |
 | Capability Nuxt module skeleton | [`module-planned-liberu-business-workflow-reconciliation-c7cb9c4f-nuxt`](https://github.com/liberusoftware/module-planned-liberu-business-workflow-reconciliation-c7cb9c4f-nuxt) (`@liberusoftware/module-planned-liberu-business-workflow-reconciliation-c7cb9c4f-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Workflow run registry** | Expose composable and Vue 3 component for `workflow run registry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/business-workflow-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **State mapping** | Expose composable and Vue 3 component for `state mapping` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/business-workflow-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Reconciliation rules** | Expose composable and Vue 3 component for `reconciliation rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/business-workflow-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Recovery coordination** | Expose composable and Vue 3 component for `recovery coordination` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/business-workflow-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Audit timeline** | Expose composable and Vue 3 component for `audit timeline` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/business-workflow-reconciliation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Workflow run registry**
+- **State mapping**
+- **Reconciliation rules**
+- **Recovery coordination**
+- **Audit timeline**
 
 ### Observed domain and transport source evidence
 

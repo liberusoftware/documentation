@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Journal sources/types:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Thresholds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preparer/reviewer:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rejection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Posting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Emergency controls:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Journal sources/types`, `Thresholds`, `Preparer/reviewer`, `Evidence`, `Rejection`, `Posting`, `Emergency controls`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `journal-sources-types`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `thresholds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preparer-reviewer`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rejection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `posting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `emergency-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/journal-approvals.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-journal-approvals-nuxt`](https://github.com/liberusoftware/module-accounting-journal-approvals-nuxt) (`@liberusoftware/module-accounting-journal-approvals-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Journal sources/types** | Expose composable and Vue 3 component for `journal sources/types` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journal-approvals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Thresholds** | Expose composable and Vue 3 component for `thresholds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journal-approvals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Preparer/reviewer** | Expose composable and Vue 3 component for `preparer/reviewer` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journal-approvals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Evidence** | Expose composable and Vue 3 component for `evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journal-approvals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Rejection** | Expose composable and Vue 3 component for `rejection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journal-approvals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Posting** | Expose composable and Vue 3 component for `posting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journal-approvals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Emergency controls** | Expose composable and Vue 3 component for `emergency controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/journal-approvals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Journal sources/types**
+- **Thresholds**
+- **Preparer/reviewer**
+- **Evidence**
+- **Rejection**
+- **Posting**
+- **Emergency controls**
 
 ### Observed domain and transport source evidence
 

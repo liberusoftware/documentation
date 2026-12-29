@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Site templates/recipes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provisioning:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Domain verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Initial content/configuration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cloning:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suspension:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Archival:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Teardown:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Site templates/recipes`, `Provisioning`, `Domain verification`, `Initial content/configuration`, `Cloning`, `Suspension`, `Archival`, `Teardown`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `site-templates-recipes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provisioning`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `domain-verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `initial-content-configuration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cloning`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suspension`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `archival`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `teardown`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cms-site-factory.md)) |
 | Capability Nuxt module skeleton | [`module-cms-site-factory-nuxt`](https://github.com/liberusoftware/module-cms-site-factory-nuxt) (`@liberusoftware/module-cms-site-factory-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Site templates/recipes** | Expose composable and Vue 3 component for `site templates/recipes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Provisioning** | Expose composable and Vue 3 component for `provisioning` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Domain verification** | Expose composable and Vue 3 component for `domain verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Initial content/configuration** | Expose composable and Vue 3 component for `initial content/configuration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Cloning** | Expose composable and Vue 3 component for `cloning` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Suspension** | Expose composable and Vue 3 component for `suspension` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Archival** | Expose composable and Vue 3 component for `archival` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Teardown** | Expose composable and Vue 3 component for `teardown` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-site-factory.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site templates/recipes**
+- **Provisioning**
+- **Domain verification**
+- **Initial content/configuration**
+- **Cloning**
+- **Suspension**
+- **Archival**
+- **Teardown**
 
 ### Observed domain and transport source evidence
 

@@ -18,10 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Link token integration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Incremental transaction sync:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Institution and balance access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Webhook-compatible provider client:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Link token integration`, `Incremental transaction sync`, `Institution and balance access`, `Webhook-compatible provider client`.
 
 ## 3. Filament 5 implementation
 
@@ -32,10 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `link-token-integration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `incremental-transaction-sync`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `institution-and-balance-access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `webhook-compatible-provider-client`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -58,14 +52,13 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-plaid-filament`](https://github.com/liberusoftware/module-accounting-plaid-filament) (`liberusoftware/accounting-plaid-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-plaid.md) · [API plan](../api/accounting-plaid.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Link token integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `link token integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Incremental transaction sync** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `incremental transaction sync`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Institution and balance access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `institution and balance access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Webhook-compatible provider client** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `webhook-compatible provider client`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Link token integration**
+- **Incremental transaction sync**
+- **Institution and balance access**
+- **Webhook-compatible provider client**
 
 ### Observed domain and transport source evidence
 

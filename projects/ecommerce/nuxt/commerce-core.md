@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Stores:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Channels:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Commercial context:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order numbering:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Shared states:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Settings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Capabilities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Domain events:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Stores`, `Channels`, `Commercial context`, `Order numbering`, `Shared states`, `Settings`, `Capabilities`, `Domain events`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `stores`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `channels`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `commercial-context`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-numbering`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `shared-states`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `settings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `capabilities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `domain-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/commerce-core.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-commerce-core-nuxt`](https://github.com/liberusoftware/module-ecommerce-commerce-core-nuxt) (`@liberusoftware/module-ecommerce-commerce-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Stores** | Expose composable and Vue 3 component for `stores` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Channels** | Expose composable and Vue 3 component for `channels` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Commercial context** | Expose composable and Vue 3 component for `commercial context` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Order numbering** | Expose composable and Vue 3 component for `order numbering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Shared states** | Expose composable and Vue 3 component for `shared states` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Settings** | Expose composable and Vue 3 component for `settings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Capabilities** | Expose composable and Vue 3 component for `capabilities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Domain events** | Expose composable and Vue 3 component for `domain events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Stores**
+- **Channels**
+- **Commercial context**
+- **Order numbering**
+- **Shared states**
+- **Settings**
+- **Capabilities**
+- **Domain events**
 
 ### Observed domain and transport source evidence
 

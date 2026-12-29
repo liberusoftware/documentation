@@ -89,20 +89,18 @@ The Cms Seo module owns cms seo domain behavior. It is the authoritative boundar
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Titles/descriptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `titles/descriptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Canonical URLs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `canonical urls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Robots** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `robots`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Structured data** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `structured data`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Social cards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `social cards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Hreflang** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `hreflang`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Index controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `index controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Content checks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `content checks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Titles/descriptions**
+- **Canonical URLs**
+- **Robots**
+- **Structured data**
+- **Social cards**
+- **Hreflang**
+- **Index controls**
+- **Content checks**
 
 ### Technology delivery matrix
 

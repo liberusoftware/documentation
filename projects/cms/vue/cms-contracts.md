@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Content and media repository contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Block and rendering pipeline interfaces:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Publication state and revision DTOs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Menu and taxonomy query contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Headless delivery and webhook event interfaces:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content and media repository contracts`, `Block and rendering pipeline interfaces`, `Publication state and revision DTOs`, `Menu and taxonomy query contracts`, `Headless delivery and webhook event interfaces`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `content-and-media-repository-contracts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `block-and-rendering-pipeline-interfaces`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `publication-state-and-revision-dtos`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `menu-and-taxonomy-query-contracts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `headless-delivery-and-webhook-event-interfaces`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-contracts-vue-inertia`](https://github.com/liberusoftware/module-cms-contracts-vue-inertia) (`@liberusoftware/module-cms-contracts-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/cms-contracts.md) · [Core plan](../core/cms-contracts.md) · [API plan](../api/cms-contracts.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Content and media repository contracts** | Render `content and media repository contracts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Block and rendering pipeline interfaces** | Render `block and rendering pipeline interfaces` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Publication state and revision DTOs** | Render `publication state and revision dtos` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Menu and taxonomy query contracts** | Render `menu and taxonomy query contracts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Headless delivery and webhook event interfaces** | Render `headless delivery and webhook event interfaces` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content and media repository contracts**
+- **Block and rendering pipeline interfaces**
+- **Publication state and revision DTOs**
+- **Menu and taxonomy query contracts**
+- **Headless delivery and webhook event interfaces**
 
 ### Observed domain and transport source evidence
 

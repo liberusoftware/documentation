@@ -96,20 +96,18 @@ The Web Intent module owns First-party visits, account identification adapters, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **First-party visits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `first-party visits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Account identification adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `account identification adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Page/content engagement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `page/content engagement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scoring signals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scoring signals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Alerts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `alerts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Buyer intent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `buyer intent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lead/account conversion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lead/account conversion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **First-party visits**
+- **Account identification adapters**
+- **Page/content engagement**
+- **Scoring signals**
+- **Alerts**
+- **Buyer intent**
+- **Consent**
+- **Lead/account conversion**
 
 ### Technology delivery matrix
 

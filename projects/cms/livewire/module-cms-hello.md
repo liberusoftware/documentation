@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Starter module manifest verification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Service provider and route registration check:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sample authorized query and action boundary:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Theme default view resolution smoke check:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Package testbench verification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Starter module manifest verification`, `Service provider and route registration check`, `Sample authorized query and action boundary`, `Theme default view resolution smoke check`, `Package testbench verification`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `starter-module-manifest-verification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `service-provider-and-route-registration-check`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sample-authorized-query-and-action-boundary`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `theme-default-view-resolution-smoke-check`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `package-testbench-verification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-hello.md) · [API plan](../api/module-cms-hello.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Starter module manifest verification** | Expose a focused Livewire 4 component and namespaced Blade default view for `starter module manifest verification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Service provider and route registration check** | Expose a focused Livewire 4 component and namespaced Blade default view for `service provider and route registration check` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sample authorized query and action boundary** | Expose a focused Livewire 4 component and namespaced Blade default view for `sample authorized query and action boundary` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Theme default view resolution smoke check** | Expose a focused Livewire 4 component and namespaced Blade default view for `theme default view resolution smoke check` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Package testbench verification** | Expose a focused Livewire 4 component and namespaced Blade default view for `package testbench verification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Starter module manifest verification**
+- **Service provider and route registration check**
+- **Sample authorized query and action boundary**
+- **Theme default view resolution smoke check**
+- **Package testbench verification**
 
 ### Observed domain and transport source evidence
 

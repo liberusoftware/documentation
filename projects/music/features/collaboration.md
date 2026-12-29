@@ -40,18 +40,16 @@ See the [core plan](../core/collaboration.md), [API plan](../api/collaboration.m
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Project membership integration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `project membership integration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Revision sharing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `revision sharing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Comments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `comments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review markers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review markers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conflict branches** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conflict branches`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Project membership integration**
+- **Revision sharing**
+- **Comments**
+- **Review markers**
+- **Locks**
+- **Conflict branches**
 
 ### Technology delivery matrix
 

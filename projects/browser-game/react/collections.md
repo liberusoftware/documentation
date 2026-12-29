@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Achievements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Titles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reputation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Mounts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Housing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cosmetics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Collection progress:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Achievements`, `Titles`, `Reputation`, `Pets`, `Mounts`, `Housing`, `Cosmetics`, `Collection progress`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `achievements`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `titles`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reputation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `mounts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `housing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cosmetics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `collection-progress`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-browser-game-collections-react-inertia`](https://github.com/liberusoftware/module-browser-game-collections-react-inertia) (`@liberusoftware/module-browser-game-collections-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/collections.md) · [Core plan](../core/collections.md) · [API plan](../api/collections.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Achievements** | Render `achievements` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Titles** | Render `titles` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reputation** | Render `reputation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pets** | Render `pets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Mounts** | Render `mounts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Housing** | Render `housing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cosmetics** | Render `cosmetics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Collection progress** | Render `collection progress` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Achievements**
+- **Titles**
+- **Reputation**
+- **Pets**
+- **Mounts**
+- **Housing**
+- **Cosmetics**
+- **Collection progress**
 
 ### Observed domain and transport source evidence
 

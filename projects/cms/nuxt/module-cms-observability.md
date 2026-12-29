@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Structured logs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Correlation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Metrics:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Traces:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exception reporting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Health checks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redaction:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SLO hooks:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Structured logs`, `Correlation`, `Metrics`, `Traces`, `Exception reporting`, `Health checks`, `Redaction`, `SLO hooks`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `structured-logs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `correlation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `metrics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `traces`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exception-reporting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `health-checks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redaction`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `slo-hooks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-cms-observability.md)) |
 | Capability Nuxt module skeleton | [`module-cms-observability-nuxt`](https://github.com/liberusoftware/module-cms-observability-nuxt) (`@liberusoftware/module-cms-observability-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Structured logs** | Expose composable and Vue 3 component for `structured logs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Correlation** | Expose composable and Vue 3 component for `correlation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Metrics** | Expose composable and Vue 3 component for `metrics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Traces** | Expose composable and Vue 3 component for `traces` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Exception reporting** | Expose composable and Vue 3 component for `exception reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Health checks** | Expose composable and Vue 3 component for `health checks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Redaction** | Expose composable and Vue 3 component for `redaction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **SLO hooks** | Expose composable and Vue 3 component for `slo hooks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-observability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Structured logs**
+- **Correlation**
+- **Metrics**
+- **Traces**
+- **Exception reporting**
+- **Health checks**
+- **Redaction**
+- **SLO hooks**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Activation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Renewal:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Trial:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Upgrade/downgrade:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pause:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cancellation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Entitlement state:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Activation`, `Renewal`, `Trial`, `Upgrade/downgrade`, `Pause`, `Cancellation`, `Entitlement state`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `activation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `renewal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `trial`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `upgrade-downgrade`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pause`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cancellation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `entitlement-state`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-subscriptions.md)) |
 | Capability Nuxt module skeleton | [`module-billing-subscriptions-nuxt`](https://github.com/liberusoftware/module-billing-subscriptions-nuxt) (`@liberusoftware/module-billing-subscriptions-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Activation** | Expose composable and Vue 3 component for `activation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-subscriptions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Renewal** | Expose composable and Vue 3 component for `renewal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-subscriptions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Trial** | Expose composable and Vue 3 component for `trial` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-subscriptions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Upgrade/downgrade** | Expose composable and Vue 3 component for `upgrade/downgrade` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-subscriptions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Pause** | Expose composable and Vue 3 component for `pause` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-subscriptions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Cancellation** | Expose composable and Vue 3 component for `cancellation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-subscriptions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Entitlement state** | Expose composable and Vue 3 component for `entitlement state` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-subscriptions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Activation**
+- **Renewal**
+- **Trial**
+- **Upgrade/downgrade**
+- **Pause**
+- **Cancellation**
+- **Entitlement state**
 
 ### Observed domain and transport source evidence
 

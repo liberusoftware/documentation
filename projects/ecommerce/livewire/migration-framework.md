@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **WooCommerce:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Magento/Adobe Commerce:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shopify:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Generic source adapters with mappings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dry run:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Batches:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Resume:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Media:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Redirects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `WooCommerce`, `Magento/Adobe Commerce`, `Shopify`, `Generic source adapters with mappings`, `Dry run`, `Batches`, `Resume`, `Media`, `Redirects`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `woocommerce`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `magento-adobe-commerce`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shopify`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `generic-source-adapters-with-mappings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dry-run`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `batches`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `resume`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `media`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `redirects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/migration-framework.md) · [API plan](../api/migration-framework.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **WooCommerce** | Expose a focused Livewire 4 component and namespaced Blade default view for `woocommerce` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Magento/Adobe Commerce** | Expose a focused Livewire 4 component and namespaced Blade default view for `magento/adobe commerce` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shopify** | Expose a focused Livewire 4 component and namespaced Blade default view for `shopify` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Generic source adapters with mappings** | Expose a focused Livewire 4 component and namespaced Blade default view for `generic source adapters with mappings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dry run** | Expose a focused Livewire 4 component and namespaced Blade default view for `dry run` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Batches** | Expose a focused Livewire 4 component and namespaced Blade default view for `batches` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Resume** | Expose a focused Livewire 4 component and namespaced Blade default view for `resume` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Media** | Expose a focused Livewire 4 component and namespaced Blade default view for `media` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Redirects** | Expose a focused Livewire 4 component and namespaced Blade default view for `redirects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WooCommerce**
+- **Magento/Adobe Commerce**
+- **Shopify**
+- **Generic source adapters with mappings**
+- **Dry run**
+- **Batches**
+- **Resume**
+- **Media**
+- **Redirects**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

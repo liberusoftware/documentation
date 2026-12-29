@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Inclusive/exclusive pricing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Classes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Nexus/registration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Destination/origin rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exemptions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rounding:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Calculation adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Inclusive/exclusive pricing`, `Classes`, `Nexus/registration`, `Destination/origin rules`, `Exemptions`, `Evidence`, `Rounding`, `Calculation adapters`, `Reports`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `inclusive-exclusive-pricing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `classes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `nexus-registration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `destination-origin-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exemptions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `evidence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `rounding`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `calculation-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-tax-react-inertia`](https://github.com/liberusoftware/module-ecommerce-tax-react-inertia) (`@liberusoftware/module-ecommerce-tax-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/tax.md) · [Core plan](../core/tax.md) · [API plan](../api/tax.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Inclusive/exclusive pricing** | Render `inclusive/exclusive pricing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Classes** | Render `classes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Nexus/registration** | Render `nexus/registration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Destination/origin rules** | Render `destination/origin rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exemptions** | Render `exemptions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Evidence** | Render `evidence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Rounding** | Render `rounding` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Calculation adapters** | Render `calculation adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reports** | Render `reports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Inclusive/exclusive pricing**
+- **Classes**
+- **Nexus/registration**
+- **Destination/origin rules**
+- **Exemptions**
+- **Evidence**
+- **Rounding**
+- **Calculation adapters**
+- **Reports**
 
 ### Observed domain and transport source evidence
 

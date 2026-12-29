@@ -18,10 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Link token integration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Incremental transaction sync:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Institution and balance access:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Webhook-compatible provider client:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Link token integration`, `Incremental transaction sync`, `Institution and balance access`, `Webhook-compatible provider client`.
 
 ## 3. Livewire 4 implementation
 
@@ -32,10 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `link-token-integration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `incremental-transaction-sync`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `institution-and-balance-access`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `webhook-compatible-provider-client`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -58,14 +52,13 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-plaid.md) · [API plan](../api/accounting-plaid.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Link token integration** | Expose a focused Livewire 4 component and namespaced Blade default view for `link token integration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Incremental transaction sync** | Expose a focused Livewire 4 component and namespaced Blade default view for `incremental transaction sync` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Institution and balance access** | Expose a focused Livewire 4 component and namespaced Blade default view for `institution and balance access` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Webhook-compatible provider client** | Expose a focused Livewire 4 component and namespaced Blade default view for `webhook-compatible provider client` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Link token integration**
+- **Incremental transaction sync**
+- **Institution and balance access**
+- **Webhook-compatible provider client**
 
 ### Observed domain and transport source evidence
 

@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Locations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Availability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Slots:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preparation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ready-for-pickup:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Curbside:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Routes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Proof:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **No-collection policy:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Locations`, `Availability`, `Slots`, `Preparation`, `Ready-for-pickup`, `Verification`, `Curbside`, `Routes`, `Proof`, `No-collection policy`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `locations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `availability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `slots`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preparation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ready-for-pickup`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `curbside`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `routes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `proof`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `no-collection-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-pickup-and-local-delivery-filament`](https://github.com/liberusoftware/module-ecommerce-pickup-and-local-delivery-filament) (`liberusoftware/ecommerce-pickup-and-local-delivery-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/pickup-and-local-delivery.md) · [API plan](../api/pickup-and-local-delivery.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Locations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Slots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `slots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preparation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preparation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ready-for-pickup** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ready-for-pickup`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Curbside** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `curbside`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Proof** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `proof`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **No-collection policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `no-collection policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Locations**
+- **Availability**
+- **Slots**
+- **Preparation**
+- **Ready-for-pickup**
+- **Verification**
+- **Curbside**
+- **Routes**
+- **Proof**
+- **No-collection policy**
 
 ### Observed domain and transport source evidence
 

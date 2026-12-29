@@ -19,12 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **PaymentGatewayAdapterContract and capability descriptors:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PaymentIntentServiceContract and 3DS/SCA client actions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PaymentCaptureAndRefundContract with idempotency:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SavedPaymentMethodVaultContract and mandates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **MerchantWebhookVerifierContract:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `PaymentGatewayAdapterContract and capability descriptors`, `PaymentIntentServiceContract and 3DS/SCA client actions`, `PaymentCaptureAndRefundContract with idempotency`, `SavedPaymentMethodVaultContract and mandates`, `MerchantWebhookVerifierContract`, `DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,12 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `paymentgatewayadaptercontract-and-capability-descriptors`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paymentintentservicecontract-and-3ds-sca-client-actions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paymentcaptureandrefundcontract-with-idempotency`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `savedpaymentmethodvaultcontract-and-mandates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `merchantwebhookverifiercontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `disputeandchargebackhandlercontract-and-payoutandsettlementreconcilercontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-contracts.md)) |
 | Capability Nuxt module skeleton | `module-payment-contracts-nuxt` (`@liberusoftware/module-payment-contracts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **PaymentGatewayAdapterContract and capability descriptors** | Expose composable and Vue 3 component for `paymentgatewayadaptercontract and capability descriptors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PaymentIntentServiceContract and 3DS/SCA client actions** | Expose composable and Vue 3 component for `paymentintentservicecontract and 3ds/sca client actions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **PaymentCaptureAndRefundContract with idempotency** | Expose composable and Vue 3 component for `paymentcaptureandrefundcontract with idempotency` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **SavedPaymentMethodVaultContract and mandates** | Expose composable and Vue 3 component for `savedpaymentmethodvaultcontract and mandates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **MerchantWebhookVerifierContract** | Expose composable and Vue 3 component for `merchantwebhookverifiercontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract** | Expose composable and Vue 3 component for `disputeandchargebackhandlercontract and payoutandsettlementreconcilercontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-contracts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PaymentGatewayAdapterContract and capability descriptors**
+- **PaymentIntentServiceContract and 3DS/SCA client actions**
+- **PaymentCaptureAndRefundContract with idempotency**
+- **SavedPaymentMethodVaultContract and mandates**
+- **MerchantWebhookVerifierContract**
+- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract**
 
 ### Observed domain and transport source evidence
 

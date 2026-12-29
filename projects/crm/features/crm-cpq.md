@@ -91,22 +91,20 @@ The Crm Cpq module owns crm cpq domain behavior. It is the authoritative boundar
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Guided configuration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `guided configuration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compatibility rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compatibility rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Price books** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `price books`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tiers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tiers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Discounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `discounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Margin guardrails** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `margin guardrails`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Amendments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `amendments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Renewals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `renewals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Authoritative pricing adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `authoritative pricing adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Guided configuration**
+- **Compatibility rules**
+- **Price books**
+- **Tiers**
+- **Discounts**
+- **Approvals**
+- **Margin guardrails**
+- **Amendments**
+- **Renewals**
+- **Authoritative pricing adapters**
 
 ### Technology delivery matrix
 

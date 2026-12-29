@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Quotes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Carts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Checkout:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fraud review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Agreements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Order state:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Change orders:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Quotes`, `Carts`, `Checkout`, `Fraud review`, `Agreements`, `Order state`, `Change orders`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `quotes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `carts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `checkout`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fraud-review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `agreements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `order-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `change-orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-orders-filament`](https://github.com/liberusoftware/module-billing-orders-filament) (`liberusoftware/billing-orders-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/orders.md) · [API plan](../api/orders.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Quotes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quotes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Carts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `carts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Checkout** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `checkout`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fraud review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fraud review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Agreements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agreements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Order state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `order state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Change orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `change orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quotes**
+- **Carts**
+- **Checkout**
+- **Fraud review**
+- **Agreements**
+- **Order state**
+- **Change orders**
 
 ### Observed domain and transport source evidence
 

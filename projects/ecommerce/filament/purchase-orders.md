@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Company requisition:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval chains:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Budgets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost centers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PO documents/numbers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Release:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Matching references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Company requisition`, `Approval chains`, `Budgets`, `Cost centers`, `PO documents/numbers`, `Release`, `Matching references`, `Status`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `company-requisition`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval-chains`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `budgets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-centers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `po-documents-numbers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `release`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `matching-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-purchase-orders-filament`](https://github.com/liberusoftware/module-ecommerce-purchase-orders-filament) (`liberusoftware/ecommerce-purchase-orders-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/purchase-orders.md) · [API plan](../api/purchase-orders.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Company requisition** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `company requisition`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval chains** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval chains`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Budgets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `budgets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost centers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost centers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PO documents/numbers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `po documents/numbers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Release** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `release`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Matching references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `matching references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Company requisition**
+- **Approval chains**
+- **Budgets**
+- **Cost centers**
+- **PO documents/numbers**
+- **Release**
+- **Matching references**
+- **Status**
 
 ### Observed domain and transport source evidence
 

@@ -102,23 +102,21 @@ The Point of Sale module owns Registers, carts, customers, products, taxes, disc
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Registers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `registers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Carts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `carts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Products** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `products`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Taxes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `taxes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Discounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `discounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tenders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tenders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Receipts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receipts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Returns/exchanges** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `returns/exchanges`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Holds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `holds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Staff actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `staff actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Registers**
+- **Carts**
+- **Customers**
+- **Products**
+- **Taxes**
+- **Discounts**
+- **Tenders**
+- **Receipts**
+- **Returns/exchanges**
+- **Holds**
+- **Staff actions**
 
 ### Technology delivery matrix
 

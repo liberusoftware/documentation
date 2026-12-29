@@ -86,17 +86,15 @@ The Cms Hello module owns cms hello domain behavior. It is the authoritative bou
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Starter module manifest verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `starter module manifest verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Service provider and route registration check** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `service provider and route registration check`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sample authorized query and action boundary** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sample authorized query and action boundary`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Theme default view resolution smoke check** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `theme default view resolution smoke check`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Package testbench verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `package testbench verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Starter module manifest verification**
+- **Service provider and route registration check**
+- **Sample authorized query and action boundary**
+- **Theme default view resolution smoke check**
+- **Package testbench verification**
 
 ### Technology delivery matrix
 

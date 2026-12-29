@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Governed metrics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Targets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Owners:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Thresholds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Periods:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Alerts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Commentary:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **History:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed metrics`, `Targets`, `Owners`, `Thresholds`, `Periods`, `Alerts`, `Commentary`, `History`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `governed-metrics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `targets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `owners`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `thresholds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `periods`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `alerts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `commentary`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `history`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-kpi-and-goals-react-inertia`](https://github.com/liberusoftware/module-accounting-kpi-and-goals-react-inertia) (`@liberusoftware/module-accounting-kpi-and-goals-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/kpi-and-goals.md) · [Core plan](../core/kpi-and-goals.md) · [API plan](../api/kpi-and-goals.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Governed metrics** | Render `governed metrics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Targets** | Render `targets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Owners** | Render `owners` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Thresholds** | Render `thresholds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Periods** | Render `periods` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Alerts** | Render `alerts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Commentary** | Render `commentary` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **History** | Render `history` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed metrics**
+- **Targets**
+- **Owners**
+- **Thresholds**
+- **Periods**
+- **Alerts**
+- **Commentary**
+- **History**
 
 ### Observed domain and transport source evidence
 

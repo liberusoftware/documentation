@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Lease records:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment schedules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Right-of-use assets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Liabilities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Interest/depreciation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Modifications:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Disclosures (optional):** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lease records`, `Payment schedules`, `Right-of-use assets`, `Liabilities`, `Interest/depreciation`, `Modifications`, `Disclosures (optional)`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `lease-records`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payment-schedules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `right-of-use-assets`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `liabilities`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `interest-depreciation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `modifications`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `disclosures-optional`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-leases-vue-inertia`](https://github.com/liberusoftware/module-accounting-leases-vue-inertia) (`@liberusoftware/module-accounting-leases-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/leases.md) · [Core plan](../core/leases.md) · [API plan](../api/leases.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Lease records** | Render `lease records` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payment schedules** | Render `payment schedules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Right-of-use assets** | Render `right-of-use assets` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Liabilities** | Render `liabilities` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Interest/depreciation** | Render `interest/depreciation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Modifications** | Render `modifications` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Disclosures (optional)** | Render `disclosures (optional)` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lease records**
+- **Payment schedules**
+- **Right-of-use assets**
+- **Liabilities**
+- **Interest/depreciation**
+- **Modifications**
+- **Disclosures (optional)**
 
 ### Observed domain and transport source evidence
 

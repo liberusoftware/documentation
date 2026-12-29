@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Chain:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Milestones:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Memoranda:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Legal/finance contacts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dependencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Risks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Completion:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Chain`, `Milestones`, `Memoranda`, `Legal/finance contacts`, `Dependencies`, `Risks`, `Completion`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `chain`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `milestones`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `memoranda`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `legal-finance-contacts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dependencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `risks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `completion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-sales-progression-filament`](https://github.com/liberusoftware/module-real-estate-sales-progression-filament) (`liberusoftware/real-estate-sales-progression-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/sales-progression.md) · [API plan](../api/sales-progression.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Chain** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chain`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Milestones** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `milestones`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Memoranda** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `memoranda`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Legal/finance contacts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `legal/finance contacts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dependencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Risks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `risks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Completion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `completion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chain**
+- **Milestones**
+- **Memoranda**
+- **Legal/finance contacts**
+- **Dependencies**
+- **Risks**
+- **Completion**
 
 ### Observed domain and transport source evidence
 

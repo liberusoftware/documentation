@@ -90,21 +90,19 @@ The Accounting Mileage module owns accounting mileage domain behavior. It is the
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Vehicles/rates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `vehicles/rates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Trip capture/import** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `trip capture/import`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Distance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `distance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Business purpose** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `business purpose`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Projects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `projects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reimbursement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reimbursement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Regional reporting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `regional reporting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Vehicles/rates**
+- **Trip capture/import**
+- **Distance**
+- **Business purpose**
+- **Projects**
+- **Policy**
+- **Approval**
+- **Reimbursement**
+- **Regional reporting**
 
 ### Technology delivery matrix
 

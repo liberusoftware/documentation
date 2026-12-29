@@ -31,16 +31,15 @@ Measure callback deadlines, underruns, seek accuracy and latency compensation on
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/audio-engine.md)) |
 | Capability Nuxt module skeleton | [`module-music-audio-engine-nuxt`](https://github.com/liberusoftware/module-music-audio-engine-nuxt) (`@liberusoftware/module-music-audio-engine-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Native audio graph** | Expose composable and Vue 3 component for `native audio graph` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-engine.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Sample clock** | Expose composable and Vue 3 component for `sample clock` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-engine.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Play/stop/seek** | Expose composable and Vue 3 component for `play/stop/seek` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-engine.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Buffers** | Expose composable and Vue 3 component for `buffers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-engine.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Latency compensation** | Expose composable and Vue 3 component for `latency compensation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-engine.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Offline graph rendering** | Expose composable and Vue 3 component for `offline graph rendering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-engine.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Native audio graph**
+- **Sample clock**
+- **Play/stop/seek**
+- **Buffers**
+- **Latency compensation**
+- **Offline graph rendering**
 
 ### Observed domain and transport source evidence
 

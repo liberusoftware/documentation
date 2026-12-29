@@ -92,23 +92,21 @@ The Accounting Xero Migration module owns accounting xero migration domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Chart/tracking categories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chart/tracking categories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Contacts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `contacts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Items** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `items`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Invoices/bills/credits/payments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invoices/bills/credits/payments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bank** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Projects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `projects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expense claims** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expense claims`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attachments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attachments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source IDs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source ids`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Chart/tracking categories**
+- **Contacts**
+- **Items**
+- **Invoices/bills/credits/payments**
+- **Bank**
+- **Tax**
+- **Assets**
+- **Projects**
+- **Expense claims**
+- **Attachments**
+- **Source IDs**
 
 ### Technology delivery matrix
 

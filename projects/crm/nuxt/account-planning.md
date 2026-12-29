@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Account hierarchies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stakeholders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Influence maps:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Whitespace:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Account plans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Objectives:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Risks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mutual action plans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Account-based coordination:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account hierarchies`, `Stakeholders`, `Influence maps`, `Whitespace`, `Account plans`, `Objectives`, `Risks`, `Mutual action plans`, `Account-based coordination`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `account-hierarchies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stakeholders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `influence-maps`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `whitespace`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `account-plans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `objectives`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `risks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mutual-action-plans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `account-based-coordination`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/account-planning.md)) |
 | Capability Nuxt module skeleton | [`module-crm-account-planning-nuxt`](https://github.com/liberusoftware/module-crm-account-planning-nuxt) (`@liberusoftware/module-crm-account-planning-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Account hierarchies** | Expose composable and Vue 3 component for `account hierarchies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Stakeholders** | Expose composable and Vue 3 component for `stakeholders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Influence maps** | Expose composable and Vue 3 component for `influence maps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Whitespace** | Expose composable and Vue 3 component for `whitespace` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Account plans** | Expose composable and Vue 3 component for `account plans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Objectives** | Expose composable and Vue 3 component for `objectives` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Risks** | Expose composable and Vue 3 component for `risks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Mutual action plans** | Expose composable and Vue 3 component for `mutual action plans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Account-based coordination** | Expose composable and Vue 3 component for `account-based coordination` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-planning.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account hierarchies**
+- **Stakeholders**
+- **Influence maps**
+- **Whitespace**
+- **Account plans**
+- **Objectives**
+- **Risks**
+- **Mutual action plans**
+- **Account-based coordination**
 
 ### Observed domain and transport source evidence
 

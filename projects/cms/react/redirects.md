@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Redirect records:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Imports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Automatic slug-change redirects:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Chains/loops:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Hit counts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Expiry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **404 suggestions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Redirect records`, `Imports`, `Automatic slug-change redirects`, `Chains/loops`, `Hit counts`, `Expiry`, `404 suggestions`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `redirect-records`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `imports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `automatic-slug-change-redirects`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `chains-loops`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `hit-counts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `expiry`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `404-suggestions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-redirects-react-inertia`](https://github.com/liberusoftware/module-cms-redirects-react-inertia) (`@liberusoftware/module-cms-redirects-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/redirects.md) · [Core plan](../core/redirects.md) · [API plan](../api/redirects.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Redirect records** | Render `redirect records` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Imports** | Render `imports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Automatic slug-change redirects** | Render `automatic slug-change redirects` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Chains/loops** | Render `chains/loops` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Hit counts** | Render `hit counts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Expiry** | Render `expiry` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **404 suggestions** | Render `404 suggestions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Redirect records**
+- **Imports**
+- **Automatic slug-change redirects**
+- **Chains/loops**
+- **Hit counts**
+- **Expiry**
+- **404 suggestions**
 
 ### Observed domain and transport source evidence
 

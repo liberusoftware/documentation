@@ -94,19 +94,17 @@ The Multi-Tender Payments module owns Split payments, gift/store credit, deposit
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Split payments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `split payments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Gift/store credit** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gift/store credit`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deposits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deposits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Installments references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `installments references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partial payments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partial payments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Outstanding balances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `outstanding balances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Split payments**
+- **Gift/store credit**
+- **Deposits**
+- **Installments references**
+- **Partial payments**
+- **Outstanding balances**
+- **Allocation**
 
 ### Technology delivery matrix
 

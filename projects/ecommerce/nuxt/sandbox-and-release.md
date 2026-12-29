@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Test stores/data policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Configuration/catalog snapshots:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dependency comparison:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Staging:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Promotion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rollback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Smoke tests:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Test stores/data policy`, `Configuration/catalog snapshots`, `Dependency comparison`, `Staging`, `Promotion`, `Rollback`, `Smoke tests`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `test-stores-data-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `configuration-catalog-snapshots`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dependency-comparison`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `staging`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `promotion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rollback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `smoke-tests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sandbox-and-release.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-sandbox-and-release-nuxt`](https://github.com/liberusoftware/module-ecommerce-sandbox-and-release-nuxt) (`@liberusoftware/module-ecommerce-sandbox-and-release-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Test stores/data policy** | Expose composable and Vue 3 component for `test stores/data policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Configuration/catalog snapshots** | Expose composable and Vue 3 component for `configuration/catalog snapshots` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Dependency comparison** | Expose composable and Vue 3 component for `dependency comparison` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Staging** | Expose composable and Vue 3 component for `staging` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Promotion** | Expose composable and Vue 3 component for `promotion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Rollback** | Expose composable and Vue 3 component for `rollback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Smoke tests** | Expose composable and Vue 3 component for `smoke tests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sandbox-and-release.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Test stores/data policy**
+- **Configuration/catalog snapshots**
+- **Dependency comparison**
+- **Staging**
+- **Promotion**
+- **Rollback**
+- **Smoke tests**
 
 ### Observed domain and transport source evidence
 

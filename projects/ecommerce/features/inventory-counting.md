@@ -96,20 +96,18 @@ The Inventory Counting module owns Cycle/full counts, blind counts, approvals, v
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Cycle/full counts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cycle/full counts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Blind counts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `blind counts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Variances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `variances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Freeze policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `freeze policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mobile scanning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mobile scanning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Cycle/full counts**
+- **Blind counts**
+- **Approvals**
+- **Variances**
+- **Adjustments**
+- **Freeze policy**
+- **Mobile scanning**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Courses:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lessons:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Media:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cohorts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Enrollment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Access:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Progress:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Assessments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Certificates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Drip schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Product/contract entitlements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Courses`, `Lessons`, `Media`, `Cohorts`, `Enrollment`, `Access`, `Progress`, `Assessments`, `Certificates`, `Drip schedules`, `Product/contract entitlements`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `courses`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lessons`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `media`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cohorts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `enrollment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `access`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `progress`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `assessments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `certificates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `drip-schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `product-contract-entitlements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-learning-and-courses.md) · [API plan](../api/crm-learning-and-courses.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Courses** | Expose a focused Livewire 4 component and namespaced Blade default view for `courses` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lessons** | Expose a focused Livewire 4 component and namespaced Blade default view for `lessons` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Media** | Expose a focused Livewire 4 component and namespaced Blade default view for `media` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cohorts** | Expose a focused Livewire 4 component and namespaced Blade default view for `cohorts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Enrollment** | Expose a focused Livewire 4 component and namespaced Blade default view for `enrollment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Access** | Expose a focused Livewire 4 component and namespaced Blade default view for `access` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Progress** | Expose a focused Livewire 4 component and namespaced Blade default view for `progress` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Assessments** | Expose a focused Livewire 4 component and namespaced Blade default view for `assessments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Certificates** | Expose a focused Livewire 4 component and namespaced Blade default view for `certificates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drip schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `drip schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Product/contract entitlements** | Expose a focused Livewire 4 component and namespaced Blade default view for `product/contract entitlements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Courses**
+- **Lessons**
+- **Media**
+- **Cohorts**
+- **Enrollment**
+- **Access**
+- **Progress**
+- **Assessments**
+- **Certificates**
+- **Drip schedules**
+- **Product/contract entitlements**
 
 ### Observed domain and transport source evidence
 

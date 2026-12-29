@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Sources/warehouses/stores/drop shippers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stocks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel assignment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Aggregated salable quantity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Priority/distance rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source health:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sources/warehouses/stores/drop shippers`, `Stocks`, `Channel assignment`, `Aggregated salable quantity`, `Priority/distance rules`, `Source health`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `sources-warehouses-stores-drop-shippers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-assignment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `aggregated-salable-quantity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `priority-distance-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source-health`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-multi-source-inventory-filament`](https://github.com/liberusoftware/module-ecommerce-multi-source-inventory-filament) (`liberusoftware/ecommerce-multi-source-inventory-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/multi-source-inventory.md) · [API plan](../api/multi-source-inventory.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Sources/warehouses/stores/drop shippers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sources/warehouses/stores/drop shippers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel assignment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel assignment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Aggregated salable quantity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `aggregated salable quantity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Priority/distance rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `priority/distance rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source health** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source health`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sources/warehouses/stores/drop shippers**
+- **Stocks**
+- **Channel assignment**
+- **Aggregated salable quantity**
+- **Priority/distance rules**
+- **Source health**
 
 ### Observed domain and transport source evidence
 

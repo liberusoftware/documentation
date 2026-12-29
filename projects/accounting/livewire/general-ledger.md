@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Journals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Balanced postings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recurring journals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reversals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Corrections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Allocations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accruals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Prepayments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Balances:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Journals`, `Balanced postings`, `Recurring journals`, `Reversals`, `Corrections`, `Allocations`, `Accruals`, `Prepayments`, `Balances`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `journals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `balanced-postings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recurring-journals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reversals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `corrections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `allocations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accruals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `prepayments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `balances`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/general-ledger.md) · [API plan](../api/general-ledger.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Journals** | Expose a focused Livewire 4 component and namespaced Blade default view for `journals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Balanced postings** | Expose a focused Livewire 4 component and namespaced Blade default view for `balanced postings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recurring journals** | Expose a focused Livewire 4 component and namespaced Blade default view for `recurring journals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reversals** | Expose a focused Livewire 4 component and namespaced Blade default view for `reversals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Corrections** | Expose a focused Livewire 4 component and namespaced Blade default view for `corrections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Allocations** | Expose a focused Livewire 4 component and namespaced Blade default view for `allocations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accruals** | Expose a focused Livewire 4 component and namespaced Blade default view for `accruals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Prepayments** | Expose a focused Livewire 4 component and namespaced Blade default view for `prepayments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Balances** | Expose a focused Livewire 4 component and namespaced Blade default view for `balances` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Journals**
+- **Balanced postings**
+- **Recurring journals**
+- **Reversals**
+- **Corrections**
+- **Allocations**
+- **Accruals**
+- **Prepayments**
+- **Balances**
 
 ### Observed domain and transport source evidence
 

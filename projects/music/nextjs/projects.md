@@ -33,15 +33,14 @@ Recover an autosave and reopen a portable session without missing references. Ve
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/projects.md)) |
 | Capability Next.js module skeleton | [`module-music-projects-nextjs`](https://github.com/liberusoftware/module-music-projects-nextjs) (`@liberusoftware/module-music-projects-nextjs`) | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |
 
-### Next.js feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Server & Client Component boundary | API transport, caching & recovery contract |
-| --- | --- | --- |
-| **Project documents** | Server Component fetches authorized `project documents` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Tracks** | Server Component fetches authorized `tracks` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Folders** | Server Component fetches authorized `folders` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Templates** | Server Component fetches authorized `templates` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Revision history** | Server Component fetches authorized `revision history` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Autosave** | Server Component fetches authorized `autosave` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
-| **Portable session manifests** | Server Component fetches authorized `portable session manifests` DTOs; Client Component (`'use client'`) handles interaction, focus, and form state. | Call `project-music-daw-laravel-api` with `cache: 'no-store'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Project documents**
+- **Tracks**
+- **Folders**
+- **Templates**
+- **Revision history**
+- **Autosave**
+- **Portable session manifests**
 <!-- layer-implementation-plan:end -->

@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Courses:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lessons:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Media:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cohorts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Enrollment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Access:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Progress:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assessments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Certificates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drip schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Product/contract entitlements:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Courses`, `Lessons`, `Media`, `Cohorts`, `Enrollment`, `Access`, `Progress`, `Assessments`, `Certificates`, `Drip schedules`, `Product/contract entitlements`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `courses`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lessons`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `media`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cohorts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `enrollment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `access`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `progress`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assessments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `certificates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drip-schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `product-contract-entitlements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-learning-and-courses.md)) |
 | Capability Nuxt module skeleton | [`module-crm-learning-and-courses-nuxt`](https://github.com/liberusoftware/module-crm-learning-and-courses-nuxt) (`@liberusoftware/module-crm-learning-and-courses-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Courses** | Expose composable and Vue 3 component for `courses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Lessons** | Expose composable and Vue 3 component for `lessons` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Media** | Expose composable and Vue 3 component for `media` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Cohorts** | Expose composable and Vue 3 component for `cohorts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Enrollment** | Expose composable and Vue 3 component for `enrollment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Access** | Expose composable and Vue 3 component for `access` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Progress** | Expose composable and Vue 3 component for `progress` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Assessments** | Expose composable and Vue 3 component for `assessments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Certificates** | Expose composable and Vue 3 component for `certificates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Drip schedules** | Expose composable and Vue 3 component for `drip schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Product/contract entitlements** | Expose composable and Vue 3 component for `product/contract entitlements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-learning-and-courses.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Courses**
+- **Lessons**
+- **Media**
+- **Cohorts**
+- **Enrollment**
+- **Access**
+- **Progress**
+- **Assessments**
+- **Certificates**
+- **Drip schedules**
+- **Product/contract entitlements**
 
 ### Observed domain and transport source evidence
 

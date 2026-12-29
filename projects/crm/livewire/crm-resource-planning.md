@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Skills:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Capacity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Allocation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Utilization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tentative/confirmed bookings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conflicts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Staffing forecasts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Skills`, `Capacity`, `Allocation`, `Utilization`, `Tentative/confirmed bookings`, `Conflicts`, `Rates`, `Staffing forecasts`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `skills`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `capacity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `allocation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `utilization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tentative-confirmed-bookings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conflicts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `staffing-forecasts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-resource-planning.md) · [API plan](../api/crm-resource-planning.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Skills** | Expose a focused Livewire 4 component and namespaced Blade default view for `skills` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capacity** | Expose a focused Livewire 4 component and namespaced Blade default view for `capacity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Allocation** | Expose a focused Livewire 4 component and namespaced Blade default view for `allocation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Utilization** | Expose a focused Livewire 4 component and namespaced Blade default view for `utilization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tentative/confirmed bookings** | Expose a focused Livewire 4 component and namespaced Blade default view for `tentative/confirmed bookings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conflicts** | Expose a focused Livewire 4 component and namespaced Blade default view for `conflicts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Staffing forecasts** | Expose a focused Livewire 4 component and namespaced Blade default view for `staffing forecasts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Skills**
+- **Capacity**
+- **Allocation**
+- **Utilization**
+- **Tentative/confirmed bookings**
+- **Conflicts**
+- **Rates**
+- **Staffing forecasts**
 
 ### Observed domain and transport source evidence
 

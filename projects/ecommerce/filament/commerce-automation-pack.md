@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Commerce triggers/actions/recipes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versioning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Simulation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Idempotency:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Generic Automation integration:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Commerce triggers/actions/recipes`, `Versioning`, `Simulation`, `Approvals`, `Idempotency`, `Generic Automation integration`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `commerce-triggers-actions-recipes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `simulation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `idempotency`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `generic-automation-integration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-commerce-automation-pack-filament`](https://github.com/liberusoftware/module-ecommerce-commerce-automation-pack-filament) (`liberusoftware/ecommerce-commerce-automation-pack-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/commerce-automation-pack.md) · [API plan](../api/commerce-automation-pack.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Commerce triggers/actions/recipes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `commerce triggers/actions/recipes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Simulation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `simulation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Idempotency** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `idempotency`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Generic Automation integration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `generic automation integration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commerce triggers/actions/recipes**
+- **Versioning**
+- **Simulation**
+- **Approvals**
+- **Idempotency**
+- **Generic Automation integration**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **GL account templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Source balances:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Supporting items:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preparer/reviewer:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Aging:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Certification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Carry-forward:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `GL account templates`, `Source balances`, `Supporting items`, `Preparer/reviewer`, `Aging`, `Certification`, `Carry-forward`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `gl-account-templates`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `source-balances`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `supporting-items`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `preparer-reviewer`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `aging`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `certification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `carry-forward`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-account-reconciliations-vue-inertia`](https://github.com/liberusoftware/module-accounting-account-reconciliations-vue-inertia) (`@liberusoftware/module-accounting-account-reconciliations-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/account-reconciliations.md) · [Core plan](../core/account-reconciliations.md) · [API plan](../api/account-reconciliations.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **GL account templates** | Render `gl account templates` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Source balances** | Render `source balances` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Supporting items** | Render `supporting items` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Preparer/reviewer** | Render `preparer/reviewer` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Aging** | Render `aging` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Certification** | Render `certification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Carry-forward** | Render `carry-forward` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GL account templates**
+- **Source balances**
+- **Supporting items**
+- **Preparer/reviewer**
+- **Aging**
+- **Certification**
+- **Carry-forward**
 
 ### Observed domain and transport source evidence
 

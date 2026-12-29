@@ -19,12 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **PaymentGatewayAdapterContract and capability descriptors:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **PaymentIntentServiceContract and 3DS/SCA client actions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **PaymentCaptureAndRefundContract with idempotency:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **SavedPaymentMethodVaultContract and mandates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **MerchantWebhookVerifierContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `PaymentGatewayAdapterContract and capability descriptors`, `PaymentIntentServiceContract and 3DS/SCA client actions`, `PaymentCaptureAndRefundContract with idempotency`, `SavedPaymentMethodVaultContract and mandates`, `MerchantWebhookVerifierContract`, `DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,12 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `paymentgatewayadaptercontract-and-capability-descriptors`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `paymentintentservicecontract-and-3ds-sca-client-actions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `paymentcaptureandrefundcontract-with-idempotency`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `savedpaymentmethodvaultcontract-and-mandates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `merchantwebhookverifiercontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `disputeandchargebackhandlercontract-and-payoutandsettlementreconcilercontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/payment-contracts.md) · [API plan](../api/payment-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **PaymentGatewayAdapterContract and capability descriptors** | Expose a focused Livewire 4 component and namespaced Blade default view for `paymentgatewayadaptercontract and capability descriptors` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **PaymentIntentServiceContract and 3DS/SCA client actions** | Expose a focused Livewire 4 component and namespaced Blade default view for `paymentintentservicecontract and 3ds/sca client actions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **PaymentCaptureAndRefundContract with idempotency** | Expose a focused Livewire 4 component and namespaced Blade default view for `paymentcaptureandrefundcontract with idempotency` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **SavedPaymentMethodVaultContract and mandates** | Expose a focused Livewire 4 component and namespaced Blade default view for `savedpaymentmethodvaultcontract and mandates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **MerchantWebhookVerifierContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `merchantwebhookverifiercontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `disputeandchargebackhandlercontract and payoutandsettlementreconcilercontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PaymentGatewayAdapterContract and capability descriptors**
+- **PaymentIntentServiceContract and 3DS/SCA client actions**
+- **PaymentCaptureAndRefundContract with idempotency**
+- **SavedPaymentMethodVaultContract and mandates**
+- **MerchantWebhookVerifierContract**
+- **DisputeAndChargebackHandlerContract and PayoutAndSettlementReconcilerContract**
 
 ### Observed domain and transport source evidence
 

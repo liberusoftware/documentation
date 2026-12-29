@@ -31,14 +31,13 @@ Test version migration, unavailable devices and safe restoration after failed lo
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/presets.md) · [API plan](../api/presets.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Versioned instrument/effect presets** | Expose a focused Livewire 4 component and namespaced Blade default view for `versioned instrument/effect presets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Device racks** | Expose a focused Livewire 4 component and namespaced Blade default view for `device racks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Macros** | Expose a focused Livewire 4 component and namespaced Blade default view for `macros` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reusable session templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `reusable session templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned instrument/effect presets**
+- **Device racks**
+- **Macros**
+- **Reusable session templates**
 
 ### Observed domain and transport source evidence
 

@@ -93,17 +93,15 @@ The Payment GoCardless Adapter module owns GoCardless bank-to-bank Direct Debit 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **GoCardless Billing Requests and Instant Bank Pay (Open Banking)** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gocardless billing requests and instant bank pay (open banking)`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `direct debit mandate lifecycle (bacs, sepa, ach, pad, becs)`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bank payment collection, cancellation, retry, and refunds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank payment collection, cancellation, retry, and refunds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **GoCardless Webhook-Signature HMAC-SHA256 verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gocardless webhook-signature hmac-sha256 verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Late failure, chargeback claim, and payout batch reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `late failure, chargeback claim, and payout batch reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **GoCardless Billing Requests and Instant Bank Pay (Open Banking)**
+- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)**
+- **Bank payment collection, cancellation, retry, and refunds**
+- **GoCardless Webhook-Signature HMAC-SHA256 verification**
+- **Late failure, chargeback claim, and payout batch reconciliation**
 
 ### Technology delivery matrix
 

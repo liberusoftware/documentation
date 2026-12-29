@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Funds/campaigns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **One-time/recurring gifts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Suggested/custom amount:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Donor preferences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Receipts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Anonymity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CRM/accounting references:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Funds/campaigns`, `One-time/recurring gifts`, `Suggested/custom amount`, `Donor preferences`, `Receipts`, `Anonymity`, `CRM/accounting references`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `funds-campaigns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `one-time-recurring-gifts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `suggested-custom-amount`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `donor-preferences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `receipts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `anonymity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `crm-accounting-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-donations-filament`](https://github.com/liberusoftware/module-ecommerce-donations-filament) (`liberusoftware/ecommerce-donations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/donations.md) · [API plan](../api/donations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Funds/campaigns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `funds/campaigns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **One-time/recurring gifts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `one-time/recurring gifts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Suggested/custom amount** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suggested/custom amount`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Donor preferences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `donor preferences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Receipts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Anonymity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `anonymity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CRM/accounting references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crm/accounting references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Funds/campaigns**
+- **One-time/recurring gifts**
+- **Suggested/custom amount**
+- **Donor preferences**
+- **Receipts**
+- **Anonymity**
+- **CRM/accounting references**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Full-text search:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Facets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Autocomplete:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Synonyms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redirects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ranking rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Typo tolerance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Query analytics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Full-text search`, `Facets`, `Autocomplete`, `Synonyms`, `Redirects`, `Ranking rules`, `Typo tolerance`, `Query analytics`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `full-text-search`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `facets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `autocomplete`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `synonyms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redirects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ranking-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `typo-tolerance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `query-analytics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-search-and-discovery-filament`](https://github.com/liberusoftware/module-ecommerce-search-and-discovery-filament) (`liberusoftware/ecommerce-search-and-discovery-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/search-and-discovery.md) · [API plan](../api/search-and-discovery.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Full-text search** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `full-text search`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Facets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `facets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Autocomplete** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `autocomplete`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Synonyms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `synonyms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redirects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redirects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ranking rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ranking rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Typo tolerance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typo tolerance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Query analytics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `query analytics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Full-text search**
+- **Facets**
+- **Autocomplete**
+- **Synonyms**
+- **Redirects**
+- **Ranking rules**
+- **Typo tolerance**
+- **Query analytics**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

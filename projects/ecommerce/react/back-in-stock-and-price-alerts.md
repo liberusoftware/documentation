@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Subscriptions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Consent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Thresholds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Notification deduplication:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Expiry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel selection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conversion reporting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Subscriptions`, `Consent`, `Thresholds`, `Notification deduplication`, `Expiry`, `Channel selection`, `Conversion reporting`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `subscriptions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `consent`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `thresholds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `notification-deduplication`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `expiry`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `channel-selection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conversion-reporting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-back-in-stock-and-price-alerts-react-inertia`](https://github.com/liberusoftware/module-ecommerce-back-in-stock-and-price-alerts-react-inertia) (`@liberusoftware/module-ecommerce-back-in-stock-and-price-alerts-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/back-in-stock-and-price-alerts.md) · [Core plan](../core/back-in-stock-and-price-alerts.md) · [API plan](../api/back-in-stock-and-price-alerts.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Subscriptions** | Render `subscriptions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Consent** | Render `consent` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Thresholds** | Render `thresholds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Notification deduplication** | Render `notification deduplication` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Expiry** | Render `expiry` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Channel selection** | Render `channel selection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conversion reporting** | Render `conversion reporting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Subscriptions**
+- **Consent**
+- **Thresholds**
+- **Notification deduplication**
+- **Expiry**
+- **Channel selection**
+- **Conversion reporting**
 
 ### Observed domain and transport source evidence
 

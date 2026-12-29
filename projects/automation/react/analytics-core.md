@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Provider-neutral events:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Identity/consent context:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Destinations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deduplication:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery audit:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider-neutral events`, `Identity/consent context`, `Destinations`, `Routing`, `Deduplication`, `Delivery audit`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `provider-neutral-events`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `identity-consent-context`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `destinations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `routing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `deduplication`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delivery-audit`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-analytics-core-react-inertia`](https://github.com/liberusoftware/module-analytics-core-react-inertia) (`@liberusoftware/module-analytics-core-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/analytics-core.md) · [Core plan](../core/analytics-core.md) · [API plan](../api/analytics-core.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Provider-neutral events** | Render `provider-neutral events` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Identity/consent context** | Render `identity/consent context` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Destinations** | Render `destinations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Routing** | Render `routing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Deduplication** | Render `deduplication` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delivery audit** | Render `delivery audit` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider-neutral events**
+- **Identity/consent context**
+- **Destinations**
+- **Routing**
+- **Deduplication**
+- **Delivery audit**
 
 ### Observed domain and transport source evidence
 

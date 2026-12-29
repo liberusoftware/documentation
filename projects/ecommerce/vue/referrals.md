@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Advocate links/codes via ReferralAttributionContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Referred customers and checkout attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Order qualification via ConversionRecorderContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Two-sided rewards via RewardFulfillmentContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Attribution and status tracking:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Advocate links/codes via ReferralAttributionContract`, `Referred customers and checkout attribution`, `Order qualification via ConversionRecorderContract`, `Two-sided rewards via RewardFulfillmentContract`, `Duplicate/fraud rules via FraudAndSelfReferralPolicyContract`, `Attribution and status tracking`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `advocate-links-codes-via-referralattributioncontract`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `referred-customers-and-checkout-attribution`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `order-qualification-via-conversionrecordercontract`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `two-sided-rewards-via-rewardfulfillmentcontract`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `duplicate-fraud-rules-via-fraudandselfreferralpolicycontract`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `attribution-and-status-tracking`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-referrals-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-referrals-vue-inertia) (`@liberusoftware/module-ecommerce-referrals-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/referrals.md) · [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Advocate links/codes via ReferralAttributionContract** | Render `advocate links/codes via referralattributioncontract` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Referred customers and checkout attribution** | Render `referred customers and checkout attribution` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Order qualification via ConversionRecorderContract** | Render `order qualification via conversionrecordercontract` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Two-sided rewards via RewardFulfillmentContract** | Render `two-sided rewards via rewardfulfillmentcontract` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract** | Render `duplicate/fraud rules via fraudandselfreferralpolicycontract` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Attribution and status tracking** | Render `attribution and status tracking` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Advocate links/codes via ReferralAttributionContract**
+- **Referred customers and checkout attribution**
+- **Order qualification via ConversionRecorderContract**
+- **Two-sided rewards via RewardFulfillmentContract**
+- **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract**
+- **Attribution and status tracking**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Power/preview/progressive dialing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Prioritized lists:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scripts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Local-time policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Voicemail drop:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Answer detection adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Outcomes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compliance controls:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Power/preview/progressive dialing`, `Prioritized lists`, `Scripts`, `Local-time policy`, `Retries`, `Voicemail drop`, `Answer detection adapters`, `Outcomes`, `Compliance controls`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `power-preview-progressive-dialing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `prioritized-lists`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scripts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `local-time-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `voicemail-drop`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `answer-detection-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `outcomes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compliance-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/dialer-and-outreach.md)) |
 | Capability Nuxt module skeleton | [`module-crm-dialer-and-outreach-nuxt`](https://github.com/liberusoftware/module-crm-dialer-and-outreach-nuxt) (`@liberusoftware/module-crm-dialer-and-outreach-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Power/preview/progressive dialing** | Expose composable and Vue 3 component for `power/preview/progressive dialing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Prioritized lists** | Expose composable and Vue 3 component for `prioritized lists` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Scripts** | Expose composable and Vue 3 component for `scripts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Local-time policy** | Expose composable and Vue 3 component for `local-time policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Retries** | Expose composable and Vue 3 component for `retries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Voicemail drop** | Expose composable and Vue 3 component for `voicemail drop` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Answer detection adapters** | Expose composable and Vue 3 component for `answer detection adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Outcomes** | Expose composable and Vue 3 component for `outcomes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Compliance controls** | Expose composable and Vue 3 component for `compliance controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/dialer-and-outreach.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Power/preview/progressive dialing**
+- **Prioritized lists**
+- **Scripts**
+- **Local-time policy**
+- **Retries**
+- **Voicemail drop**
+- **Answer detection adapters**
+- **Outcomes**
+- **Compliance controls**
 
 ### Observed domain and transport source evidence
 

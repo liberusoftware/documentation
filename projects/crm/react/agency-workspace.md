@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Agency/client hierarchy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sub-accounts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delegated administration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Usage visibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Support access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Branding:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cross-account operations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agency/client hierarchy`, `Sub-accounts`, `Delegated administration`, `Usage visibility`, `Support access`, `Branding`, `Cross-account operations`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `agency-client-hierarchy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `sub-accounts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delegated-administration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `usage-visibility`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `support-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `branding`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cross-account-operations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-agency-workspace-react-inertia`](https://github.com/liberusoftware/module-crm-agency-workspace-react-inertia) (`@liberusoftware/module-crm-agency-workspace-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/agency-workspace.md) · [Core plan](../core/agency-workspace.md) · [API plan](../api/agency-workspace.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Agency/client hierarchy** | Render `agency/client hierarchy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Sub-accounts** | Render `sub-accounts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delegated administration** | Render `delegated administration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Usage visibility** | Render `usage visibility` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Support access** | Render `support access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Branding** | Render `branding` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cross-account operations** | Render `cross-account operations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agency/client hierarchy**
+- **Sub-accounts**
+- **Delegated administration**
+- **Usage visibility**
+- **Support access**
+- **Branding**
+- **Cross-account operations**
 
 ### Observed domain and transport source evidence
 

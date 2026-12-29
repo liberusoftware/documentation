@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Draft/approved/posted bills:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Capture sources:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Line coding:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Due dates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Duplicate detection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Matching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Credits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Documents:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft/approved/posted bills`, `Capture sources`, `Line coding`, `Tax`, `Due dates`, `Duplicate detection`, `Matching`, `Credits`, `Documents`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `draft-approved-posted-bills`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `capture-sources`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `line-coding`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `due-dates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `duplicate-detection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `matching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `credits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `documents`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-supplier-bills.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-supplier-bills-nuxt`](https://github.com/liberusoftware/module-accounting-supplier-bills-nuxt) (`@liberusoftware/module-accounting-supplier-bills-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Draft/approved/posted bills** | Expose composable and Vue 3 component for `draft/approved/posted bills` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Capture sources** | Expose composable and Vue 3 component for `capture sources` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Line coding** | Expose composable and Vue 3 component for `line coding` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Tax** | Expose composable and Vue 3 component for `tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Due dates** | Expose composable and Vue 3 component for `due dates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Duplicate detection** | Expose composable and Vue 3 component for `duplicate detection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Matching** | Expose composable and Vue 3 component for `matching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Credits** | Expose composable and Vue 3 component for `credits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Documents** | Expose composable and Vue 3 component for `documents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-supplier-bills.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft/approved/posted bills**
+- **Capture sources**
+- **Line coding**
+- **Tax**
+- **Due dates**
+- **Duplicate detection**
+- **Matching**
+- **Credits**
+- **Documents**
 
 ### Observed domain and transport source evidence
 

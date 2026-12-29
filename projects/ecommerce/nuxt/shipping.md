@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Zones:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Methods:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Packages:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Restrictions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Free shipping:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Table rates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Carrier adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Delivery estimates:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Zones`, `Methods`, `Rates`, `Packages`, `Restrictions`, `Free shipping`, `Table rates`, `Carrier adapters`, `Delivery estimates`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `zones`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `methods`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `packages`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `restrictions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `free-shipping`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `table-rates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `carrier-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `delivery-estimates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/shipping.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-shipping-nuxt`](https://github.com/liberusoftware/module-ecommerce-shipping-nuxt) (`@liberusoftware/module-ecommerce-shipping-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Zones** | Expose composable and Vue 3 component for `zones` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Methods** | Expose composable and Vue 3 component for `methods` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Rates** | Expose composable and Vue 3 component for `rates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Packages** | Expose composable and Vue 3 component for `packages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Restrictions** | Expose composable and Vue 3 component for `restrictions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Free shipping** | Expose composable and Vue 3 component for `free shipping` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Table rates** | Expose composable and Vue 3 component for `table rates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Carrier adapters** | Expose composable and Vue 3 component for `carrier adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Delivery estimates** | Expose composable and Vue 3 component for `delivery estimates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/shipping.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Zones**
+- **Methods**
+- **Rates**
+- **Packages**
+- **Restrictions**
+- **Free shipping**
+- **Table rates**
+- **Carrier adapters**
+- **Delivery estimates**
 
 ### Observed domain and transport source evidence
 

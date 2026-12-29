@@ -55,15 +55,14 @@ This optional Livewire 4 package presents exactly one new Liberu cross-product m
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/executive-insights.md) · [API plan](../api/executive-insights.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Metric registry** | Expose a focused Livewire 4 component and namespaced Blade default view for `metric registry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cross-product projections** | Expose a focused Livewire 4 component and namespaced Blade default view for `cross-product projections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence drill-through** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence drill-through` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Decision snapshots** | Expose a focused Livewire 4 component and namespaced Blade default view for `decision snapshots` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Data-quality operations** | Expose a focused Livewire 4 component and namespaced Blade default view for `data-quality operations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Metric registry**
+- **Cross-product projections**
+- **Evidence drill-through**
+- **Decision snapshots**
+- **Data-quality operations**
 
 ### Observed domain and transport source evidence
 

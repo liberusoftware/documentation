@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Vocabularies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hierarchical terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Synonyms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Relationships:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ordering:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Permissions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Localization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Term merging:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Vocabularies`, `Hierarchical terms`, `Synonyms`, `Relationships`, `Ordering`, `Permissions`, `Localization`, `Term merging`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `vocabularies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hierarchical-terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `synonyms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `relationships`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ordering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `permissions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `localization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `term-merging`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-taxonomy-filament`](https://github.com/liberusoftware/module-cms-taxonomy-filament) (`liberusoftware/cms-taxonomy-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/taxonomy.md) · [API plan](../api/taxonomy.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Vocabularies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `vocabularies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hierarchical terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hierarchical terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Synonyms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `synonyms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Relationships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `relationships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ordering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ordering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Permissions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permissions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Localization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `localization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Term merging** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `term merging`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Vocabularies**
+- **Hierarchical terms**
+- **Synonyms**
+- **Relationships**
+- **Ordering**
+- **Permissions**
+- **Localization**
+- **Term merging**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Search gaps:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Zero results:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Affinity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Trends:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recommendations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory-aware ranking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Experiment analysis:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Search gaps`, `Zero results`, `Conversion`, `Affinity`, `Trends`, `Recommendations`, `Inventory-aware ranking`, `Experiment analysis`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `search-gaps`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `zero-results`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `affinity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `trends`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recommendations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory-aware-ranking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `experiment-analysis`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-merchandising-intelligence-filament`](https://github.com/liberusoftware/module-ecommerce-merchandising-intelligence-filament) (`liberusoftware/ecommerce-merchandising-intelligence-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/merchandising-intelligence.md) · [API plan](../api/merchandising-intelligence.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Search gaps** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `search gaps`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Zero results** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `zero results`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Affinity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `affinity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Trends** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trends`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recommendations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recommendations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory-aware ranking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory-aware ranking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Experiment analysis** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `experiment analysis`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Search gaps**
+- **Zero results**
+- **Conversion**
+- **Affinity**
+- **Trends**
+- **Recommendations**
+- **Inventory-aware ranking**
+- **Experiment analysis**
 
 ### Observed domain and transport source evidence
 

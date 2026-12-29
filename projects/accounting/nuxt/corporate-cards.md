@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Card accounts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Holders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Feeds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Controls references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transaction assignment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Receipt collection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Coding:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Card accounts`, `Holders`, `Feeds`, `Controls references`, `Transaction assignment`, `Receipt collection`, `Coding`, `Approval`, `Reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `card-accounts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `holders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `feeds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `controls-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transaction-assignment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `receipt-collection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `coding`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/corporate-cards.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-corporate-cards-nuxt`](https://github.com/liberusoftware/module-accounting-corporate-cards-nuxt) (`@liberusoftware/module-accounting-corporate-cards-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Card accounts** | Expose composable and Vue 3 component for `card accounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Holders** | Expose composable and Vue 3 component for `holders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Feeds** | Expose composable and Vue 3 component for `feeds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Controls references** | Expose composable and Vue 3 component for `controls references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Transaction assignment** | Expose composable and Vue 3 component for `transaction assignment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Receipt collection** | Expose composable and Vue 3 component for `receipt collection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Coding** | Expose composable and Vue 3 component for `coding` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/corporate-cards.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Card accounts**
+- **Holders**
+- **Feeds**
+- **Controls references**
+- **Transaction assignment**
+- **Receipt collection**
+- **Coding**
+- **Approval**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

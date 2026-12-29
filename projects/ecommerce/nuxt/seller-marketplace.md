@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Sellers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Onboarding:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stores:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Offers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Catalog contributions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Policies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Performance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suspension:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Portal:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sellers`, `Onboarding`, `Verification`, `Stores`, `Offers`, `Catalog contributions`, `Approval`, `Policies`, `Performance`, `Suspension`, `Portal`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `sellers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `onboarding`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stores`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `offers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `catalog-contributions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `policies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `performance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suspension`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `portal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/seller-marketplace.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-seller-marketplace-nuxt`](https://github.com/liberusoftware/module-ecommerce-seller-marketplace-nuxt) (`@liberusoftware/module-ecommerce-seller-marketplace-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Sellers** | Expose composable and Vue 3 component for `sellers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Onboarding** | Expose composable and Vue 3 component for `onboarding` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Verification** | Expose composable and Vue 3 component for `verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Stores** | Expose composable and Vue 3 component for `stores` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Offers** | Expose composable and Vue 3 component for `offers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Catalog contributions** | Expose composable and Vue 3 component for `catalog contributions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Policies** | Expose composable and Vue 3 component for `policies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Performance** | Expose composable and Vue 3 component for `performance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Suspension** | Expose composable and Vue 3 component for `suspension` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Portal** | Expose composable and Vue 3 component for `portal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/seller-marketplace.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sellers**
+- **Onboarding**
+- **Verification**
+- **Stores**
+- **Offers**
+- **Catalog contributions**
+- **Approval**
+- **Policies**
+- **Performance**
+- **Suspension**
+- **Portal**
 
 ### Observed domain and transport source evidence
 

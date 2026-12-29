@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Transaction/functional/reporting currencies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Revaluation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Realized/unrealized gains:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Historical rates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Transaction/functional/reporting currencies`, `Rates`, `Revaluation`, `Realized/unrealized gains`, `Historical rates`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `transaction-functional-reporting-currencies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `revaluation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `realized-unrealized-gains`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `historical-rates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/multi-currency.md) · [API plan](../api/multi-currency.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Transaction/functional/reporting currencies** | Expose a focused Livewire 4 component and namespaced Blade default view for `transaction/functional/reporting currencies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Revaluation** | Expose a focused Livewire 4 component and namespaced Blade default view for `revaluation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Realized/unrealized gains** | Expose a focused Livewire 4 component and namespaced Blade default view for `realized/unrealized gains` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Historical rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `historical rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Transaction/functional/reporting currencies**
+- **Rates**
+- **Revaluation**
+- **Realized/unrealized gains**
+- **Historical rates**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

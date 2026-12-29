@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Shared customer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Loyalty:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gift/store credit:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Promotions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fulfillment across online/POS channels:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Shared customer`, `Loyalty`, `Gift/store credit`, `Orders`, `Returns`, `Inventory`, `Promotions`, `Fulfillment across online/POS channels`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `shared-customer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `loyalty`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gift-store-credit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `promotions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fulfillment-across-online-pos-channels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-unified-commerce-filament`](https://github.com/liberusoftware/module-ecommerce-unified-commerce-filament) (`liberusoftware/ecommerce-unified-commerce-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/unified-commerce.md) · [API plan](../api/unified-commerce.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Shared customer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared customer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Loyalty** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `loyalty`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gift/store credit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gift/store credit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Promotions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `promotions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fulfillment across online/POS channels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fulfillment across online/pos channels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Shared customer**
+- **Loyalty**
+- **Gift/store credit**
+- **Orders**
+- **Returns**
+- **Inventory**
+- **Promotions**
+- **Fulfillment across online/POS channels**
 
 ### Observed domain and transport source evidence
 

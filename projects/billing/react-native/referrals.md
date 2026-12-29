@@ -37,15 +37,14 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [AFFILIA
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/referrals.md)) |
 | Capability React Native module skeleton | `module-billing-referrals-react-native` (`@liberusoftware/module-billing-referrals-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Referral programs and two-sided reward rules** | Progressive mobile list/detail/sheet flow for `referral programs and two-sided reward rules` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Advocate share links and referral codes** | Progressive mobile list/detail/sheet flow for `advocate share links and referral codes` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Referred signup and subscription qualification** | Progressive mobile list/detail/sheet flow for `referred signup and subscription qualification` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Duplicate, household, and self-referral prevention** | Progressive mobile list/detail/sheet flow for `duplicate, household, and self-referral prevention` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Automated reward fulfillment and clawback handling** | Progressive mobile list/detail/sheet flow for `automated reward fulfillment and clawback handling` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and two-sided reward rules**
+- **Advocate share links and referral codes**
+- **Referred signup and subscription qualification**
+- **Duplicate, household, and self-referral prevention**
+- **Automated reward fulfillment and clawback handling**
 
 ### Observed domain and transport source evidence
 

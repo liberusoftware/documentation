@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **In-stock/backorder/preorder policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Safety stock:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lead times:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Incoming supply:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sellable-to-promise:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel buffers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Availability messages:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `In-stock/backorder/preorder policy`, `Safety stock`, `Lead times`, `Incoming supply`, `Sellable-to-promise`, `Channel buffers`, `Availability messages`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `in-stock-backorder-preorder-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `safety-stock`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lead-times`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `incoming-supply`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sellable-to-promise`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-buffers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `availability-messages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-availability-filament`](https://github.com/liberusoftware/module-ecommerce-availability-filament) (`liberusoftware/ecommerce-availability-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/availability.md) · [API plan](../api/availability.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **In-stock/backorder/preorder policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `in-stock/backorder/preorder policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Safety stock** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `safety stock`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lead times** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lead times`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Incoming supply** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `incoming supply`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sellable-to-promise** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sellable-to-promise`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel buffers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel buffers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability messages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability messages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **In-stock/backorder/preorder policy**
+- **Safety stock**
+- **Lead times**
+- **Incoming supply**
+- **Sellable-to-promise**
+- **Channel buffers**
+- **Availability messages**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Regions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Maps:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Travel:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Encounters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **NPCs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Resources:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Weather:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Unlocks:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Regions`, `Locations`, `Maps`, `Travel`, `Encounters`, `NPCs`, `Resources`, `Weather`, `Unlocks`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `regions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `maps`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `travel`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `encounters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `npcs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `resources`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `weather`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `unlocks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/world.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-world-nuxt`](https://github.com/liberusoftware/module-browser-game-world-nuxt) (`@liberusoftware/module-browser-game-world-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Regions** | Expose composable and Vue 3 component for `regions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Locations** | Expose composable and Vue 3 component for `locations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Maps** | Expose composable and Vue 3 component for `maps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Travel** | Expose composable and Vue 3 component for `travel` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Encounters** | Expose composable and Vue 3 component for `encounters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **NPCs** | Expose composable and Vue 3 component for `npcs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Resources** | Expose composable and Vue 3 component for `resources` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Weather** | Expose composable and Vue 3 component for `weather` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Unlocks** | Expose composable and Vue 3 component for `unlocks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/world.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Regions**
+- **Locations**
+- **Maps**
+- **Travel**
+- **Encounters**
+- **NPCs**
+- **Resources**
+- **Weather**
+- **Unlocks**
 
 ### Observed domain and transport source evidence
 

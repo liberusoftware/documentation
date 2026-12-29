@@ -18,18 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Quotas:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ramps:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Crediting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Splits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Territories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attainment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Commission plans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accelerators:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Disputes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payroll/export adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Quotas`, `Ramps`, `Crediting`, `Splits`, `Territories`, `Attainment`, `Commission plans`, `Accelerators`, `Adjustments`, `Disputes`, `Approvals`, `Payroll/export adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -40,18 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `quotas`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ramps`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `crediting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `splits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `territories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attainment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `commission-plans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accelerators`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `disputes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payroll-export-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-quotas-and-incentives.md) · [API plan](../api/crm-quotas-and-incentives.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Quotas** | Expose a focused Livewire 4 component and namespaced Blade default view for `quotas` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ramps** | Expose a focused Livewire 4 component and namespaced Blade default view for `ramps` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Crediting** | Expose a focused Livewire 4 component and namespaced Blade default view for `crediting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Splits** | Expose a focused Livewire 4 component and namespaced Blade default view for `splits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Territories** | Expose a focused Livewire 4 component and namespaced Blade default view for `territories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attainment** | Expose a focused Livewire 4 component and namespaced Blade default view for `attainment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Commission plans** | Expose a focused Livewire 4 component and namespaced Blade default view for `commission plans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accelerators** | Expose a focused Livewire 4 component and namespaced Blade default view for `accelerators` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Disputes** | Expose a focused Livewire 4 component and namespaced Blade default view for `disputes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payroll/export adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `payroll/export adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quotas**
+- **Ramps**
+- **Crediting**
+- **Splits**
+- **Territories**
+- **Attainment**
+- **Commission plans**
+- **Accelerators**
+- **Adjustments**
+- **Disputes**
+- **Approvals**
+- **Payroll/export adapters**
 
 ### Observed domain and transport source evidence
 

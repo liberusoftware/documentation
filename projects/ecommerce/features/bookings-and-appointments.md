@@ -104,24 +104,22 @@ The Bookings and Appointments module owns Resources, services, staff, availabili
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Resources** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `resources`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Services** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `services`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Staff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `staff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Durations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `durations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Capacity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capacity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Buffers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `buffers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Questions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `questions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Price** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `price`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Confirmation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `confirmation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reschedule** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reschedule`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **No-show** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `no-show`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Resources**
+- **Services**
+- **Staff**
+- **Availability**
+- **Durations**
+- **Capacity**
+- **Buffers**
+- **Questions**
+- **Price**
+- **Confirmation**
+- **Reschedule**
+- **No-show**
 
 ### Technology delivery matrix
 

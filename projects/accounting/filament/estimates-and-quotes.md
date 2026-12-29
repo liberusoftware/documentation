@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Branded estimates/quotes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Items:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Acceptance/decline:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Branded estimates/quotes`, `Items`, `Terms`, `Versions`, `Delivery`, `Acceptance/decline`, `Expiry`, `Conversion`, `History`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `branded-estimates-quotes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `items`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `acceptance-decline`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-estimates-and-quotes-filament`](https://github.com/liberusoftware/module-accounting-estimates-and-quotes-filament) (`liberusoftware/accounting-estimates-and-quotes-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/estimates-and-quotes.md) · [API plan](../api/estimates-and-quotes.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Branded estimates/quotes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `branded estimates/quotes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Items** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `items`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Acceptance/decline** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `acceptance/decline`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Branded estimates/quotes**
+- **Items**
+- **Terms**
+- **Versions**
+- **Delivery**
+- **Acceptance/decline**
+- **Expiry**
+- **Conversion**
+- **History**
 
 ### Observed domain and transport source evidence
 

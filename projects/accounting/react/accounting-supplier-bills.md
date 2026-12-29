@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Draft/approved/posted bills:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capture sources:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Line coding:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tax:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Due dates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Duplicate detection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Matching:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Credits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Documents:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft/approved/posted bills`, `Capture sources`, `Line coding`, `Tax`, `Due dates`, `Duplicate detection`, `Matching`, `Credits`, `Documents`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `draft-approved-posted-bills`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `capture-sources`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `line-coding`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `tax`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `due-dates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `duplicate-detection`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `matching`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `credits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `documents`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-supplier-bills-react-inertia`](https://github.com/liberusoftware/module-accounting-supplier-bills-react-inertia) (`@liberusoftware/module-accounting-supplier-bills-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-supplier-bills.md) · [Core plan](../core/accounting-supplier-bills.md) · [API plan](../api/accounting-supplier-bills.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Draft/approved/posted bills** | Render `draft/approved/posted bills` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Capture sources** | Render `capture sources` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Line coding** | Render `line coding` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Tax** | Render `tax` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Due dates** | Render `due dates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Duplicate detection** | Render `duplicate detection` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Matching** | Render `matching` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Credits** | Render `credits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Documents** | Render `documents` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft/approved/posted bills**
+- **Capture sources**
+- **Line coding**
+- **Tax**
+- **Due dates**
+- **Duplicate detection**
+- **Matching**
+- **Credits**
+- **Documents**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Invoice-risk prioritization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reminder drafts/timing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Promise tracking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Outcome feedback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Invoice-risk prioritization`, `Reminder drafts/timing`, `Promise tracking`, `Policy`, `Approval`, `Outcome feedback`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `invoice-risk-prioritization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reminder-drafts-timing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `promise-tracking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `outcome-feedback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-cash-collection-assistant.md) · [API plan](../api/accounting-cash-collection-assistant.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Invoice-risk prioritization** | Expose a focused Livewire 4 component and namespaced Blade default view for `invoice-risk prioritization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reminder drafts/timing** | Expose a focused Livewire 4 component and namespaced Blade default view for `reminder drafts/timing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Promise tracking** | Expose a focused Livewire 4 component and namespaced Blade default view for `promise tracking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Outcome feedback** | Expose a focused Livewire 4 component and namespaced Blade default view for `outcome feedback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Invoice-risk prioritization**
+- **Reminder drafts/timing**
+- **Promise tracking**
+- **Policy**
+- **Approval**
+- **Outcome feedback**
 
 ### Observed domain and transport source evidence
 

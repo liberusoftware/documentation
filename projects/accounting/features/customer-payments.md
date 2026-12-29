@@ -96,18 +96,16 @@ The Customer Payments module owns Receipts, payment links, gateway/bank referenc
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Receipts and online payment links via payment-contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receipts and online payment links via payment-contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Gateway/bank references and provider provenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gateway/bank references and provider provenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deposits and undeposited funds clearing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deposits and undeposited funds clearing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocations and partial/overpayments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocations and partial/overpayments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Refunds and chargeback adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `refunds and chargeback adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation with merchant settlements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation with merchant settlements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Receipts and online payment links via payment-contracts**
+- **Gateway/bank references and provider provenance**
+- **Deposits and undeposited funds clearing**
+- **Allocations and partial/overpayments**
+- **Refunds and chargeback adjustments**
+- **Reconciliation with merchant settlements**
 
 ### Technology delivery matrix
 

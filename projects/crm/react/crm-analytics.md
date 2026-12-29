@@ -18,17 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Governed datasets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dashboards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pivots:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Funnels:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cohorts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Goals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Schedules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Row-level access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Metric lineage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed datasets`, `Dashboards`, `Reports`, `Pivots`, `Funnels`, `Cohorts`, `Goals`, `Schedules`, `Exports`, `Row-level access`, `Metric lineage`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -39,17 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `governed-datasets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dashboards`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pivots`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `funnels`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cohorts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `goals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `schedules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `row-level-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `metric-lineage`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -92,21 +72,20 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-analytics-react-inertia`](https://github.com/liberusoftware/module-crm-analytics-react-inertia) (`@liberusoftware/module-crm-analytics-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-analytics.md) · [Core plan](../core/crm-analytics.md) · [API plan](../api/crm-analytics.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Governed datasets** | Render `governed datasets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dashboards** | Render `dashboards` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reports** | Render `reports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pivots** | Render `pivots` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Funnels** | Render `funnels` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cohorts** | Render `cohorts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Goals** | Render `goals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Schedules** | Render `schedules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exports** | Render `exports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Row-level access** | Render `row-level access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Metric lineage** | Render `metric lineage` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed datasets**
+- **Dashboards**
+- **Reports**
+- **Pivots**
+- **Funnels**
+- **Cohorts**
+- **Goals**
+- **Schedules**
+- **Exports**
+- **Row-level access**
+- **Metric lineage**
 
 ### Observed domain and transport source evidence
 

@@ -96,20 +96,18 @@ The Cash-Flow Forecasting module owns Direct forecast, opening cash, receivable/
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Direct forecast** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `direct forecast`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Opening cash** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `opening cash`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Receivable/payable timing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receivable/payable timing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recurring items** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recurring items`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scenarios** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scenarios`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Manual assumptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `manual assumptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Variance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `variance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Confidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `confidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Direct forecast**
+- **Opening cash**
+- **Receivable/payable timing**
+- **Recurring items**
+- **Scenarios**
+- **Manual assumptions**
+- **Variance**
+- **Confidence**
 
 ### Technology delivery matrix
 

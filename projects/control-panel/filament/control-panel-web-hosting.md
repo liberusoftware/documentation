@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Domains:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Virtual hosts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PHP/runtime versions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Web servers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SSL:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Logs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redirects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Applications:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Domains`, `Virtual hosts`, `PHP/runtime versions`, `Web servers`, `SSL`, `Logs`, `Redirects`, `Applications`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `domains`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `virtual-hosts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `php-runtime-versions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `web-servers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ssl`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `logs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redirects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `applications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-web-hosting-filament`](https://github.com/liberusoftware/module-control-panel-web-hosting-filament) (`liberusoftware/control-panel-web-hosting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/control-panel-web-hosting.md) · [API plan](../api/control-panel-web-hosting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Domains** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `domains`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Virtual hosts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `virtual hosts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PHP/runtime versions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `php/runtime versions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Web servers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `web servers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SSL** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ssl`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Logs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `logs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redirects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redirects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Applications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `applications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Domains**
+- **Virtual hosts**
+- **PHP/runtime versions**
+- **Web servers**
+- **SSL**
+- **Logs**
+- **Redirects**
+- **Applications**
 
 ### Observed domain and transport source evidence
 

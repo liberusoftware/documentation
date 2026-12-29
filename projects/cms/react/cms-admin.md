@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Editorial workspaces:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Role-aware navigation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Saved views and filters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bulk editorial actions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Activity and status widgets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Editorial workspaces`, `Role-aware navigation`, `Saved views and filters`, `Bulk editorial actions`, `Activity and status widgets`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `editorial-workspaces`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `role-aware-navigation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `saved-views-and-filters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `bulk-editorial-actions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `activity-and-status-widgets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-admin-react-inertia`](https://github.com/liberusoftware/module-cms-admin-react-inertia) (`@liberusoftware/module-cms-admin-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/cms-admin.md) · [Core plan](../core/cms-admin.md) · [API plan](../api/cms-admin.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Editorial workspaces** | Render `editorial workspaces` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Role-aware navigation** | Render `role-aware navigation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Saved views and filters** | Render `saved views and filters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Bulk editorial actions** | Render `bulk editorial actions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Activity and status widgets** | Render `activity and status widgets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Editorial workspaces**
+- **Role-aware navigation**
+- **Saved views and filters**
+- **Bulk editorial actions**
+- **Activity and status widgets**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Parts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Warehouses/vans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stock ledger:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reservations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Issues/returns:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transfers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reorder:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Counts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Parts`, `Warehouses/vans`, `Stock ledger`, `Reservations`, `Issues/returns`, `Transfers`, `Reorder`, `Counts`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `parts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `warehouses-vans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stock-ledger`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reservations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `issues-returns`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transfers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reorder`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `counts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/inventory.md) · [API plan](../api/inventory.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Parts** | Expose a focused Livewire 4 component and namespaced Blade default view for `parts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Warehouses/vans** | Expose a focused Livewire 4 component and namespaced Blade default view for `warehouses/vans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stock ledger** | Expose a focused Livewire 4 component and namespaced Blade default view for `stock ledger` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reservations** | Expose a focused Livewire 4 component and namespaced Blade default view for `reservations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Issues/returns** | Expose a focused Livewire 4 component and namespaced Blade default view for `issues/returns` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transfers** | Expose a focused Livewire 4 component and namespaced Blade default view for `transfers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reorder** | Expose a focused Livewire 4 component and namespaced Blade default view for `reorder` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Counts** | Expose a focused Livewire 4 component and namespaced Blade default view for `counts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Parts**
+- **Warehouses/vans**
+- **Stock ledger**
+- **Reservations**
+- **Issues/returns**
+- **Transfers**
+- **Reorder**
+- **Counts**
 
 ### Observed domain and transport source evidence
 

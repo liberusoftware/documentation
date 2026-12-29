@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Unlimited menus:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Nested items:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Content/custom/system links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Menu variants:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Visibility rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Active trails:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Unlimited menus`, `Nested items`, `Content/custom/system links`, `Menu variants`, `Visibility rules`, `Active trails`, `Validation`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `unlimited-menus`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `nested-items`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `content-custom-system-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `menu-variants`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `visibility-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `active-trails`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-navigation.md) · [API plan](../api/module-cms-navigation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Unlimited menus** | Expose a focused Livewire 4 component and namespaced Blade default view for `unlimited menus` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Nested items** | Expose a focused Livewire 4 component and namespaced Blade default view for `nested items` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Content/custom/system links** | Expose a focused Livewire 4 component and namespaced Blade default view for `content/custom/system links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Menu variants** | Expose a focused Livewire 4 component and namespaced Blade default view for `menu variants` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Visibility rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `visibility rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Active trails** | Expose a focused Livewire 4 component and namespaced Blade default view for `active trails` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unlimited menus**
+- **Nested items**
+- **Content/custom/system links**
+- **Menu variants**
+- **Visibility rules**
+- **Active trails**
+- **Validation**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Pedigree:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Descendants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fan/chart views:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Navigation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Filters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Large-tree rendering:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Pedigree`, `Descendants`, `Fan/chart views`, `Navigation`, `Filters`, `Large-tree rendering`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `pedigree`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `descendants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fan-chart-views`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `navigation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `filters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `large-tree-rendering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-genealogy-tree-viewer-filament`](https://github.com/liberusoftware/module-genealogy-tree-viewer-filament) (`liberusoftware/genealogy-tree-viewer-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/tree-viewer.md) · [API plan](../api/tree-viewer.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Pedigree** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pedigree`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Descendants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `descendants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fan/chart views** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fan/chart views`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Navigation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `navigation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Filters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `filters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Large-tree rendering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `large-tree rendering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Pedigree**
+- **Descendants**
+- **Fan/chart views**
+- **Navigation**
+- **Filters**
+- **Large-tree rendering**
 
 ### Observed domain and transport source evidence
 

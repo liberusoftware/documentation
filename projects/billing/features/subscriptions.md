@@ -94,19 +94,17 @@ The Subscriptions module owns Activation, renewal, trial, upgrade/downgrade, pau
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Activation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `activation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Renewal** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `renewal`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Trial** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `trial`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Upgrade/downgrade** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `upgrade/downgrade`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pause** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pause`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cancellation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cancellation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Entitlement state** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `entitlement state`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Activation**
+- **Renewal**
+- **Trial**
+- **Upgrade/downgrade**
+- **Pause**
+- **Cancellation**
+- **Entitlement state**
 
 ### Technology delivery matrix
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Opportunity-to-order orchestration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assets/installed products:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Entitlements:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Renewals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Upgrades:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Downgrades:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cancellation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Usage signals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fallout queues:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Opportunity-to-order orchestration`, `Assets/installed products`, `Entitlements`, `Renewals`, `Upgrades`, `Downgrades`, `Cancellation`, `Usage signals`, `Fallout queues`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `opportunity-to-order-orchestration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assets-installed-products`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `entitlements`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `renewals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `upgrades`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `downgrades`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cancellation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `usage-signals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fallout-queues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/revenue-lifecycle.md)) |
 | Capability Nuxt module skeleton | [`module-crm-revenue-lifecycle-nuxt`](https://github.com/liberusoftware/module-crm-revenue-lifecycle-nuxt) (`@liberusoftware/module-crm-revenue-lifecycle-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Opportunity-to-order orchestration** | Expose composable and Vue 3 component for `opportunity-to-order orchestration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Assets/installed products** | Expose composable and Vue 3 component for `assets/installed products` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Entitlements** | Expose composable and Vue 3 component for `entitlements` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Renewals** | Expose composable and Vue 3 component for `renewals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Upgrades** | Expose composable and Vue 3 component for `upgrades` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Downgrades** | Expose composable and Vue 3 component for `downgrades` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Cancellation** | Expose composable and Vue 3 component for `cancellation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Usage signals** | Expose composable and Vue 3 component for `usage signals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Fallout queues** | Expose composable and Vue 3 component for `fallout queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-lifecycle.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Opportunity-to-order orchestration**
+- **Assets/installed products**
+- **Entitlements**
+- **Renewals**
+- **Upgrades**
+- **Downgrades**
+- **Cancellation**
+- **Usage signals**
+- **Fallout queues**
 
 ### Observed domain and transport source evidence
 

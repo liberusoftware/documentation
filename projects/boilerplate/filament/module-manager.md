@@ -31,17 +31,16 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-manager-filament`](https://github.com/liberusoftware/module-manager-filament) (`liberusoftware/manager-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-manager.md) · [API plan](../api/module-manager.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Manifest discovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `manifest discovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dependency resolution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dependency resolution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Enablement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `enablement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compatibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compatibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Registry caching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `registry caching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Manifest discovery**
+- **Dependency resolution**
+- **Enablement**
+- **Lifecycle**
+- **Compatibility**
+- **Registry caching**
+- **Diagnostics**
 
 ### Observed domain and transport source evidence
 

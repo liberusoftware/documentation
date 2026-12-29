@@ -18,10 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Google Analytics event mapping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Property/stream configuration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent-aware delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Diagnostics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Google Analytics event mapping`, `Property/stream configuration`, `Consent-aware delivery`, `Diagnostics`.
 
 ## 3. Filament 5 implementation
 
@@ -32,10 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `google-analytics-event-mapping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `property-stream-configuration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent-aware-delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `diagnostics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -58,14 +52,13 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-analytics-google-filament`](https://github.com/liberusoftware/module-analytics-google-filament) (`liberusoftware/analytics-google-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/analytics-google.md) · [API plan](../api/analytics-google.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Google Analytics event mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `google analytics event mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Property/stream configuration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `property/stream configuration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent-aware delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent-aware delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Google Analytics event mapping**
+- **Property/stream configuration**
+- **Consent-aware delivery**
+- **Diagnostics**
 
 ### Observed domain and transport source evidence
 

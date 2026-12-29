@@ -19,12 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Latest Stripe SDK client and pinned API version:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SetupIntents and PaymentMethod vaulting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Full/partial capture, cancellation, and idempotent refunds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stripe-Signature webhook verification and normalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Latest Stripe SDK client and pinned API version`, `PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation`, `SetupIntents and PaymentMethod vaulting`, `Full/partial capture, cancellation, and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Stripe disputes, Terminal POS, and BalanceTransaction reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,12 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `latest-stripe-sdk-client-and-pinned-api-version`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paymentintents-checkout-sessions-and-3ds2-sca-confirmation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `setupintents-and-paymentmethod-vaulting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `full-partial-capture-cancellation-and-idempotent-refunds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stripe-signature-webhook-verification-and-normalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `stripe-disputes-terminal-pos-and-balancetransaction-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -57,16 +47,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-payment-stripe-filament` (`liberusoftware/payment-stripe-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-stripe.md) · [API plan](../api/payment-stripe.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Latest Stripe SDK client and pinned API version** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `latest stripe sdk client and pinned api version`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paymentintents, checkout sessions, and 3ds2/sca confirmation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SetupIntents and PaymentMethod vaulting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `setupintents and paymentmethod vaulting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Full/partial capture, cancellation, and idempotent refunds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `full/partial capture, cancellation, and idempotent refunds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stripe-Signature webhook verification and normalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stripe-signature webhook verification and normalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `stripe disputes, terminal pos, and balancetransaction reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Latest Stripe SDK client and pinned API version**
+- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation**
+- **SetupIntents and PaymentMethod vaulting**
+- **Full/partial capture, cancellation, and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation**
 
 ### Observed domain and transport source evidence
 

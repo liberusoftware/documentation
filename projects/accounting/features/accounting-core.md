@@ -98,21 +98,19 @@ The Accounting Core module owns Legal entities, books, accounting basis, fiscal 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Legal entities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `legal entities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Books** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `books`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Accounting basis** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accounting basis`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fiscal calendars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fiscal calendars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Currencies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `currencies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Numbering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `numbering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Defaults** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `defaults`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Policies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `policies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Domain events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `domain events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Legal entities**
+- **Books**
+- **Accounting basis**
+- **Fiscal calendars**
+- **Currencies**
+- **Numbering**
+- **Defaults**
+- **Policies**
+- **Domain events**
 
 ### Technology delivery matrix
 

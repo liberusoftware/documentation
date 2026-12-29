@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Labels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pickup:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Manifests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tracking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Address validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Claims:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Labels`, `Rates`, `Pickup`, `Manifests`, `Tracking`, `Address validation`, `Claims`, `Delivery events`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `labels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pickup`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `manifests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tracking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `address-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `claims`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-carrier-operations-filament`](https://github.com/liberusoftware/module-ecommerce-carrier-operations-filament) (`liberusoftware/ecommerce-carrier-operations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/carrier-operations.md) · [API plan](../api/carrier-operations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Labels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `labels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pickup** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pickup`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Manifests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `manifests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tracking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tracking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Address validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `address validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Claims** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `claims`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Labels**
+- **Rates**
+- **Pickup**
+- **Manifests**
+- **Tracking**
+- **Address validation**
+- **Claims**
+- **Delivery events**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

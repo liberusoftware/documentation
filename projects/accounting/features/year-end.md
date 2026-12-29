@@ -94,19 +94,17 @@ The Year End module owns Final adjustments, retained earnings/roll-forward, open
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Final adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `final adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retained earnings/roll-forward** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retained earnings/roll-forward`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Opening balances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `opening balances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Statutory/tax handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `statutory/tax handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lock** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lock`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Archive** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `archive`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Final adjustments**
+- **Retained earnings/roll-forward**
+- **Opening balances**
+- **Statutory/tax handoff**
+- **Lock**
+- **Archive**
+- **Evidence**
 
 ### Technology delivery matrix
 

@@ -96,20 +96,18 @@ The Form Builder module owns Typed/conditional multi-step forms, reusable fields
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Typed/conditional multi-step forms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `typed/conditional multi-step forms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reusable fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reusable fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Uploads** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `uploads`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calculations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calculations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drafts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drafts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Confirmations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `confirmations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Embedding** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `embedding`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Typed/conditional multi-step forms**
+- **Reusable fields**
+- **Uploads**
+- **Validation**
+- **Calculations**
+- **Drafts**
+- **Confirmations**
+- **Embedding**
 
 ### Technology delivery matrix
 

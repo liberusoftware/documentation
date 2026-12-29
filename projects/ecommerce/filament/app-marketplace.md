@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Publishers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Listings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reviews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pricing/trials:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Licenses/entitlements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Signing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Security review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Support:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Billing references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Distribution:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Publishers`, `Listings`, `Reviews`, `Pricing/trials`, `Licenses/entitlements`, `Signing`, `Security review`, `Support`, `Billing references`, `Distribution`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `publishers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `listings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reviews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pricing-trials`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `licenses-entitlements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `signing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `security-review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `support`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `billing-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `distribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-app-marketplace-filament`](https://github.com/liberusoftware/module-ecommerce-app-marketplace-filament) (`liberusoftware/ecommerce-app-marketplace-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/app-marketplace.md) · [API plan](../api/app-marketplace.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Publishers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `publishers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Listings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `listings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reviews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reviews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pricing/trials** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pricing/trials`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Licenses/entitlements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `licenses/entitlements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Signing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `signing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Security review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `security review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Support** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `support`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Billing references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `billing references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Distribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `distribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Publishers**
+- **Listings**
+- **Reviews**
+- **Pricing/trials**
+- **Licenses/entitlements**
+- **Signing**
+- **Security review**
+- **Support**
+- **Billing references**
+- **Distribution**
 
 ### Observed domain and transport source evidence
 

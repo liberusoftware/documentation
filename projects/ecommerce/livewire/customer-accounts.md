@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Registration/guest conversion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Returns:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Saved carts/lists:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payment-method references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preferences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Privacy requests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Registration/guest conversion`, `Order history`, `Returns`, `Saved carts/lists`, `Payment-method references`, `Preferences`, `Privacy requests`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `registration-guest-conversion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `returns`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `saved-carts-lists`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payment-method-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preferences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `privacy-requests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/customer-accounts.md) · [API plan](../api/customer-accounts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Registration/guest conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `registration/guest conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order history** | Expose a focused Livewire 4 component and namespaced Blade default view for `order history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Returns** | Expose a focused Livewire 4 component and namespaced Blade default view for `returns` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Saved carts/lists** | Expose a focused Livewire 4 component and namespaced Blade default view for `saved carts/lists` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payment-method references** | Expose a focused Livewire 4 component and namespaced Blade default view for `payment-method references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preferences** | Expose a focused Livewire 4 component and namespaced Blade default view for `preferences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Privacy requests** | Expose a focused Livewire 4 component and namespaced Blade default view for `privacy requests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Registration/guest conversion**
+- **Order history**
+- **Returns**
+- **Saved carts/lists**
+- **Payment-method references**
+- **Preferences**
+- **Privacy requests**
 
 ### Observed domain and transport source evidence
 

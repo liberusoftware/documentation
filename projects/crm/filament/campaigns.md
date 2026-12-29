@@ -18,20 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Campaign hierarchy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Briefs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Objectives:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Budget:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audience:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Owners:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Calendar:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tasks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Costs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Responses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Influence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **ROI:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Campaign hierarchy`, `Briefs`, `Objectives`, `Budget`, `Assets`, `Channels`, `Audience`, `Owners`, `Calendar`, `Tasks`, `Costs`, `Responses`, `Influence`, `ROI`.
 
 ## 3. Filament 5 implementation
 
@@ -42,20 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `campaign-hierarchy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `briefs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `objectives`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `budget`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audience`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `owners`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `calendar`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tasks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `costs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `responses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `influence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `roi`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -78,24 +52,23 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-campaigns-filament`](https://github.com/liberusoftware/module-crm-campaigns-filament) (`liberusoftware/crm-campaigns-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/campaigns.md) · [API plan](../api/campaigns.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Campaign hierarchy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `campaign hierarchy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Briefs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `briefs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Objectives** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `objectives`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Budget** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `budget`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audience** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audience`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Owners** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `owners`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Calendar** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `calendar`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tasks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tasks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Costs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `costs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Responses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `responses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Influence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `influence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **ROI** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `roi`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Campaign hierarchy**
+- **Briefs**
+- **Objectives**
+- **Budget**
+- **Assets**
+- **Channels**
+- **Audience**
+- **Owners**
+- **Calendar**
+- **Tasks**
+- **Costs**
+- **Responses**
+- **Influence**
+- **ROI**
 
 ### Observed domain and transport source evidence
 

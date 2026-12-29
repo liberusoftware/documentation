@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Names:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Identities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Attributes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Life events:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Living/deceased status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Merge candidates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Names`, `Identities`, `Attributes`, `Life events`, `Living/deceased status`, `Merge candidates`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `names`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `identities`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `attributes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `life-events`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `living-deceased-status`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `merge-candidates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-genealogy-people-react-inertia`](https://github.com/liberusoftware/module-genealogy-people-react-inertia) (`@liberusoftware/module-genealogy-people-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/people.md) · [Core plan](../core/people.md) · [API plan](../api/people.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Names** | Render `names` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Identities** | Render `identities` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Attributes** | Render `attributes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Life events** | Render `life events` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Living/deceased status** | Render `living/deceased status` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Merge candidates** | Render `merge candidates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Names**
+- **Identities**
+- **Attributes**
+- **Life events**
+- **Living/deceased status**
+- **Merge candidates**
 
 ### Observed domain and transport source evidence
 

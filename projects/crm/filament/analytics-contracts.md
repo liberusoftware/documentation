@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Destination adapter interface contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versioned analytics event envelope DTOs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Actor and consent context value objects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery status and retry result contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redaction and field-minimization rules:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Destination adapter interface contracts`, `Versioned analytics event envelope DTOs`, `Actor and consent context value objects`, `Delivery status and retry result contracts`, `Redaction and field-minimization rules`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `destination-adapter-interface-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versioned-analytics-event-envelope-dtos`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `actor-and-consent-context-value-objects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-status-and-retry-result-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redaction-and-field-minimization-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-analytics-contracts-filament`](https://github.com/liberusoftware/module-analytics-contracts-filament) (`liberusoftware/analytics-contracts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/analytics-contracts.md) · [API plan](../api/analytics-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Destination adapter interface contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `destination adapter interface contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versioned analytics event envelope DTOs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versioned analytics event envelope dtos`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Actor and consent context value objects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `actor and consent context value objects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery status and retry result contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery status and retry result contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redaction and field-minimization rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redaction and field-minimization rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Destination adapter interface contracts**
+- **Versioned analytics event envelope DTOs**
+- **Actor and consent context value objects**
+- **Delivery status and retry result contracts**
+- **Redaction and field-minimization rules**
 
 ### Observed domain and transport source evidence
 

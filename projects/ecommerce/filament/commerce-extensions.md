@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Extension manifests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Install/update/uninstall:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scopes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Webhooks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Functions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **UI extensions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compatibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Health:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rollback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Extension manifests`, `Install/update/uninstall`, `Scopes`, `Webhooks`, `Functions`, `UI extensions`, `Compatibility`, `Health`, `Rollback`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `extension-manifests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `install-update-uninstall`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scopes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `webhooks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `functions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ui-extensions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compatibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `health`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rollback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-commerce-extensions-filament`](https://github.com/liberusoftware/module-ecommerce-commerce-extensions-filament) (`liberusoftware/ecommerce-commerce-extensions-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/commerce-extensions.md) · [API plan](../api/commerce-extensions.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Extension manifests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `extension manifests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Install/update/uninstall** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `install/update/uninstall`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scopes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scopes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Webhooks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `webhooks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Functions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `functions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **UI extensions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ui extensions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compatibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compatibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Health** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `health`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rollback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rollback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Extension manifests**
+- **Install/update/uninstall**
+- **Scopes**
+- **Webhooks**
+- **Functions**
+- **UI extensions**
+- **Compatibility**
+- **Health**
+- **Rollback**
 
 ### Observed domain and transport source evidence
 

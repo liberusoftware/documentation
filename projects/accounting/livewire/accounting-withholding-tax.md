@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Certificates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Supplier/customer deductions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Liabilities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Remittance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Regional filing adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Rules`, `Certificates`, `Supplier/customer deductions`, `Liabilities`, `Remittance`, `Statements`, `Regional filing adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `certificates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `supplier-customer-deductions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `liabilities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `remittance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `regional-filing-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-withholding-tax.md) · [API plan](../api/accounting-withholding-tax.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Certificates** | Expose a focused Livewire 4 component and namespaced Blade default view for `certificates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Supplier/customer deductions** | Expose a focused Livewire 4 component and namespaced Blade default view for `supplier/customer deductions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Liabilities** | Expose a focused Livewire 4 component and namespaced Blade default view for `liabilities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Remittance** | Expose a focused Livewire 4 component and namespaced Blade default view for `remittance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statements** | Expose a focused Livewire 4 component and namespaced Blade default view for `statements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Regional filing adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `regional filing adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rules**
+- **Certificates**
+- **Supplier/customer deductions**
+- **Liabilities**
+- **Remittance**
+- **Statements**
+- **Regional filing adapters**
 
 ### Observed domain and transport source evidence
 

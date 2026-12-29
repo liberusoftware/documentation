@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Ad-account connections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Campaign visibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lead-ad ingestion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CRM audiences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Offline/server conversions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Spend/performance sync:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attribution:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Ad-account connections`, `Campaign visibility`, `Lead-ad ingestion`, `CRM audiences`, `Offline/server conversions`, `Spend/performance sync`, `Attribution`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `ad-account-connections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `campaign-visibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lead-ad-ingestion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `crm-audiences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `offline-server-conversions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `spend-performance-sync`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attribution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-advertising.md)) |
 | Capability Nuxt module skeleton | [`module-crm-advertising-nuxt`](https://github.com/liberusoftware/module-crm-advertising-nuxt) (`@liberusoftware/module-crm-advertising-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Ad-account connections** | Expose composable and Vue 3 component for `ad-account connections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-advertising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Campaign visibility** | Expose composable and Vue 3 component for `campaign visibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-advertising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Lead-ad ingestion** | Expose composable and Vue 3 component for `lead-ad ingestion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-advertising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **CRM audiences** | Expose composable and Vue 3 component for `crm audiences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-advertising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Offline/server conversions** | Expose composable and Vue 3 component for `offline/server conversions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-advertising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Spend/performance sync** | Expose composable and Vue 3 component for `spend/performance sync` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-advertising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Attribution** | Expose composable and Vue 3 component for `attribution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-advertising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Ad-account connections**
+- **Campaign visibility**
+- **Lead-ad ingestion**
+- **CRM audiences**
+- **Offline/server conversions**
+- **Spend/performance sync**
+- **Attribution**
 
 ### Observed domain and transport source evidence
 

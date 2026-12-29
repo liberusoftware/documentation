@@ -89,20 +89,18 @@ The Module Cms Structured Collections module owns module cms structured collecti
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Reusable records** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reusable records`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Directories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `directories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **FAQs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `faqs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Testimonials** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `testimonials`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Profiles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `profiles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Datasets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `datasets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Custom collection types** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `custom collection types`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Reusable records**
+- **Directories**
+- **FAQs**
+- **Testimonials**
+- **Profiles**
+- **Locations**
+- **Datasets**
+- **Custom collection types**
 
 ### Technology delivery matrix
 

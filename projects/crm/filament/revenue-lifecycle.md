@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Opportunity-to-order orchestration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assets/installed products:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Entitlements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renewals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Upgrades:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Downgrades:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cancellation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Usage signals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fallout queues:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Opportunity-to-order orchestration`, `Assets/installed products`, `Entitlements`, `Renewals`, `Upgrades`, `Downgrades`, `Cancellation`, `Usage signals`, `Fallout queues`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `opportunity-to-order-orchestration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assets-installed-products`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `entitlements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renewals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `upgrades`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `downgrades`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cancellation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `usage-signals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fallout-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-revenue-lifecycle-filament`](https://github.com/liberusoftware/module-crm-revenue-lifecycle-filament) (`liberusoftware/crm-revenue-lifecycle-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/revenue-lifecycle.md) · [API plan](../api/revenue-lifecycle.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Opportunity-to-order orchestration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `opportunity-to-order orchestration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assets/installed products** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assets/installed products`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Entitlements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `entitlements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renewals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renewals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Upgrades** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `upgrades`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Downgrades** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `downgrades`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cancellation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cancellation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Usage signals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `usage signals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fallout queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fallout queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Opportunity-to-order orchestration**
+- **Assets/installed products**
+- **Entitlements**
+- **Renewals**
+- **Upgrades**
+- **Downgrades**
+- **Cancellation**
+- **Usage signals**
+- **Fallout queues**
 
 ### Observed domain and transport source evidence
 

@@ -66,18 +66,17 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/assets-and-facilities.md)) |
 | Capability Nuxt module skeleton | [`module-sap-assets-and-facilities-nuxt`](https://github.com/liberusoftware/module-sap-assets-and-facilities-nuxt) (`@liberusoftware/module-sap-assets-and-facilities-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Asset lifecycle** | Expose composable and Vue 3 component for `asset lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Maintenance** | Expose composable and Vue 3 component for `maintenance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Leases** | Expose composable and Vue 3 component for `leases` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Locations** | Expose composable and Vue 3 component for `locations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Facilities** | Expose composable and Vue 3 component for `facilities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Energy** | Expose composable and Vue 3 component for `energy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Safety** | Expose composable and Vue 3 component for `safety` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Disposal** | Expose composable and Vue 3 component for `disposal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/assets-and-facilities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Asset lifecycle**
+- **Maintenance**
+- **Leases**
+- **Locations**
+- **Facilities**
+- **Energy**
+- **Safety**
+- **Disposal**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Activation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renewal:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Trial:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Upgrade/downgrade:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pause:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cancellation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Entitlement state:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Activation`, `Renewal`, `Trial`, `Upgrade/downgrade`, `Pause`, `Cancellation`, `Entitlement state`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `activation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renewal`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `trial`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `upgrade-downgrade`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pause`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cancellation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `entitlement-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-subscriptions-filament`](https://github.com/liberusoftware/module-billing-subscriptions-filament) (`liberusoftware/billing-subscriptions-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-subscriptions.md) · [API plan](../api/module-billing-subscriptions.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Activation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `activation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renewal** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renewal`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Trial** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trial`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Upgrade/downgrade** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `upgrade/downgrade`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pause** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pause`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cancellation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cancellation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Entitlement state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `entitlement state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Activation**
+- **Renewal**
+- **Trial**
+- **Upgrade/downgrade**
+- **Pause**
+- **Cancellation**
+- **Entitlement state**
 
 ### Observed domain and transport source evidence
 

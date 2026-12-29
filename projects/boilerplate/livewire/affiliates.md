@@ -19,13 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Affiliate program and commission tier rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Partner applications, KYC/tax readiness, and approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tracking links, campaign parameters, and promo codes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Authoritative conversion ingestion and hold ledger:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Automated refund, cancellation, and dispute clawbacks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Self-referral, velocity, and fraud screening:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payout approval batches and settlement handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Affiliate program and commission tier rules`, `Partner applications, KYC/tax readiness, and approval`, `Tracking links, campaign parameters, and promo codes`, `Authoritative conversion ingestion and hold ledger`, `Automated refund, cancellation, and dispute clawbacks`, `Self-referral, velocity, and fraud screening`, `Payout approval batches and settlement handoff`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,13 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `affiliate-program-and-commission-tier-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `partner-applications-kyc-tax-readiness-and-approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tracking-links-campaign-parameters-and-promo-codes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `authoritative-conversion-ingestion-and-hold-ledger`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `automated-refund-cancellation-and-dispute-clawbacks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `self-referral-velocity-and-fraud-screening`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payout-approval-batches-and-settlement-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -58,17 +46,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/affiliates.md) · [API plan](../api/affiliates.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Affiliate program and commission tier rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `affiliate program and commission tier rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Partner applications, KYC/tax readiness, and approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `partner applications, kyc/tax readiness, and approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tracking links, campaign parameters, and promo codes** | Expose a focused Livewire 4 component and namespaced Blade default view for `tracking links, campaign parameters, and promo codes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Authoritative conversion ingestion and hold ledger** | Expose a focused Livewire 4 component and namespaced Blade default view for `authoritative conversion ingestion and hold ledger` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Automated refund, cancellation, and dispute clawbacks** | Expose a focused Livewire 4 component and namespaced Blade default view for `automated refund, cancellation, and dispute clawbacks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Self-referral, velocity, and fraud screening** | Expose a focused Livewire 4 component and namespaced Blade default view for `self-referral, velocity, and fraud screening` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payout approval batches and settlement handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `payout approval batches and settlement handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliate program and commission tier rules**
+- **Partner applications, KYC/tax readiness, and approval**
+- **Tracking links, campaign parameters, and promo codes**
+- **Authoritative conversion ingestion and hold ledger**
+- **Automated refund, cancellation, and dispute clawbacks**
+- **Self-referral, velocity, and fraud screening**
+- **Payout approval batches and settlement handoff**
 
 ### Observed domain and transport source evidence
 

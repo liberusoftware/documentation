@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Zones:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Records:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **DNSSEC:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Providers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Propagation checks:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Zones`, `Records`, `Templates`, `DNSSEC`, `Validation`, `Providers`, `Propagation checks`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `zones`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `records`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dnssec`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `providers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `propagation-checks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-dns-filament`](https://github.com/liberusoftware/module-control-panel-dns-filament) (`liberusoftware/control-panel-dns-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/dns.md) · [API plan](../api/dns.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Zones** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `zones`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **DNSSEC** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dnssec`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Providers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `providers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Propagation checks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `propagation checks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Zones**
+- **Records**
+- **Templates**
+- **DNSSEC**
+- **Validation**
+- **Providers**
+- **Propagation checks**
 
 ### Observed domain and transport source evidence
 

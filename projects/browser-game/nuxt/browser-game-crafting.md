@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Recipes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Professions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Resources:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quality:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Queues:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Discovery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Salvage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Outputs:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Recipes`, `Professions`, `Resources`, `Quality`, `Queues`, `Discovery`, `Salvage`, `Outputs`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `recipes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `professions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `resources`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quality`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `queues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `discovery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `salvage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `outputs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/browser-game-crafting.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-crafting-nuxt`](https://github.com/liberusoftware/module-browser-game-crafting-nuxt) (`@liberusoftware/module-browser-game-crafting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Recipes** | Expose composable and Vue 3 component for `recipes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Professions** | Expose composable and Vue 3 component for `professions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Resources** | Expose composable and Vue 3 component for `resources` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Quality** | Expose composable and Vue 3 component for `quality` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Queues** | Expose composable and Vue 3 component for `queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Discovery** | Expose composable and Vue 3 component for `discovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Salvage** | Expose composable and Vue 3 component for `salvage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Outputs** | Expose composable and Vue 3 component for `outputs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-crafting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Recipes**
+- **Professions**
+- **Resources**
+- **Quality**
+- **Queues**
+- **Discovery**
+- **Salvage**
+- **Outputs**
 
 ### Observed domain and transport source evidence
 

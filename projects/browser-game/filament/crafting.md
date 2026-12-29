@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Recipes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Professions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Resources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quality:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discovery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Salvage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Outputs:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Recipes`, `Professions`, `Resources`, `Quality`, `Queues`, `Discovery`, `Salvage`, `Outputs`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `recipes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `professions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `resources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quality`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discovery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `salvage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `outputs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-crafting-filament`](https://github.com/liberusoftware/module-browser-game-crafting-filament) (`liberusoftware/browser-game-crafting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crafting.md) · [API plan](../api/crafting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Recipes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recipes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Professions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `professions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quality** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quality`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Salvage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `salvage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Outputs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `outputs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Recipes**
+- **Professions**
+- **Resources**
+- **Quality**
+- **Queues**
+- **Discovery**
+- **Salvage**
+- **Outputs**
 
 ### Observed domain and transport source evidence
 

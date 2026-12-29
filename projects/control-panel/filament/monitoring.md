@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Metrics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Logs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Uptime:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capacity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alerts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Incidents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Maintenance windows:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Metrics`, `Logs`, `Uptime`, `Capacity`, `Alerts`, `Incidents`, `Maintenance windows`, `Status`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `metrics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `logs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `uptime`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capacity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alerts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `incidents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `maintenance-windows`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-monitoring-filament`](https://github.com/liberusoftware/module-control-panel-monitoring-filament) (`liberusoftware/control-panel-monitoring-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/monitoring.md) · [API plan](../api/monitoring.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Logs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `logs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Uptime** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `uptime`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capacity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capacity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alerts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alerts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Incidents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `incidents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Maintenance windows** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `maintenance windows`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Metrics**
+- **Logs**
+- **Uptime**
+- **Capacity**
+- **Alerts**
+- **Incidents**
+- **Maintenance windows**
+- **Status**
 
 ### Observed domain and transport source evidence
 

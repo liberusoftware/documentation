@@ -92,23 +92,21 @@ The Crm Feedback And Voice Of Customer module owns crm feedback and voice of cus
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **CSAT** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `csat`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **NPS** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `nps`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CES** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ces`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Custom surveys** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `custom surveys`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sampling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sampling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Responses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `responses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Text analysis** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `text analysis`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Alerts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `alerts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Close-the-loop cases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `close-the-loop cases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Trend reporting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `trend reporting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **CSAT**
+- **NPS**
+- **CES**
+- **Custom surveys**
+- **Sampling**
+- **Delivery**
+- **Responses**
+- **Text analysis**
+- **Alerts**
+- **Close-the-loop cases**
+- **Trend reporting**
 
 ### Technology delivery matrix
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Territories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Books of business:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Teams:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Assignment rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Round-robin/capacity routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Temporary coverage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ownership history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Territories`, `Books of business`, `Teams`, `Queues`, `Assignment rules`, `Round-robin/capacity routing`, `Temporary coverage`, `Ownership history`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `territories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `books-of-business`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `teams`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `assignment-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `round-robin-capacity-routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `temporary-coverage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ownership-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-territories-and-ownership.md) · [API plan](../api/crm-territories-and-ownership.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Territories** | Expose a focused Livewire 4 component and namespaced Blade default view for `territories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Books of business** | Expose a focused Livewire 4 component and namespaced Blade default view for `books of business` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Teams** | Expose a focused Livewire 4 component and namespaced Blade default view for `teams` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Assignment rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `assignment rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Round-robin/capacity routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `round-robin/capacity routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Temporary coverage** | Expose a focused Livewire 4 component and namespaced Blade default view for `temporary coverage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ownership history** | Expose a focused Livewire 4 component and namespaced Blade default view for `ownership history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Territories**
+- **Books of business**
+- **Teams**
+- **Queues**
+- **Assignment rules**
+- **Round-robin/capacity routing**
+- **Temporary coverage**
+- **Ownership history**
 
 ### Observed domain and transport source evidence
 

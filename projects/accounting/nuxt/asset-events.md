@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Transfer:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Improvement:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Revaluation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Impairment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Disposal:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sale:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Write-off:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Gain/loss:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Complete history:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Transfer`, `Improvement`, `Revaluation`, `Impairment`, `Disposal`, `Sale`, `Write-off`, `Gain/loss`, `Complete history`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `transfer`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `improvement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `revaluation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `impairment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `disposal`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sale`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `write-off`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gain-loss`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `complete-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/asset-events.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-asset-events-nuxt`](https://github.com/liberusoftware/module-accounting-asset-events-nuxt) (`@liberusoftware/module-accounting-asset-events-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Transfer** | Expose composable and Vue 3 component for `transfer` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Improvement** | Expose composable and Vue 3 component for `improvement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Revaluation** | Expose composable and Vue 3 component for `revaluation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Impairment** | Expose composable and Vue 3 component for `impairment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Disposal** | Expose composable and Vue 3 component for `disposal` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Sale** | Expose composable and Vue 3 component for `sale` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Write-off** | Expose composable and Vue 3 component for `write-off` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Gain/loss** | Expose composable and Vue 3 component for `gain/loss` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Complete history** | Expose composable and Vue 3 component for `complete history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/asset-events.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Transfer**
+- **Improvement**
+- **Revaluation**
+- **Impairment**
+- **Disposal**
+- **Sale**
+- **Write-off**
+- **Gain/loss**
+- **Complete history**
 
 ### Observed domain and transport source evidence
 

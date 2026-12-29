@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Account/tax/dimension/payee suggestions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Confidence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Explanations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **User feedback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Policy thresholds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Review:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account/tax/dimension/payee suggestions`, `Confidence`, `Explanations`, `User feedback`, `Policy thresholds`, `Review`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `account-tax-dimension-payee-suggestions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `confidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `explanations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `user-feedback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `policy-thresholds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `review`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-coding-suggestions.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-coding-suggestions-nuxt`](https://github.com/liberusoftware/module-accounting-coding-suggestions-nuxt) (`@liberusoftware/module-accounting-coding-suggestions-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Account/tax/dimension/payee suggestions** | Expose composable and Vue 3 component for `account/tax/dimension/payee suggestions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-coding-suggestions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Confidence** | Expose composable and Vue 3 component for `confidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-coding-suggestions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Explanations** | Expose composable and Vue 3 component for `explanations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-coding-suggestions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **User feedback** | Expose composable and Vue 3 component for `user feedback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-coding-suggestions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Policy thresholds** | Expose composable and Vue 3 component for `policy thresholds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-coding-suggestions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Review** | Expose composable and Vue 3 component for `review` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-coding-suggestions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account/tax/dimension/payee suggestions**
+- **Confidence**
+- **Explanations**
+- **User feedback**
+- **Policy thresholds**
+- **Review**
 
 ### Observed domain and transport source evidence
 

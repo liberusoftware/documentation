@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Posts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Articles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drafts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audiences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Edits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mentions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hashtags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Polls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Posts`, `Articles`, `Drafts`, `Audiences`, `Edits`, `Mentions`, `Hashtags`, `Polls`, `Links`, `Schedules`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `posts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `articles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drafts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audiences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `edits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mentions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hashtags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `polls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-social-network-publishing-filament`](https://github.com/liberusoftware/module-social-network-publishing-filament) (`liberusoftware/social-network-publishing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/publishing.md) · [API plan](../api/publishing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Posts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `posts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Articles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `articles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drafts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drafts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audiences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audiences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Edits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `edits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mentions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mentions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hashtags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hashtags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Polls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `polls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Posts**
+- **Articles**
+- **Drafts**
+- **Audiences**
+- **Edits**
+- **Mentions**
+- **Hashtags**
+- **Polls**
+- **Links**
+- **Schedules**
 
 ### Observed domain and transport source evidence
 

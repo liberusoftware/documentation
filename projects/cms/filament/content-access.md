@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Per-site/type/record/field visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audience rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scheduled access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Private links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Content partitioning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preview authorization:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Per-site/type/record/field visibility`, `Audience rules`, `Scheduled access`, `Private links`, `Content partitioning`, `Preview authorization`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `per-site-type-record-field-visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audience-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scheduled-access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `private-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `content-partitioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preview-authorization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-content-access-filament`](https://github.com/liberusoftware/module-cms-content-access-filament) (`liberusoftware/cms-content-access-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/content-access.md) · [API plan](../api/content-access.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Per-site/type/record/field visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `per-site/type/record/field visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audience rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audience rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scheduled access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scheduled access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Private links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `private links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Content partitioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content partitioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preview authorization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preview authorization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Per-site/type/record/field visibility**
+- **Audience rules**
+- **Scheduled access**
+- **Private links**
+- **Content partitioning**
+- **Preview authorization**
 
 ### Observed domain and transport source evidence
 

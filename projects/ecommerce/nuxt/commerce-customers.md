@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Commerce profiles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Addresses:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Customer groups:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tags:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lifecycle:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CRM identity references:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Commerce profiles`, `Addresses`, `Preferences`, `Tax status`, `Customer groups`, `Tags`, `Lifecycle`, `CRM identity references`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `commerce-profiles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `addresses`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `customer-groups`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tags`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lifecycle`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `crm-identity-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/commerce-customers.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-commerce-customers-nuxt`](https://github.com/liberusoftware/module-ecommerce-commerce-customers-nuxt) (`@liberusoftware/module-ecommerce-commerce-customers-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Commerce profiles** | Expose composable and Vue 3 component for `commerce profiles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Addresses** | Expose composable and Vue 3 component for `addresses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Preferences** | Expose composable and Vue 3 component for `preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Tax status** | Expose composable and Vue 3 component for `tax status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Customer groups** | Expose composable and Vue 3 component for `customer groups` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Tags** | Expose composable and Vue 3 component for `tags` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Lifecycle** | Expose composable and Vue 3 component for `lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **CRM identity references** | Expose composable and Vue 3 component for `crm identity references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/commerce-customers.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commerce profiles**
+- **Addresses**
+- **Preferences**
+- **Tax status**
+- **Customer groups**
+- **Tags**
+- **Lifecycle**
+- **CRM identity references**
 
 ### Observed domain and transport source evidence
 

@@ -90,21 +90,19 @@ The Crm Client Onboarding module owns crm client onboarding domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Intake** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `intake`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Domain/provider connections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `domain/provider connections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Data import** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `data import`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Snapshot application** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `snapshot application`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Launch checklist** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `launch checklist`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Training** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `training`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Health** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `health`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Intake**
+- **Domain/provider connections**
+- **Data import**
+- **Snapshot application**
+- **Verification**
+- **Launch checklist**
+- **Training**
+- **Handoff**
+- **Health**
 
 ### Technology delivery matrix
 

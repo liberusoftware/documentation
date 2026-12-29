@@ -66,18 +66,17 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Capability Filament package | [`module-sap-partners-and-portals-filament`](https://github.com/liberusoftware/module-sap-partners-and-portals-filament) (`liberusoftware/sap-partners-and-portals-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/partners-and-portals.md) · [API plan](../api/partners-and-portals.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Suppliers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suppliers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resellers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resellers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partners** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partners`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Employees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `employees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delegated self-service** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delegated self-service`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collaboration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collaboration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Suppliers**
+- **Resellers**
+- **Partners**
+- **Customers**
+- **Employees**
+- **Delegated self-service**
+- **Documents**
+- **Collaboration**
 
 ### Observed domain and transport source evidence
 

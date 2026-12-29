@@ -89,20 +89,18 @@ The Module Maintenance Scheduling module owns module maintenance scheduling doma
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Calendars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calendars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Skills** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `skills`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Territories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `territories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shifts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shifts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Travel** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `travel`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dispatch** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dispatch`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conflict handling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conflict handling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Calendars**
+- **Skills**
+- **Territories**
+- **Shifts**
+- **Availability**
+- **Travel**
+- **Dispatch**
+- **Conflict handling**
 
 ### Technology delivery matrix
 

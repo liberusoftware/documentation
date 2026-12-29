@@ -31,18 +31,17 @@ Verify sample boundaries, crossfade continuity and undo/redo across tempo change
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/arrangement.md)) |
 | Capability Nuxt module skeleton | [`module-music-arrangement-nuxt`](https://github.com/liberusoftware/module-music-arrangement-nuxt) (`@liberusoftware/module-music-arrangement-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Timeline clips** | Expose composable and Vue 3 component for `timeline clips` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Fades** | Expose composable and Vue 3 component for `fades` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Splits** | Expose composable and Vue 3 component for `splits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Slip edits** | Expose composable and Vue 3 component for `slip edits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Crossfades** | Expose composable and Vue 3 component for `crossfades` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Markers** | Expose composable and Vue 3 component for `markers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Warp anchors** | Expose composable and Vue 3 component for `warp anchors` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Nondestructive pitch/time changes** | Expose composable and Vue 3 component for `nondestructive pitch/time changes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/arrangement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Timeline clips**
+- **Fades**
+- **Splits**
+- **Slip edits**
+- **Crossfades**
+- **Markers**
+- **Warp anchors**
+- **Nondestructive pitch/time changes**
 
 ### Observed domain and transport source evidence
 

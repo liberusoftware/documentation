@@ -88,19 +88,17 @@ The Accounting Deposits And Clearing module owns accounting deposits and clearin
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Undeposited funds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `undeposited funds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Grouped deposits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `grouped deposits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment-provider clearing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment-provider clearing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fees** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fees`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payouts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payouts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Timing differences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `timing differences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Undeposited funds**
+- **Grouped deposits**
+- **Payment-provider clearing**
+- **Fees**
+- **Payouts**
+- **Timing differences**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

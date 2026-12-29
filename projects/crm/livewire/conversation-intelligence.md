@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Call/meeting recording:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transcription:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Summaries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Topics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Questions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Objections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Competitors:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sentiment policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Action items:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Highlights:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Searchable evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Call/meeting recording`, `Transcription`, `Summaries`, `Topics`, `Questions`, `Objections`, `Competitors`, `Sentiment policy`, `Action items`, `Highlights`, `Searchable evidence`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `call-meeting-recording`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transcription`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `summaries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `topics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `questions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `objections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `competitors`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sentiment-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `action-items`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `highlights`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `searchable-evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/conversation-intelligence.md) · [API plan](../api/conversation-intelligence.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Call/meeting recording** | Expose a focused Livewire 4 component and namespaced Blade default view for `call/meeting recording` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transcription** | Expose a focused Livewire 4 component and namespaced Blade default view for `transcription` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Summaries** | Expose a focused Livewire 4 component and namespaced Blade default view for `summaries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Topics** | Expose a focused Livewire 4 component and namespaced Blade default view for `topics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Questions** | Expose a focused Livewire 4 component and namespaced Blade default view for `questions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Objections** | Expose a focused Livewire 4 component and namespaced Blade default view for `objections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Competitors** | Expose a focused Livewire 4 component and namespaced Blade default view for `competitors` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sentiment policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `sentiment policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Action items** | Expose a focused Livewire 4 component and namespaced Blade default view for `action items` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Highlights** | Expose a focused Livewire 4 component and namespaced Blade default view for `highlights` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Searchable evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `searchable evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Call/meeting recording**
+- **Transcription**
+- **Summaries**
+- **Topics**
+- **Questions**
+- **Objections**
+- **Competitors**
+- **Sentiment policy**
+- **Action items**
+- **Highlights**
+- **Searchable evidence**
 
 ### Observed domain and transport source evidence
 

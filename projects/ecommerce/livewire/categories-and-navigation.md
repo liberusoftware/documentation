@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Hierarchies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Menus:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Landing references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Layered navigation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Permissions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Merchandising positions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Redirects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Hierarchies`, `Menus`, `Landing references`, `Layered navigation`, `Permissions`, `Merchandising positions`, `Redirects`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `hierarchies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `menus`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `landing-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `layered-navigation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `permissions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `merchandising-positions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `redirects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/categories-and-navigation.md) · [API plan](../api/categories-and-navigation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Hierarchies** | Expose a focused Livewire 4 component and namespaced Blade default view for `hierarchies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Menus** | Expose a focused Livewire 4 component and namespaced Blade default view for `menus` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Landing references** | Expose a focused Livewire 4 component and namespaced Blade default view for `landing references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Layered navigation** | Expose a focused Livewire 4 component and namespaced Blade default view for `layered navigation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Permissions** | Expose a focused Livewire 4 component and namespaced Blade default view for `permissions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Merchandising positions** | Expose a focused Livewire 4 component and namespaced Blade default view for `merchandising positions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Redirects** | Expose a focused Livewire 4 component and namespaced Blade default view for `redirects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hierarchies**
+- **Menus**
+- **Landing references**
+- **Layered navigation**
+- **Permissions**
+- **Merchandising positions**
+- **Redirects**
 
 ### Observed domain and transport source evidence
 

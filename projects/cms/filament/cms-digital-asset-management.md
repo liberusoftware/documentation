@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Rights:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Licenses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent/model releases:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Brand assets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renditions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Distribution:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rights`, `Licenses`, `Attribution`, `Consent/model releases`, `Expiry`, `Brand assets`, `Renditions`, `Approvals`, `Distribution`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `rights`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `licenses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent-model-releases`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `brand-assets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renditions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `distribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-digital-asset-management-filament`](https://github.com/liberusoftware/module-cms-digital-asset-management-filament) (`liberusoftware/cms-digital-asset-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-digital-asset-management.md) · [API plan](../api/cms-digital-asset-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Rights** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rights`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Licenses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `licenses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent/model releases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent/model releases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Brand assets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `brand assets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renditions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renditions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Distribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `distribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rights**
+- **Licenses**
+- **Attribution**
+- **Consent/model releases**
+- **Expiry**
+- **Brand assets**
+- **Renditions**
+- **Approvals**
+- **Distribution**
 
 ### Observed domain and transport source evidence
 

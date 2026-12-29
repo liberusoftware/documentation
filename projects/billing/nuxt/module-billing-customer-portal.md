@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Profile:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Orders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Services:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Usage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Invoices:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tickets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Changes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cancellation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Profile`, `Orders`, `Services`, `Usage`, `Invoices`, `Payments`, `Tickets`, `Changes`, `Cancellation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `profile`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `orders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `services`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `usage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `invoices`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tickets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `changes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cancellation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-customer-portal.md)) |
 | Capability Nuxt module skeleton | [`module-billing-customer-portal-nuxt`](https://github.com/liberusoftware/module-billing-customer-portal-nuxt) (`@liberusoftware/module-billing-customer-portal-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Profile** | Expose composable and Vue 3 component for `profile` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Orders** | Expose composable and Vue 3 component for `orders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Services** | Expose composable and Vue 3 component for `services` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Usage** | Expose composable and Vue 3 component for `usage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Invoices** | Expose composable and Vue 3 component for `invoices` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Payments** | Expose composable and Vue 3 component for `payments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Tickets** | Expose composable and Vue 3 component for `tickets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Changes** | Expose composable and Vue 3 component for `changes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Cancellation** | Expose composable and Vue 3 component for `cancellation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-customer-portal.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Profile**
+- **Orders**
+- **Services**
+- **Usage**
+- **Invoices**
+- **Payments**
+- **Tickets**
+- **Changes**
+- **Cancellation**
 
 ### Observed domain and transport source evidence
 

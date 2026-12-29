@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Draft/approved/final invoices:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Line items:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Discounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deposits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recurring sources:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Branding:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **PDFs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Immutability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Draft/approved/final invoices`, `Line items`, `Tax`, `Discounts`, `Deposits`, `Recurring sources`, `Branding`, `PDFs`, `Delivery`, `Immutability`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `draft-approved-final-invoices`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `line-items`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `discounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deposits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recurring-sources`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `branding`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pdfs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `immutability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/sales-invoicing.md) · [API plan](../api/sales-invoicing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Draft/approved/final invoices** | Expose a focused Livewire 4 component and namespaced Blade default view for `draft/approved/final invoices` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Line items** | Expose a focused Livewire 4 component and namespaced Blade default view for `line items` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Discounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `discounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deposits** | Expose a focused Livewire 4 component and namespaced Blade default view for `deposits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recurring sources** | Expose a focused Livewire 4 component and namespaced Blade default view for `recurring sources` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Branding** | Expose a focused Livewire 4 component and namespaced Blade default view for `branding` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **PDFs** | Expose a focused Livewire 4 component and namespaced Blade default view for `pdfs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Immutability** | Expose a focused Livewire 4 component and namespaced Blade default view for `immutability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft/approved/final invoices**
+- **Line items**
+- **Tax**
+- **Discounts**
+- **Deposits**
+- **Recurring sources**
+- **Branding**
+- **PDFs**
+- **Delivery**
+- **Immutability**
 
 ### Observed domain and transport source evidence
 

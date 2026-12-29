@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Access services:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Coverage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Installation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **RADIUS/AAA:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Usage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Equipment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Network adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Access services`, `Coverage`, `Installation`, `RADIUS/AAA`, `Usage`, `Equipment`, `Network adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `access-services`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `coverage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `installation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `radius-aaa`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `usage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `equipment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `network-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/isp.md)) |
 | Capability Nuxt module skeleton | [`module-billing-isp-nuxt`](https://github.com/liberusoftware/module-billing-isp-nuxt) (`@liberusoftware/module-billing-isp-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Access services** | Expose composable and Vue 3 component for `access services` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/isp.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Coverage** | Expose composable and Vue 3 component for `coverage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/isp.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Installation** | Expose composable and Vue 3 component for `installation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/isp.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **RADIUS/AAA** | Expose composable and Vue 3 component for `radius/aaa` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/isp.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Usage** | Expose composable and Vue 3 component for `usage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/isp.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Equipment** | Expose composable and Vue 3 component for `equipment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/isp.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Network adapters** | Expose composable and Vue 3 component for `network adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/isp.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Access services**
+- **Coverage**
+- **Installation**
+- **RADIUS/AAA**
+- **Usage**
+- **Equipment**
+- **Network adapters**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Revenue:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cost:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Margin:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Estimates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Committed/actual:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Unbilled WIP:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Realization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dashboards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Drill-through:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Revenue`, `Cost`, `Margin`, `Estimates`, `Committed/actual`, `Unbilled WIP`, `Realization`, `Dashboards`, `Drill-through`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `revenue`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cost`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `margin`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `estimates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `committed-actual`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `unbilled-wip`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `realization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dashboards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `drill-through`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-project-profitability.md) · [API plan](../api/accounting-project-profitability.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Revenue** | Expose a focused Livewire 4 component and namespaced Blade default view for `revenue` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cost** | Expose a focused Livewire 4 component and namespaced Blade default view for `cost` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Margin** | Expose a focused Livewire 4 component and namespaced Blade default view for `margin` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Estimates** | Expose a focused Livewire 4 component and namespaced Blade default view for `estimates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Committed/actual** | Expose a focused Livewire 4 component and namespaced Blade default view for `committed/actual` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Unbilled WIP** | Expose a focused Livewire 4 component and namespaced Blade default view for `unbilled wip` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Realization** | Expose a focused Livewire 4 component and namespaced Blade default view for `realization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dashboards** | Expose a focused Livewire 4 component and namespaced Blade default view for `dashboards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drill-through** | Expose a focused Livewire 4 component and namespaced Blade default view for `drill-through` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Revenue**
+- **Cost**
+- **Margin**
+- **Estimates**
+- **Committed/actual**
+- **Unbilled WIP**
+- **Realization**
+- **Dashboards**
+- **Drill-through**
 
 ### Observed domain and transport source evidence
 

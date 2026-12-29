@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Editorial calendar:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Campaigns:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Deadlines:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Assignments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conflicts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Drag/drop rescheduling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel/site filters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Editorial calendar`, `Campaigns`, `Deadlines`, `Assignments`, `Conflicts`, `Drag/drop rescheduling`, `Channel/site filters`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `editorial-calendar`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `campaigns`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `deadlines`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `assignments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conflicts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `drag-drop-rescheduling`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `channel-site-filters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-content-calendar-react-inertia`](https://github.com/liberusoftware/module-cms-content-calendar-react-inertia) (`@liberusoftware/module-cms-content-calendar-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-content-calendar.md) · [Core plan](../core/module-cms-content-calendar.md) · [API plan](../api/module-cms-content-calendar.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Editorial calendar** | Render `editorial calendar` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Campaigns** | Render `campaigns` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Deadlines** | Render `deadlines` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Assignments** | Render `assignments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conflicts** | Render `conflicts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Drag/drop rescheduling** | Render `drag/drop rescheduling` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Channel/site filters** | Render `channel/site filters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Editorial calendar**
+- **Campaigns**
+- **Deadlines**
+- **Assignments**
+- **Conflicts**
+- **Drag/drop rescheduling**
+- **Channel/site filters**
 
 ### Observed domain and transport source evidence
 

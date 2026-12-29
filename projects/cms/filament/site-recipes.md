@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Versioned bundles of modules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Configuration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Content types:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Workflows:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Menus:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Blocks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Themes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Starter content:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Versioned bundles of modules`, `Configuration`, `Content types`, `Workflows`, `Menus`, `Blocks`, `Themes`, `Starter content`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `versioned-bundles-of-modules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `configuration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `content-types`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `workflows`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `menus`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `blocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `themes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `starter-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-site-recipes-filament`](https://github.com/liberusoftware/module-cms-site-recipes-filament) (`liberusoftware/cms-site-recipes-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/site-recipes.md) · [API plan](../api/site-recipes.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Versioned bundles of modules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versioned bundles of modules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Configuration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `configuration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Content types** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content types`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Workflows** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `workflows`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Menus** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `menus`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Blocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `blocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Themes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `themes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Starter content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `starter content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned bundles of modules**
+- **Configuration**
+- **Content types**
+- **Workflows**
+- **Menus**
+- **Blocks**
+- **Themes**
+- **Starter content**
 
 ### Observed domain and transport source evidence
 

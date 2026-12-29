@@ -66,17 +66,16 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/controlling.md)) |
 | Capability Nuxt module skeleton | [`module-sap-controlling-nuxt`](https://github.com/liberusoftware/module-sap-controlling-nuxt) (`@liberusoftware/module-sap-controlling-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Cost/profit centers** | Expose composable and Vue 3 component for `cost/profit centers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/controlling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Internal orders** | Expose composable and Vue 3 component for `internal orders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/controlling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Allocation** | Expose composable and Vue 3 component for `allocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/controlling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Planning** | Expose composable and Vue 3 component for `planning` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/controlling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Variance** | Expose composable and Vue 3 component for `variance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/controlling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Unit economics** | Expose composable and Vue 3 component for `unit economics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/controlling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Profitability** | Expose composable and Vue 3 component for `profitability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/controlling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cost/profit centers**
+- **Internal orders**
+- **Allocation**
+- **Planning**
+- **Variance**
+- **Unit economics**
+- **Profitability**
 
 ### Observed domain and transport source evidence
 

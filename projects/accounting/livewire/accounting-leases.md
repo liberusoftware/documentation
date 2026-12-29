@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Lease records:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payment schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Right-of-use assets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Liabilities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Interest/depreciation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Modifications:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Disclosures (optional):** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Lease records`, `Payment schedules`, `Right-of-use assets`, `Liabilities`, `Interest/depreciation`, `Modifications`, `Disclosures (optional)`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `lease-records`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payment-schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `right-of-use-assets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `liabilities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `interest-depreciation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `modifications`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `disclosures-optional`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-leases.md) · [API plan](../api/accounting-leases.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Lease records** | Expose a focused Livewire 4 component and namespaced Blade default view for `lease records` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payment schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `payment schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Right-of-use assets** | Expose a focused Livewire 4 component and namespaced Blade default view for `right-of-use assets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Liabilities** | Expose a focused Livewire 4 component and namespaced Blade default view for `liabilities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Interest/depreciation** | Expose a focused Livewire 4 component and namespaced Blade default view for `interest/depreciation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Modifications** | Expose a focused Livewire 4 component and namespaced Blade default view for `modifications` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Disclosures (optional)** | Expose a focused Livewire 4 component and namespaced Blade default view for `disclosures (optional)` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lease records**
+- **Payment schedules**
+- **Right-of-use assets**
+- **Liabilities**
+- **Interest/depreciation**
+- **Modifications**
+- **Disclosures (optional)**
 
 ### Observed domain and transport source evidence
 

@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Starter module manifest verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Service provider and route registration check:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sample authorized query and action boundary:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Theme default view resolution smoke check:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Package testbench verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Starter module manifest verification`, `Service provider and route registration check`, `Sample authorized query and action boundary`, `Theme default view resolution smoke check`, `Package testbench verification`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `starter-module-manifest-verification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `service-provider-and-route-registration-check`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sample-authorized-query-and-action-boundary`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `theme-default-view-resolution-smoke-check`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `package-testbench-verification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-hello-vue-inertia`](https://github.com/liberusoftware/module-cms-hello-vue-inertia) (`@liberusoftware/module-cms-hello-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/cms-hello.md) · [Core plan](../core/cms-hello.md) · [API plan](../api/cms-hello.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Starter module manifest verification** | Render `starter module manifest verification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Service provider and route registration check** | Render `service provider and route registration check` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sample authorized query and action boundary** | Render `sample authorized query and action boundary` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Theme default view resolution smoke check** | Render `theme default view resolution smoke check` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Package testbench verification** | Render `package testbench verification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Starter module manifest verification**
+- **Service provider and route registration check**
+- **Sample authorized query and action boundary**
+- **Theme default view resolution smoke check**
+- **Package testbench verification**
 
 ### Observed domain and transport source evidence
 

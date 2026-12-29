@@ -96,20 +96,18 @@ The Accounting Review module owns Uncategorized/unreconciled items, exceptions, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Uncategorized/unreconciled items** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `uncategorized/unreconciled items`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exceptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exceptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Unusual balances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `unusual balances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Changes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `changes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Overdue transactions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `overdue transactions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Queries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `queries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Resolution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `resolution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sign-off** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sign-off`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Uncategorized/unreconciled items**
+- **Exceptions**
+- **Unusual balances**
+- **Changes**
+- **Overdue transactions**
+- **Queries**
+- **Resolution**
+- **Sign-off**
 
 ### Technology delivery matrix
 

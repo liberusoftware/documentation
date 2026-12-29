@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Commission rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fees:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Split references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reserves:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Adjustments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Seller statements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payout approval/export:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Commission rules`, `Fees`, `Split references`, `Reserves`, `Adjustments`, `Seller statements`, `Payout approval/export`, `Reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `commission-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fees`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `split-references`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reserves`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `adjustments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `seller-statements`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payout-approval-export`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-commissions-and-settlements-react-inertia`](https://github.com/liberusoftware/module-ecommerce-commissions-and-settlements-react-inertia) (`@liberusoftware/module-ecommerce-commissions-and-settlements-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/commissions-and-settlements.md) · [Core plan](../core/commissions-and-settlements.md) · [API plan](../api/commissions-and-settlements.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Commission rules** | Render `commission rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fees** | Render `fees` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Split references** | Render `split references` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reserves** | Render `reserves` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Adjustments** | Render `adjustments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Seller statements** | Render `seller statements` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payout approval/export** | Render `payout approval/export` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reconciliation** | Render `reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commission rules**
+- **Fees**
+- **Split references**
+- **Reserves**
+- **Adjustments**
+- **Seller statements**
+- **Payout approval/export**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

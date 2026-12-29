@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Documents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Previews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **OCR/text extraction adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Downloads:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Watermarks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retention:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Documents`, `Previews`, `OCR/text extraction adapters`, `Versions`, `Access`, `Downloads`, `Watermarks`, `Retention`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `previews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ocr-text-extraction-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `downloads`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `watermarks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-document-management-filament`](https://github.com/liberusoftware/module-cms-document-management-filament) (`liberusoftware/cms-document-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/document-management.md) · [API plan](../api/document-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Previews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `previews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **OCR/text extraction adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ocr/text extraction adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Downloads** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `downloads`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Watermarks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `watermarks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Documents**
+- **Previews**
+- **OCR/text extraction adapters**
+- **Versions**
+- **Access**
+- **Downloads**
+- **Watermarks**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

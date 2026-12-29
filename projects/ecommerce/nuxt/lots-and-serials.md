@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Lot/batch/serial identity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Expiry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Traceability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Allocation policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recall:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Warranty links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fulfillment/return capture:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lot/batch/serial identity`, `Expiry`, `Traceability`, `Allocation policy`, `Recall`, `Warranty links`, `Fulfillment/return capture`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `lot-batch-serial-identity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `expiry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `traceability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `allocation-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recall`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `warranty-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fulfillment-return-capture`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/lots-and-serials.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-lots-and-serials-nuxt`](https://github.com/liberusoftware/module-ecommerce-lots-and-serials-nuxt) (`@liberusoftware/module-ecommerce-lots-and-serials-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Lot/batch/serial identity** | Expose composable and Vue 3 component for `lot/batch/serial identity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/lots-and-serials.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Expiry** | Expose composable and Vue 3 component for `expiry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/lots-and-serials.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Traceability** | Expose composable and Vue 3 component for `traceability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/lots-and-serials.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Allocation policy** | Expose composable and Vue 3 component for `allocation policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/lots-and-serials.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Recall** | Expose composable and Vue 3 component for `recall` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/lots-and-serials.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Warranty links** | Expose composable and Vue 3 component for `warranty links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/lots-and-serials.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fulfillment/return capture** | Expose composable and Vue 3 component for `fulfillment/return capture` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/lots-and-serials.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lot/batch/serial identity**
+- **Expiry**
+- **Traceability**
+- **Allocation policy**
+- **Recall**
+- **Warranty links**
+- **Fulfillment/return capture**
 
 ### Observed domain and transport source evidence
 

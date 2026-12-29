@@ -66,20 +66,19 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Shared product API backend | [`project-enterprise-sap-laravel-api`](https://github.com/liberusoftware/project-enterprise-sap-laravel-api) (or `/api/v1` parity on `project-enterprise-sap-laravel-go` / `project-enterprise-sap-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/governance-risk-and-compliance.md)) |
 | Capability Nuxt module skeleton | [`module-sap-governance-risk-and-compliance-nuxt`](https://github.com/liberusoftware/module-sap-governance-risk-and-compliance-nuxt) (`@liberusoftware/module-sap-governance-risk-and-compliance-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Policies** | Expose composable and Vue 3 component for `policies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Controls** | Expose composable and Vue 3 component for `controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Risks** | Expose composable and Vue 3 component for `risks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Audits** | Expose composable and Vue 3 component for `audits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Evidence** | Expose composable and Vue 3 component for `evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Incidents** | Expose composable and Vue 3 component for `incidents` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Privacy** | Expose composable and Vue 3 component for `privacy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Security** | Expose composable and Vue 3 component for `security` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Continuity** | Expose composable and Vue 3 component for `continuity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
-| **Regulatory obligations** | Expose composable and Vue 3 component for `regulatory obligations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/governance-risk-and-compliance.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-enterprise-sap-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Policies**
+- **Controls**
+- **Risks**
+- **Audits**
+- **Evidence**
+- **Incidents**
+- **Privacy**
+- **Security**
+- **Continuity**
+- **Regulatory obligations**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Category/product placement:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pins:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Boosts/buries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Badges:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Campaigns:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preview:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Performance:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Category/product placement`, `Pins`, `Boosts/buries`, `Badges`, `Rules`, `Campaigns`, `Preview`, `Schedules`, `Performance`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `category-product-placement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pins`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `boosts-buries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `badges`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `campaigns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preview`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `performance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/merchandising.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-merchandising-nuxt`](https://github.com/liberusoftware/module-ecommerce-merchandising-nuxt) (`@liberusoftware/module-ecommerce-merchandising-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Category/product placement** | Expose composable and Vue 3 component for `category/product placement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Pins** | Expose composable and Vue 3 component for `pins` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Boosts/buries** | Expose composable and Vue 3 component for `boosts/buries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Badges** | Expose composable and Vue 3 component for `badges` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Rules** | Expose composable and Vue 3 component for `rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Campaigns** | Expose composable and Vue 3 component for `campaigns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Preview** | Expose composable and Vue 3 component for `preview` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Schedules** | Expose composable and Vue 3 component for `schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Performance** | Expose composable and Vue 3 component for `performance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/merchandising.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Category/product placement**
+- **Pins**
+- **Boosts/buries**
+- **Badges**
+- **Rules**
+- **Campaigns**
+- **Preview**
+- **Schedules**
+- **Performance**
 
 ### Observed domain and transport source evidence
 

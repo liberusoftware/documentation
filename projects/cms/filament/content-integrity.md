@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Broken links/embeds/media:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Orphan detection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schema validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Duplicate content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scheduled scans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Repair queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reports:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Broken links/embeds/media`, `Orphan detection`, `Schema validation`, `Duplicate content`, `Scheduled scans`, `Repair queues`, `Reports`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `broken-links-embeds-media`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `orphan-detection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schema-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `duplicate-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scheduled-scans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `repair-queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-content-integrity-filament`](https://github.com/liberusoftware/module-cms-content-integrity-filament) (`liberusoftware/cms-content-integrity-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/content-integrity.md) · [API plan](../api/content-integrity.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Broken links/embeds/media** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `broken links/embeds/media`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Orphan detection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `orphan detection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schema validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schema validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Duplicate content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duplicate content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scheduled scans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scheduled scans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Repair queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `repair queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Broken links/embeds/media**
+- **Orphan detection**
+- **Schema validation**
+- **Duplicate content**
+- **Scheduled scans**
+- **Repair queues**
+- **Reports**
 
 ### Observed domain and transport source evidence
 

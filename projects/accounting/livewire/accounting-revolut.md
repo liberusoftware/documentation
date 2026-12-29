@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Account synchronization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transaction synchronization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Single payments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bulk payment drafts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Token refresh:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Account synchronization`, `Transaction synchronization`, `Single payments`, `Bulk payment drafts`, `Token refresh`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `account-synchronization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transaction-synchronization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `single-payments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bulk-payment-drafts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `token-refresh`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-revolut.md) · [API plan](../api/accounting-revolut.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Account synchronization** | Expose a focused Livewire 4 component and namespaced Blade default view for `account synchronization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transaction synchronization** | Expose a focused Livewire 4 component and namespaced Blade default view for `transaction synchronization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Single payments** | Expose a focused Livewire 4 component and namespaced Blade default view for `single payments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bulk payment drafts** | Expose a focused Livewire 4 component and namespaced Blade default view for `bulk payment drafts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Token refresh** | Expose a focused Livewire 4 component and namespaced Blade default view for `token refresh` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account synchronization**
+- **Transaction synchronization**
+- **Single payments**
+- **Bulk payment drafts**
+- **Token refresh**
 
 ### Observed domain and transport source evidence
 

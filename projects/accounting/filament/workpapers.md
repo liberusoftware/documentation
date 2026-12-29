@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Lead schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **References:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attachments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Procedures:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conclusions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preparer/reviewer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rollover:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Export:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lead schedules`, `References`, `Attachments`, `Procedures`, `Conclusions`, `Preparer/reviewer`, `Rollover`, `Export`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `lead-schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attachments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `procedures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conclusions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preparer-reviewer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rollover`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `export`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-workpapers-filament`](https://github.com/liberusoftware/module-accounting-workpapers-filament) (`liberusoftware/accounting-workpapers-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/workpapers.md) · [API plan](../api/workpapers.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Lead schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lead schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **References** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attachments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attachments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Procedures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `procedures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conclusions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conclusions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preparer/reviewer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preparer/reviewer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rollover** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rollover`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Export** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `export`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lead schedules**
+- **References**
+- **Attachments**
+- **Procedures**
+- **Conclusions**
+- **Preparer/reviewer**
+- **Rollover**
+- **Export**
 
 ### Observed domain and transport source evidence
 

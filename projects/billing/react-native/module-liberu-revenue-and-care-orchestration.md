@@ -35,12 +35,11 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-liberu-revenue-and-care-orchestration.md)) |
 | Capability React Native module skeleton | [`module-module-liberu-revenue-and-care-orchestration-5c59bca7-react-native`](https://github.com/liberusoftware/module-module-liberu-revenue-and-care-orchestration-5c59bca7-react-native) (`@liberusoftware/module-module-liberu-revenue-and-care-orchestration-5c59bca7-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Liberu revenue and care orchestration** | Progressive mobile list/detail/sheet flow for `liberu revenue and care orchestration` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Liberu revenue and care orchestration lifecycle** | Progressive mobile list/detail/sheet flow for `liberu revenue and care orchestration lifecycle` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-billing-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Liberu revenue and care orchestration**
+- **Liberu revenue and care orchestration lifecycle**
 
 ### Observed domain and transport source evidence
 

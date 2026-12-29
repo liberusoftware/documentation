@@ -100,22 +100,20 @@ The Account-Based Marketing module owns Target accounts, tiers, buying committee
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Target accounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `target accounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tiers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tiers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Buying committees** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `buying committees`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Intent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `intent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Engagement rollups** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `engagement rollups`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Account audiences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `account audiences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Plays** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `plays`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Coverage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `coverage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pipeline influence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pipeline influence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Measurement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `measurement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Target accounts**
+- **Tiers**
+- **Buying committees**
+- **Intent**
+- **Engagement rollups**
+- **Account audiences**
+- **Plays**
+- **Coverage**
+- **Pipeline influence**
+- **Measurement**
 
 ### Technology delivery matrix
 

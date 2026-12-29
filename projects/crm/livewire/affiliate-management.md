@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Affiliates and partner profiles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Applications and onboarding approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Links, promo codes, and campaigns:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Clicks and first-party touch attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conversions and cross-product clawback ledger:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Commission rules and tiered calculation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payout approvals/exports via PayoutSettlementContract:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Disputes, fraud controls, assets, and partner portal:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Affiliates and partner profiles`, `Applications and onboarding approval`, `Links, promo codes, and campaigns`, `Clicks and first-party touch attribution`, `Conversions and cross-product clawback ledger`, `Commission rules and tiered calculation`, `Payout approvals/exports via PayoutSettlementContract`, `Disputes, fraud controls, assets, and partner portal`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `affiliates-and-partner-profiles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `applications-and-onboarding-approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `links-promo-codes-and-campaigns`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `clicks-and-first-party-touch-attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conversions-and-cross-product-clawback-ledger`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `commission-rules-and-tiered-calculation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payout-approvals-exports-via-payoutsettlementcontract`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `disputes-fraud-controls-assets-and-partner-portal`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/affiliate-management.md) · [API plan](../api/affiliate-management.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Affiliates and partner profiles** | Expose a focused Livewire 4 component and namespaced Blade default view for `affiliates and partner profiles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Applications and onboarding approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `applications and onboarding approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Links, promo codes, and campaigns** | Expose a focused Livewire 4 component and namespaced Blade default view for `links, promo codes, and campaigns` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Clicks and first-party touch attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `clicks and first-party touch attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conversions and cross-product clawback ledger** | Expose a focused Livewire 4 component and namespaced Blade default view for `conversions and cross-product clawback ledger` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Commission rules and tiered calculation** | Expose a focused Livewire 4 component and namespaced Blade default view for `commission rules and tiered calculation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payout approvals/exports via PayoutSettlementContract** | Expose a focused Livewire 4 component and namespaced Blade default view for `payout approvals/exports via payoutsettlementcontract` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Disputes, fraud controls, assets, and partner portal** | Expose a focused Livewire 4 component and namespaced Blade default view for `disputes, fraud controls, assets, and partner portal` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliates and partner profiles**
+- **Applications and onboarding approval**
+- **Links, promo codes, and campaigns**
+- **Clicks and first-party touch attribution**
+- **Conversions and cross-product clawback ledger**
+- **Commission rules and tiered calculation**
+- **Payout approvals/exports via PayoutSettlementContract**
+- **Disputes, fraud controls, assets, and partner portal**
 
 ### Observed domain and transport source evidence
 

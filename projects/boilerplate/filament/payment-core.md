@@ -19,12 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Payment gateway registry and tenant/currency routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment intent orchestration and state machine:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Idempotency locking and immutable transaction ledger:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tokenized payment method vault and mandate directory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Verified webhook inbox and out-of-order reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dispute management and settlement batch reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment gateway registry and tenant/currency routing`, `Payment intent orchestration and state machine`, `Idempotency locking and immutable transaction ledger`, `Tokenized payment method vault and mandate directory`, `Verified webhook inbox and out-of-order reconciliation`, `Dispute management and settlement batch reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,12 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `payment-gateway-registry-and-tenant-currency-routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-intent-orchestration-and-state-machine`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `idempotency-locking-and-immutable-transaction-ledger`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tokenized-payment-method-vault-and-mandate-directory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `verified-webhook-inbox-and-out-of-order-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dispute-management-and-settlement-batch-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -57,16 +47,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-payment-core-filament` (`liberusoftware/payment-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-core.md) · [API plan](../api/payment-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Payment gateway registry and tenant/currency routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment gateway registry and tenant/currency routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment intent orchestration and state machine** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment intent orchestration and state machine`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Idempotency locking and immutable transaction ledger** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `idempotency locking and immutable transaction ledger`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tokenized payment method vault and mandate directory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tokenized payment method vault and mandate directory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Verified webhook inbox and out-of-order reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `verified webhook inbox and out-of-order reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dispute management and settlement batch reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dispute management and settlement batch reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment gateway registry and tenant/currency routing**
+- **Payment intent orchestration and state machine**
+- **Idempotency locking and immutable transaction ledger**
+- **Tokenized payment method vault and mandate directory**
+- **Verified webhook inbox and out-of-order reconciliation**
+- **Dispute management and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Receipt inbox:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Matching to bank/card/expense/bill:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Missing-receipt requests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Annotations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Receipt inbox`, `Matching to bank/card/expense/bill`, `Missing-receipt requests`, `Annotations`, `Retention`, `Audit`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `receipt-inbox`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `matching-to-bank-card-expense-bill`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `missing-receipt-requests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `annotations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/receipt-management.md) · [API plan](../api/receipt-management.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Receipt inbox** | Expose a focused Livewire 4 component and namespaced Blade default view for `receipt inbox` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Matching to bank/card/expense/bill** | Expose a focused Livewire 4 component and namespaced Blade default view for `matching to bank/card/expense/bill` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Missing-receipt requests** | Expose a focused Livewire 4 component and namespaced Blade default view for `missing-receipt requests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Annotations** | Expose a focused Livewire 4 component and namespaced Blade default view for `annotations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retention** | Expose a focused Livewire 4 component and namespaced Blade default view for `retention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audit** | Expose a focused Livewire 4 component and namespaced Blade default view for `audit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipt inbox**
+- **Matching to bank/card/expense/bill**
+- **Missing-receipt requests**
+- **Annotations**
+- **Retention**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

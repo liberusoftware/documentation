@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **WooCommerce:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Magento/Adobe Commerce:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Shopify:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Generic source adapters with mappings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dry run:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Batches:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Resume:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Media:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redirects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `WooCommerce`, `Magento/Adobe Commerce`, `Shopify`, `Generic source adapters with mappings`, `Dry run`, `Batches`, `Resume`, `Media`, `Redirects`, `Reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `woocommerce`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `magento-adobe-commerce`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `shopify`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `generic-source-adapters-with-mappings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dry-run`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `batches`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `resume`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `media`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redirects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/migration-framework.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-migration-framework-nuxt`](https://github.com/liberusoftware/module-ecommerce-migration-framework-nuxt) (`@liberusoftware/module-ecommerce-migration-framework-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **WooCommerce** | Expose composable and Vue 3 component for `woocommerce` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Magento/Adobe Commerce** | Expose composable and Vue 3 component for `magento/adobe commerce` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Shopify** | Expose composable and Vue 3 component for `shopify` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Generic source adapters with mappings** | Expose composable and Vue 3 component for `generic source adapters with mappings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Dry run** | Expose composable and Vue 3 component for `dry run` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Batches** | Expose composable and Vue 3 component for `batches` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Resume** | Expose composable and Vue 3 component for `resume` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Media** | Expose composable and Vue 3 component for `media` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Redirects** | Expose composable and Vue 3 component for `redirects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/migration-framework.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WooCommerce**
+- **Magento/Adobe Commerce**
+- **Shopify**
+- **Generic source adapters with mappings**
+- **Dry run**
+- **Batches**
+- **Resume**
+- **Media**
+- **Redirects**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

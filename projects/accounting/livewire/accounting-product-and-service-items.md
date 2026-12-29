@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Items/services:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Codes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Purchase/sales descriptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tax defaults:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Units:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Costs/prices:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ecommerce references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Items/services`, `Codes`, `Purchase/sales descriptions`, `Accounts`, `Tax defaults`, `Units`, `Costs/prices`, `Ecommerce references`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `items-services`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `codes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `purchase-sales-descriptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tax-defaults`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `units`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `costs-prices`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ecommerce-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-product-and-service-items.md) · [API plan](../api/accounting-product-and-service-items.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Items/services** | Expose a focused Livewire 4 component and namespaced Blade default view for `items/services` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Codes** | Expose a focused Livewire 4 component and namespaced Blade default view for `codes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Purchase/sales descriptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `purchase/sales descriptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `accounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tax defaults** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax defaults` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Units** | Expose a focused Livewire 4 component and namespaced Blade default view for `units` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Costs/prices** | Expose a focused Livewire 4 component and namespaced Blade default view for `costs/prices` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ecommerce references** | Expose a focused Livewire 4 component and namespaced Blade default view for `ecommerce references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Items/services**
+- **Codes**
+- **Purchase/sales descriptions**
+- **Accounts**
+- **Tax defaults**
+- **Units**
+- **Costs/prices**
+- **Ecommerce references**
 
 ### Observed domain and transport source evidence
 

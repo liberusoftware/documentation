@@ -96,20 +96,18 @@ The Business Insights module owns Trends, ratios, working capital, profitability
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Trends** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `trends`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ratios** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ratios`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Working capital** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `working capital`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Profitability** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `profitability`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cash runway** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cash runway`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Anomalies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `anomalies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Benchmarks adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `benchmarks adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Explanations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `explanations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Trends**
+- **Ratios**
+- **Working capital**
+- **Profitability**
+- **Cash runway**
+- **Anomalies**
+- **Benchmarks adapters**
+- **Explanations**
 
 ### Technology delivery matrix
 

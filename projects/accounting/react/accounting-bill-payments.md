@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Payment proposals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Due-date/discount optimization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bank details validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Maker-checker approval:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Files/APIs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Remittances:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment proposals`, `Due-date/discount optimization`, `Bank details validation`, `Maker-checker approval`, `Files/APIs`, `Remittances`, `Status`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `payment-proposals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `due-date-discount-optimization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `bank-details-validation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `maker-checker-approval`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `files-apis`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `remittances`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `status`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-bill-payments-react-inertia`](https://github.com/liberusoftware/module-accounting-bill-payments-react-inertia) (`@liberusoftware/module-accounting-bill-payments-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-bill-payments.md) · [Core plan](../core/accounting-bill-payments.md) · [API plan](../api/accounting-bill-payments.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Payment proposals** | Render `payment proposals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Due-date/discount optimization** | Render `due-date/discount optimization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Bank details validation** | Render `bank details validation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Maker-checker approval** | Render `maker-checker approval` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Files/APIs** | Render `files/apis` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Remittances** | Render `remittances` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Status** | Render `status` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment proposals**
+- **Due-date/discount optimization**
+- **Bank details validation**
+- **Maker-checker approval**
+- **Files/APIs**
+- **Remittances**
+- **Status**
 
 ### Observed domain and transport source evidence
 

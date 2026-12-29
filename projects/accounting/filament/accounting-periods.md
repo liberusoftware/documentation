@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Open/soft-close/hard-close states:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transaction-date controls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Module dependencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reopen approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Open/soft-close/hard-close states`, `Transaction-date controls`, `Module dependencies`, `Locks`, `Reopen approval`, `Evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `open-soft-close-hard-close-states`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transaction-date-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `module-dependencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reopen-approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-periods-filament`](https://github.com/liberusoftware/module-accounting-periods-filament) (`liberusoftware/accounting-periods-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-periods.md) · [API plan](../api/accounting-periods.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Open/soft-close/hard-close states** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `open/soft-close/hard-close states`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transaction-date controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transaction-date controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Module dependencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `module dependencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reopen approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reopen approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Open/soft-close/hard-close states**
+- **Transaction-date controls**
+- **Module dependencies**
+- **Locks**
+- **Reopen approval**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

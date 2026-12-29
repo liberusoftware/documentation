@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Historical/current place hierarchy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Names over time:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Coordinates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Jurisdictions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maps:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Historical/current place hierarchy`, `Names over time`, `Coordinates`, `Jurisdictions`, `Maps`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `historical-current-place-hierarchy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `names-over-time`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `coordinates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `jurisdictions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maps`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/genealogy-places.md) · [API plan](../api/genealogy-places.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Historical/current place hierarchy** | Expose a focused Livewire 4 component and namespaced Blade default view for `historical/current place hierarchy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Names over time** | Expose a focused Livewire 4 component and namespaced Blade default view for `names over time` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Coordinates** | Expose a focused Livewire 4 component and namespaced Blade default view for `coordinates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Jurisdictions** | Expose a focused Livewire 4 component and namespaced Blade default view for `jurisdictions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maps** | Expose a focused Livewire 4 component and namespaced Blade default view for `maps` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Historical/current place hierarchy**
+- **Names over time**
+- **Coordinates**
+- **Jurisdictions**
+- **Maps**
 
 ### Observed domain and transport source evidence
 

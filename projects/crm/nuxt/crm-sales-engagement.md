@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Sequences/cadences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Multi-channel steps:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Templates/snippets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Task queues:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Enrollment/re-entry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Throttles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Timezone windows:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reply/meeting stop rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Experiments:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sequences/cadences`, `Multi-channel steps`, `Templates/snippets`, `Task queues`, `Enrollment/re-entry`, `Throttles`, `Timezone windows`, `Reply/meeting stop rules`, `Experiments`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `sequences-cadences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `multi-channel-steps`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `templates-snippets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `task-queues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `enrollment-re-entry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `throttles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `timezone-windows`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reply-meeting-stop-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `experiments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-sales-engagement.md)) |
 | Capability Nuxt module skeleton | [`module-crm-sales-engagement-nuxt`](https://github.com/liberusoftware/module-crm-sales-engagement-nuxt) (`@liberusoftware/module-crm-sales-engagement-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Sequences/cadences** | Expose composable and Vue 3 component for `sequences/cadences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Multi-channel steps** | Expose composable and Vue 3 component for `multi-channel steps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Templates/snippets** | Expose composable and Vue 3 component for `templates/snippets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Task queues** | Expose composable and Vue 3 component for `task queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Enrollment/re-entry** | Expose composable and Vue 3 component for `enrollment/re-entry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Throttles** | Expose composable and Vue 3 component for `throttles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Timezone windows** | Expose composable and Vue 3 component for `timezone windows` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reply/meeting stop rules** | Expose composable and Vue 3 component for `reply/meeting stop rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Experiments** | Expose composable and Vue 3 component for `experiments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-sales-engagement.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sequences/cadences**
+- **Multi-channel steps**
+- **Templates/snippets**
+- **Task queues**
+- **Enrollment/re-entry**
+- **Throttles**
+- **Timezone windows**
+- **Reply/meeting stop rules**
+- **Experiments**
 
 ### Observed domain and transport source evidence
 

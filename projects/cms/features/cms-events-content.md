@@ -86,17 +86,15 @@ The Cms Events Content module owns cms events content domain behavior. It is the
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Event/session/speaker/venue content** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `event/session/speaker/venue content`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calendars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calendars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Registration-provider references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `registration-provider references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Archives** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `archives`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Structured data** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `structured data`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Event/session/speaker/venue content**
+- **Calendars**
+- **Registration-provider references**
+- **Archives**
+- **Structured data**
 
 ### Technology delivery matrix
 

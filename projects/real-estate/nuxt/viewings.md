@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Availability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Booking:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Confirmation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Access:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Accompaniment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reminders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Feedback:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **No-shows:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Availability`, `Booking`, `Confirmation`, `Access`, `Accompaniment`, `Reminders`, `Feedback`, `No-shows`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `availability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `booking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `confirmation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `access`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `accompaniment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reminders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `feedback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `no-shows`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) (or `/api/v1` parity on `project-real-estate-laravel-go` / `project-real-estate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/viewings.md)) |
 | Capability Nuxt module skeleton | [`module-real-estate-viewings-nuxt`](https://github.com/liberusoftware/module-real-estate-viewings-nuxt) (`@liberusoftware/module-real-estate-viewings-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Availability** | Expose composable and Vue 3 component for `availability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Booking** | Expose composable and Vue 3 component for `booking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Confirmation** | Expose composable and Vue 3 component for `confirmation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Access** | Expose composable and Vue 3 component for `access` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Accompaniment** | Expose composable and Vue 3 component for `accompaniment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Reminders** | Expose composable and Vue 3 component for `reminders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Feedback** | Expose composable and Vue 3 component for `feedback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **No-shows** | Expose composable and Vue 3 component for `no-shows` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/viewings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Availability**
+- **Booking**
+- **Confirmation**
+- **Access**
+- **Accompaniment**
+- **Reminders**
+- **Feedback**
+- **No-shows**
 
 ### Observed domain and transport source evidence
 

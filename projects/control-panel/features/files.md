@@ -94,19 +94,17 @@ The Files module owns Home directories, permissions, SFTP, file operations, quot
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Home directories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `home directories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Permissions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `permissions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SFTP** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sftp`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **File operations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `file operations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quotas** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quotas`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scanning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scanning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Home directories**
+- **Permissions**
+- **SFTP**
+- **File operations**
+- **Quotas**
+- **Scanning**
+- **Retention**
 
 ### Technology delivery matrix
 

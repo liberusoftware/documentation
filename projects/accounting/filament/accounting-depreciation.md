@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Methods:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conventions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Useful life:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Residual value:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Runs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Journals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax books:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Forecast:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Methods`, `Conventions`, `Useful life`, `Residual value`, `Schedules`, `Runs`, `Journals`, `Tax books`, `Forecast`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `methods`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conventions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `useful-life`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `residual-value`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `runs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `journals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax-books`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `forecast`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-depreciation-filament`](https://github.com/liberusoftware/module-accounting-depreciation-filament) (`liberusoftware/accounting-depreciation-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-depreciation.md) · [API plan](../api/accounting-depreciation.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Methods** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `methods`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conventions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conventions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Useful life** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `useful life`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Residual value** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `residual value`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Runs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `runs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Journals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `journals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax books** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax books`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Forecast** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forecast`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Methods**
+- **Conventions**
+- **Useful life**
+- **Residual value**
+- **Schedules**
+- **Runs**
+- **Journals**
+- **Tax books**
+- **Forecast**
 
 ### Observed domain and transport source evidence
 

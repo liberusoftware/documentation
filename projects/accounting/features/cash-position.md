@@ -90,17 +90,15 @@ The Cash Position module owns Available/ledger balances, outstanding receipts/pa
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Available/ledger balances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `available/ledger balances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Outstanding receipts/payments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `outstanding receipts/payments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Committed cash** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `committed cash`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Entity/currency views** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `entity/currency views`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Freshness** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `freshness`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Available/ledger balances**
+- **Outstanding receipts/payments**
+- **Committed cash**
+- **Entity/currency views**
+- **Freshness**
 
 ### Technology delivery matrix
 

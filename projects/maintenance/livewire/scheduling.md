@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Calendars:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Skills:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Territories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shifts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Availability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Travel:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Dispatch:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conflict handling:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Calendars`, `Skills`, `Territories`, `Shifts`, `Availability`, `Travel`, `Dispatch`, `Conflict handling`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `calendars`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `skills`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `territories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shifts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `availability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `travel`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dispatch`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conflict-handling`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/scheduling.md) · [API plan](../api/scheduling.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Calendars** | Expose a focused Livewire 4 component and namespaced Blade default view for `calendars` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Skills** | Expose a focused Livewire 4 component and namespaced Blade default view for `skills` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Territories** | Expose a focused Livewire 4 component and namespaced Blade default view for `territories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shifts** | Expose a focused Livewire 4 component and namespaced Blade default view for `shifts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Availability** | Expose a focused Livewire 4 component and namespaced Blade default view for `availability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Travel** | Expose a focused Livewire 4 component and namespaced Blade default view for `travel` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dispatch** | Expose a focused Livewire 4 component and namespaced Blade default view for `dispatch` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conflict handling** | Expose a focused Livewire 4 component and namespaced Blade default view for `conflict handling` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Calendars**
+- **Skills**
+- **Territories**
+- **Shifts**
+- **Availability**
+- **Travel**
+- **Dispatch**
+- **Conflict handling**
 
 ### Observed domain and transport source evidence
 

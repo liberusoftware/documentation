@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Owners/stewards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policy labels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review cycles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retention:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Legal hold:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sensitive-content classification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compliance evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Owners/stewards`, `Policy labels`, `Review cycles`, `Retention`, `Legal hold`, `Sensitive-content classification`, `Compliance evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `owners-stewards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policy-labels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review-cycles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `legal-hold`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sensitive-content-classification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compliance-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-content-governance-filament`](https://github.com/liberusoftware/module-cms-content-governance-filament) (`liberusoftware/cms-content-governance-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-content-governance.md) · [API plan](../api/module-cms-content-governance.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Owners/stewards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `owners/stewards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policy labels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policy labels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review cycles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review cycles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Legal hold** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `legal hold`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sensitive-content classification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sensitive-content classification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compliance evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compliance evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Owners/stewards**
+- **Policy labels**
+- **Review cycles**
+- **Retention**
+- **Legal hold**
+- **Sensitive-content classification**
+- **Compliance evidence**
 
 ### Observed domain and transport source evidence
 

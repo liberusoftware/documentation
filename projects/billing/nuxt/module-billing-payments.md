@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Unified payment-contracts and payment-core integration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Methods and vaulted payment instruments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mandates and Direct Debit lifecycles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Gateway drivers and capability discovery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Capture and allocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Refunds and disputes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Unified payment-contracts and payment-core integration`, `Methods and vaulted payment instruments`, `Mandates and Direct Debit lifecycles`, `Gateway drivers and capability discovery`, `Capture and allocation`, `Refunds and disputes`, `Reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `unified-payment-contracts-and-payment-core-integration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `methods-and-vaulted-payment-instruments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mandates-and-direct-debit-lifecycles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gateway-drivers-and-capability-discovery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `capture-and-allocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `refunds-and-disputes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-payments.md)) |
 | Capability Nuxt module skeleton | [`module-billing-payments-nuxt`](https://github.com/liberusoftware/module-billing-payments-nuxt) (`@liberusoftware/module-billing-payments-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Unified payment-contracts and payment-core integration** | Expose composable and Vue 3 component for `unified payment-contracts and payment-core integration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Methods and vaulted payment instruments** | Expose composable and Vue 3 component for `methods and vaulted payment instruments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Mandates and Direct Debit lifecycles** | Expose composable and Vue 3 component for `mandates and direct debit lifecycles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Gateway drivers and capability discovery** | Expose composable and Vue 3 component for `gateway drivers and capability discovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Capture and allocation** | Expose composable and Vue 3 component for `capture and allocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Refunds and disputes** | Expose composable and Vue 3 component for `refunds and disputes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-payments.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unified payment-contracts and payment-core integration**
+- **Methods and vaulted payment instruments**
+- **Mandates and Direct Debit lifecycles**
+- **Gateway drivers and capability discovery**
+- **Capture and allocation**
+- **Refunds and disputes**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

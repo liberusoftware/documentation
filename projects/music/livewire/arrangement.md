@@ -31,18 +31,17 @@ Verify sample boundaries, crossfade continuity and undo/redo across tempo change
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/arrangement.md) · [API plan](../api/arrangement.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Timeline clips** | Expose a focused Livewire 4 component and namespaced Blade default view for `timeline clips` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fades** | Expose a focused Livewire 4 component and namespaced Blade default view for `fades` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Splits** | Expose a focused Livewire 4 component and namespaced Blade default view for `splits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Slip edits** | Expose a focused Livewire 4 component and namespaced Blade default view for `slip edits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Crossfades** | Expose a focused Livewire 4 component and namespaced Blade default view for `crossfades` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Markers** | Expose a focused Livewire 4 component and namespaced Blade default view for `markers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Warp anchors** | Expose a focused Livewire 4 component and namespaced Blade default view for `warp anchors` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Nondestructive pitch/time changes** | Expose a focused Livewire 4 component and namespaced Blade default view for `nondestructive pitch/time changes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Timeline clips**
+- **Fades**
+- **Splits**
+- **Slip edits**
+- **Crossfades**
+- **Markers**
+- **Warp anchors**
+- **Nondestructive pitch/time changes**
 
 ### Observed domain and transport source evidence
 

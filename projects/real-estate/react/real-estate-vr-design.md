@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Design styles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Furniture placement:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Room layouts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Materials and lighting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Public templates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Thumbnail uploads:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **VR exports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Design styles`, `Furniture placement`, `Room layouts`, `Materials and lighting`, `Public templates`, `Thumbnail uploads`, `VR exports`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `design-styles`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `furniture-placement`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `room-layouts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `materials-and-lighting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `public-templates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `thumbnail-uploads`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `vr-exports`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-real-estate-vr-design-react-inertia`](https://github.com/liberusoftware/module-real-estate-vr-design-react-inertia) (`@liberusoftware/module-real-estate-vr-design-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/real-estate-vr-design.md) · [Core plan](../core/real-estate-vr-design.md) · [API plan](../api/real-estate-vr-design.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Design styles** | Render `design styles` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Furniture placement** | Render `furniture placement` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Room layouts** | Render `room layouts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Materials and lighting** | Render `materials and lighting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Public templates** | Render `public templates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Thumbnail uploads** | Render `thumbnail uploads` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **VR exports** | Render `vr exports` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Design styles**
+- **Furniture placement**
+- **Room layouts**
+- **Materials and lighting**
+- **Public templates**
+- **Thumbnail uploads**
+- **VR exports**
 
 ### Observed domain and transport source evidence
 

@@ -18,19 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Sales:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Margin:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Discount:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fulfillment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Market:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **B2B:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **POS:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Seller metrics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sales`, `Margin`, `Tax`, `Discount`, `Inventory`, `Fulfillment`, `Returns`, `Customer`, `Channel`, `Market`, `B2B`, `POS`, `Seller metrics`.
 
 ## 3. Filament 5 implementation
 
@@ -41,19 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `sales`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `margin`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `discount`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fulfillment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `market`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `b2b`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pos`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `seller-metrics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -76,23 +52,22 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-reporting-filament`](https://github.com/liberusoftware/module-ecommerce-reporting-filament) (`liberusoftware/ecommerce-reporting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/reporting.md) · [API plan](../api/reporting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Sales** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sales`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Margin** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `margin`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Discount** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `discount`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fulfillment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fulfillment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Market** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `market`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **B2B** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `b2b`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **POS** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pos`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Seller metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `seller metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sales**
+- **Margin**
+- **Tax**
+- **Discount**
+- **Inventory**
+- **Fulfillment**
+- **Returns**
+- **Customer**
+- **Channel**
+- **Market**
+- **B2B**
+- **POS**
+- **Seller metrics**
 
 ### Observed domain and transport source evidence
 

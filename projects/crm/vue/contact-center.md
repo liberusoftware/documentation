@@ -18,16 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Agent presence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capacity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Skills:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Supervisor views:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Whisper/barge policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quality review:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Workforce demand:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Queue SLA:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Overflow:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agent presence`, `Capacity`, `Skills`, `Routing`, `Supervisor views`, `Whisper/barge policy`, `Quality review`, `Workforce demand`, `Queue SLA`, `Overflow`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `agent-presence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `capacity`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `skills`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `routing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `supervisor-views`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `whisper-barge-policy`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `quality-review`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `workforce-demand`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `queue-sla`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `overflow`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-contact-center-vue-inertia`](https://github.com/liberusoftware/module-crm-contact-center-vue-inertia) (`@liberusoftware/module-crm-contact-center-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/contact-center.md) · [Core plan](../core/contact-center.md) · [API plan](../api/contact-center.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Agent presence** | Render `agent presence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Capacity** | Render `capacity` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Skills** | Render `skills` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Routing** | Render `routing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Supervisor views** | Render `supervisor views` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Whisper/barge policy** | Render `whisper/barge policy` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Quality review** | Render `quality review` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Workforce demand** | Render `workforce demand` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Queue SLA** | Render `queue sla` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Overflow** | Render `overflow` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agent presence**
+- **Capacity**
+- **Skills**
+- **Routing**
+- **Supervisor views**
+- **Whisper/barge policy**
+- **Quality review**
+- **Workforce demand**
+- **Queue SLA**
+- **Overflow**
 
 ### Observed domain and transport source evidence
 

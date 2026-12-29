@@ -66,17 +66,16 @@ Use [testing](../../../standards/TESTING.md), [API architecture](../../../archit
 | Capability Filament package | [`module-sap-controlling-filament`](https://github.com/liberusoftware/module-sap-controlling-filament) (`liberusoftware/sap-controlling-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/controlling.md) · [API plan](../api/controlling.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Cost/profit centers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost/profit centers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Internal orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `internal orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Planning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `planning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Variance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `variance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unit economics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unit economics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Profitability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `profitability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cost/profit centers**
+- **Internal orders**
+- **Allocation**
+- **Planning**
+- **Variance**
+- **Unit economics**
+- **Profitability**
 
 ### Observed domain and transport source evidence
 

@@ -19,11 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Square Payments API and Web Payments SDK tokenization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delayed capture, CompletePayment, CancelPayment, and Refunds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Square Cards on File and customer vaulting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Square Terminal API and in-person POS hardware bridge:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **HMAC-SHA256 webhook verification, Disputes API, and Payouts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Square Payments API and Web Payments SDK tokenization`, `Delayed capture, CompletePayment, CancelPayment, and Refunds`, `Square Cards on File and customer vaulting`, `Square Terminal API and in-person POS hardware bridge`, `HMAC-SHA256 webhook verification, Disputes API, and Payouts`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,11 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `square-payments-api-and-web-payments-sdk-tokenization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delayed-capture-completepayment-cancelpayment-and-refunds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `square-cards-on-file-and-customer-vaulting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `square-terminal-api-and-in-person-pos-hardware-bridge`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hmac-sha256-webhook-verification-disputes-api-and-payouts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -54,15 +46,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/payment-square.md) · [API plan](../api/payment-square.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Square Payments API and Web Payments SDK tokenization** | Expose a focused Livewire 4 component and namespaced Blade default view for `square payments api and web payments sdk tokenization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delayed capture, CompletePayment, CancelPayment, and Refunds** | Expose a focused Livewire 4 component and namespaced Blade default view for `delayed capture, completepayment, cancelpayment, and refunds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Square Cards on File and customer vaulting** | Expose a focused Livewire 4 component and namespaced Blade default view for `square cards on file and customer vaulting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Square Terminal API and in-person POS hardware bridge** | Expose a focused Livewire 4 component and namespaced Blade default view for `square terminal api and in-person pos hardware bridge` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **HMAC-SHA256 webhook verification, Disputes API, and Payouts** | Expose a focused Livewire 4 component and namespaced Blade default view for `hmac-sha256 webhook verification, disputes api, and payouts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Square Payments API and Web Payments SDK tokenization**
+- **Delayed capture, CompletePayment, CancelPayment, and Refunds**
+- **Square Cards on File and customer vaulting**
+- **Square Terminal API and in-person POS hardware bridge**
+- **HMAC-SHA256 webhook verification, Disputes API, and Payouts**
 
 ### Observed domain and transport source evidence
 

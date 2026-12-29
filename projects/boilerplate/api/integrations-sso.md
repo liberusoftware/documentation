@@ -16,7 +16,7 @@ This optional API presentation package exposes approved HTTP operations for the 
 
 The domain capability includes:
 
-- SSO Integrations
+- Integrations SSO
 
 Installation does not expose every capability automatically. The host application selects this package, API version, audiences, route groups, and operations in its API manifest.
 

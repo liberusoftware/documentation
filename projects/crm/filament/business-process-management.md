@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Guided stages:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Required steps/data:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Service processes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exception routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Process versioning:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guided stages`, `Required steps/data`, `Approvals`, `Validations`, `Service processes`, `Exception routing`, `Process versioning`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `guided-stages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `required-steps-data`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `service-processes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exception-routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `process-versioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-business-process-management-filament`](https://github.com/liberusoftware/module-crm-business-process-management-filament) (`liberusoftware/crm-business-process-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/business-process-management.md) · [API plan](../api/business-process-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Guided stages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `guided stages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Required steps/data** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `required steps/data`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Service processes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service processes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exception routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exception routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Process versioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `process versioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided stages**
+- **Required steps/data**
+- **Approvals**
+- **Validations**
+- **Service processes**
+- **Exception routing**
+- **Process versioning**
 
 ### Observed domain and transport source evidence
 

@@ -87,18 +87,16 @@ The Cms Contact Directory module owns cms contact directory domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **People/departments/contact records** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `people/departments/contact records`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Categories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `categories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Contact forms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `contact forms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Protected fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `protected fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Directory views** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `directory views`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **People/departments/contact records**
+- **Categories**
+- **Locations**
+- **Contact forms**
+- **Protected fields**
+- **Directory views**
 
 ### Technology delivery matrix
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Warranty terms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Registration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Claims:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Troubleshooting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Repair/replace/refund decisions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Providers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **History:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Warranty terms`, `Registration`, `Claims`, `Evidence`, `Troubleshooting`, `Repair/replace/refund decisions`, `Providers`, `History`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `warranty-terms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `registration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `claims`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `troubleshooting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `repair-replace-refund-decisions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `providers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/warranty-and-claims.md) · [API plan](../api/warranty-and-claims.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Warranty terms** | Expose a focused Livewire 4 component and namespaced Blade default view for `warranty terms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Registration** | Expose a focused Livewire 4 component and namespaced Blade default view for `registration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Claims** | Expose a focused Livewire 4 component and namespaced Blade default view for `claims` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Troubleshooting** | Expose a focused Livewire 4 component and namespaced Blade default view for `troubleshooting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Repair/replace/refund decisions** | Expose a focused Livewire 4 component and namespaced Blade default view for `repair/replace/refund decisions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Providers** | Expose a focused Livewire 4 component and namespaced Blade default view for `providers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **History** | Expose a focused Livewire 4 component and namespaced Blade default view for `history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Warranty terms**
+- **Registration**
+- **Claims**
+- **Evidence**
+- **Troubleshooting**
+- **Repair/replace/refund decisions**
+- **Providers**
+- **History**
 
 ### Observed domain and transport source evidence
 

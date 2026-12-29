@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Agency/client hierarchy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sub-accounts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delegated administration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Usage visibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Support access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Branding:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cross-account operations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Agency/client hierarchy`, `Sub-accounts`, `Delegated administration`, `Usage visibility`, `Support access`, `Branding`, `Cross-account operations`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `agency-client-hierarchy`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sub-accounts`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `delegated-administration`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `usage-visibility`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `support-access`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `branding`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cross-account-operations`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-agency-workspace-vue-inertia`](https://github.com/liberusoftware/module-crm-agency-workspace-vue-inertia) (`@liberusoftware/module-crm-agency-workspace-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/agency-workspace.md) · [Core plan](../core/agency-workspace.md) · [API plan](../api/agency-workspace.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Agency/client hierarchy** | Render `agency/client hierarchy` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sub-accounts** | Render `sub-accounts` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Delegated administration** | Render `delegated administration` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Usage visibility** | Render `usage visibility` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Support access** | Render `support access` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Branding** | Render `branding` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cross-account operations** | Render `cross-account operations` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Agency/client hierarchy**
+- **Sub-accounts**
+- **Delegated administration**
+- **Usage visibility**
+- **Support access**
+- **Branding**
+- **Cross-account operations**
 
 ### Observed domain and transport source evidence
 

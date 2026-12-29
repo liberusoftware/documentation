@@ -163,87 +163,27 @@ def upsert_block(text: str, start_marker: str, end_marker: str, block_body: str)
 
 
 def update_bullet_sections(text: str, labels: list[str], layer: str) -> str:
-    if len(labels) <= 1:
+    """Keep generated navigation concise; never invent feature-level UI behavior from a label."""
+    if not labels:
         return text
-    if layer == 'filament':
-        surf_lines = [
-            f'- **{label}:** resource/table/form/action or page behavior for this module\'s authorized workflow.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.'
-            for label in labels
-        ]
+    scope = ', '.join(f'`{safe(label)}`' for label in labels)
+    scope_lines = [f'- **Declared capability scope:** {scope}.']
+    evidence_lines = [
+        '- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.'
+    ]
+    for heading in ('## 2. Module-specific surfaces', '## 2. Module-specific interactions'):
         text = re.sub(
-            r'(## 2\. Module-specific surfaces\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
+            r'(' + re.escape(heading) + r'\n\n)(?:- \*\*[^\n]+\n)+',
+            lambda m: m.group(1) + '\n'.join(scope_lines) + '\n',
             text,
         )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer == 'livewire':
-        surf_lines = [
-            f'- **{label}:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.'
-            for label in labels
-        ]
-        text = re.sub(
-            r'(## 2\. Module-specific interactions\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
-            text,
-        )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer in ('react', 'vue'):
-        fw = 'React' if layer == 'react' else 'Vue'
-        surf_lines = [
-            f'- **{label}:** page, component, hook, form, and failure-state behavior for this module\'s authorized workflow.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: map the matching API query/action to a focused {fw} page, component, hook, or Inertia form.'
-            for label in labels
-        ]
-        text = re.sub(
-            r'(## 2\. Module-specific surfaces\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
-            text,
-        )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer == 'nuxt':
-        surf_lines = [
-            f'- **{label}:** page/component/composable/API-action behavior for this module\'s authorized workflow.'
-            for label in labels
-        ]
-        cap_lines = [
-            f'- `{re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")}`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.'
-            for label in labels
-        ]
-        text = re.sub(
-            r'(## 2\. Module-specific surfaces\n\n)(?:- \*\*[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(surf_lines) + '\n',
-            text,
-        )
-        text = re.sub(
-            r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
-            lambda m: m.group(1) + '\n'.join(cap_lines) + '\n',
-            text,
-        )
-    elif layer == 'api':
-        api_lines = [f'- {label}' for label in labels]
+    text = re.sub(
+        r'(### Capability mapping\n\n)(?:- `[^`]+`:[^\n]+\n)+',
+        lambda m: m.group(1) + '\n'.join(evidence_lines) + '\n',
+        text,
+    )
+    if layer == 'api':
+        api_lines = [f'- {safe(label)}' for label in labels]
         text = re.sub(
             r'(The domain capability includes:\n\n)(?:- [^\n]+\n)+',
             lambda m: m.group(1) + '\n'.join(api_lines) + '\n',
@@ -259,6 +199,16 @@ def format_skel(skel: dict | None, fallback_name: str) -> str:
         return f'`{skel["repository"]}` (`{skel["intendedPackageIdentity"]}`)'
     return f'`{fallback_name}`'
 
+
+def repository_implementation_status(inventory: dict, family: str, repository: str) -> str:
+    family_inventory = inventory.get(family, {})
+    if repository in family_inventory.get('readme_only_repositories', []):
+        return 'README-only provisioned shell; no product source tree was present in the inspected default-branch root.'
+    if repository in family_inventory.get('source_scaffold_repositories', []):
+        if family in ('laravel-rust', 'laravel-go'):
+            return 'Shared Boilerplate source scaffold exists; this is not product-specific module implementation evidence.'
+        return 'Host application scaffold exists; product-specific capability implementation remains unverified.'
+    return 'No matching repository was verified in the source inventory; treat the host as unprovisioned until confirmed.'
 
 def render_source_evidence_block(
     ev: dict,
@@ -317,6 +267,7 @@ def main():
     skeletons_raw = json.loads((ROOT / 'architecture/module-skeleton-repositories.json').read_text())['repositories']
     skeleton_lookup = {(r['capabilityKey'], r['presentation']): r for r in skeletons_raw}
     nextjs_groups = json.loads((ROOT / 'architecture/nextjs-adapter-plans.json').read_text()).get('groups', {})
+    host_inventory = json.loads((ROOT / 'architecture/technology-implementation-status.json').read_text())['project_host_families']
 
     files_updated = 0
 
@@ -356,17 +307,12 @@ def main():
                 feat_lines = [
                     '## Cross-technology implementation plan and feature matrix',
                     '',
-                    'Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module\'s persistence.',
+                    'The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.',
                     '',
-                    '### Feature and domain aspect breakdown',
+                    '### Declared feature scope',
                     '',
-                    '| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |',
-                    '| --- | --- | --- |',
                 ]
-                for lbl in labels:
-                    feat_lines.append(
-                        f'| **{safe(lbl)}** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `{safe(lbl.lower())}`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |'
-                    )
+                feat_lines.extend(f'- **{safe(lbl)}**' for lbl in labels)
                 feat_lines += [
                     '',
                     '### Technology delivery matrix',
@@ -397,18 +343,16 @@ def main():
             core_path = ROOT / 'projects' / project / 'core' / f'{stem}.md'
             if core_path.exists() and '<!-- documentation-kind: source-index -->' not in core_path.read_text():
                 core_lines = [
-                    '## Module features, domain aspects, and source architecture',
+                    '## Module-specific implementation evidence',
                     '',
-                    '### Feature and domain aspect implementation matrix',
+                    'This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.',
                     '',
-                    '| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |',
-                    '| --- | --- | --- |',
+                    'Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.',
+                    '',
+                    '### Declared capability scope',
+                    '',
                 ]
-                for lbl in labels:
-                    core_lines.append(
-                        f'| **{safe(lbl)}** | Model `{safe(lbl.lower())}` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |'
-                    )
-                core_lines += ['']
+                core_lines.extend(f'- **{safe(lbl)}**' for lbl in labels)
                 core_lines += render_source_evidence_block(
                     ev, include_routes=False, extra_title='migration', extra_links=ev['migrations']
                 )
@@ -432,15 +376,15 @@ def main():
                     api_extra = [
                         '## Product API backend and feature-to-operation plan',
                         '',
-                        f'This API contract is composed into [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (Laravel PHP), or served with `/api/v1` parity by the compiled Go (`project-{slug}-laravel-go`) and Rust (`project-{slug}-laravel-rust`) backends ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)) to serve [`project-{slug}-next-react`](https://github.com/liberusoftware/project-{slug}-next-react), [`project-{slug}-nuxt-vue`](https://github.com/liberusoftware/project-{slug}-nuxt-vue), [`project-{slug}-mobile-react`](https://github.com/liberusoftware/project-{slug}-mobile-react), [`project-{slug}-mobile-flutter`](https://github.com/liberusoftware/project-{slug}-mobile-flutter), [`project-{slug}-dart-mobile`](https://github.com/liberusoftware/project-{slug}-dart-mobile), and [`project-{slug}-dart-desktop`](https://github.com/liberusoftware/project-{slug}-dart-desktop).',
+                        f'This API contract is composed into [project-{slug}-laravel-api](https://github.com/liberusoftware/project-{slug}-laravel-api) (Laravel PHP), or served with /api/v1 parity by the compiled Go and Rust hosts ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md)).',
                         '',
-                        '| Feature / aspect | HTTP query and command contract | DTO projection, concurrency & error semantics |',
-                        '| --- | --- | --- |',
+                        '### Declared API capability scope',
+                        '',
+                        'These labels are domain scope only. Define concrete operations, paths, DTO fields, permissions and concurrency behavior from observed source or a separately approved proposal.',
+                        '',
                     ]
-                    for lbl in labels:
-                        api_extra.append(
-                            f'| **{safe(lbl)}** | Expose workspace-scoped read query and explicit command endpoint for `{safe(lbl.lower())}` delegating to the core domain owner. | Audience-safe `snake_case` DTO allowlist; `Idempotency-Key` and revision preconditions (`If-Match`) for mutations; RFC 9457 Problem Details errors. |'
-                        )
+                    api_extra.extend(f'- {safe(lbl)}' for lbl in labels)
+                    api_extra += ['']
                     updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(api_extra))
                 if updated != orig:
                     api_path.write_text(updated)
@@ -460,15 +404,12 @@ def main():
                     f'| Capability Filament package | {sk_fil} | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |',
                     f'| Authoritative domain owner | [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Domain actions, queries, policies, and persistence |',
                     '',
-                    '### Filament 5 feature and surface matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    fil_lines.append(
-                        f'| **{safe(lbl)}** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `{safe(lbl.lower())}`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |'
-                    )
+                    fil_lines.append(f'- **{safe(lbl)}**')
                 fil_lines += ['']
                 fil_lines += render_source_evidence_block(
                     ev, include_routes=False, extra_title='Filament class', extra_links=ev['filament_links']
@@ -492,15 +433,12 @@ def main():
                     f'| Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |',
                     f'| Authoritative domain owner | [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Domain actions, queries, policies, and persistence |',
                     '',
-                    '### Livewire 4 feature and component matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    lw_lines.append(
-                        f'| **{safe(lbl)}** | Expose a focused Livewire 4 component and namespaced Blade default view for `{safe(lbl.lower())}` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |'
-                    )
+                    lw_lines.append(f'- **{safe(lbl)}**')
                 lw_lines += ['']
                 lw_lines += render_source_evidence_block(
                     ev, include_routes=False, extra_title='Livewire / view', extra_links=ev['livewire_links']
@@ -526,15 +464,12 @@ def main():
                     f'| Capability React Inertia module skeleton | {sk_react} | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |',
                     f'| Shared React reuse | [Next.js plan](../nextjs/{stem}.md) · [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |',
                     '',
-                    '### React 19.2 + Inertia 3 feature and component matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    react_lines.append(
-                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |'
-                    )
+                    react_lines.append(f'- **{safe(lbl)}**')
                 react_lines += ['']
                 react_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(react_lines))
@@ -558,15 +493,12 @@ def main():
                     f'| Capability Vue Inertia module skeleton | {sk_vue} | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |',
                     f'| Shared Vue reuse | [Nuxt plan](../nuxt/{stem}.md) · [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |',
                     '',
-                    '### Vue 3 + Inertia 3 feature and component matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    vue_lines.append(
-                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |'
-                    )
+                    vue_lines.append(f'- **{safe(lbl)}**')
                 vue_lines += ['']
                 vue_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(vue_lines))
@@ -588,15 +520,12 @@ def main():
                     f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                     f'| Capability Nuxt module skeleton | {sk_nuxt} | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |',
                     '',
-                    '### Nuxt 4 feature, SSR, and API integration matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    nuxt_lines.append(
-                        f'| **{safe(lbl)}** | Expose composable and Vue 3 component for `{safe(lbl.lower())}` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/{stem}.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-{slug}-laravel-api`. |'
-                    )
+                    nuxt_lines.append(f'- **{safe(lbl)}**')
                 nuxt_lines += ['']
                 nuxt_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(nuxt_lines))
@@ -620,15 +549,12 @@ def main():
                         f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                         f'| Capability Next.js module skeleton | {sk_next} | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |',
                         '',
-                        '### Next.js feature and component matrix',
+                        '### Declared capability scope',
                         '',
-                        '| Feature / aspect | Server & Client Component boundary | API transport, caching & recovery contract |',
-                        '| --- | --- | --- |',
+                        'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                     ]
                     for lbl in labels:
-                        next_lines.append(
-                            f'| **{safe(lbl)}** | Server Component fetches authorized `{safe(lbl.lower())}` DTOs; Client Component (`\'use client\'`) handles interaction, focus, and form state. | Call `project-{slug}-laravel-api` with `cache: \'no-store\'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |'
-                        )
+                        next_lines.append(f'- **{safe(lbl)}**')
                     updated = upsert_block(orig, LAYER_START, LAYER_END, '\n'.join(next_lines))
                     if updated != orig:
                         next_path.write_text(updated)
@@ -649,15 +575,12 @@ def main():
                     f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                     f'| Capability React Native module skeleton | {sk_rn} | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |',
                     '',
-                    '### React Native + Expo feature and mobile screen matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    rn_lines.append(
-                        f'| **{safe(lbl)}** | Progressive mobile list/detail/sheet flow for `{safe(lbl.lower())}` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-{slug}-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |'
-                    )
+                    rn_lines.append(f'- **{safe(lbl)}**')
                 rn_lines += ['']
                 rn_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(orig, LAYER_START, LAYER_END, '\n'.join(rn_lines))
@@ -683,20 +606,72 @@ def main():
                     f'| Dart desktop (`Linux` / `macOS` / `Windows`) | [`project-{slug}-dart-desktop`](https://github.com/liberusoftware/project-{slug}-dart-desktop) | {sk_dd} | [dart-desktop.md](../../wayfinders/dart-desktop.md) · [DART.md](../../../guides/presentation/DART.md) · [catalog](../../../modules/skeletons/dart-desktop.md) |',
                     f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | [API plan](../api/{stem}.md) · [Core plan](../core/{stem}.md) | [LARAVEL-API-BACKENDS.md](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md) |',
                     '',
-                    '### Feature and aspect matrix across mobile and desktop hosts',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Mobile touch & adaptive widgets (`-mobile-flutter`, `-dart-mobile`) | Desktop windowed, keyboard & export workflows (`-dart-desktop`) | Typed Dart DTO, repository & offline/conflict recovery |',
-                    '| --- | --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    fl_lines.append(
-                        f'| **{safe(lbl)}** | Adaptive mobile cards/sheets for `{safe(lbl.lower())}` with safe areas, semantic labels, platform back navigation, and foreground state refresh. | Resizable desktop split-pane/table workspace for `{safe(lbl.lower())}` with keyboard focus traversal, shortcuts, multi-window draft safety, and authorized print/export. | Checked Dart `fromJson` DTOs over `project-{slug}-laravel-api`; platform-secure token storage, account-isolated draft queues, and idempotent retry/conflict handling. |'
-                    )
+                    fl_lines.append(f'- **{safe(lbl)}**')
                 fl_lines += ['']
                 fl_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(orig, LAYER_START, LAYER_END, '\n'.join(fl_lines))
                 if updated != orig:
                     fl_path.write_text(updated)
+                    files_updated += 1
+
+            # 12. Rust, Go, Dart Desktop and Dart Mobile evidence plans
+            adapter_specs = [
+                ('laravel-rust', 'Laravel Rust', f'project-{slug}-laravel-rust', sk_rust,
+                 'Axum/Tokio/SQLx backend; publish the approved OpenAPI /api/v1 contract and reuse only supported presentation boundaries.'),
+                ('laravel-go', 'Laravel Go', f'project-{slug}-laravel-go', sk_go,
+                 'net/http/Chi/pgx backend; publish the approved OpenAPI /api/v1 contract and reuse only supported presentation boundaries.'),
+                ('dart-desktop', 'Dart Desktop', f'project-{slug}-dart-desktop', sk_dd,
+                 'Linux/macOS/Windows native client; consume typed API contracts and keep platform storage, lifecycle, keyboard/focus, files and printing in the desktop host.'),
+                ('dart-mobile', 'Dart Mobile', f'project-{slug}-dart-mobile', sk_dm,
+                 'iOS/Android native client; consume typed API contracts and keep secure storage, lifecycle, permissions, deep links and offline recovery in the mobile host.'),
+            ]
+            for layer, display, host_repository, skeleton_reference, boundary in adapter_specs:
+                adapter_path = ROOT / 'projects' / project / layer / f'{stem}.md'
+                adapter_path.parent.mkdir(parents=True, exist_ok=True)
+                if adapter_path.exists() and '<!-- documentation-kind: source-index -->' in adapter_path.read_text():
+                    continue
+                original = adapter_path.read_text() if adapter_path.exists() else f'# {title} — {display} adapter\n'
+                host_status = repository_implementation_status(host_inventory, layer, host_repository)
+                adapter_lines = [
+                    '## Source-backed domain contract and adapter status',
+                    '',
+                    f'**Domain module:** `{domain_mod}`',
+                    f'**Host repository:** [`{host_repository}`](https://github.com/liberusoftware/{host_repository})',
+                    f'**Capability module package:** {skeleton_reference}',
+                    f'**Host source status:** {host_status}',
+                    '',
+                    'The domain evidence below is observed in the pinned Laravel/PHP source mapping. It defines the behavior the adapter must preserve; it does not claim that this Rust, Go or Dart adapter already implements that behavior.',
+                    '',
+                    '### Declared capability scope',
+                    '',
+                ]
+                adapter_lines.extend(f'- **{safe(label)}**' for label in labels)
+                adapter_lines += [
+                    '',
+                    '### Adapter boundary',
+                    '',
+                    boundary,
+                    '',
+                    'Do not infer routes, DTO fields, database tables, screens or state transitions from the capability label. Derive transport fields from the versioned API schema and map only to observed domain actions, queries, policies and invariants. Where the source mapping has no evidence, record a proposed design separately and label it as proposed.',
+                    '',
+                    '### Required implementation and verification evidence',
+                    '',
+                    '- Pin the host and capability-module repository commit SHAs and list concrete source entry points.',
+                    '- Record request/response DTOs, validation, authorization, tenant context, idempotency, concurrency and error mappings.',
+                    '- Link capability-specific handlers/screens, repositories/services and tests; a manifest, registration constant or generated README is not implementation evidence.',
+                    '- Demonstrate contract, authorization, tenant-isolation, failure/retry, migration and end-to-end tests, with successful build/test logs.',
+                    '- Document configuration, secrets, observability, deployment, rollback and supported platform/runtime versions.',
+                    '',
+                ]
+                adapter_lines += render_source_evidence_block(ev, include_routes=(layer in ('laravel-rust', 'laravel-go')))
+                updated = upsert_block(original, LAYER_START, LAYER_END, '\n'.join(adapter_lines))
+                if updated != original:
+                    adapter_path.write_text(updated)
                     files_updated += 1
 
     print(f'Enriched {files_updated} module documents across all technologies and projects.')

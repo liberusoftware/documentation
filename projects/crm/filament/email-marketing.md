@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Drag-and-drop and code templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Personalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dynamic content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Test sends:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inbox previews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deliverability controls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scheduling:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Throttling:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Analytics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Drag-and-drop and code templates`, `Personalization`, `Dynamic content`, `Test sends`, `Inbox previews`, `Deliverability controls`, `Scheduling`, `Throttling`, `Analytics`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `drag-and-drop-and-code-templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `personalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dynamic-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `test-sends`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inbox-previews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deliverability-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scheduling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `throttling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `analytics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-email-marketing-filament`](https://github.com/liberusoftware/module-crm-email-marketing-filament) (`liberusoftware/crm-email-marketing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/email-marketing.md) · [API plan](../api/email-marketing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Drag-and-drop and code templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drag-and-drop and code templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Personalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `personalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dynamic content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dynamic content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Test sends** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `test sends`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inbox previews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inbox previews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deliverability controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deliverability controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scheduling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scheduling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Throttling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `throttling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Analytics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `analytics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Drag-and-drop and code templates**
+- **Personalization**
+- **Dynamic content**
+- **Test sends**
+- **Inbox previews**
+- **Deliverability controls**
+- **Scheduling**
+- **Throttling**
+- **Analytics**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Date/amount rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Draft/automatic generation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exceptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Expiry:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **History:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Templates`, `Schedules`, `Date/amount rules`, `Approval`, `Draft/automatic generation`, `Exceptions`, `Expiry`, `History`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `date-amount-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `draft-automatic-generation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exceptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `expiry`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/recurring-transactions.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-recurring-transactions-nuxt`](https://github.com/liberusoftware/module-accounting-recurring-transactions-nuxt) (`@liberusoftware/module-accounting-recurring-transactions-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Schedules** | Expose composable and Vue 3 component for `schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Date/amount rules** | Expose composable and Vue 3 component for `date/amount rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approval** | Expose composable and Vue 3 component for `approval` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Draft/automatic generation** | Expose composable and Vue 3 component for `draft/automatic generation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Exceptions** | Expose composable and Vue 3 component for `exceptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Expiry** | Expose composable and Vue 3 component for `expiry` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **History** | Expose composable and Vue 3 component for `history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/recurring-transactions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Templates**
+- **Schedules**
+- **Date/amount rules**
+- **Approval**
+- **Draft/automatic generation**
+- **Exceptions**
+- **Expiry**
+- **History**
 
 ### Observed domain and transport source evidence
 

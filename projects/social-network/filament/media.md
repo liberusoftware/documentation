@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Images:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Video:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audio:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Files:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Processing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alt text:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Captions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rights:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Images`, `Video`, `Audio`, `Files`, `Processing`, `Alt text`, `Captions`, `Rights`, `Delivery`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `images`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `video`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audio`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `files`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `processing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alt-text`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `captions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rights`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-social-network-media-filament`](https://github.com/liberusoftware/module-social-network-media-filament) (`liberusoftware/social-network-media-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/media.md) · [API plan](../api/media.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Images** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `images`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Video** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `video`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audio** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audio`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Files** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `files`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Processing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `processing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alt text** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alt text`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Captions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `captions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rights** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rights`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Images**
+- **Video**
+- **Audio**
+- **Files**
+- **Processing**
+- **Alt text**
+- **Captions**
+- **Rights**
+- **Delivery**
 
 ### Observed domain and transport source evidence
 

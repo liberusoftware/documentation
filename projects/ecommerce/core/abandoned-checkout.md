@@ -12,51 +12,63 @@
 
 This package is the authoritative, provider-neutral implementation of Abandoned Checkout. It owns domain behavior and data; optional API, Filament, Livewire, React, Vue, and Nuxt packages translate its public contracts for their surfaces.
 
-## Domain-driven implementation plan
+## Capability-specific domain design
 
-- Model the capability with small aggregates, entities, value objects, enums, domain services, and explicit lifecycle states. Enforce invariants inside the domain boundary and keep invalid transitions impossible or rejected with typed exceptions.
-- Implement one application action per meaningful mutation/use case and purpose-built query/read-model classes for reads. Use typed immutable DTOs and stable identifiers at public boundaries; use repositories only where persistence abstraction adds value.
-- Publish past-tense domain events after a successful local transaction. Use an outbox/inbox, idempotent handlers, sagas, or compensating actions for cross-module and distributed work; never mutate another module's private tables.
+**Evidence status:** The indexed source scan did not match dedicated implementation files for this module spelling. The following is a proposed design to validate against the Ecommerce application tree before implementation; it is not a claim about deployed tables or existing runtime behavior.
 
-## Laravel and persistence plan
+### Lifecycle and invariants
 
-- Use PHP 8.5 strict types, PSR-compatible names, constructor injection, Laravel contracts, service providers, configuration, policies, validation, and route-independent application services. Format with the repository's Pint rules and keep static analysis clean.
-- Keep Eloquent models as persistence mappings, not domain aggregates or API resources. The module owns migrations, constraints, indexes, casts, factories, seeders, retention, export, deletion, and upgrade behavior. Released migrations are immutable; production-safe follow-up migrations document locks, backfills, deployment order, and rollback limits.
-- Queue work that exceeds the request budget or depends on external systems. Jobs carry authorized tenant/actor context, have explicit retry/backoff/timeout/idempotency rules, and emit structured logs, metrics, traces, correlation IDs, and operator-visible failure state.
+A checkout recovery candidate is created only when a checkout has a stable customer/session reference and a recoverable cart snapshot. Suggested states are `eligible`, `suppressed`, `scheduled`, `sent`, `converted`, `expired` and `cancelled`. State changes must be timestamped and attributable. A converted, expired or cancelled candidate cannot be scheduled again without a new eligibility decision. Consent withdrawal and suppression rules take precedence over reminder scheduling.
 
-## Security and user outcomes
+### Proposed persistence boundary
 
-- Apply policies consistently to HTTP, UI, console, queue, export, search, notification, and bulk paths. Enforce tenant/team/resource ownership, field sensitivity, consent, entitlement, and break-glass auditing; scopes never override domain authorization.
-- Treat imports, files, webhooks, provider responses, and user input as untrusted. Redact credentials and protected data from logs, exceptions, events, snapshots, metrics, and test artifacts.
-- Make normal workflows understandable for SMEs and personal users: actionable validation, safe defaults, reversible or previewable operations, clear status and recovery guidance, localization/timezone/currency support where relevant, accessibility in adapters, low operational overhead, and export/retention controls.
+| Record | Proposed fields | Integrity requirements |
+| --- | --- | --- |
+| `abandoned_checkouts` | id, tenant_id, cart_id, customer_id nullable, session_fingerprint, currency, subtotal_minor, expires_at, state, version, created_at, updated_at | Unique tenant/cart or tenant/session identity; no raw payment credentials; tenant-scoped foreign keys and indexes for due-state scans. |
+| `checkout_recovery_attempts` | id, abandoned_checkout_id, channel, template_version, scheduled_at, attempted_at nullable, provider_reference nullable, status, failure_code nullable | One idempotent attempt per checkout/channel/schedule window; redact provider payloads. |
+| `checkout_suppressions` | id, tenant_id, subject_key, reason, source, effective_at, expires_at nullable | Enforce active suppression before any dispatch; retain consent/source evidence. |
+| `checkout_attributions` | id, abandoned_checkout_id, recovery_attempt_id, order_id nullable, attributed_minor nullable, currency, attribution_rule_version | Unique conversion attribution per declared rule/window; immutable rule version. |
 
-## Public boundary and adapters
+The names and columns above are design proposals only. Confirm the application's actual cart/order ownership, privacy retention and currency conventions before creating migrations.
 
-Expose only stable contracts, actions, queries, events, resource data, and capability metadata needed by consumers. Keep provider SDKs, credentials, webhook mappings, and provider identifiers in separate adapter packages. Presentation packages may add validation at their boundary, but the core revalidates invariants and authorization and remains free of presentation dependencies.
+### Commands, queries and events
 
-## Verification and delivery plan
+| Contract | Responsibility | Transaction/retry rule |
+| --- | --- | --- |
+| `CaptureAbandonedCheckout` | Snapshot eligible checkout metadata after inactivity/abandonment criteria are met | Idempotent by tenant + cart/session + eligibility window. |
+| `ScheduleRecoveryAttempt` | Check consent, suppression, expiry and channel eligibility before scheduling | Persist attempt and outbox record atomically. |
+| `RecordRecoveryDelivery` | Record provider accepted/delivered/failed response | Deduplicate by provider reference and attempt ID. |
+| `SuppressCheckoutRecovery` | Apply unsubscribe, consent withdrawal or operator suppression | Cancel unsent work in the same tenant scope. |
+| `AttributeRecoveredOrder` | Associate a qualifying order with a recovery attempt | Use an explicit attribution window and versioned rule. |
+| `ListRecoverableCheckouts` | Return authorized operational projection | Tenant-scoped pagination; never expose session fingerprints or private contact data by default. |
 
-- Use unit tests for value objects, entities, aggregates, policies, and pure rules; feature/integration tests for actions, persistence, validation, tenancy, events, jobs, commands, migrations, upgrades, and recovery; and shared contract tests for adapters.
-- Add architecture tests for forbidden App classes, private cross-module access, provider leakage, presentation dependencies, and dependency cycles. Test empty installs, supported upgrades, rollback policy, representative host composition, and compatibility across the declared Laravel/PHP/database matrix.
-- Run the independent repository's Pest 5 suite through Composer scripts and the shared package testbench. Generate meaningful coverage, static-analysis, security, documentation/link, and performance evidence; coverage complements risk-based assertions and never replaces them.
-- Release with Composer metadata, module manifest, service provider, changelog, migration notes, README, compatibility matrix, runbook, and safe install/enable/disable/upgrade/uninstall behavior. Disabling or removal never silently deletes user data.
+Proposed events: `CheckoutRecoveryEligible`, `CheckoutRecoveryScheduled`, `CheckoutRecoveryDispatched`, `CheckoutRecoverySuppressed`, and `CheckoutRecoveryConverted`. Publish after the owning transaction through the outbox; consumers must be idempotent.
+
+### Security, privacy and retention
+
+Do not persist card numbers, CVV, payment tokens or full checkout URLs. Store only the minimum customer/session reference needed for recovery and apply tenant-specific retention and deletion rules. Recovery URLs must be random, single-purpose, short-lived, revocable and excluded from logs/analytics. Re-check consent and suppression immediately before dispatch, not only at scheduling time.
+
+### Acceptance evidence
+
+Before calling this implemented, verify actual source ownership, schema constraints, consent semantics, dispatch provider contracts, idempotent retries, conversion attribution, tenant isolation, deletion/retention, and reconciliation of provider timeouts. Link concrete migrations, actions, policies, routes and tests when discovered.
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Cart/checkout state** | Model `cart/checkout state` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Consent-aware reminders** | Model `consent-aware reminders` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Recovery links** | Model `recovery links` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Incentives** | Model `incentives` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Suppression** | Model `suppression` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Attribution** | Model `attribution` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Expiry** | Model `expiry` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Conversion reporting** | Model `conversion reporting` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Cart/checkout state**
+- **Consent-aware reminders**
+- **Recovery links**
+- **Incentives**
+- **Suppression**
+- **Attribution**
+- **Expiry**
+- **Conversion reporting**
 ### Observed domain and transport source evidence
 
 No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.

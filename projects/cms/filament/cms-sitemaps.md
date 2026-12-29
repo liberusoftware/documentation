@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Site/type/locale-aware indexes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exclusions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Images/video/news extensions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Chunking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cache:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Search-engine notification adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Site/type/locale-aware indexes`, `Exclusions`, `Images/video/news extensions`, `Chunking`, `Cache`, `Search-engine notification adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `site-type-locale-aware-indexes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exclusions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `images-video-news-extensions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `chunking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cache`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `search-engine-notification-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-sitemaps-filament`](https://github.com/liberusoftware/module-cms-sitemaps-filament) (`liberusoftware/cms-sitemaps-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-sitemaps.md) · [API plan](../api/cms-sitemaps.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Site/type/locale-aware indexes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `site/type/locale-aware indexes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exclusions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exclusions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Images/video/news extensions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `images/video/news extensions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Chunking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chunking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cache** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cache`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Search-engine notification adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `search-engine notification adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site/type/locale-aware indexes**
+- **Exclusions**
+- **Images/video/news extensions**
+- **Chunking**
+- **Cache**
+- **Search-engine notification adapters**
 
 ### Observed domain and transport source evidence
 

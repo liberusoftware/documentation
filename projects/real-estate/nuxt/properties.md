@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Address/location:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Units:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Characteristics:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tenure:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Utilities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Features:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **History:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Keys:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Address/location`, `Units`, `Characteristics`, `Tenure`, `Utilities`, `Features`, `Status`, `History`, `Keys`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `address-location`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `units`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `characteristics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tenure`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `utilities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `features`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `keys`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) (or `/api/v1` parity on `project-real-estate-laravel-go` / `project-real-estate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/properties.md)) |
 | Capability Nuxt module skeleton | [`module-real-estate-properties-nuxt`](https://github.com/liberusoftware/module-real-estate-properties-nuxt) (`@liberusoftware/module-real-estate-properties-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Address/location** | Expose composable and Vue 3 component for `address/location` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Units** | Expose composable and Vue 3 component for `units` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Characteristics** | Expose composable and Vue 3 component for `characteristics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Tenure** | Expose composable and Vue 3 component for `tenure` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Utilities** | Expose composable and Vue 3 component for `utilities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Features** | Expose composable and Vue 3 component for `features` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Status** | Expose composable and Vue 3 component for `status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **History** | Expose composable and Vue 3 component for `history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Keys** | Expose composable and Vue 3 component for `keys` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/properties.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Address/location**
+- **Units**
+- **Characteristics**
+- **Tenure**
+- **Utilities**
+- **Features**
+- **Status**
+- **History**
+- **Keys**
 
 ### Observed domain and transport source evidence
 

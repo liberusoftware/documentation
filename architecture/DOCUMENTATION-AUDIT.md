@@ -1,238 +1,63 @@
-{
-  "projects": {
-    "accounting": {
-      "core": 241,
-      "api": 241,
-      "filament": 241,
-      "livewire": 241,
-      "react": 241,
-      "vue": 241,
-      "nuxt": 241,
-      "nextjs": 241,
-      "react-native": 241,
-      "flutter": 241,
-      "features": 241,
-      "task_guides": 241
-    },
-    "automation": {
-      "core": 57,
-      "api": 57,
-      "filament": 57,
-      "livewire": 57,
-      "react": 57,
-      "vue": 57,
-      "nuxt": 57,
-      "nextjs": 57,
-      "react-native": 57,
-      "flutter": 57,
-      "features": 57,
-      "task_guides": 57
-    },
-    "billing": {
-      "core": 82,
-      "api": 82,
-      "filament": 82,
-      "livewire": 82,
-      "react": 82,
-      "vue": 82,
-      "nuxt": 82,
-      "nextjs": 82,
-      "react-native": 82,
-      "flutter": 82,
-      "features": 82,
-      "task_guides": 82
-    },
-    "boilerplate": {
-      "core": 68,
-      "api": 68,
-      "filament": 68,
-      "livewire": 68,
-      "react": 68,
-      "vue": 68,
-      "nuxt": 68,
-      "nextjs": 68,
-      "react-native": 68,
-      "flutter": 68,
-      "features": 56,
-      "task_guides": 68
-    },
-    "browser-game": {
-      "core": 61,
-      "api": 61,
-      "filament": 61,
-      "livewire": 61,
-      "react": 61,
-      "vue": 61,
-      "nuxt": 61,
-      "nextjs": 61,
-      "react-native": 61,
-      "flutter": 61,
-      "features": 61,
-      "task_guides": 61
-    },
-    "cms": {
-      "core": 249,
-      "api": 249,
-      "filament": 249,
-      "livewire": 249,
-      "react": 249,
-      "vue": 249,
-      "nuxt": 249,
-      "nextjs": 249,
-      "react-native": 249,
-      "flutter": 249,
-      "features": 249,
-      "task_guides": 249
-    },
-    "control-panel": {
-      "core": 61,
-      "api": 61,
-      "filament": 61,
-      "livewire": 61,
-      "react": 61,
-      "vue": 61,
-      "nuxt": 61,
-      "nextjs": 61,
-      "react-native": 61,
-      "flutter": 61,
-      "features": 61,
-      "task_guides": 61
-    },
-    "crm": {
-      "core": 218,
-      "api": 218,
-      "filament": 218,
-      "livewire": 218,
-      "react": 218,
-      "vue": 218,
-      "nuxt": 218,
-      "nextjs": 218,
-      "react-native": 218,
-      "flutter": 218,
-      "features": 218,
-      "task_guides": 218
-    },
-    "ecommerce": {
-      "core": 108,
-      "api": 108,
-      "filament": 108,
-      "livewire": 108,
-      "react": 108,
-      "vue": 108,
-      "nuxt": 108,
-      "nextjs": 108,
-      "react-native": 108,
-      "flutter": 108,
-      "features": 108,
-      "task_guides": 108
-    },
-    "genealogy": {
-      "core": 62,
-      "api": 62,
-      "filament": 62,
-      "livewire": 62,
-      "react": 62,
-      "vue": 62,
-      "nuxt": 62,
-      "nextjs": 62,
-      "react-native": 62,
-      "flutter": 62,
-      "features": 62,
-      "task_guides": 62
-    },
-    "liberu": {
-      "core": 4,
-      "api": 4,
-      "filament": 4,
-      "livewire": 4,
-      "react": 4,
-      "vue": 4,
-      "nuxt": 4,
-      "nextjs": 4,
-      "react-native": 4,
-      "flutter": 4,
-      "features": 4,
-      "task_guides": 4
-    },
-    "maintenance": {
-      "core": 60,
-      "api": 60,
-      "filament": 60,
-      "livewire": 60,
-      "react": 60,
-      "vue": 60,
-      "nuxt": 60,
-      "nextjs": 60,
-      "react-native": 60,
-      "flutter": 60,
-      "features": 60,
-      "task_guides": 60
-    },
-    "music": {
-      "core": 22,
-      "api": 22,
-      "filament": 22,
-      "livewire": 22,
-      "react": 22,
-      "vue": 22,
-      "nuxt": 22,
-      "nextjs": 22,
-      "react-native": 22,
-      "flutter": 22,
-      "features": 22,
-      "task_guides": 22
-    },
-    "real-estate": {
-      "core": 65,
-      "api": 65,
-      "filament": 65,
-      "livewire": 65,
-      "react": 65,
-      "vue": 65,
-      "nuxt": 65,
-      "nextjs": 65,
-      "react-native": 65,
-      "flutter": 65,
-      "features": 65,
-      "task_guides": 65
-    },
-    "sap": {
-      "core": 16,
-      "api": 16,
-      "filament": 16,
-      "livewire": 16,
-      "react": 16,
-      "vue": 16,
-      "nuxt": 16,
-      "nextjs": 16,
-      "react-native": 16,
-      "flutter": 16,
-      "features": 16,
-      "task_guides": 16
-    },
-    "social-network": {
-      "core": 59,
-      "api": 59,
-      "filament": 59,
-      "livewire": 59,
-      "react": 59,
-      "vue": 59,
-      "nuxt": 59,
-      "nextjs": 59,
-      "react-native": 59,
-      "flutter": 59,
-      "features": 59,
-      "task_guides": 59
-    }
-  },
-  "source_repositories": 14,
-  "physical_package_locations": 2273,
-  "package_identities": 1721,
-  "nextjs_plan_groups": 657,
-  "nextjs_consumer_alias_documents": 776,
-  "shared_adoption_profiles": 44,
-  "domain_metadata_fields_checked": 11765,
-  "module_fences_checked": 14330,
-  "failures": [],
-  "scope": "Coverage, navigation, metadata and pinned-source integrity. Does not prove semantic completeness, runtime parity, package stability or rendered browser behavior; use the written objective audit and source review."
-}
+# Documentation quality audit
+
+**Status:** Historical baseline plus remediation record  
+**Machine-readable snapshot:** [DOCUMENTATION-AUDIT.json](DOCUMENTATION-AUDIT.json)  
+**Last reviewed:** 2026-12-29
+
+## Scope and interpretation
+
+The JSON snapshot preserves the original generated coverage report for 16 projects. It is retained for reproducibility, not presented as a current or complete quality verdict. The original snapshot omitted Banking, Healthcare and Music Label; those products are now included in the project and user-guide indexes. The retained counts describe directory/document coverage only and do not prove semantic completeness, runtime parity, source implementation, release availability or rendered navigation.
+
+## Findings from the supplied repository assessment
+
+| Area | Baseline finding | Remediation |
+| --- | --- | --- |
+| Local links | 384,133 local file links checked; no missing targets | Retain existing file-link validation and extend it to anchors and reference links. |
+| Heading anchors | 97 broken heading anchors | Restore stable repository-catalog and source-map anchors; the checker now reports broken Markdown/HTML anchors. |
+| Project navigation | Root and user-guide indexes omitted Banking, Healthcare and Music Label; repository table omitted seven projects | Add missing product rows and end-user guide landing pages; extend the repository catalog. |
+| Dart coverage | Dart desktop/mobile had no dedicated architecture standard | Add the Dart standard and separate desktop/mobile architecture requirements. |
+| Project architecture | Banking and Music Label architecture documents were summaries | Expand bounded contexts, lifecycle, API, persistence, security, reliability and verification contracts. |
+| Audit format | This Markdown file contained raw JSON | Move the machine-readable snapshot to JSON and provide this human-readable summary. |
+| Generated module prose | Repeated generic checklists and mechanically interpolated feature matrices | Canonicalize shared rules in [module architecture](MODULES.md); per-module specifications should carry evidence-backed schemas, transitions, commands, events and adapter contracts. |
+| Technology implementation claims | Provisioned Rust/Go/Dart repositories do not consistently contain product source | See the [source-verified technology inventory](TECHNOLOGY-IMPLEMENTATION-STATUS.md); distinguish README-only hosts, scaffolds, module skeletons and verified implementations. |
+
+## Validation
+
+Run the repository checker from the repository root:
+
+~~~bash
+python3 tools/check_documentation.py --report /tmp/documentation-link-report.json
+~~~
+
+The checker validates local inline and reference-style file targets, Markdown heading slugs, explicit HTML anchors, and preservation of the Ecommerce catalogue. It does not test external URL availability, rendered site behavior, source-code correctness or semantic completeness.
+
+## Validation results from the remediation branch
+
+GitHub Actions ran the enhanced checker against the complete PR checkout after adapter-plan generation:
+
+| Metric | Result |
+| --- | ---: |
+| Markdown files scanned | 26,181 |
+| Local file links checked | 382,796 |
+| Heading anchors checked | 34,017 |
+| Missing local targets | 0 |
+| Broken heading anchors | 0 |
+| Broken reference definitions | 0 |
+| Removed Ecommerce baseline files | 0 |
+
+The initial full run exposed two missing Boilerplate host indexes and one false-positive anchor caused by collapsing the double hyphen produced by an em dash. The two indexes were added and the slugger was corrected to preserve repeated spaces as GitHub heading slugs do. The subsequent run passed.
+
+The core-module boilerplate tool matched **1,338** exact generic DDD/Laravel/security sections across 14 source-mapped project scopes. Eight representative files across different products were inspected; all matched the exact three-heading/nine-bullet fingerprint. The tool then applied the replacement to all 1,338 matches. A further 1,497 core files did not match the strict fingerprint and were left unchanged.
+
+The source-evidence generator enriched **18,694** module documents across the technologies and source-mapped projects, including per-module Laravel Rust, Laravel Go, Dart Desktop and Dart Mobile adapter plans. Each generated adapter plan distinguishes observed Laravel/PHP domain evidence from the unimplemented host adapter. A post-generation checker pass also succeeded: 26,181 Markdown files, 382,796 local links and 34,017 heading anchors, with zero reported failures.
+
+The [technology implementation inventory](TECHNOLOGY-IMPLEMENTATION-STATUS.md) records the repository-level limitations: 17 of 18 product Rust hosts and 17 of 18 Go hosts are README-only; Dart has 16 host scaffolds and three README-only repositories in each of Desktop and Mobile. Banking, Healthcare and Music Label remain outside the source-design mapping and their inspected Laravel API/Filament repositories are README-only. These are implementation gaps, not documentation defects that can be solved by inventing source evidence.
+
+## Remaining quality work
+
+- Keep the full link/anchor checker in CI; the complete PR checkout now passes with zero missing targets, broken anchors or broken reference definitions.
+- Reconcile the full 20,375-file inventory against current Git state; do not use the retained 16-project JSON as a current count.
+- Provision actual product-specific Rust/Go/Dart source and tests for the README-only/scaffold hosts identified in the [technology inventory](TECHNOLOGY-IMPLEMENTATION-STATUS.md).
+- Run `python3 tools/compact_module_specs.py` as a dry-run, review its exact-match candidates, then use `--apply` only after reviewing the list; it compacts the fingerprinted generic DDD/Laravel/security checklist in core specs without touching capability-specific sections.
+- Keep `tools/build_technology_module_plans.py` as the source of future generated plans; it now emits declared capability lists and source evidence instead of generic feature-interpolated matrices.
+- Re-run source mapping, module fence, schema, API example and Ecommerce preservation checks before release.

@@ -18,18 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Contacts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Organizations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Households:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Relationships:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Owners:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Teams:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tags:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Notes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attachments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Favorites:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Record lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Unified timeline:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Contacts`, `Organizations`, `Households`, `Relationships`, `Owners`, `Teams`, `Tags`, `Notes`, `Attachments`, `Favorites`, `Record lifecycle`, `Unified timeline`.
 
 ## 3. Livewire 4 implementation
 
@@ -40,18 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `contacts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `organizations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `households`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `relationships`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `owners`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `teams`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tags`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `notes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attachments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `favorites`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `record-lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `unified-timeline`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-core.md) · [API plan](../api/crm-core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Contacts** | Expose a focused Livewire 4 component and namespaced Blade default view for `contacts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Organizations** | Expose a focused Livewire 4 component and namespaced Blade default view for `organizations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Households** | Expose a focused Livewire 4 component and namespaced Blade default view for `households` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Relationships** | Expose a focused Livewire 4 component and namespaced Blade default view for `relationships` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Owners** | Expose a focused Livewire 4 component and namespaced Blade default view for `owners` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Teams** | Expose a focused Livewire 4 component and namespaced Blade default view for `teams` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tags** | Expose a focused Livewire 4 component and namespaced Blade default view for `tags` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Notes** | Expose a focused Livewire 4 component and namespaced Blade default view for `notes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attachments** | Expose a focused Livewire 4 component and namespaced Blade default view for `attachments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Favorites** | Expose a focused Livewire 4 component and namespaced Blade default view for `favorites` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Record lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `record lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Unified timeline** | Expose a focused Livewire 4 component and namespaced Blade default view for `unified timeline` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contacts**
+- **Organizations**
+- **Households**
+- **Relationships**
+- **Owners**
+- **Teams**
+- **Tags**
+- **Notes**
+- **Attachments**
+- **Favorites**
+- **Record lifecycle**
+- **Unified timeline**
 
 ### Observed domain and transport source evidence
 

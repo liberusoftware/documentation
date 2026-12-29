@@ -39,17 +39,15 @@ See the [core plan](../core/composition-score.md), [API plan](../api/composition
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Chord tracks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chord tracks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scales** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scales`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Voicings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `voicings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Articulation maps** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `articulation maps`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Notation views with printable parts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `notation views with printable parts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Chord tracks**
+- **Scales**
+- **Voicings**
+- **Articulation maps**
+- **Notation views with printable parts**
 
 ### Technology delivery matrix
 

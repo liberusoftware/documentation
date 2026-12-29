@@ -45,7 +45,7 @@ Persistence, policies, events     Theme and design-system adapter
 
 ## Technology standards
 
-Use the latest stable versions supported by the ecosystem and the consuming repository’s lock file and CI matrix. The current documentation baseline is PHP 8.5, Laravel 13, Filament 5, Livewire 4, React 19.2, Inertia 3, Vue 3, Nuxt 4, and Node.js 22+.
+Use the latest stable versions supported by the ecosystem and the consuming repository’s lock file and CI matrix. The current documentation baseline is PHP 8.5, Laravel 13, Filament 5, Livewire 4, React 19.2, Inertia 3, Vue 3, Nuxt 4, Dart 3.13.7, and Node.js 22+.
 
 | Technology                | Liberu standard                                                                     | Official documentation                                                                                              |
 | ------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -60,6 +60,7 @@ Use the latest stable versions supported by the ecosystem and the consuming repo
 | Inertia                   | [Inertia](standards/INERTIA.md)                                                     | [Inertia 3 docs](https://inertiajs.com/docs/v3) · [GitHub](https://github.com/inertiajs/inertia)                    |
 | Vue                       | [Vue](standards/VUE.md)                                                             | [Vue docs](https://vuejs.org/) · [GitHub](https://github.com/vuejs/core)                                            |
 | Nuxt                      | [Nuxt](standards/NUXT.md)                                                           | [Nuxt 4 docs](https://nuxt.com/docs/4.x) · [GitHub](https://github.com/nuxt/nuxt)                                   |
+| Dart                      | [Dart](standards/DART.md) · [Dart presentation runbook](guides/presentation/DART.md) | [Dart](https://dart.dev/guides) · [Flutter desktop](https://docs.flutter.dev/platform-integration/desktop) |
 | JavaScript and TypeScript | [JavaScript](technologies/JAVASCRIPT.md) · [TypeScript](technologies/TYPESCRIPT.md) | [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript) · [TypeScript](https://www.typescriptlang.org/docs/) |
 
 ## Application scopes
@@ -84,6 +85,35 @@ Each application scope identifies its domain modules and links to the correspond
 | [Real Estate](projects/real-estate/REAL-ESTATE.md)            |    [65](projects/real-estate/features/README.md) |    [65](projects/real-estate/api/README.md) |    [65](projects/real-estate/filament/README.md) |    [65](projects/real-estate/livewire/README.md) |    [65](projects/real-estate/react/README.md) |    [65](projects/real-estate/vue/README.md) |    [65](projects/real-estate/nextjs/README.md) |    [65](projects/real-estate/nuxt/README.md) |    [65](projects/real-estate/react-native/README.md) |    [65](projects/real-estate/flutter/README.md) |
 | [SAP-style Enterprise Suite](projects/sap/SAP.md)             |            [16](projects/sap/features/README.md) |            [16](projects/sap/api/README.md) |            [16](projects/sap/filament/README.md) |            [16](projects/sap/livewire/README.md) |            [16](projects/sap/react/README.md) |            [16](projects/sap/vue/README.md) |            [16](projects/sap/nextjs/README.md) |            [16](projects/sap/nuxt/README.md) |            [16](projects/sap/react-native/README.md) |            [16](projects/sap/flutter/README.md) |
 | [Social Network](projects/social-network/SOCIAL-NETWORK.md)   | [59](projects/social-network/features/README.md) | [59](projects/social-network/api/README.md) | [59](projects/social-network/filament/README.md) | [59](projects/social-network/livewire/README.md) | [59](projects/social-network/react/README.md) | [59](projects/social-network/vue/README.md) | [59](projects/social-network/nextjs/README.md) | [59](projects/social-network/nuxt/README.md) | [59](projects/social-network/react-native/README.md) | [59](projects/social-network/flutter/README.md) |
+| [Banking](projects/banking/BANKING.md) | [Modules](projects/banking/core/README.md) | [API](projects/banking/api/README.md) | [Filament](projects/banking/filament/README.md) | [Livewire](projects/banking/livewire/README.md) | [React](projects/banking/react/README.md) | [Vue](projects/banking/vue/README.md) | [Next.js](projects/banking/nextjs/README.md) | [Nuxt](projects/banking/nuxt/README.md) | [React Native](projects/banking/react-native/README.md) | [Flutter](projects/banking/flutter/README.md) |
+| [Healthcare](projects/healthcare/HEALTHCARE.md) | [Modules](projects/healthcare/core/README.md) | [API](projects/healthcare/api/README.md) | [Filament](projects/healthcare/filament/README.md) | [Livewire](projects/healthcare/livewire/README.md) | [React](projects/healthcare/react/README.md) | [Vue](projects/healthcare/vue/README.md) | [Next.js](projects/healthcare/nextjs/README.md) | [Nuxt](projects/healthcare/nuxt/README.md) | [React Native](projects/healthcare/react-native/README.md) | [Flutter](projects/healthcare/flutter/README.md) |
+| [Music Label](projects/music-label/MUSIC-LABEL.md) | [Modules](projects/music-label/core/README.md) | [API](projects/music-label/api/README.md) | [Filament](projects/music-label/filament/README.md) | [Livewire](projects/music-label/livewire/README.md) | [React](projects/music-label/react/README.md) | [Vue](projects/music-label/vue/README.md) | [Next.js](projects/music-label/nextjs/README.md) | [Nuxt](projects/music-label/nuxt/README.md) | [React Native](projects/music-label/react-native/README.md) | [Flutter](projects/music-label/flutter/README.md) |
+
+## Extended host-layer indexes
+
+These directories establish consistent planning and navigation entry points. Their presence is not proof of a published repository or implemented capability. Consult the [source-verified technology implementation inventory](architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md) before claiming an adapter or module is implemented.
+
+| Product | Laravel Rust | Laravel Go | Dart Desktop | Dart Mobile |
+| --- | --- | --- | --- | --- |
+| Accounting | [Index](projects/accounting/laravel-rust/README.md) | [Index](projects/accounting/laravel-go/README.md) | [Index](projects/accounting/dart-desktop/README.md) | [Index](projects/accounting/dart-mobile/README.md) |
+| Automation | [Index](projects/automation/laravel-rust/README.md) | [Index](projects/automation/laravel-go/README.md) | [Index](projects/automation/dart-desktop/README.md) | [Index](projects/automation/dart-mobile/README.md) |
+| Banking | [Index](projects/banking/laravel-rust/README.md) | [Index](projects/banking/laravel-go/README.md) | [Index](projects/banking/dart-desktop/README.md) | [Index](projects/banking/dart-mobile/README.md) |
+| Billing | [Index](projects/billing/laravel-rust/README.md) | [Index](projects/billing/laravel-go/README.md) | [Index](projects/billing/dart-desktop/README.md) | [Index](projects/billing/dart-mobile/README.md) |
+| Boilerplate | [Index](projects/boilerplate/laravel-rust/README.md) | [Index](projects/boilerplate/laravel-go/README.md) | [Index](projects/boilerplate/dart-desktop/README.md) | [Index](projects/boilerplate/dart-mobile/README.md) |
+| Browser Game | [Index](projects/browser-game/laravel-rust/README.md) | [Index](projects/browser-game/laravel-go/README.md) | [Index](projects/browser-game/dart-desktop/README.md) | [Index](projects/browser-game/dart-mobile/README.md) |
+| CMS | [Index](projects/cms/laravel-rust/README.md) | [Index](projects/cms/laravel-go/README.md) | [Index](projects/cms/dart-desktop/README.md) | [Index](projects/cms/dart-mobile/README.md) |
+| Control Panel | [Index](projects/control-panel/laravel-rust/README.md) | [Index](projects/control-panel/laravel-go/README.md) | [Index](projects/control-panel/dart-desktop/README.md) | [Index](projects/control-panel/dart-mobile/README.md) |
+| CRM | [Index](projects/crm/laravel-rust/README.md) | [Index](projects/crm/laravel-go/README.md) | [Index](projects/crm/dart-desktop/README.md) | [Index](projects/crm/dart-mobile/README.md) |
+| Ecommerce | [Index](projects/ecommerce/laravel-rust/README.md) | [Index](projects/ecommerce/laravel-go/README.md) | [Index](projects/ecommerce/dart-desktop/README.md) | [Index](projects/ecommerce/dart-mobile/README.md) |
+| Genealogy | [Index](projects/genealogy/laravel-rust/README.md) | [Index](projects/genealogy/laravel-go/README.md) | [Index](projects/genealogy/dart-desktop/README.md) | [Index](projects/genealogy/dart-mobile/README.md) |
+| Healthcare | [Index](projects/healthcare/laravel-rust/README.md) | [Index](projects/healthcare/laravel-go/README.md) | [Index](projects/healthcare/dart-desktop/README.md) | [Index](projects/healthcare/dart-mobile/README.md) |
+| Liberu Platform | [Index](projects/liberu/laravel-rust/README.md) | [Index](projects/liberu/laravel-go/README.md) | [Index](projects/liberu/dart-desktop/README.md) | [Index](projects/liberu/dart-mobile/README.md) |
+| Maintenance | [Index](projects/maintenance/laravel-rust/README.md) | [Index](projects/maintenance/laravel-go/README.md) | [Index](projects/maintenance/dart-desktop/README.md) | [Index](projects/maintenance/dart-mobile/README.md) |
+| Music DAW | [Index](projects/music/laravel-rust/README.md) | [Index](projects/music/laravel-go/README.md) | [Index](projects/music/dart-desktop/README.md) | [Index](projects/music/dart-mobile/README.md) |
+| Music Label | [Index](projects/music-label/laravel-rust/README.md) | [Index](projects/music-label/laravel-go/README.md) | [Index](projects/music-label/dart-desktop/README.md) | [Index](projects/music-label/dart-mobile/README.md) |
+| Real Estate | [Index](projects/real-estate/laravel-rust/README.md) | [Index](projects/real-estate/laravel-go/README.md) | [Index](projects/real-estate/dart-desktop/README.md) | [Index](projects/real-estate/dart-mobile/README.md) |
+| SAP | [Index](projects/sap/laravel-rust/README.md) | [Index](projects/sap/laravel-go/README.md) | [Index](projects/sap/dart-desktop/README.md) | [Index](projects/sap/dart-mobile/README.md) |
+| Social Network | [Index](projects/social-network/laravel-rust/README.md) | [Index](projects/social-network/laravel-go/README.md) | [Index](projects/social-network/dart-desktop/README.md) | [Index](projects/social-network/dart-mobile/README.md) |
 
 The **Modules** column links each application's framework-neutral module index. Boilerplate publishes 56 canonical foundation feature specifications under `features/` and preserves 12 retained compatibility aliases under `core/` and all adapter layers (68 total). CMS and Real Estate counts exclude non-module `source-index` summary files.
 
@@ -105,7 +135,8 @@ These root indexes cover the complete existing module matrix. Select only the ru
 - [Next.js implementations](modules/nextjs/README.md) — React SSR/API-consuming applications.
 - [Nuxt implementations](modules/nuxt/README.md) — Vue SSR/API-consuming applications.
 - [React Native + Expo implementations](modules/react-native/README.md) — iOS and Android clients.
-- [Flutter implementations](modules/flutter/README.md) — Dart/Flutter clients for mobile and desktop platforms.
+- [Flutter implementations](modules/flutter/README.md) — Flutter clients for mobile and desktop platforms.
+- [Dart Desktop implementations](modules/dart-desktop/README.md) · [Dart Mobile implementations](modules/dart-mobile/README.md) — separate native host and pub-package families.
 
 ## Operating and contributing
 

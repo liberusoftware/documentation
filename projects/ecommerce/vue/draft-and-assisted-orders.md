@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Staff-created carts/orders:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Customer selection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quotes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Negotiated adjustments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Impersonation safeguards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conversion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Staff-created carts/orders`, `Customer selection`, `Quotes`, `Negotiated adjustments`, `Payment links`, `Impersonation safeguards`, `Conversion`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `staff-created-carts-orders`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `customer-selection`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `quotes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `negotiated-adjustments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payment-links`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `impersonation-safeguards`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `conversion`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-draft-and-assisted-orders-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-draft-and-assisted-orders-vue-inertia) (`@liberusoftware/module-ecommerce-draft-and-assisted-orders-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/draft-and-assisted-orders.md) · [Core plan](../core/draft-and-assisted-orders.md) · [API plan](../api/draft-and-assisted-orders.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Staff-created carts/orders** | Render `staff-created carts/orders` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Customer selection** | Render `customer selection` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Quotes** | Render `quotes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Negotiated adjustments** | Render `negotiated adjustments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payment links** | Render `payment links` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Impersonation safeguards** | Render `impersonation safeguards` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Conversion** | Render `conversion` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Staff-created carts/orders**
+- **Customer selection**
+- **Quotes**
+- **Negotiated adjustments**
+- **Payment links**
+- **Impersonation safeguards**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

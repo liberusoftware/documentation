@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Terms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Qualification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Negotiation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Proof:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Decision history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accepted-offer controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Terms`, `Qualification`, `Negotiation`, `Proof`, `Decision history`, `Accepted-offer controls`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `terms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `qualification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `negotiation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `proof`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `decision-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accepted-offer-controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/real-estate-offers.md) · [API plan](../api/real-estate-offers.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Terms** | Expose a focused Livewire 4 component and namespaced Blade default view for `terms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Qualification** | Expose a focused Livewire 4 component and namespaced Blade default view for `qualification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Negotiation** | Expose a focused Livewire 4 component and namespaced Blade default view for `negotiation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Proof** | Expose a focused Livewire 4 component and namespaced Blade default view for `proof` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Decision history** | Expose a focused Livewire 4 component and namespaced Blade default view for `decision history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accepted-offer controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `accepted-offer controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Terms**
+- **Qualification**
+- **Negotiation**
+- **Proof**
+- **Decision history**
+- **Accepted-offer controls**
 
 ### Observed domain and transport source evidence
 

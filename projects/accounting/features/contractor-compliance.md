@@ -94,19 +94,17 @@ The Contractor Compliance module owns Contractor records, status/evidence, withh
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Contractor records** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `contractor records`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status/evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status/evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Withholding schemes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `withholding schemes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CIS/1099-style classifications** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cis/1099-style classifications`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deductions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deductions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Statements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `statements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Regional exports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `regional exports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Contractor records**
+- **Status/evidence**
+- **Withholding schemes**
+- **CIS/1099-style classifications**
+- **Deductions**
+- **Statements**
+- **Regional exports**
 
 ### Technology delivery matrix
 

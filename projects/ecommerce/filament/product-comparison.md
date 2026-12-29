@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Comparable attributes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Saved comparisons:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Difference highlighting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Share links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Accessibility:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Comparable attributes`, `Saved comparisons`, `Difference highlighting`, `Share links`, `Channel rules`, `Accessibility`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `comparable-attributes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `saved-comparisons`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `difference-highlighting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `share-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `accessibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-product-comparison-filament`](https://github.com/liberusoftware/module-ecommerce-product-comparison-filament) (`liberusoftware/ecommerce-product-comparison-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/product-comparison.md) · [API plan](../api/product-comparison.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Comparable attributes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `comparable attributes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Saved comparisons** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `saved comparisons`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Difference highlighting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `difference highlighting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Share links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `share links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Accessibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accessibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Comparable attributes**
+- **Saved comparisons**
+- **Difference highlighting**
+- **Share links**
+- **Channel rules**
+- **Accessibility**
 
 ### Observed domain and transport source evidence
 

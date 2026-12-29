@@ -18,9 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Referral programs and links/codes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Advocates, prospects, and qualification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rewards, fraud/duplicate controls, status, and attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Referral programs and links/codes`, `Advocates, prospects, and qualification`, `Rewards, fraud/duplicate controls, status, and attribution`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -31,9 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `referral-programs-and-links-codes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `advocates-prospects-and-qualification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `rewards-fraud-duplicate-controls-status-and-attribution`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -76,13 +72,12 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-referrals-vue-inertia`](https://github.com/liberusoftware/module-crm-referrals-vue-inertia) (`@liberusoftware/module-crm-referrals-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/crm-referrals.md) · [Core plan](../core/crm-referrals.md) · [API plan](../api/crm-referrals.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Referral programs and links/codes** | Render `referral programs and links/codes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Advocates, prospects, and qualification** | Render `advocates, prospects, and qualification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Rewards, fraud/duplicate controls, status, and attribution** | Render `rewards, fraud/duplicate controls, status, and attribution` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and links/codes**
+- **Advocates, prospects, and qualification**
+- **Rewards, fraud/duplicate controls, status, and attribution**
 
 ### Observed domain and transport source evidence
 

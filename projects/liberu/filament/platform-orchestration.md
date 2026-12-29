@@ -55,15 +55,14 @@ This optional Filament 5 package presents exactly one new Liberu cross-product m
 | Capability Filament package | [`module-planned-liberu-platform-orchestration-081c1f70-filament`](https://github.com/liberusoftware/module-planned-liberu-platform-orchestration-081c1f70-filament) (`liberusoftware/planned-liberu-platform-orchestration-081c1f70-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/platform-orchestration.md) · [API plan](../api/platform-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Composition manifest** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `composition manifest`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capability graph** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capability graph`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle coordination** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle coordination`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Release gates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `release gates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership registry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership registry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Composition manifest**
+- **Capability graph**
+- **Lifecycle coordination**
+- **Release gates**
+- **Ownership registry**
 
 ### Observed domain and transport source evidence
 

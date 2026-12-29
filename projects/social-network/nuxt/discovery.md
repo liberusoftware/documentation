@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Search:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Hashtags:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Trends:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recommendations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Directories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Privacy-aware indexing:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Search`, `Hashtags`, `Trends`, `Recommendations`, `Directories`, `Privacy-aware indexing`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `search`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `hashtags`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `trends`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recommendations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `directories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `privacy-aware-indexing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-social-network-laravel-api`](https://github.com/liberusoftware/project-social-network-laravel-api) (or `/api/v1` parity on `project-social-network-laravel-go` / `project-social-network-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/discovery.md)) |
 | Capability Nuxt module skeleton | [`module-social-network-discovery-nuxt`](https://github.com/liberusoftware/module-social-network-discovery-nuxt) (`@liberusoftware/module-social-network-discovery-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Search** | Expose composable and Vue 3 component for `search` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Hashtags** | Expose composable and Vue 3 component for `hashtags` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Trends** | Expose composable and Vue 3 component for `trends` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Recommendations** | Expose composable and Vue 3 component for `recommendations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Directories** | Expose composable and Vue 3 component for `directories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Privacy-aware indexing** | Expose composable and Vue 3 component for `privacy-aware indexing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/discovery.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Search**
+- **Hashtags**
+- **Trends**
+- **Recommendations**
+- **Directories**
+- **Privacy-aware indexing**
 
 ### Observed domain and transport source evidence
 

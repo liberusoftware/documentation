@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Source profiles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Identity resolution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Unified profiles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audience activation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Event ingestion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Consent-aware calculated attributes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Profile lineage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Source profiles`, `Identity resolution`, `Unified profiles`, `Audience activation`, `Event ingestion`, `Consent-aware calculated attributes`, `Profile lineage`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `source-profiles`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `identity-resolution`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `unified-profiles`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `audience-activation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `event-ingestion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `consent-aware-calculated-attributes`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `profile-lineage`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-customer-data-platform-react-inertia`](https://github.com/liberusoftware/module-crm-customer-data-platform-react-inertia) (`@liberusoftware/module-crm-customer-data-platform-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-customer-data-platform.md) · [Core plan](../core/crm-customer-data-platform.md) · [API plan](../api/crm-customer-data-platform.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Source profiles** | Render `source profiles` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Identity resolution** | Render `identity resolution` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Unified profiles** | Render `unified profiles` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Audience activation** | Render `audience activation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Event ingestion** | Render `event ingestion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Consent-aware calculated attributes** | Render `consent-aware calculated attributes` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Profile lineage** | Render `profile lineage` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Source profiles**
+- **Identity resolution**
+- **Unified profiles**
+- **Audience activation**
+- **Event ingestion**
+- **Consent-aware calculated attributes**
+- **Profile lineage**
 
 ### Observed domain and transport source evidence
 

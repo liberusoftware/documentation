@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Client/entity portfolio:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deadlines:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alerts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recent changes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drill-through:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Client/entity portfolio`, `Status`, `Deadlines`, `Alerts`, `Access`, `Notes`, `Requests`, `Recent changes`, `Drill-through`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `client-entity-portfolio`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deadlines`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alerts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recent-changes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drill-through`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-accountant-workspace-filament`](https://github.com/liberusoftware/module-accounting-accountant-workspace-filament) (`liberusoftware/accounting-accountant-workspace-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-accountant-workspace.md) · [API plan](../api/accounting-accountant-workspace.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Client/entity portfolio** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `client/entity portfolio`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deadlines** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deadlines`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alerts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alerts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recent changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recent changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drill-through** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drill-through`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Client/entity portfolio**
+- **Status**
+- **Deadlines**
+- **Alerts**
+- **Access**
+- **Notes**
+- **Requests**
+- **Recent changes**
+- **Drill-through**
 
 ### Observed domain and transport source evidence
 

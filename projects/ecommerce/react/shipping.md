@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Zones:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Methods:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Packages:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Restrictions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Free shipping:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Table rates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Carrier adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery estimates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Zones`, `Methods`, `Rates`, `Packages`, `Restrictions`, `Free shipping`, `Table rates`, `Carrier adapters`, `Delivery estimates`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `zones`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `methods`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `rates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `packages`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `restrictions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `free-shipping`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `table-rates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `carrier-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delivery-estimates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-shipping-react-inertia`](https://github.com/liberusoftware/module-ecommerce-shipping-react-inertia) (`@liberusoftware/module-ecommerce-shipping-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/shipping.md) · [Core plan](../core/shipping.md) · [API plan](../api/shipping.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Zones** | Render `zones` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Methods** | Render `methods` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Rates** | Render `rates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Packages** | Render `packages` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Restrictions** | Render `restrictions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Free shipping** | Render `free shipping` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Table rates** | Render `table rates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Carrier adapters** | Render `carrier adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delivery estimates** | Render `delivery estimates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Zones**
+- **Methods**
+- **Rates**
+- **Packages**
+- **Restrictions**
+- **Free shipping**
+- **Table rates**
+- **Carrier adapters**
+- **Delivery estimates**
 
 ### Observed domain and transport source evidence
 

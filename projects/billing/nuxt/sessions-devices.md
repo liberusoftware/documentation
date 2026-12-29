@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Active sessions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Device metadata:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Revocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Timeout policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Suspicious access:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retention:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Active sessions`, `Device metadata`, `Revocation`, `Timeout policy`, `Suspicious access`, `Retention`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `active-sessions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `device-metadata`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `revocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `timeout-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `suspicious-access`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sessions-devices.md)) |
 | Capability Nuxt module skeleton | [`module-sessions-devices-nuxt`](https://github.com/liberusoftware/module-sessions-devices-nuxt) (`@liberusoftware/module-sessions-devices-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Active sessions** | Expose composable and Vue 3 component for `active sessions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sessions-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Device metadata** | Expose composable and Vue 3 component for `device metadata` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sessions-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Revocation** | Expose composable and Vue 3 component for `revocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sessions-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Timeout policy** | Expose composable and Vue 3 component for `timeout policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sessions-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Suspicious access** | Expose composable and Vue 3 component for `suspicious access` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sessions-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Retention** | Expose composable and Vue 3 component for `retention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sessions-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Active sessions**
+- **Device metadata**
+- **Revocation**
+- **Timeout policy**
+- **Suspicious access**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

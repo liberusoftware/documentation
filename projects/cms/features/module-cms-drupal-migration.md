@@ -90,21 +90,19 @@ The Module Cms Drupal Migration module owns module cms drupal migration domain b
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Entity/bundle/field data** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `entity/bundle/field data`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Revisions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `revisions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Moderation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `moderation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Taxonomy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `taxonomy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Media** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `media`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Menus** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `menus`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Views mapping** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `views mapping`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Translations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `translations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Configuration evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `configuration evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Entity/bundle/field data**
+- **Revisions**
+- **Moderation**
+- **Taxonomy**
+- **Media**
+- **Menus**
+- **Views mapping**
+- **Translations**
+- **Configuration evidence**
 
 ### Technology delivery matrix
 

@@ -88,19 +88,17 @@ The Crm Prospecting module owns crm prospecting domain behavior. It is the autho
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Ideal-customer profiles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ideal-customer profiles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Prospect searches** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `prospect searches`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **List building** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `list building`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Research queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `research queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Contact reveal/credits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `contact reveal/credits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider provenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider provenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compliant export/outreach handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compliant export/outreach handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Ideal-customer profiles**
+- **Prospect searches**
+- **List building**
+- **Research queues**
+- **Contact reveal/credits**
+- **Provider provenance**
+- **Compliant export/outreach handoff**
 
 ### Technology delivery matrix
 

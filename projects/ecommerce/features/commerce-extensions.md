@@ -98,21 +98,19 @@ The Extensions module owns Extension manifests, install/update/uninstall, scopes
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Extension manifests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `extension manifests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Install/update/uninstall** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `install/update/uninstall`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scopes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scopes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Webhooks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `webhooks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Functions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `functions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **UI extensions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ui extensions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compatibility** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compatibility`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Health** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `health`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Extension manifests**
+- **Install/update/uninstall**
+- **Scopes**
+- **Webhooks**
+- **Functions**
+- **UI extensions**
+- **Compatibility**
+- **Health**
+- **Rollback**
 
 ### Technology delivery matrix
 

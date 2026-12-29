@@ -87,18 +87,16 @@ The Feature Flags module owns feature flags domain behavior. It is the authorita
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Typed flags** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `typed flags`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Environment/tenant/user targeting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `environment/tenant/user targeting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollout** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollout`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Telemetry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `telemetry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ownership** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ownership`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cleanup** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cleanup`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Typed flags**
+- **Environment/tenant/user targeting**
+- **Rollout**
+- **Telemetry**
+- **Ownership**
+- **Cleanup**
 
 ### Technology delivery matrix
 

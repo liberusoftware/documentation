@@ -98,21 +98,19 @@ The Enrichment module owns Company/contact firmographic, demographic, technograp
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Company/contact firmographic** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `company/contact firmographic`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Demographic** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `demographic`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Technographic** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `technographic`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Social** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `social`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Verification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `verification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Change monitoring** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `change monitoring`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Confidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `confidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Field-level provenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `field-level provenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Company/contact firmographic**
+- **Demographic**
+- **Technographic**
+- **Social**
+- **Verification**
+- **Change monitoring**
+- **Confidence**
+- **Field-level provenance**
+- **Provider adapters**
 
 ### Technology delivery matrix
 

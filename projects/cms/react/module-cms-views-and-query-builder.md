@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Permission-safe listings from content/fields/relationships with filters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sorting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Grouping:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exposed filters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pagination:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Feeds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Displays:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-safe listings from content/fields/relationships with filters`, `Sorting`, `Grouping`, `Exposed filters`, `Pagination`, `Feeds`, `Displays`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `permission-safe-listings-from-content-fields-relationships-with-filters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `sorting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `grouping`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exposed-filters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pagination`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `feeds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `displays`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-views-and-query-builder-react-inertia`](https://github.com/liberusoftware/module-cms-views-and-query-builder-react-inertia) (`@liberusoftware/module-cms-views-and-query-builder-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-cms-views-and-query-builder.md) · [Core plan](../core/module-cms-views-and-query-builder.md) · [API plan](../api/module-cms-views-and-query-builder.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Permission-safe listings from content/fields/relationships with filters** | Render `permission-safe listings from content/fields/relationships with filters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Sorting** | Render `sorting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Grouping** | Render `grouping` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exposed filters** | Render `exposed filters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pagination** | Render `pagination` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Feeds** | Render `feeds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Displays** | Render `displays` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-safe listings from content/fields/relationships with filters**
+- **Sorting**
+- **Grouping**
+- **Exposed filters**
+- **Pagination**
+- **Feeds**
+- **Displays**
 
 ### Observed domain and transport source evidence
 

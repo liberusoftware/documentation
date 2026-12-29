@@ -88,19 +88,17 @@ The Module Cms Publishing module owns module cms publishing domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Immediate/scheduled publishing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `immediate/scheduled publishing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Embargo** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `embargo`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expiry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expiry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Unpublish/archive** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `unpublish/archive`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recurring review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recurring review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Atomic release** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `atomic release`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cache/index events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cache/index events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Immediate/scheduled publishing**
+- **Embargo**
+- **Expiry**
+- **Unpublish/archive**
+- **Recurring review**
+- **Atomic release**
+- **Cache/index events**
 
 ### Technology delivery matrix
 

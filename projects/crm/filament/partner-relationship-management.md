@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Partner accounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contacts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tiers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recruitment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Onboarding:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Competencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Agreements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Enablement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Certification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Plans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Performance:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Partner accounts`, `Contacts`, `Tiers`, `Recruitment`, `Onboarding`, `Competencies`, `Agreements`, `Enablement`, `Certification`, `Plans`, `Performance`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `partner-accounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contacts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tiers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recruitment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `onboarding`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `competencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `agreements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `enablement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `certification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `plans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `performance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-partner-relationship-management-filament`](https://github.com/liberusoftware/module-crm-partner-relationship-management-filament) (`liberusoftware/crm-partner-relationship-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/partner-relationship-management.md) · [API plan](../api/partner-relationship-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Partner accounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partner accounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contacts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contacts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tiers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tiers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recruitment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recruitment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Onboarding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `onboarding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Competencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `competencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Agreements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agreements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Enablement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `enablement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Certification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `certification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Plans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `plans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Performance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `performance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Partner accounts**
+- **Contacts**
+- **Tiers**
+- **Recruitment**
+- **Onboarding**
+- **Competencies**
+- **Agreements**
+- **Enablement**
+- **Certification**
+- **Plans**
+- **Performance**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Contractor records:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Status/evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Withholding schemes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CIS/1099-style classifications:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deductions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Regional exports:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Contractor records`, `Status/evidence`, `Withholding schemes`, `CIS/1099-style classifications`, `Deductions`, `Statements`, `Regional exports`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `contractor-records`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `status-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `withholding-schemes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cis-1099-style-classifications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deductions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `regional-exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-contractor-compliance-filament`](https://github.com/liberusoftware/module-accounting-contractor-compliance-filament) (`liberusoftware/accounting-contractor-compliance-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/contractor-compliance.md) · [API plan](../api/contractor-compliance.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Contractor records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contractor records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Status/evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `status/evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Withholding schemes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `withholding schemes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CIS/1099-style classifications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cis/1099-style classifications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deductions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deductions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Regional exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `regional exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Contractor records**
+- **Status/evidence**
+- **Withholding schemes**
+- **CIS/1099-style classifications**
+- **Deductions**
+- **Statements**
+- **Regional exports**
 
 ### Observed domain and transport source evidence
 

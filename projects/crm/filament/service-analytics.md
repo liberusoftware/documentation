@@ -18,18 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Volume:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Backlog:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deflection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **First response:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Resolution:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reopen:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transfer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SLA:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Satisfaction:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quality:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Staffing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost-to-serve:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Volume`, `Backlog`, `Deflection`, `First response`, `Resolution`, `Reopen`, `Transfer`, `SLA`, `Satisfaction`, `Quality`, `Staffing`, `Cost-to-serve`.
 
 ## 3. Filament 5 implementation
 
@@ -40,18 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `volume`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `backlog`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deflection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `first-response`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `resolution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reopen`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transfer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sla`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `satisfaction`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quality`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `staffing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-to-serve`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -74,22 +52,21 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-service-analytics-filament`](https://github.com/liberusoftware/module-crm-service-analytics-filament) (`liberusoftware/crm-service-analytics-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/service-analytics.md) · [API plan](../api/service-analytics.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Volume** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `volume`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Backlog** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `backlog`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deflection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deflection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **First response** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `first response`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resolution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resolution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reopen** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reopen`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transfer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SLA** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sla`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Satisfaction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `satisfaction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quality** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quality`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Staffing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `staffing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost-to-serve** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost-to-serve`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Volume**
+- **Backlog**
+- **Deflection**
+- **First response**
+- **Resolution**
+- **Reopen**
+- **Transfer**
+- **SLA**
+- **Satisfaction**
+- **Quality**
+- **Staffing**
+- **Cost-to-serve**
 
 ### Observed domain and transport source evidence
 

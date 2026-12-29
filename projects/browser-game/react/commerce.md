@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Premium membership:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Entitlements:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Store:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Regional pricing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Receipts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Refunds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Parental controls:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Premium membership`, `Entitlements`, `Store`, `Regional pricing`, `Receipts`, `Refunds`, `Parental controls`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `premium-membership`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `entitlements`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `store`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `regional-pricing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `receipts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `refunds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `parental-controls`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-browser-game-commerce-react-inertia`](https://github.com/liberusoftware/module-browser-game-commerce-react-inertia) (`@liberusoftware/module-browser-game-commerce-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/commerce.md) · [Core plan](../core/commerce.md) · [API plan](../api/commerce.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Premium membership** | Render `premium membership` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Entitlements** | Render `entitlements` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Store** | Render `store` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Regional pricing** | Render `regional pricing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Receipts** | Render `receipts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Refunds** | Render `refunds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Parental controls** | Render `parental controls` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Premium membership**
+- **Entitlements**
+- **Store**
+- **Regional pricing**
+- **Receipts**
+- **Refunds**
+- **Parental controls**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Detection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Packages:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Services:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Firewall:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Users:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Filesystems:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Repositories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Support matrix:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Detection`, `Packages`, `Services`, `Firewall`, `Users`, `Filesystems`, `Repositories`, `Support matrix`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `detection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `packages`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `services`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `firewall`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `users`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `filesystems`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `repositories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `support-matrix`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/os-adapters.md) · [API plan](../api/os-adapters.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Detection** | Expose a focused Livewire 4 component and namespaced Blade default view for `detection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Packages** | Expose a focused Livewire 4 component and namespaced Blade default view for `packages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Services** | Expose a focused Livewire 4 component and namespaced Blade default view for `services` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Firewall** | Expose a focused Livewire 4 component and namespaced Blade default view for `firewall` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Users** | Expose a focused Livewire 4 component and namespaced Blade default view for `users` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Filesystems** | Expose a focused Livewire 4 component and namespaced Blade default view for `filesystems` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Repositories** | Expose a focused Livewire 4 component and namespaced Blade default view for `repositories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Support matrix** | Expose a focused Livewire 4 component and namespaced Blade default view for `support matrix` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Detection**
+- **Packages**
+- **Services**
+- **Firewall**
+- **Users**
+- **Filesystems**
+- **Repositories**
+- **Support matrix**
 
 ### Observed domain and transport source evidence
 

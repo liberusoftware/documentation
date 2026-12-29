@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Names:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Avatars:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contact preferences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locale/timezone:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Completion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Controlled profile updates:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Names`, `Avatars`, `Contact preferences`, `Locale/timezone`, `Completion`, `Controlled profile updates`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `names`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `avatars`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contact-preferences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locale-timezone`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `completion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `controlled-profile-updates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/profiles.md)) |
 | Capability Nuxt module skeleton | [`module-profiles-nuxt`](https://github.com/liberusoftware/module-profiles-nuxt) (`@liberusoftware/module-profiles-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Names** | Expose composable and Vue 3 component for `names` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/profiles.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Avatars** | Expose composable and Vue 3 component for `avatars` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/profiles.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Contact preferences** | Expose composable and Vue 3 component for `contact preferences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/profiles.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Locale/timezone** | Expose composable and Vue 3 component for `locale/timezone` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/profiles.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Completion** | Expose composable and Vue 3 component for `completion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/profiles.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Controlled profile updates** | Expose composable and Vue 3 component for `controlled profile updates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/profiles.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Names**
+- **Avatars**
+- **Contact preferences**
+- **Locale/timezone**
+- **Completion**
+- **Controlled profile updates**
 
 ### Observed domain and transport source evidence
 

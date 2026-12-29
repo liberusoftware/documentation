@@ -88,19 +88,17 @@ The Crm Business Process Management module owns crm business process management 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Guided stages** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `guided stages`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Required steps/data** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `required steps/data`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Service processes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `service processes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exception routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exception routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Process versioning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `process versioning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Guided stages**
+- **Required steps/data**
+- **Approvals**
+- **Validations**
+- **Service processes**
+- **Exception routing**
+- **Process versioning**
 
 ### Technology delivery matrix
 

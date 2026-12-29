@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Referral programs extending AffiliateProgramContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Links/codes via ReferralAttributionContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Advocates and referred prospects:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Qualification via ConversionRecorderContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rewards via RewardFulfillmentContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Status and multi-touch attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Referral programs extending AffiliateProgramContract`, `Links/codes via ReferralAttributionContract`, `Advocates and referred prospects`, `Qualification via ConversionRecorderContract`, `Rewards via RewardFulfillmentContract`, `Fraud/duplicate controls via FraudAndSelfReferralPolicyContract`, `Status and multi-touch attribution`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `referral-programs-extending-affiliateprogramcontract`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `links-codes-via-referralattributioncontract`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `advocates-and-referred-prospects`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `qualification-via-conversionrecordercontract`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `rewards-via-rewardfulfillmentcontract`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fraud-duplicate-controls-via-fraudandselfreferralpolicycontract`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `status-and-multi-touch-attribution`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-referrals-react-inertia`](https://github.com/liberusoftware/module-crm-referrals-react-inertia) (`@liberusoftware/module-crm-referrals-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/referrals.md) · [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Referral programs extending AffiliateProgramContract** | Render `referral programs extending affiliateprogramcontract` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Links/codes via ReferralAttributionContract** | Render `links/codes via referralattributioncontract` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Advocates and referred prospects** | Render `advocates and referred prospects` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Qualification via ConversionRecorderContract** | Render `qualification via conversionrecordercontract` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Rewards via RewardFulfillmentContract** | Render `rewards via rewardfulfillmentcontract` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract** | Render `fraud/duplicate controls via fraudandselfreferralpolicycontract` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Status and multi-touch attribution** | Render `status and multi-touch attribution` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs extending AffiliateProgramContract**
+- **Links/codes via ReferralAttributionContract**
+- **Advocates and referred prospects**
+- **Qualification via ConversionRecorderContract**
+- **Rewards via RewardFulfillmentContract**
+- **Fraud/duplicate controls via FraudAndSelfReferralPolicyContract**
+- **Status and multi-touch attribution**
 
 ### Observed domain and transport source evidence
 

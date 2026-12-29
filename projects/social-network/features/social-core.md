@@ -92,18 +92,16 @@ The Social Core module owns Network settings, deployment mode, terminology, feat
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Network settings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `network settings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deployment mode** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deployment mode`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Terminology** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `terminology`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Feature policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `feature policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shared IDs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shared ids`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Network settings**
+- **Deployment mode**
+- **Terminology**
+- **Feature policy**
+- **Shared IDs**
+- **Events**
 
 ### Technology delivery matrix
 

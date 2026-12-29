@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **OAuth authorization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Profile and balance access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Transfer synchronization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Single payments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bounded bulk payments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Token refresh:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `OAuth authorization`, `Profile and balance access`, `Transfer synchronization`, `Single payments`, `Bounded bulk payments`, `Token refresh`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `oauth-authorization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `profile-and-balance-access`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `transfer-synchronization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `single-payments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `bounded-bulk-payments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `token-refresh`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-wise-vue-inertia`](https://github.com/liberusoftware/module-accounting-wise-vue-inertia) (`@liberusoftware/module-accounting-wise-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-wise.md) · [Core plan](../core/accounting-wise.md) · [API plan](../api/accounting-wise.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **OAuth authorization** | Render `oauth authorization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Profile and balance access** | Render `profile and balance access` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Transfer synchronization** | Render `transfer synchronization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Single payments** | Render `single payments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Bounded bulk payments** | Render `bounded bulk payments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Token refresh** | Render `token refresh` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **OAuth authorization**
+- **Profile and balance access**
+- **Transfer synchronization**
+- **Single payments**
+- **Bounded bulk payments**
+- **Token refresh**
 
 ### Observed domain and transport source evidence
 

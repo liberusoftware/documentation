@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Inter-account/entity transfers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Currency conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **In-transit state:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Paired posting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Inter-account/entity transfers`, `Currency conversion`, `Fees`, `In-transit state`, `Paired posting`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `inter-account-entity-transfers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `currency-conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `in-transit-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `paired-posting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-transfers-filament`](https://github.com/liberusoftware/module-accounting-transfers-filament) (`liberusoftware/accounting-transfers-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-transfers.md) · [API plan](../api/accounting-transfers.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Inter-account/entity transfers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inter-account/entity transfers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Currency conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `currency conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **In-transit state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `in-transit state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Paired posting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `paired posting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Inter-account/entity transfers**
+- **Currency conversion**
+- **Fees**
+- **In-transit state**
+- **Paired posting**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -31,17 +31,16 @@ Capture sustained multitrack audio and recover complete blocks after a forced pr
 | Capability Filament package | [`module-music-recording-filament`](https://github.com/liberusoftware/module-music-recording-filament) (`liberusoftware/music-recording-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/recording.md) · [API plan](../api/recording.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Track arming** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `track arming`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Count-in** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `count-in`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Punch** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `punch`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Loop recording** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `loop recording`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Take lanes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `take lanes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Comp segments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `comp segments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recoverable disk writes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recoverable disk writes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Track arming**
+- **Count-in**
+- **Punch**
+- **Loop recording**
+- **Take lanes**
+- **Comp segments**
+- **Recoverable disk writes**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **1099-style thresholds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Classifications:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payee validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Forms:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Electronic filing adapters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Corrections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `1099-style thresholds`, `Classifications`, `Payee validation`, `Forms`, `Electronic filing adapters`, `Corrections`, `Evidence`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `1099-style-thresholds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `classifications`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payee-validation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `forms`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `electronic-filing-adapters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `corrections`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `evidence`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-contractor-reporting-react-inertia`](https://github.com/liberusoftware/module-accounting-contractor-reporting-react-inertia) (`@liberusoftware/module-accounting-contractor-reporting-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/contractor-reporting.md) · [Core plan](../core/contractor-reporting.md) · [API plan](../api/contractor-reporting.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **1099-style thresholds** | Render `1099-style thresholds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Classifications** | Render `classifications` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payee validation** | Render `payee validation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Forms** | Render `forms` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Electronic filing adapters** | Render `electronic filing adapters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Corrections** | Render `corrections` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Evidence** | Render `evidence` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **1099-style thresholds**
+- **Classifications**
+- **Payee validation**
+- **Forms**
+- **Electronic filing adapters**
+- **Corrections**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

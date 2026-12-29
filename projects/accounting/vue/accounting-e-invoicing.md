@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Structured invoice/credit formats:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tax-ID validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Network/provider routing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Signatures:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery/receipt status:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Archival:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Structured invoice/credit formats`, `Tax-ID validation`, `Network/provider routing`, `Signatures`, `Delivery/receipt status`, `Archival`, `Reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `structured-invoice-credit-formats`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tax-id-validation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `network-provider-routing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `signatures`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `delivery-receipt-status`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `archival`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-e-invoicing-vue-inertia`](https://github.com/liberusoftware/module-accounting-e-invoicing-vue-inertia) (`@liberusoftware/module-accounting-e-invoicing-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-e-invoicing.md) · [Core plan](../core/accounting-e-invoicing.md) · [API plan](../api/accounting-e-invoicing.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Structured invoice/credit formats** | Render `structured invoice/credit formats` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tax-ID validation** | Render `tax-id validation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Network/provider routing** | Render `network/provider routing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Signatures** | Render `signatures` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Delivery/receipt status** | Render `delivery/receipt status` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Archival** | Render `archival` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reconciliation** | Render `reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Structured invoice/credit formats**
+- **Tax-ID validation**
+- **Network/provider routing**
+- **Signatures**
+- **Delivery/receipt status**
+- **Archival**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

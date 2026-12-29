@@ -86,17 +86,15 @@ The Api module owns api domain behavior. It is the authoritative boundary for th
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Published content delivery endpoints** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `published content delivery endpoints`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preview tokens and draft access** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preview tokens and draft access`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sparse fields and includes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sparse fields and includes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cache tags and ETag revalidation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cache tags and etag revalidation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scoped API rate limits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scoped api rate limits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Published content delivery endpoints**
+- **Preview tokens and draft access**
+- **Sparse fields and includes**
+- **Cache tags and ETag revalidation**
+- **Scoped API rate limits**
 
 ### Technology delivery matrix
 

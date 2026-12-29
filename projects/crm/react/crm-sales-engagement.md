@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Sequences/cadences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Multi-channel steps:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Templates/snippets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Task queues:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Enrollment/re-entry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Throttles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Timezone windows:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reply/meeting stop rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Experiments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sequences/cadences`, `Multi-channel steps`, `Templates/snippets`, `Task queues`, `Enrollment/re-entry`, `Throttles`, `Timezone windows`, `Reply/meeting stop rules`, `Experiments`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `sequences-cadences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `multi-channel-steps`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `templates-snippets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `task-queues`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `enrollment-re-entry`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `throttles`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `timezone-windows`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reply-meeting-stop-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `experiments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-sales-engagement-react-inertia`](https://github.com/liberusoftware/module-crm-sales-engagement-react-inertia) (`@liberusoftware/module-crm-sales-engagement-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-sales-engagement.md) · [Core plan](../core/crm-sales-engagement.md) · [API plan](../api/crm-sales-engagement.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Sequences/cadences** | Render `sequences/cadences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Multi-channel steps** | Render `multi-channel steps` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Templates/snippets** | Render `templates/snippets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Task queues** | Render `task queues` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Enrollment/re-entry** | Render `enrollment/re-entry` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Throttles** | Render `throttles` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Timezone windows** | Render `timezone windows` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reply/meeting stop rules** | Render `reply/meeting stop rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Experiments** | Render `experiments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sequences/cadences**
+- **Multi-channel steps**
+- **Templates/snippets**
+- **Task queues**
+- **Enrollment/re-entry**
+- **Throttles**
+- **Timezone windows**
+- **Reply/meeting stop rules**
+- **Experiments**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Commission rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fees:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Split references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reserves:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Seller statements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payout approval/export:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Commission rules`, `Fees`, `Split references`, `Reserves`, `Adjustments`, `Seller statements`, `Payout approval/export`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `commission-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fees`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `split-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reserves`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `seller-statements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payout-approval-export`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/commissions-and-settlements.md) · [API plan](../api/commissions-and-settlements.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Commission rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `commission rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fees** | Expose a focused Livewire 4 component and namespaced Blade default view for `fees` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Split references** | Expose a focused Livewire 4 component and namespaced Blade default view for `split references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reserves** | Expose a focused Livewire 4 component and namespaced Blade default view for `reserves` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Seller statements** | Expose a focused Livewire 4 component and namespaced Blade default view for `seller statements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payout approval/export** | Expose a focused Livewire 4 component and namespaced Blade default view for `payout approval/export` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Commission rules**
+- **Fees**
+- **Split references**
+- **Reserves**
+- **Adjustments**
+- **Seller statements**
+- **Payout approval/export**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

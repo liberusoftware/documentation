@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Design styles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Furniture placement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Room layouts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Materials and lighting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Public templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Thumbnail uploads:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **VR exports:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Design styles`, `Furniture placement`, `Room layouts`, `Materials and lighting`, `Public templates`, `Thumbnail uploads`, `VR exports`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `design-styles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `furniture-placement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `room-layouts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `materials-and-lighting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `public-templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `thumbnail-uploads`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `vr-exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-vr-design-filament`](https://github.com/liberusoftware/module-real-estate-vr-design-filament) (`liberusoftware/real-estate-vr-design-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/real-estate-vr-design.md) · [API plan](../api/real-estate-vr-design.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Design styles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `design styles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Furniture placement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `furniture placement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Room layouts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `room layouts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Materials and lighting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `materials and lighting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Public templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `public templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Thumbnail uploads** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `thumbnail uploads`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **VR exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `vr exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Design styles**
+- **Furniture placement**
+- **Room layouts**
+- **Materials and lighting**
+- **Public templates**
+- **Thumbnail uploads**
+- **VR exports**
 
 ### Observed domain and transport source evidence
 

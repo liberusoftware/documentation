@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Names:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Avatars:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Contact preferences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Locale/timezone:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Completion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Controlled profile updates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Names`, `Avatars`, `Contact preferences`, `Locale/timezone`, `Completion`, `Controlled profile updates`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `names`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `avatars`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `contact-preferences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `locale-timezone`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `completion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `controlled-profile-updates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-profiles-react-inertia`](https://github.com/liberusoftware/module-profiles-react-inertia) (`@liberusoftware/module-profiles-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/profiles.md) · [Core plan](../core/profiles.md) · [API plan](../api/profiles.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Names** | Render `names` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Avatars** | Render `avatars` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Contact preferences** | Render `contact preferences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Locale/timezone** | Render `locale/timezone` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Completion** | Render `completion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Controlled profile updates** | Render `controlled profile updates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Names**
+- **Avatars**
+- **Contact preferences**
+- **Locale/timezone**
+- **Completion**
+- **Controlled profile updates**
 
 ### Observed domain and transport source evidence
 

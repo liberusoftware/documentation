@@ -31,15 +31,14 @@ Check enharmonic spelling, meter layout and articulation fallback on unsupported
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/composition-score.md)) |
 | Capability Nuxt module skeleton | [`module-music-composition-score-nuxt`](https://github.com/liberusoftware/module-music-composition-score-nuxt) (`@liberusoftware/module-music-composition-score-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Chord tracks** | Expose composable and Vue 3 component for `chord tracks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/composition-score.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Scales** | Expose composable and Vue 3 component for `scales` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/composition-score.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Voicings** | Expose composable and Vue 3 component for `voicings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/composition-score.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Articulation maps** | Expose composable and Vue 3 component for `articulation maps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/composition-score.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Notation views with printable parts** | Expose composable and Vue 3 component for `notation views with printable parts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/composition-score.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chord tracks**
+- **Scales**
+- **Voicings**
+- **Articulation maps**
+- **Notation views with printable parts**
 
 ### Observed domain and transport source evidence
 

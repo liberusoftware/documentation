@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Permission-bounded search:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Summaries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preparation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drafting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Record updates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Task creation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Action confirmation using the Automation AI Gateway:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-bounded search`, `Summaries`, `Preparation`, `Drafting`, `Record updates`, `Task creation`, `Action confirmation using the Automation AI Gateway`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `permission-bounded-search`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `summaries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preparation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drafting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `record-updates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `task-creation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `action-confirmation-using-the-automation-ai-gateway`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-copilot-filament`](https://github.com/liberusoftware/module-crm-copilot-filament) (`liberusoftware/crm-copilot-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-copilot.md) · [API plan](../api/crm-copilot.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Permission-bounded search** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permission-bounded search`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Summaries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `summaries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preparation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preparation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drafting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drafting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Record updates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `record updates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Task creation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `task creation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Action confirmation using the Automation AI Gateway** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `action confirmation using the automation ai gateway`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded search**
+- **Summaries**
+- **Preparation**
+- **Drafting**
+- **Record updates**
+- **Task creation**
+- **Action confirmation using the Automation AI Gateway**
 
 ### Observed domain and transport source evidence
 

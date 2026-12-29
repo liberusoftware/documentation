@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **SKU/name entry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Matrix ordering:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **CSV upload:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Availability:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Saved/requisition lists:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bulk cart add:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `SKU/name entry`, `Matrix ordering`, `CSV upload`, `Validation`, `Availability`, `Saved/requisition lists`, `Bulk cart add`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `sku-name-entry`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `matrix-ordering`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `csv-upload`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `validation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `availability`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `saved-requisition-lists`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `bulk-cart-add`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-quick-order-react-inertia`](https://github.com/liberusoftware/module-ecommerce-quick-order-react-inertia) (`@liberusoftware/module-ecommerce-quick-order-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/quick-order.md) · [Core plan](../core/quick-order.md) · [API plan](../api/quick-order.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **SKU/name entry** | Render `sku/name entry` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Matrix ordering** | Render `matrix ordering` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **CSV upload** | Render `csv upload` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Validation** | Render `validation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Availability** | Render `availability` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Saved/requisition lists** | Render `saved/requisition lists` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Bulk cart add** | Render `bulk cart add` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **SKU/name entry**
+- **Matrix ordering**
+- **CSV upload**
+- **Validation**
+- **Availability**
+- **Saved/requisition lists**
+- **Bulk cart add**
 
 ### Observed domain and transport source evidence
 

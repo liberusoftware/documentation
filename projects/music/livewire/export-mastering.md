@@ -31,16 +31,15 @@ Compare realtime/offline output within declared tolerances and test clipping, ta
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/export-mastering.md) · [API plan](../api/export-mastering.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Offline bounce** | Expose a focused Livewire 4 component and namespaced Blade default view for `offline bounce` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stems** | Expose a focused Livewire 4 component and namespaced Blade default view for `stems` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Freeze/flatten** | Expose a focused Livewire 4 component and namespaced Blade default view for `freeze/flatten` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Dithering** | Expose a focused Livewire 4 component and namespaced Blade default view for `dithering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Loudness/true-peak analysis** | Expose a focused Livewire 4 component and namespaced Blade default view for `loudness/true-peak analysis` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery manifests** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery manifests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Offline bounce**
+- **Stems**
+- **Freeze/flatten**
+- **Dithering**
+- **Loudness/true-peak analysis**
+- **Delivery manifests**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Ad-account connections:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Campaign visibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Lead-ad ingestion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **CRM audiences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Offline/server conversions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Spend/performance sync:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Ad-account connections`, `Campaign visibility`, `Lead-ad ingestion`, `CRM audiences`, `Offline/server conversions`, `Spend/performance sync`, `Attribution`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `ad-account-connections`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `campaign-visibility`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `lead-ad-ingestion`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `crm-audiences`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `offline-server-conversions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `spend-performance-sync`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `attribution`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-advertising-vue-inertia`](https://github.com/liberusoftware/module-crm-advertising-vue-inertia) (`@liberusoftware/module-crm-advertising-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/advertising.md) · [Core plan](../core/advertising.md) · [API plan](../api/advertising.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Ad-account connections** | Render `ad-account connections` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Campaign visibility** | Render `campaign visibility` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Lead-ad ingestion** | Render `lead-ad ingestion` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **CRM audiences** | Render `crm audiences` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Offline/server conversions** | Render `offline/server conversions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Spend/performance sync** | Render `spend/performance sync` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Attribution** | Render `attribution` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Ad-account connections**
+- **Campaign visibility**
+- **Lead-ad ingestion**
+- **CRM audiences**
+- **Offline/server conversions**
+- **Spend/performance sync**
+- **Attribution**
 
 ### Observed domain and transport source evidence
 

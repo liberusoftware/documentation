@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Lawful basis:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Subscriptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Channel/topic preferences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suppression:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quiet hours:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recording consent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Proof:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Withdrawal:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Policy evaluation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Lawful basis`, `Subscriptions`, `Channel/topic preferences`, `Suppression`, `Quiet hours`, `Recording consent`, `Proof`, `Expiry`, `Withdrawal`, `Policy evaluation`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `lawful-basis`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `subscriptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `channel-topic-preferences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suppression`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quiet-hours`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recording-consent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `proof`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `withdrawal`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `policy-evaluation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-consent-and-preferences.md) · [API plan](../api/crm-consent-and-preferences.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Lawful basis** | Expose a focused Livewire 4 component and namespaced Blade default view for `lawful basis` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Subscriptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `subscriptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Channel/topic preferences** | Expose a focused Livewire 4 component and namespaced Blade default view for `channel/topic preferences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suppression** | Expose a focused Livewire 4 component and namespaced Blade default view for `suppression` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quiet hours** | Expose a focused Livewire 4 component and namespaced Blade default view for `quiet hours` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recording consent** | Expose a focused Livewire 4 component and namespaced Blade default view for `recording consent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Proof** | Expose a focused Livewire 4 component and namespaced Blade default view for `proof` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Withdrawal** | Expose a focused Livewire 4 component and namespaced Blade default view for `withdrawal` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Policy evaluation** | Expose a focused Livewire 4 component and namespaced Blade default view for `policy evaluation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lawful basis**
+- **Subscriptions**
+- **Channel/topic preferences**
+- **Suppression**
+- **Quiet hours**
+- **Recording consent**
+- **Proof**
+- **Expiry**
+- **Withdrawal**
+- **Policy evaluation**
 
 ### Observed domain and transport source evidence
 

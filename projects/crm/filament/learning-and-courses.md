@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Courses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lessons:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Media:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cohorts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Enrollment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Progress:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assessments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Certificates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drip schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Product/contract entitlements:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Courses`, `Lessons`, `Media`, `Cohorts`, `Enrollment`, `Access`, `Progress`, `Assessments`, `Certificates`, `Drip schedules`, `Product/contract entitlements`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `courses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lessons`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `media`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cohorts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `enrollment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `progress`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assessments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `certificates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drip-schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `product-contract-entitlements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-learning-and-courses-filament`](https://github.com/liberusoftware/module-crm-learning-and-courses-filament) (`liberusoftware/crm-learning-and-courses-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/learning-and-courses.md) · [API plan](../api/learning-and-courses.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Courses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `courses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lessons** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lessons`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Media** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `media`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cohorts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cohorts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Enrollment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `enrollment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Progress** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `progress`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assessments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assessments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Certificates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `certificates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drip schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drip schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Product/contract entitlements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `product/contract entitlements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Courses**
+- **Lessons**
+- **Media**
+- **Cohorts**
+- **Enrollment**
+- **Access**
+- **Progress**
+- **Assessments**
+- **Certificates**
+- **Drip schedules**
+- **Product/contract entitlements**
 
 ### Observed domain and transport source evidence
 

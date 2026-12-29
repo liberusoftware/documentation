@@ -98,21 +98,19 @@ The Retail Locations module owns Store hierarchy, hours, market, stock source, p
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Store hierarchy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `store hierarchy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Hours** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `hours`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Market** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `market`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stock source** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stock source`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pickup** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pickup`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Registers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `registers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Staff assignments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `staff assignments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fulfillment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fulfillment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Location reporting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `location reporting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Store hierarchy**
+- **Hours**
+- **Market**
+- **Stock source**
+- **Pickup**
+- **Registers**
+- **Staff assignments**
+- **Fulfillment**
+- **Location reporting**
 
 ### Technology delivery matrix
 

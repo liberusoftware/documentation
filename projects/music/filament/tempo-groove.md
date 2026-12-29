@@ -31,16 +31,15 @@ Check conversion round trips, ramp integration and metronome alignment. Verify t
 | Capability Filament package | [`module-music-tempo-groove-filament`](https://github.com/liberusoftware/module-music-tempo-groove-filament) (`liberusoftware/music-tempo-groove-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/tempo-groove.md) · [API plan](../api/tempo-groove.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Tempo maps** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tempo maps`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Meter changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `meter changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Groove templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `groove templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Swing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `swing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Metronome** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `metronome`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Musical/sample-time conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `musical/sample-time conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tempo maps**
+- **Meter changes**
+- **Groove templates**
+- **Swing**
+- **Metronome**
+- **Musical/sample-time conversion**
 
 ### Observed domain and transport source evidence
 

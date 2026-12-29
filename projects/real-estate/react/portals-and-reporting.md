@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Party self-service plus pipeline:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conversion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Source:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fee:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Time-to-complete:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Occupancy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Compliance metrics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Party self-service plus pipeline`, `Conversion`, `Source`, `Fee`, `Time-to-complete`, `Occupancy`, `Compliance metrics`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `party-self-service-plus-pipeline`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conversion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `source`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fee`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `time-to-complete`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `occupancy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `compliance-metrics`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-real-estate-portals-and-reporting-react-inertia`](https://github.com/liberusoftware/module-real-estate-portals-and-reporting-react-inertia) (`@liberusoftware/module-real-estate-portals-and-reporting-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/portals-and-reporting.md) · [Core plan](../core/portals-and-reporting.md) · [API plan](../api/portals-and-reporting.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Party self-service plus pipeline** | Render `party self-service plus pipeline` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conversion** | Render `conversion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Source** | Render `source` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fee** | Render `fee` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Time-to-complete** | Render `time-to-complete` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Occupancy** | Render `occupancy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Compliance metrics** | Render `compliance metrics` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Party self-service plus pipeline**
+- **Conversion**
+- **Source**
+- **Fee**
+- **Time-to-complete**
+- **Occupancy**
+- **Compliance metrics**
 
 ### Observed domain and transport source evidence
 

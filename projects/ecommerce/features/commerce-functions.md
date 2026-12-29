@@ -90,17 +90,15 @@ The Functions module owns Sandboxed typed hooks for discounts, validation, deliv
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Sandboxed typed hooks for discounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sandboxed typed hooks for discounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery/payment customization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery/payment customization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transformations with limits and diagnostics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transformations with limits and diagnostics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Sandboxed typed hooks for discounts**
+- **Validation**
+- **Delivery/payment customization**
+- **Routing**
+- **Transformations with limits and diagnostics**
 
 ### Technology delivery matrix
 

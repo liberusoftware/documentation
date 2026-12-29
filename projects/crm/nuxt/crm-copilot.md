@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Permission-bounded search:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Summaries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Preparation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drafting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Record updates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Task creation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Action confirmation using the Automation AI Gateway:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-bounded search`, `Summaries`, `Preparation`, `Drafting`, `Record updates`, `Task creation`, `Action confirmation using the Automation AI Gateway`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `permission-bounded-search`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `summaries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `preparation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drafting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `record-updates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `task-creation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `action-confirmation-using-the-automation-ai-gateway`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-copilot.md)) |
 | Capability Nuxt module skeleton | [`module-crm-copilot-nuxt`](https://github.com/liberusoftware/module-crm-copilot-nuxt) (`@liberusoftware/module-crm-copilot-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Permission-bounded search** | Expose composable and Vue 3 component for `permission-bounded search` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-copilot.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Summaries** | Expose composable and Vue 3 component for `summaries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-copilot.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Preparation** | Expose composable and Vue 3 component for `preparation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-copilot.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Drafting** | Expose composable and Vue 3 component for `drafting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-copilot.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Record updates** | Expose composable and Vue 3 component for `record updates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-copilot.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Task creation** | Expose composable and Vue 3 component for `task creation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-copilot.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Action confirmation using the Automation AI Gateway** | Expose composable and Vue 3 component for `action confirmation using the automation ai gateway` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-copilot.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded search**
+- **Summaries**
+- **Preparation**
+- **Drafting**
+- **Record updates**
+- **Task creation**
+- **Action confirmation using the Automation AI Gateway**
 
 ### Observed domain and transport source evidence
 

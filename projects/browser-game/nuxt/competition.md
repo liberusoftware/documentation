@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **PvP modes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Matchmaking:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Seasons:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rankings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Leaderboards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rewards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Anti-collusion:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `PvP modes`, `Matchmaking`, `Seasons`, `Rankings`, `Leaderboards`, `Rewards`, `Anti-collusion`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `pvp-modes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `matchmaking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `seasons`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rankings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `leaderboards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rewards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `anti-collusion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/competition.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-competition-nuxt`](https://github.com/liberusoftware/module-browser-game-competition-nuxt) (`@liberusoftware/module-browser-game-competition-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **PvP modes** | Expose composable and Vue 3 component for `pvp modes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/competition.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Matchmaking** | Expose composable and Vue 3 component for `matchmaking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/competition.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Seasons** | Expose composable and Vue 3 component for `seasons` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/competition.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Rankings** | Expose composable and Vue 3 component for `rankings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/competition.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Leaderboards** | Expose composable and Vue 3 component for `leaderboards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/competition.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Rewards** | Expose composable and Vue 3 component for `rewards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/competition.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Anti-collusion** | Expose composable and Vue 3 component for `anti-collusion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/competition.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PvP modes**
+- **Matchmaking**
+- **Seasons**
+- **Rankings**
+- **Leaderboards**
+- **Rewards**
+- **Anti-collusion**
 
 ### Observed domain and transport source evidence
 

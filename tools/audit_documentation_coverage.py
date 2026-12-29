@@ -8,6 +8,8 @@ import subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
 LAYERS=('core','api','filament','livewire','react','vue','nuxt','nextjs','react-native','flutter')
+EXPECTED_PROJECTS={'accounting','automation','banking','billing','boilerplate','browser-game','cms','control-panel','crm','ecommerce','genealogy','healthcare','liberu','maintenance','music','music-label','real-estate','sap','social-network'}
+HOST_INDEX_LAYERS=('laravel-rust','laravel-go','dart-desktop','dart-mobile')
 
 
 def normal(value,project):
@@ -27,6 +29,9 @@ def main():
     references=json.loads((ROOT/'architecture/source-reference-index.json').read_text())['packages']
     plans=json.loads((ROOT/'architecture/nextjs-adapter-plans.json').read_text())['groups']
     failures=[];metadata_checked=0;fence_checked=0;counts={}
+    missing_project_mappings=EXPECTED_PROJECTS-set(mapping)
+    for project in sorted(missing_project_mappings):
+        failures.append(project+': missing source/design mapping and pinned implementation inventory')
     for project,info in mapping.items():
         stems=set(info['designs']);counts[project]={}
         for layer in LAYERS:
@@ -56,6 +61,22 @@ def main():
                 fence_checked+=1
                 if layer=='api' and ('example-value' in text or 'additionalProperties: true' in text):
                     failures.append(f'{page.relative_to(ROOT)}: invented payload/unrestricted prototype remains')
+        host_indexes=0;host_module_docs={}
+        for layer in HOST_INDEX_LAYERS:
+            folder=ROOT/'projects'/project/layer
+            index=folder/'README.md'
+            if not index.is_file():
+                failures.append(f'{project}/{layer}: missing host-layer planning index')
+            else:
+                host_indexes+=1
+            actual_adapter_docs={p.stem for p in folder.glob('*.md') if p.name!='README.md' and '<!-- documentation-kind: source-index -->' not in p.read_text()}
+            host_module_docs[layer]=len(actual_adapter_docs)
+            if actual_adapter_docs!=stems:
+                missing_adapter_docs=sorted(stems-actual_adapter_docs)
+                extra_adapter_docs=sorted(actual_adapter_docs-stems)
+                failures.append(f'{project}/{layer}: adapter module specs differ from source map (missing={len(missing_adapter_docs)}, extra={len(extra_adapter_docs)})')
+        counts[project]['host_indexes']=host_indexes
+        counts[project]['host_module_docs']=host_module_docs
         features={p.stem for p in (ROOT/'projects'/project/'features').glob('*.md') if p.name!='README.md' and '<!-- documentation-kind: source-index -->' not in p.read_text()}
         if not features.issubset(stems):failures.append(project+': feature has no source/design mapping')
         user_folder=ROOT/'user-guides/projects'/project/'modules'

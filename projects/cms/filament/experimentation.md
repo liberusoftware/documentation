@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **A/B/multivariate content tests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Goals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Guardrails:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Analysis policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Winner promotion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `A/B/multivariate content tests`, `Allocation`, `Goals`, `Guardrails`, `Analysis policy`, `Winner promotion`, `History`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `a-b-multivariate-content-tests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `goals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `guardrails`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `analysis-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `winner-promotion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-experimentation-filament`](https://github.com/liberusoftware/module-cms-experimentation-filament) (`liberusoftware/cms-experimentation-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/experimentation.md) · [API plan](../api/experimentation.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **A/B/multivariate content tests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `a/b/multivariate content tests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Goals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `goals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Guardrails** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `guardrails`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Analysis policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `analysis policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Winner promotion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `winner promotion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **A/B/multivariate content tests**
+- **Allocation**
+- **Goals**
+- **Guardrails**
+- **Analysis policy**
+- **Winner promotion**
+- **History**
 
 ### Observed domain and transport source evidence
 

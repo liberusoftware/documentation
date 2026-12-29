@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Questions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Branching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Anonymous/authenticated response policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Results:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Privacy controls:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Questions`, `Branching`, `Anonymous/authenticated response policy`, `Schedules`, `Results`, `Exports`, `Privacy controls`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `questions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `branching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `anonymous-authenticated-response-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `results`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `privacy-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-polls-and-surveys-filament`](https://github.com/liberusoftware/module-cms-polls-and-surveys-filament) (`liberusoftware/cms-polls-and-surveys-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-polls-and-surveys.md) · [API plan](../api/cms-polls-and-surveys.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Questions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `questions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Branching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `branching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Anonymous/authenticated response policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `anonymous/authenticated response policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Results** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `results`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privacy controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privacy controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Questions**
+- **Branching**
+- **Anonymous/authenticated response policy**
+- **Schedules**
+- **Results**
+- **Exports**
+- **Privacy controls**
 
 ### Observed domain and transport source evidence
 

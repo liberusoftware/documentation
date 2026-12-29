@@ -18,11 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Content/configuration change history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Publication evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Privileged reads/actions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exports:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tamper-aware retention:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content/configuration change history`, `Publication evidence`, `Privileged reads/actions`, `Exports`, `Tamper-aware retention`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `content-configuration-change-history`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `publication-evidence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `privileged-reads-actions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `exports`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tamper-aware-retention`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-cms-audit-and-history-vue-inertia`](https://github.com/liberusoftware/module-cms-audit-and-history-vue-inertia) (`@liberusoftware/module-cms-audit-and-history-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/audit-and-history.md) · [Core plan](../core/audit-and-history.md) · [API plan](../api/audit-and-history.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Content/configuration change history** | Render `content/configuration change history` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Publication evidence** | Render `publication evidence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Privileged reads/actions** | Render `privileged reads/actions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Exports** | Render `exports` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tamper-aware retention** | Render `tamper-aware retention` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content/configuration change history**
+- **Publication evidence**
+- **Privileged reads/actions**
+- **Exports**
+- **Tamper-aware retention**
 
 ### Observed domain and transport source evidence
 

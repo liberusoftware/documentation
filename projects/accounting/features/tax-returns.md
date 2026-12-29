@@ -98,21 +98,19 @@ The Tax Returns module owns Return preparation, source reconciliation, diagnosti
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Return preparation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `return preparation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Diagnostics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `diagnostics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Submission adapter** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `submission adapter`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Receipt/status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receipt/status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Amendments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `amendments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Return preparation**
+- **Source reconciliation**
+- **Diagnostics**
+- **Review**
+- **Approval**
+- **Submission adapter**
+- **Receipt/status**
+- **Payment**
+- **Amendments**
 
 ### Technology delivery matrix
 

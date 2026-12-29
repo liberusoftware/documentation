@@ -94,19 +94,17 @@ The Customer Data Platform module owns Source profiles, identity resolution, uni
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Source profiles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source profiles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Identity resolution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `identity resolution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Unified profiles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `unified profiles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audience activation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audience activation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Event ingestion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `event ingestion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent-aware calculated attributes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent-aware calculated attributes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Profile lineage** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `profile lineage`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Source profiles**
+- **Identity resolution**
+- **Unified profiles**
+- **Audience activation**
+- **Event ingestion**
+- **Consent-aware calculated attributes**
+- **Profile lineage**
 
 ### Technology delivery matrix
 

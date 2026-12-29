@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Forecast categories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rollups:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Manager adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Commit/best-case/pipeline views:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Coverage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Trend:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scenario:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **History:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accuracy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Submission workflow:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Forecast categories`, `Rollups`, `Manager adjustments`, `Commit/best-case/pipeline views`, `Coverage`, `Trend`, `Scenario`, `History`, `Accuracy`, `Submission workflow`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `forecast-categories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rollups`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `manager-adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `commit-best-case-pipeline-views`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `coverage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `trend`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scenario`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accuracy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `submission-workflow`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-forecasting.md) · [API plan](../api/crm-forecasting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Forecast categories** | Expose a focused Livewire 4 component and namespaced Blade default view for `forecast categories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rollups** | Expose a focused Livewire 4 component and namespaced Blade default view for `rollups` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Manager adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `manager adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Commit/best-case/pipeline views** | Expose a focused Livewire 4 component and namespaced Blade default view for `commit/best-case/pipeline views` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Coverage** | Expose a focused Livewire 4 component and namespaced Blade default view for `coverage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Trend** | Expose a focused Livewire 4 component and namespaced Blade default view for `trend` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scenario** | Expose a focused Livewire 4 component and namespaced Blade default view for `scenario` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **History** | Expose a focused Livewire 4 component and namespaced Blade default view for `history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accuracy** | Expose a focused Livewire 4 component and namespaced Blade default view for `accuracy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Submission workflow** | Expose a focused Livewire 4 component and namespaced Blade default view for `submission workflow` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Forecast categories**
+- **Rollups**
+- **Manager adjustments**
+- **Commit/best-case/pipeline views**
+- **Coverage**
+- **Trend**
+- **Scenario**
+- **History**
+- **Accuracy**
+- **Submission workflow**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Player identity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sessions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Age/region policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recovery:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Privacy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Account lifecycle:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Player identity`, `Sessions`, `Age/region policy`, `Bans`, `Recovery`, `Privacy`, `Account lifecycle`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `player-identity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sessions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `age-region-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recovery`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `privacy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `account-lifecycle`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounts.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-accounts-nuxt`](https://github.com/liberusoftware/module-browser-game-accounts-nuxt) (`@liberusoftware/module-browser-game-accounts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Player identity** | Expose composable and Vue 3 component for `player identity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Sessions** | Expose composable and Vue 3 component for `sessions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Age/region policy** | Expose composable and Vue 3 component for `age/region policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Bans** | Expose composable and Vue 3 component for `bans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Recovery** | Expose composable and Vue 3 component for `recovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Privacy** | Expose composable and Vue 3 component for `privacy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Account lifecycle** | Expose composable and Vue 3 component for `account lifecycle` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Player identity**
+- **Sessions**
+- **Age/region policy**
+- **Bans**
+- **Recovery**
+- **Privacy**
+- **Account lifecycle**
 
 ### Observed domain and transport source evidence
 

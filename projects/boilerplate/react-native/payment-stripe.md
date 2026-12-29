@@ -37,16 +37,15 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [PAYMENT
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-stripe.md)) |
 | Capability React Native module skeleton | `module-payment-stripe-react-native` (`@liberusoftware/module-payment-stripe-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Latest Stripe SDK client and pinned API version** | Progressive mobile list/detail/sheet flow for `latest stripe sdk client and pinned api version` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation** | Progressive mobile list/detail/sheet flow for `paymentintents, checkout sessions, and 3ds2/sca confirmation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **SetupIntents and PaymentMethod vaulting** | Progressive mobile list/detail/sheet flow for `setupintents and paymentmethod vaulting` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Full/partial capture, cancellation, and idempotent refunds** | Progressive mobile list/detail/sheet flow for `full/partial capture, cancellation, and idempotent refunds` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Stripe-Signature webhook verification and normalization** | Progressive mobile list/detail/sheet flow for `stripe-signature webhook verification and normalization` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation** | Progressive mobile list/detail/sheet flow for `stripe disputes, terminal pos, and balancetransaction reconciliation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Latest Stripe SDK client and pinned API version**
+- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation**
+- **SetupIntents and PaymentMethod vaulting**
+- **Full/partial capture, cancellation, and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation**
 
 ### Observed domain and transport source evidence
 

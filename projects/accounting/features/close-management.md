@@ -102,23 +102,21 @@ The Close Management module owns Checklist, owners, dependencies, due dates, evi
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Checklist** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `checklist`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Owners** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `owners`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dependencies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dependencies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Due dates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `due dates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Certification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `certification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lock** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lock`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reopen** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reopen`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Checklist**
+- **Owners**
+- **Dependencies**
+- **Due dates**
+- **Evidence**
+- **Reconciliations**
+- **Adjustments**
+- **Review**
+- **Certification**
+- **Lock**
+- **Reopen**
 
 ### Technology delivery matrix
 

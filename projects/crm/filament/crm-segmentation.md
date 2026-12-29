@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Static/dynamic audiences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Nested conditions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Behavioral events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Calculated attributes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exclusions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Estimated counts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refresh:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lineage:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Static/dynamic audiences`, `Nested conditions`, `Behavioral events`, `Calculated attributes`, `Exclusions`, `Estimated counts`, `Refresh`, `Lineage`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `static-dynamic-audiences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `nested-conditions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `behavioral-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `calculated-attributes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exclusions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `estimated-counts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refresh`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lineage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-segmentation-filament`](https://github.com/liberusoftware/module-crm-segmentation-filament) (`liberusoftware/crm-segmentation-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-segmentation.md) · [API plan](../api/crm-segmentation.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Static/dynamic audiences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `static/dynamic audiences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Nested conditions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nested conditions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Behavioral events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `behavioral events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Calculated attributes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `calculated attributes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exclusions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exclusions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Estimated counts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `estimated counts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refresh** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refresh`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lineage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lineage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Static/dynamic audiences**
+- **Nested conditions**
+- **Behavioral events**
+- **Calculated attributes**
+- **Exclusions**
+- **Estimated counts**
+- **Refresh**
+- **Lineage**
 
 ### Observed domain and transport source evidence
 

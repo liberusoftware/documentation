@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Classification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Extraction:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Summarization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Translation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Enrichment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redaction:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Batch processing:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Classification`, `Extraction`, `Summarization`, `Translation`, `Enrichment`, `Redaction`, `Batch processing`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `classification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `extraction`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `summarization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `translation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `enrichment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redaction`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `batch-processing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-automation-data-processing-filament`](https://github.com/liberusoftware/module-automation-data-processing-filament) (`liberusoftware/automation-data-processing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/data-processing.md) · [API plan](../api/data-processing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Classification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `classification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Extraction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `extraction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Summarization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `summarization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Translation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `translation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Enrichment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `enrichment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redaction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redaction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Batch processing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `batch processing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Classification**
+- **Extraction**
+- **Summarization**
+- **Translation**
+- **Enrichment**
+- **Redaction**
+- **Batch processing**
 
 ### Observed domain and transport source evidence
 

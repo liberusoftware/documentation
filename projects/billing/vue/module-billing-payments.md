@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Unified payment-contracts and payment-core integration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Methods and vaulted payment instruments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Mandates and Direct Debit lifecycles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Gateway drivers and capability discovery:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Capture and allocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Refunds and disputes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Unified payment-contracts and payment-core integration`, `Methods and vaulted payment instruments`, `Mandates and Direct Debit lifecycles`, `Gateway drivers and capability discovery`, `Capture and allocation`, `Refunds and disputes`, `Reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `unified-payment-contracts-and-payment-core-integration`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `methods-and-vaulted-payment-instruments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `mandates-and-direct-debit-lifecycles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `gateway-drivers-and-capability-discovery`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `capture-and-allocation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `refunds-and-disputes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-billing-payments-vue-inertia`](https://github.com/liberusoftware/module-billing-payments-vue-inertia) (`@liberusoftware/module-billing-payments-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/module-billing-payments.md) · [Core plan](../core/module-billing-payments.md) · [API plan](../api/module-billing-payments.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Unified payment-contracts and payment-core integration** | Render `unified payment-contracts and payment-core integration` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Methods and vaulted payment instruments** | Render `methods and vaulted payment instruments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Mandates and Direct Debit lifecycles** | Render `mandates and direct debit lifecycles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Gateway drivers and capability discovery** | Render `gateway drivers and capability discovery` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Capture and allocation** | Render `capture and allocation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Refunds and disputes** | Render `refunds and disputes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Reconciliation** | Render `reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unified payment-contracts and payment-core integration**
+- **Methods and vaulted payment instruments**
+- **Mandates and Direct Debit lifecycles**
+- **Gateway drivers and capability discovery**
+- **Capture and allocation**
+- **Refunds and disputes**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Registers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Carts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Customers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Products:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Taxes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Discounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tenders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Receipts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Returns/exchanges:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Holds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Staff actions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Registers`, `Carts`, `Customers`, `Products`, `Taxes`, `Discounts`, `Tenders`, `Receipts`, `Returns/exchanges`, `Holds`, `Staff actions`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `registers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `carts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `customers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `products`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `taxes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `discounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tenders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `receipts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `returns-exchanges`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `holds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `staff-actions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/point-of-sale.md) · [API plan](../api/point-of-sale.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Registers** | Expose a focused Livewire 4 component and namespaced Blade default view for `registers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Carts** | Expose a focused Livewire 4 component and namespaced Blade default view for `carts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Customers** | Expose a focused Livewire 4 component and namespaced Blade default view for `customers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Products** | Expose a focused Livewire 4 component and namespaced Blade default view for `products` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Taxes** | Expose a focused Livewire 4 component and namespaced Blade default view for `taxes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Discounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `discounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tenders** | Expose a focused Livewire 4 component and namespaced Blade default view for `tenders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Receipts** | Expose a focused Livewire 4 component and namespaced Blade default view for `receipts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Returns/exchanges** | Expose a focused Livewire 4 component and namespaced Blade default view for `returns/exchanges` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Holds** | Expose a focused Livewire 4 component and namespaced Blade default view for `holds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Staff actions** | Expose a focused Livewire 4 component and namespaced Blade default view for `staff actions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Registers**
+- **Carts**
+- **Customers**
+- **Products**
+- **Taxes**
+- **Discounts**
+- **Tenders**
+- **Receipts**
+- **Returns/exchanges**
+- **Holds**
+- **Staff actions**
 
 ### Observed domain and transport source evidence
 

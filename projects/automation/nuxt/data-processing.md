@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Classification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Extraction:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Summarization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Translation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Enrichment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redaction:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Batch processing:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Classification`, `Extraction`, `Summarization`, `Translation`, `Enrichment`, `Redaction`, `Batch processing`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `classification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `extraction`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `summarization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `translation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `enrichment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redaction`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `batch-processing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-automation-laravel-api`](https://github.com/liberusoftware/project-automation-laravel-api) (or `/api/v1` parity on `project-automation-laravel-go` / `project-automation-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/data-processing.md)) |
 | Capability Nuxt module skeleton | [`module-automation-data-processing-nuxt`](https://github.com/liberusoftware/module-automation-data-processing-nuxt) (`@liberusoftware/module-automation-data-processing-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Classification** | Expose composable and Vue 3 component for `classification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/data-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Extraction** | Expose composable and Vue 3 component for `extraction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/data-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Summarization** | Expose composable and Vue 3 component for `summarization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/data-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Translation** | Expose composable and Vue 3 component for `translation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/data-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Enrichment** | Expose composable and Vue 3 component for `enrichment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/data-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Redaction** | Expose composable and Vue 3 component for `redaction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/data-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Batch processing** | Expose composable and Vue 3 component for `batch processing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/data-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Classification**
+- **Extraction**
+- **Summarization**
+- **Translation**
+- **Enrichment**
+- **Redaction**
+- **Batch processing**
 
 ### Observed domain and transport source evidence
 

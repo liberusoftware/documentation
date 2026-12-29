@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Split payments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gift/store credit:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deposits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Installments references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partial payments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Outstanding balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Split payments`, `Gift/store credit`, `Deposits`, `Installments references`, `Partial payments`, `Outstanding balances`, `Allocation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `split-payments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gift-store-credit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deposits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `installments-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partial-payments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `outstanding-balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-multi-tender-payments-filament`](https://github.com/liberusoftware/module-ecommerce-multi-tender-payments-filament) (`liberusoftware/ecommerce-multi-tender-payments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/multi-tender-payments.md) · [API plan](../api/multi-tender-payments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Split payments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `split payments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gift/store credit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gift/store credit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deposits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deposits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Installments references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `installments references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partial payments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partial payments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Outstanding balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `outstanding balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Split payments**
+- **Gift/store credit**
+- **Deposits**
+- **Installments references**
+- **Partial payments**
+- **Outstanding balances**
+- **Allocation**
 
 ### Observed domain and transport source evidence
 

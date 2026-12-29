@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Groups/pages:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Memberships:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Roles:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Feeds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Files:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Questions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Moderation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Groups/pages`, `Memberships`, `Roles`, `Rules`, `Feeds`, `Files`, `Questions`, `Moderation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `groups-pages`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `memberships`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `roles`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `feeds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `files`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `questions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `moderation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-social-network-laravel-api`](https://github.com/liberusoftware/project-social-network-laravel-api) (or `/api/v1` parity on `project-social-network-laravel-go` / `project-social-network-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/communities.md)) |
 | Capability Nuxt module skeleton | [`module-social-network-communities-nuxt`](https://github.com/liberusoftware/module-social-network-communities-nuxt) (`@liberusoftware/module-social-network-communities-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Groups/pages** | Expose composable and Vue 3 component for `groups/pages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Memberships** | Expose composable and Vue 3 component for `memberships` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Roles** | Expose composable and Vue 3 component for `roles` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Rules** | Expose composable and Vue 3 component for `rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Feeds** | Expose composable and Vue 3 component for `feeds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Files** | Expose composable and Vue 3 component for `files` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Questions** | Expose composable and Vue 3 component for `questions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
-| **Moderation** | Expose composable and Vue 3 component for `moderation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/communities.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-social-network-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Groups/pages**
+- **Memberships**
+- **Roles**
+- **Rules**
+- **Feeds**
+- **Files**
+- **Questions**
+- **Moderation**
 
 ### Observed domain and transport source evidence
 

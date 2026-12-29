@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Typed/conditional multi-step forms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reusable fields:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Uploads:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Calculations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drafts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confirmations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Embedding:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Typed/conditional multi-step forms`, `Reusable fields`, `Uploads`, `Validation`, `Calculations`, `Drafts`, `Confirmations`, `Embedding`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `typed-conditional-multi-step-forms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reusable-fields`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `uploads`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `calculations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drafts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confirmations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `embedding`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-form-builder-filament`](https://github.com/liberusoftware/module-cms-form-builder-filament) (`liberusoftware/cms-form-builder-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/form-builder.md) · [API plan](../api/form-builder.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Typed/conditional multi-step forms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed/conditional multi-step forms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reusable fields** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reusable fields`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Uploads** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `uploads`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Calculations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `calculations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drafts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drafts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confirmations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confirmations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Embedding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `embedding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Typed/conditional multi-step forms**
+- **Reusable fields**
+- **Uploads**
+- **Validation**
+- **Calculations**
+- **Drafts**
+- **Confirmations**
+- **Embedding**
 
 ### Observed domain and transport source evidence
 

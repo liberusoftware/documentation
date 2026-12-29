@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Typed application/organization/team/user settings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Precedence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Secrets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cache invalidation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Typed application/organization/team/user settings`, `Precedence`, `Validation`, `Secrets`, `Audit`, `Cache invalidation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `typed-application-organization-team-user-settings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `precedence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `secrets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cache-invalidation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-settings-filament`](https://github.com/liberusoftware/module-settings-filament) (`liberusoftware/settings-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/settings.md) · [API plan](../api/settings.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Typed application/organization/team/user settings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed application/organization/team/user settings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Precedence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `precedence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Secrets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `secrets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cache invalidation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cache invalidation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Typed application/organization/team/user settings**
+- **Precedence**
+- **Validation**
+- **Secrets**
+- **Audit**
+- **Cache invalidation**
 
 ### Observed domain and transport source evidence
 

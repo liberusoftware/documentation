@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Entity books:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Shared master-data policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Entity switching:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Separate periods/tax:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Standardized mappings:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reporting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Entity books`, `Shared master-data policy`, `Access`, `Entity switching`, `Separate periods/tax`, `Standardized mappings`, `Reporting`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `entity-books`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `shared-master-data-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `entity-switching`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `separate-periods-tax`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `standardized-mappings`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reporting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-multi-entity-react-inertia`](https://github.com/liberusoftware/module-accounting-multi-entity-react-inertia) (`@liberusoftware/module-accounting-multi-entity-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-multi-entity.md) · [Core plan](../core/accounting-multi-entity.md) · [API plan](../api/accounting-multi-entity.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Entity books** | Render `entity books` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Shared master-data policy** | Render `shared master-data policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Access** | Render `access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Entity switching** | Render `entity switching` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Separate periods/tax** | Render `separate periods/tax` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Standardized mappings** | Render `standardized mappings` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reporting** | Render `reporting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Entity books**
+- **Shared master-data policy**
+- **Access**
+- **Entity switching**
+- **Separate periods/tax**
+- **Standardized mappings**
+- **Reporting**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Final adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retained earnings/roll-forward:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Opening balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statutory/tax handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Lock:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Archive:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Final adjustments`, `Retained earnings/roll-forward`, `Opening balances`, `Statutory/tax handoff`, `Lock`, `Archive`, `Evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `final-adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retained-earnings-roll-forward`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `opening-balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statutory-tax-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `lock`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `archive`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-year-end-filament`](https://github.com/liberusoftware/module-accounting-year-end-filament) (`liberusoftware/accounting-year-end-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/year-end.md) · [API plan](../api/year-end.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Final adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `final adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retained earnings/roll-forward** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retained earnings/roll-forward`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Opening balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `opening balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statutory/tax handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statutory/tax handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lock** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lock`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Archive** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `archive`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Final adjustments**
+- **Retained earnings/roll-forward**
+- **Opening balances**
+- **Statutory/tax handoff**
+- **Lock**
+- **Archive**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

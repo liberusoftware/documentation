@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Subscriptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Thresholds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notification deduplication:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expiry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel selection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Subscriptions`, `Consent`, `Thresholds`, `Notification deduplication`, `Expiry`, `Channel selection`, `Conversion reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `subscriptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `thresholds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notification-deduplication`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expiry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-selection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-back-in-stock-and-price-alerts-filament`](https://github.com/liberusoftware/module-ecommerce-back-in-stock-and-price-alerts-filament) (`liberusoftware/ecommerce-back-in-stock-and-price-alerts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/back-in-stock-and-price-alerts.md) · [API plan](../api/back-in-stock-and-price-alerts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Subscriptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `subscriptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Thresholds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `thresholds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notification deduplication** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notification deduplication`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expiry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expiry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel selection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel selection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Subscriptions**
+- **Consent**
+- **Thresholds**
+- **Notification deduplication**
+- **Expiry**
+- **Channel selection**
+- **Conversion reporting**
 
 ### Observed domain and transport source evidence
 

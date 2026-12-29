@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Review requests:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Review-site connections:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Monitoring:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Response workflow:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Escalation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sentiment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Location rollups:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reputation reporting:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Review requests`, `Review-site connections`, `Monitoring`, `Response workflow`, `Templates`, `Escalation`, `Sentiment`, `Location rollups`, `Reputation reporting`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `review-requests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `review-site-connections`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `monitoring`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `response-workflow`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `escalation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sentiment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `location-rollups`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reputation-reporting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-reputation-management.md)) |
 | Capability Nuxt module skeleton | [`module-crm-reputation-management-nuxt`](https://github.com/liberusoftware/module-crm-reputation-management-nuxt) (`@liberusoftware/module-crm-reputation-management-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Review requests** | Expose composable and Vue 3 component for `review requests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Review-site connections** | Expose composable and Vue 3 component for `review-site connections` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Monitoring** | Expose composable and Vue 3 component for `monitoring` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Response workflow** | Expose composable and Vue 3 component for `response workflow` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Escalation** | Expose composable and Vue 3 component for `escalation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Sentiment** | Expose composable and Vue 3 component for `sentiment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Location rollups** | Expose composable and Vue 3 component for `location rollups` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reputation reporting** | Expose composable and Vue 3 component for `reputation reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-reputation-management.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Review requests**
+- **Review-site connections**
+- **Monitoring**
+- **Response workflow**
+- **Templates**
+- **Escalation**
+- **Sentiment**
+- **Location rollups**
+- **Reputation reporting**
 
 ### Observed domain and transport source evidence
 

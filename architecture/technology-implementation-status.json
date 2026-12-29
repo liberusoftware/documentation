@@ -1,0 +1,221 @@
+{
+  "audit_date": "2026-12-29",
+  "method": "Inspected GitHub default-branch root directory listings for every listed project host repository, then inspected selected nested source paths, manifests and exported Dart files. This is a repository-tree/source-presence audit, not a build, test, runtime or security verification.",
+  "project_host_families": {
+    "laravel-rust": {
+      "repository_count": 18,
+      "source_scaffold_repositories": [
+        "project-boilerplate-laravel-rust"
+      ],
+      "readme_only_repositories": [
+        "project-ecommerce-laravel-rust",
+        "project-cms-laravel-rust",
+        "project-healthcare-laravel-rust",
+        "project-billing-laravel-rust",
+        "project-maintenance-laravel-rust",
+        "project-automation-laravel-rust",
+        "project-crm-laravel-rust",
+        "project-genealogy-laravel-rust",
+        "project-banking-laravel-rust",
+        "project-control-panel-laravel-rust",
+        "project-browser-game-laravel-rust",
+        "project-enterprise-sap-laravel-rust",
+        "project-real-estate-laravel-rust",
+        "project-social-network-laravel-rust",
+        "project-music-label-laravel-rust",
+        "project-accounting-erp-laravel-rust",
+        "project-music-daw-laravel-rust"
+      ],
+      "classification": "Only the shared Boilerplate host has a source tree (Cargo.toml, src, tests, database, routes and supporting application directories). The other 17 repositories contain only README.md at their root."
+    },
+    "laravel-go": {
+      "repository_count": 18,
+      "source_scaffold_repositories": [
+        "project-boilerplate-laravel-go"
+      ],
+      "readme_only_repositories": [
+        "project-healthcare-laravel-go",
+        "project-automation-laravel-go",
+        "project-crm-laravel-go",
+        "project-maintenance-laravel-go",
+        "project-cms-laravel-go",
+        "project-ecommerce-laravel-go",
+        "project-billing-laravel-go",
+        "project-genealogy-laravel-go",
+        "project-banking-laravel-go",
+        "project-browser-game-laravel-go",
+        "project-control-panel-laravel-go",
+        "project-enterprise-sap-laravel-go",
+        "project-accounting-erp-laravel-go",
+        "project-music-daw-laravel-go",
+        "project-social-network-laravel-go",
+        "project-music-label-laravel-go",
+        "project-real-estate-laravel-go"
+      ],
+      "classification": "Only the shared Boilerplate host has a Go source tree (go.mod, main.go, handlers, models, routes, services, database and tests). The other 17 repositories contain only README.md at their root."
+    },
+    "dart-desktop": {
+      "repository_count": 19,
+      "source_scaffold_repositories": [
+        "project-crm-dart-desktop",
+        "project-boilerplate-dart-desktop",
+        "project-billing-dart-desktop",
+        "project-cms-dart-desktop",
+        "project-genealogy-dart-desktop",
+        "project-maintenance-dart-desktop",
+        "project-ecommerce-dart-desktop",
+        "project-automation-dart-desktop",
+        "project-real-estate-dart-desktop",
+        "project-browser-game-dart-desktop",
+        "project-accounting-erp-dart-desktop",
+        "project-social-network-dart-desktop",
+        "project-liberu-official-dart-desktop",
+        "project-music-daw-dart-desktop",
+        "project-control-panel-dart-desktop",
+        "project-enterprise-sap-dart-desktop"
+      ],
+      "readme_only_repositories": [
+        "project-banking-dart-desktop",
+        "project-healthcare-dart-desktop",
+        "project-music-label-dart-desktop"
+      ],
+      "classification": "Sixteen roots contain pubspec.yaml, lib, platform directories and test. These are host scaffolds, not proof of completed product features. In the inspected CRM example, lib/features and lib/contracts contain README.md only and test contains only widget_test.dart."
+    },
+    "dart-mobile": {
+      "repository_count": 19,
+      "source_scaffold_repositories": [
+        "project-cms-dart-mobile",
+        "project-automation-dart-mobile",
+        "project-genealogy-dart-mobile",
+        "project-boilerplate-dart-mobile",
+        "project-crm-dart-mobile",
+        "project-maintenance-dart-mobile",
+        "project-ecommerce-dart-mobile",
+        "project-billing-dart-mobile",
+        "project-control-panel-dart-mobile",
+        "project-browser-game-dart-mobile",
+        "project-accounting-erp-dart-mobile",
+        "project-enterprise-sap-dart-mobile",
+        "project-music-daw-dart-mobile",
+        "project-social-network-dart-mobile",
+        "project-liberu-official-dart-mobile",
+        "project-real-estate-dart-mobile"
+      ],
+      "readme_only_repositories": [
+        "project-banking-dart-mobile",
+        "project-healthcare-dart-mobile",
+        "project-music-label-dart-mobile"
+      ],
+      "classification": "Sixteen roots contain pubspec.yaml, lib, Android/iOS platform directories and test. These are host scaffolds, not proof of completed product features. In the inspected CMS example, lib/features and lib/contracts contain README.md only and test contains only widget_test.dart."
+    }
+  },
+  "module_repository_samples": {
+    "laravel-rust": {
+      "sampled": [
+        "module-crm-notifications-laravel-rust",
+        "module-automation-webhooks-laravel-rust",
+        "module-automation-observability-laravel-rust",
+        "module-genealogy-profiles-laravel-rust",
+        "module-maintenance-profiles-laravel-rust",
+        "module-genealogy-settings-laravel-rust",
+        "module-automation-search-laravel-rust",
+        "module-cms-livewire-laravel-rust"
+      ],
+      "finding": "All eight sampled module repositories have README.md only at their root."
+    },
+    "laravel-go": {
+      "sampled": [
+        "module-boilerplate-laravel-go",
+        "module-genealogy-application-laravel-go",
+        "module-boilerplate-application-laravel-go",
+        "module-crm-webhooks-laravel-go",
+        "module-maintenance-integrations-laravel-go",
+        "module-genealogy-webhooks-laravel-go",
+        "module-automation-application-laravel-go",
+        "module-cms-api-laravel-go"
+      ],
+      "finding": "Seven sampled repositories have README.md only. module-boilerplate-laravel-go has README.md and go.mod at root; no Go source directory was present in its root listing."
+    },
+    "dart-desktop-and-mobile": {
+      "sampled": [
+        "module-manager-dart-desktop",
+        "module-cms-module-cms-dart-desktop",
+        "module-settings-dart-desktop",
+        "module-webhooks-dart-desktop",
+        "module-audit-dart-desktop",
+        "module-application-dart-mobile",
+        "module-manager-dart-mobile",
+        "module-cms-module-cms-dart-mobile"
+      ],
+      "finding": "Sampled packages contain pubspec.yaml and one public Dart library file. Inspected exports declare const moduleDefinition metadata with status 'skeleton' and explicitly state that no domain/API behavior is implemented."
+    }
+  },
+  "source_mapping_coverage": {
+    "documented_project_count": 16,
+    "projects": [
+      "accounting",
+      "automation",
+      "billing",
+      "boilerplate",
+      "browser-game",
+      "cms",
+      "control-panel",
+      "crm",
+      "ecommerce",
+      "genealogy",
+      "liberu",
+      "maintenance",
+      "music",
+      "real-estate",
+      "sap",
+      "social-network"
+    ],
+    "not_in_current_source_design_mapping": [
+      "banking",
+      "healthcare",
+      "music-label"
+    ],
+    "liberu_platform_rust_go": "No project-liberu-official-laravel-rust or project-liberu-official-laravel-go repository was found in the connected repository search; these must be marked not provisioned rather than linked as existing.",
+    "classification": "The current source inventory and source-design mapping cover the 16 listed Laravel product repositories. They do not constitute a source-backed inventory for the additional Rust, Go or Dart host families.",
+    "unmapped_scope_finding": "The inspected Laravel PHP/Filament and Laravel API roots for Banking, Healthcare and Music Label also contain README.md only. No source-backed extraction can be asserted for these three scopes from those repositories at the audited refs."
+  },
+  "verification_limits": [
+    "No cargo build/test, go test, flutter analyze/test or deployment smoke test was run.",
+    "Presence of a source tree or manifest is not proof of working product behavior.",
+    "The Dart host source status is classified as scaffold until capability-specific source and tests are linked.",
+    "The module repository sample is not an exhaustive scan of every module repository.",
+    "All source-backed module claims must cite a repository, immutable commit and concrete source/test paths."
+  ],
+  "additional_project_scopes_without_source_mapping": {
+    "banking": {
+      "laravel_php_filament": {
+        "repository": "project-banking-laravel-php-filament",
+        "status": "README-only at root"
+      },
+      "laravel_api": {
+        "repository": "project-banking-laravel-api",
+        "status": "README-only at root"
+      }
+    },
+    "healthcare": {
+      "laravel_php_filament": {
+        "repository": "project-healthcare-laravel-php-filament",
+        "status": "README-only at root"
+      },
+      "laravel_api": {
+        "repository": "project-healthcare-laravel-api",
+        "status": "README-only at root"
+      }
+    },
+    "music-label": {
+      "laravel_php_filament": {
+        "repository": "project-music-label-laravel-php-filament",
+        "status": "README-only at root"
+      },
+      "laravel_api": {
+        "repository": "project-music-label-laravel-api",
+        "status": "README-only at root"
+      }
+    }
+  }
+}

@@ -37,16 +37,15 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [PASSKEY
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/passkeys.md)) |
 | Capability React Native module skeleton | `module-passkeys-react-native` (`@liberusoftware/module-passkeys-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **WebAuthn registration ceremonies** | Progressive mobile list/detail/sheet flow for `webauthn registration ceremonies` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Discoverable credentials and passwordless sign-in** | Progressive mobile list/detail/sheet flow for `discoverable credentials and passwordless sign-in` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Cryptographic step-up authentication** | Progressive mobile list/detail/sheet flow for `cryptographic step-up authentication` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Attestation and signature-counter clone detection** | Progressive mobile list/detail/sheet flow for `attestation and signature-counter clone detection` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Passkey lifecycle, naming, and revocation** | Progressive mobile list/detail/sheet flow for `passkey lifecycle, naming, and revocation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Account recovery and security audit evidence** | Progressive mobile list/detail/sheet flow for `account recovery and security audit evidence` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WebAuthn registration ceremonies**
+- **Discoverable credentials and passwordless sign-in**
+- **Cryptographic step-up authentication**
+- **Attestation and signature-counter clone detection**
+- **Passkey lifecycle, naming, and revocation**
+- **Account recovery and security audit evidence**
 
 ### Observed domain and transport source evidence
 

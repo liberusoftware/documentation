@@ -102,22 +102,20 @@ The Governance, Risk and Compliance module owns Policies, controls, risks, audit
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Policies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `policies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Risks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `risks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Incidents** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `incidents`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Privacy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `privacy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Security** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `security`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Continuity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `continuity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Regulatory obligations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `regulatory obligations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Policies**
+- **Controls**
+- **Risks**
+- **Audits**
+- **Evidence**
+- **Incidents**
+- **Privacy**
+- **Security**
+- **Continuity**
+- **Regulatory obligations**
 
 ### Technology delivery matrix
 

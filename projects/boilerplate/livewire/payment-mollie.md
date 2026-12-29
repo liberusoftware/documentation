@@ -19,11 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Mollie Payments API, Components, and APM redirects:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Mollie Customers and SEPA/card recurring Mandates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Authorized payment capture, release, and partial refunds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Mollie webhook verification and authoritative state fetch:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Chargeback handling and Settlements API reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Mollie Payments API, Components, and APM redirects`, `Mollie Customers and SEPA/card recurring Mandates`, `Authorized payment capture, release, and partial refunds`, `Mollie webhook verification and authoritative state fetch`, `Chargeback handling and Settlements API reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,11 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `mollie-payments-api-components-and-apm-redirects`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `mollie-customers-and-sepa-card-recurring-mandates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `authorized-payment-capture-release-and-partial-refunds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `mollie-webhook-verification-and-authoritative-state-fetch`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `chargeback-handling-and-settlements-api-reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -54,15 +46,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/payment-mollie.md) · [API plan](../api/payment-mollie.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Mollie Payments API, Components, and APM redirects** | Expose a focused Livewire 4 component and namespaced Blade default view for `mollie payments api, components, and apm redirects` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Mollie Customers and SEPA/card recurring Mandates** | Expose a focused Livewire 4 component and namespaced Blade default view for `mollie customers and sepa/card recurring mandates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Authorized payment capture, release, and partial refunds** | Expose a focused Livewire 4 component and namespaced Blade default view for `authorized payment capture, release, and partial refunds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Mollie webhook verification and authoritative state fetch** | Expose a focused Livewire 4 component and namespaced Blade default view for `mollie webhook verification and authoritative state fetch` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Chargeback handling and Settlements API reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `chargeback handling and settlements api reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Mollie Payments API, Components, and APM redirects**
+- **Mollie Customers and SEPA/card recurring Mandates**
+- **Authorized payment capture, release, and partial refunds**
+- **Mollie webhook verification and authoritative state fetch**
+- **Chargeback handling and Settlements API reconciliation**
 
 ### Observed domain and transport source evidence
 

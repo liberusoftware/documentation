@@ -31,16 +31,15 @@ Compare realtime/offline output within declared tolerances and test clipping, ta
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/export-mastering.md)) |
 | Capability Nuxt module skeleton | [`module-music-export-mastering-nuxt`](https://github.com/liberusoftware/module-music-export-mastering-nuxt) (`@liberusoftware/module-music-export-mastering-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Offline bounce** | Expose composable and Vue 3 component for `offline bounce` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/export-mastering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Stems** | Expose composable and Vue 3 component for `stems` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/export-mastering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Freeze/flatten** | Expose composable and Vue 3 component for `freeze/flatten` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/export-mastering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Dithering** | Expose composable and Vue 3 component for `dithering` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/export-mastering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Loudness/true-peak analysis** | Expose composable and Vue 3 component for `loudness/true-peak analysis` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/export-mastering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Delivery manifests** | Expose composable and Vue 3 component for `delivery manifests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/export-mastering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Offline bounce**
+- **Stems**
+- **Freeze/flatten**
+- **Dithering**
+- **Loudness/true-peak analysis**
+- **Delivery manifests**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Asset register:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Acquisition:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capitalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Components:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locations/custodians:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Books:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Supporting documents:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Asset register`, `Categories`, `Acquisition`, `Capitalization`, `Components`, `Locations/custodians`, `Books`, `Supporting documents`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `asset-register`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `acquisition`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capitalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `components`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locations-custodians`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `books`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `supporting-documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-fixed-assets-filament`](https://github.com/liberusoftware/module-accounting-fixed-assets-filament) (`liberusoftware/accounting-fixed-assets-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/fixed-assets.md) · [API plan](../api/fixed-assets.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Asset register** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `asset register`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Acquisition** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `acquisition`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capitalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capitalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Components** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `components`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locations/custodians** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locations/custodians`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Books** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `books`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Supporting documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `supporting documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Asset register**
+- **Categories**
+- **Acquisition**
+- **Capitalization**
+- **Components**
+- **Locations/custodians**
+- **Books**
+- **Supporting documents**
 
 ### Observed domain and transport source evidence
 

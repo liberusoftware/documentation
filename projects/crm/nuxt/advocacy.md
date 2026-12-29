@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **References:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Testimonials:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reviews:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Case-study consent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Speakers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Advisory boards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Nominations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Requests:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recognition history:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `References`, `Testimonials`, `Reviews`, `Case-study consent`, `Speakers`, `Advisory boards`, `Nominations`, `Requests`, `Recognition history`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `testimonials`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reviews`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `case-study-consent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `speakers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `advisory-boards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `nominations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `requests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recognition-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/advocacy.md)) |
 | Capability Nuxt module skeleton | [`module-crm-advocacy-nuxt`](https://github.com/liberusoftware/module-crm-advocacy-nuxt) (`@liberusoftware/module-crm-advocacy-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **References** | Expose composable and Vue 3 component for `references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Testimonials** | Expose composable and Vue 3 component for `testimonials` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reviews** | Expose composable and Vue 3 component for `reviews` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Case-study consent** | Expose composable and Vue 3 component for `case-study consent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Speakers** | Expose composable and Vue 3 component for `speakers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Advisory boards** | Expose composable and Vue 3 component for `advisory boards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Nominations** | Expose composable and Vue 3 component for `nominations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Requests** | Expose composable and Vue 3 component for `requests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Recognition history** | Expose composable and Vue 3 component for `recognition history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/advocacy.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **References**
+- **Testimonials**
+- **Reviews**
+- **Case-study consent**
+- **Speakers**
+- **Advisory boards**
+- **Nominations**
+- **Requests**
+- **Recognition history**
 
 ### Observed domain and transport source evidence
 

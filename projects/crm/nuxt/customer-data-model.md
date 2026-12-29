@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Standard/custom objects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fields:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Relationships:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Layouts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Validation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Calculated fields:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Required-by-stage fields:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schema versioning:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Standard/custom objects`, `Fields`, `Relationships`, `Layouts`, `Validation`, `Calculated fields`, `Required-by-stage fields`, `Schema versioning`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `standard-custom-objects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fields`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `relationships`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `layouts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `calculated-fields`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `required-by-stage-fields`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schema-versioning`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/customer-data-model.md)) |
 | Capability Nuxt module skeleton | [`module-crm-customer-data-model-nuxt`](https://github.com/liberusoftware/module-crm-customer-data-model-nuxt) (`@liberusoftware/module-crm-customer-data-model-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Standard/custom objects** | Expose composable and Vue 3 component for `standard/custom objects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Fields** | Expose composable and Vue 3 component for `fields` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Relationships** | Expose composable and Vue 3 component for `relationships` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Layouts** | Expose composable and Vue 3 component for `layouts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Validation** | Expose composable and Vue 3 component for `validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Calculated fields** | Expose composable and Vue 3 component for `calculated fields` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Required-by-stage fields** | Expose composable and Vue 3 component for `required-by-stage fields` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Schema versioning** | Expose composable and Vue 3 component for `schema versioning` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/customer-data-model.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Standard/custom objects**
+- **Fields**
+- **Relationships**
+- **Layouts**
+- **Validation**
+- **Calculated fields**
+- **Required-by-stage fields**
+- **Schema versioning**
 
 ### Observed domain and transport source evidence
 

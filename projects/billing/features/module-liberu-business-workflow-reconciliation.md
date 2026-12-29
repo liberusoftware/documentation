@@ -86,17 +86,15 @@ The Module Liberu Business Workflow Reconciliation module owns module liberu bus
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Workflow run registry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `workflow run registry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **State mapping** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `state mapping`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recovery coordination** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recovery coordination`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Audit timeline** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `audit timeline`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Workflow run registry**
+- **State mapping**
+- **Reconciliation rules**
+- **Recovery coordination**
+- **Audit timeline**
 
 ### Technology delivery matrix
 

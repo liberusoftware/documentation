@@ -29,17 +29,16 @@ Test customer and staff journeys, keyboard/screen-reader or native semantics, ti
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/catering.md)) |
 | Capability Nuxt module skeleton | `module-ecommerce-catering-nuxt` (`@liberusoftware/module-ecommerce-catering-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Meals and ingredient composition** | Expose composable and Vue 3 component for `meals and ingredient composition` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/catering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Recipes and preparation yields** | Expose composable and Vue 3 component for `recipes and preparation yields` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/catering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Staff-managed catering packages** | Expose composable and Vue 3 component for `staff-managed catering packages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/catering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Event requirements and venue context** | Expose composable and Vue 3 component for `event requirements and venue context` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/catering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Immutable menu revisions** | Expose composable and Vue 3 component for `immutable menu revisions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/catering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reproducible quotation context** | Expose composable and Vue 3 component for `reproducible quotation context` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/catering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Availability confirmation and order conversion** | Expose composable and Vue 3 component for `availability confirmation and order conversion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/catering.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Meals and ingredient composition**
+- **Recipes and preparation yields**
+- **Staff-managed catering packages**
+- **Event requirements and venue context**
+- **Immutable menu revisions**
+- **Reproducible quotation context**
+- **Availability confirmation and order conversion**
 
 ### Observed domain and transport source evidence
 

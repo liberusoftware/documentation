@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Full/partial credits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reasons:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invoice allocation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refund/store-credit references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax correction:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Full/partial credits`, `Reasons`, `Approval`, `Invoice allocation`, `Refund/store-credit references`, `Tax correction`, `Audit`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `full-partial-credits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reasons`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invoice-allocation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refund-store-credit-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax-correction`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-credit-notes-and-adjustments-filament`](https://github.com/liberusoftware/module-accounting-credit-notes-and-adjustments-filament) (`liberusoftware/accounting-credit-notes-and-adjustments-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/credit-notes-and-adjustments.md) · [API plan](../api/credit-notes-and-adjustments.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Full/partial credits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `full/partial credits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reasons** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reasons`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invoice allocation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invoice allocation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refund/store-credit references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refund/store-credit references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax correction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax correction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Full/partial credits**
+- **Reasons**
+- **Approval**
+- **Invoice allocation**
+- **Refund/store-credit references**
+- **Tax correction**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

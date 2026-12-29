@@ -96,20 +96,18 @@ The Options and Customization module owns Buyer-selectable options, personalizat
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Buyer-selectable options** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `buyer-selectable options`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Personalization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `personalization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Uploads** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `uploads`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Add-ons** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `add-ons`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pricing modifiers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pricing modifiers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Production data** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `production data`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Order snapshots** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `order snapshots`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Buyer-selectable options**
+- **Personalization**
+- **Uploads**
+- **Add-ons**
+- **Validation**
+- **Pricing modifiers**
+- **Production data**
+- **Order snapshots**
 
 ### Technology delivery matrix
 

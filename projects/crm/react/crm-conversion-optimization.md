@@ -18,15 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **A/B and multivariate tests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Traffic allocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Goals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Statistical policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Popups:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Banners:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **CTAs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Personalization rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Experiment reporting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `A/B and multivariate tests`, `Traffic allocation`, `Goals`, `Statistical policy`, `Popups`, `Banners`, `CTAs`, `Personalization rules`, `Experiment reporting`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -37,15 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `a-b-and-multivariate-tests`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `traffic-allocation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `goals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `statistical-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `popups`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `banners`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `ctas`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `personalization-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `experiment-reporting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -88,19 +72,18 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-conversion-optimization-react-inertia`](https://github.com/liberusoftware/module-crm-conversion-optimization-react-inertia) (`@liberusoftware/module-crm-conversion-optimization-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-conversion-optimization.md) · [Core plan](../core/crm-conversion-optimization.md) · [API plan](../api/crm-conversion-optimization.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **A/B and multivariate tests** | Render `a/b and multivariate tests` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Traffic allocation** | Render `traffic allocation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Goals** | Render `goals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Statistical policy** | Render `statistical policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Popups** | Render `popups` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Banners** | Render `banners` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **CTAs** | Render `ctas` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Personalization rules** | Render `personalization rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Experiment reporting** | Render `experiment reporting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **A/B and multivariate tests**
+- **Traffic allocation**
+- **Goals**
+- **Statistical policy**
+- **Popups**
+- **Banners**
+- **CTAs**
+- **Personalization rules**
+- **Experiment reporting**
 
 ### Observed domain and transport source evidence
 

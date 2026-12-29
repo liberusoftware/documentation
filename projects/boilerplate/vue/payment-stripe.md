@@ -19,12 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Latest Stripe SDK client and pinned API version:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **SetupIntents and PaymentMethod vaulting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Full/partial capture, cancellation, and idempotent refunds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Stripe-Signature webhook verification and normalization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Latest Stripe SDK client and pinned API version`, `PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation`, `SetupIntents and PaymentMethod vaulting`, `Full/partial capture, cancellation, and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Stripe disputes, Terminal POS, and BalanceTransaction reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,12 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `latest-stripe-sdk-client-and-pinned-api-version`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `paymentintents-checkout-sessions-and-3ds2-sca-confirmation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `setupintents-and-paymentmethod-vaulting`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `full-partial-capture-cancellation-and-idempotent-refunds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `stripe-signature-webhook-verification-and-normalization`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `stripe-disputes-terminal-pos-and-balancetransaction-reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -70,16 +60,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-payment-stripe-vue-inertia` (`@liberusoftware/module-payment-stripe-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/payment-stripe.md) · [Core plan](../core/payment-stripe.md) · [API plan](../api/payment-stripe.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Latest Stripe SDK client and pinned API version** | Render `latest stripe sdk client and pinned api version` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation** | Render `paymentintents, checkout sessions, and 3ds2/sca confirmation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **SetupIntents and PaymentMethod vaulting** | Render `setupintents and paymentmethod vaulting` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Full/partial capture, cancellation, and idempotent refunds** | Render `full/partial capture, cancellation, and idempotent refunds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Stripe-Signature webhook verification and normalization** | Render `stripe-signature webhook verification and normalization` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation** | Render `stripe disputes, terminal pos, and balancetransaction reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Latest Stripe SDK client and pinned API version**
+- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation**
+- **SetupIntents and PaymentMethod vaulting**
+- **Full/partial capture, cancellation, and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation**
 
 ### Observed domain and transport source evidence
 

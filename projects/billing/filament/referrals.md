@@ -19,11 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Referral programs and two-sided reward rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Advocate share links and referral codes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Referred signup and subscription qualification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Duplicate, household, and self-referral prevention:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Automated reward fulfillment and clawback handling:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Referral programs and two-sided reward rules`, `Advocate share links and referral codes`, `Referred signup and subscription qualification`, `Duplicate, household, and self-referral prevention`, `Automated reward fulfillment and clawback handling`.
 
 ## 3. Filament 5 implementation
 
@@ -34,11 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `referral-programs-and-two-sided-reward-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `advocate-share-links-and-referral-codes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `referred-signup-and-subscription-qualification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `duplicate-household-and-self-referral-prevention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `automated-reward-fulfillment-and-clawback-handling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -55,15 +47,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-billing-referrals-filament` (`liberusoftware/billing-referrals-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Referral programs and two-sided reward rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `referral programs and two-sided reward rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Advocate share links and referral codes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `advocate share links and referral codes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Referred signup and subscription qualification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `referred signup and subscription qualification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Duplicate, household, and self-referral prevention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duplicate, household, and self-referral prevention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Automated reward fulfillment and clawback handling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `automated reward fulfillment and clawback handling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and two-sided reward rules**
+- **Advocate share links and referral codes**
+- **Referred signup and subscription qualification**
+- **Duplicate, household, and self-referral prevention**
+- **Automated reward fulfillment and clawback handling**
 
 ### Observed domain and transport source evidence
 

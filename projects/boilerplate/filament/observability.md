@@ -31,18 +31,17 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-observability-filament`](https://github.com/liberusoftware/module-observability-filament) (`liberusoftware/observability-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/observability.md) · [API plan](../api/observability.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Structured logs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `structured logs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Correlation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `correlation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Traces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `traces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exception reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exception reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Health checks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `health checks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redaction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redaction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SLO hooks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `slo hooks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Structured logs**
+- **Correlation**
+- **Metrics**
+- **Traces**
+- **Exception reporting**
+- **Health checks**
+- **Redaction**
+- **SLO hooks**
 
 ### Observed domain and transport source evidence
 

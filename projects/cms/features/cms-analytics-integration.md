@@ -85,16 +85,14 @@ The Cms Analytics Integration module owns cms analytics integration domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Canonical content/view/conversion events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `canonical content/view/conversion events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent-aware analytics mappings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent-aware analytics mappings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dashboards** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dashboards`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Boilerplate analytics adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `boilerplate analytics adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Canonical content/view/conversion events**
+- **Consent-aware analytics mappings**
+- **Dashboards**
+- **Boilerplate analytics adapters**
 
 ### Technology delivery matrix
 

@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Wishlists:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Favorites:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gift registries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Requisition lists:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Repeat-order lists:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sharing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Privacy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Alerts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cart conversion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Wishlists`, `Favorites`, `Gift registries`, `Requisition lists`, `Repeat-order lists`, `Sharing`, `Privacy`, `Alerts`, `Cart conversion`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `wishlists`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `favorites`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gift-registries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `requisition-lists`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `repeat-order-lists`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sharing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `privacy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `alerts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cart-conversion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/saved-lists.md) · [API plan](../api/saved-lists.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Wishlists** | Expose a focused Livewire 4 component and namespaced Blade default view for `wishlists` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Favorites** | Expose a focused Livewire 4 component and namespaced Blade default view for `favorites` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gift registries** | Expose a focused Livewire 4 component and namespaced Blade default view for `gift registries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Requisition lists** | Expose a focused Livewire 4 component and namespaced Blade default view for `requisition lists` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Repeat-order lists** | Expose a focused Livewire 4 component and namespaced Blade default view for `repeat-order lists` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sharing** | Expose a focused Livewire 4 component and namespaced Blade default view for `sharing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Privacy** | Expose a focused Livewire 4 component and namespaced Blade default view for `privacy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Alerts** | Expose a focused Livewire 4 component and namespaced Blade default view for `alerts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cart conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `cart conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Wishlists**
+- **Favorites**
+- **Gift registries**
+- **Requisition lists**
+- **Repeat-order lists**
+- **Sharing**
+- **Privacy**
+- **Alerts**
+- **Cart conversion**
 
 ### Observed domain and transport source evidence
 

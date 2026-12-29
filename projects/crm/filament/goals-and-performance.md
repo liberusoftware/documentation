@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Individual/team/company goals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Activity/outcome targets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scorecards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Leaderboards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reviews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Coaching plans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Performance history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Individual/team/company goals`, `Activity/outcome targets`, `Scorecards`, `Leaderboards`, `Reviews`, `Coaching plans`, `Performance history`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `individual-team-company-goals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `activity-outcome-targets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scorecards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `leaderboards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reviews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `coaching-plans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `performance-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-goals-and-performance-filament`](https://github.com/liberusoftware/module-crm-goals-and-performance-filament) (`liberusoftware/crm-goals-and-performance-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/goals-and-performance.md) · [API plan](../api/goals-and-performance.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Individual/team/company goals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `individual/team/company goals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Activity/outcome targets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `activity/outcome targets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scorecards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scorecards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Leaderboards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `leaderboards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reviews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reviews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Coaching plans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `coaching plans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Performance history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `performance history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Individual/team/company goals**
+- **Activity/outcome targets**
+- **Scorecards**
+- **Leaderboards**
+- **Reviews**
+- **Coaching plans**
+- **Performance history**
 
 ### Observed domain and transport source evidence
 

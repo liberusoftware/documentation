@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Policies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Snapshots:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Application-consistent backup:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Encryption:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Off-site storage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Restore:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Policies`, `Snapshots`, `Application-consistent backup`, `Encryption`, `Off-site storage`, `Restore`, `Verification`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `policies`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `snapshots`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `application-consistent-backup`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `encryption`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `off-site-storage`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `restore`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `verification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-control-panel-backups-vue-inertia`](https://github.com/liberusoftware/module-control-panel-backups-vue-inertia) (`@liberusoftware/module-control-panel-backups-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/control-panel-backups.md) · [Core plan](../core/control-panel-backups.md) · [API plan](../api/control-panel-backups.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Policies** | Render `policies` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Snapshots** | Render `snapshots` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Application-consistent backup** | Render `application-consistent backup` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Encryption** | Render `encryption` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Off-site storage** | Render `off-site storage` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Restore** | Render `restore` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Verification** | Render `verification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Policies**
+- **Snapshots**
+- **Application-consistent backup**
+- **Encryption**
+- **Off-site storage**
+- **Restore**
+- **Verification**
 
 ### Observed domain and transport source evidence
 

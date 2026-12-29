@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Spam/rate controls:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Consent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Submissions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Encryption:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retention:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Notifications:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Workflow actions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CRM adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Spam/rate controls`, `Consent`, `Submissions`, `Encryption`, `Retention`, `Notifications`, `Exports`, `Workflow actions`, `CRM adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `spam-rate-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `consent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `submissions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `encryption`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `notifications`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `workflow-actions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `crm-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/form-operations.md)) |
 | Capability Nuxt module skeleton | [`module-cms-form-operations-nuxt`](https://github.com/liberusoftware/module-cms-form-operations-nuxt) (`@liberusoftware/module-cms-form-operations-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Spam/rate controls** | Expose composable and Vue 3 component for `spam/rate controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Consent** | Expose composable and Vue 3 component for `consent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Submissions** | Expose composable and Vue 3 component for `submissions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Encryption** | Expose composable and Vue 3 component for `encryption` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Retention** | Expose composable and Vue 3 component for `retention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Notifications** | Expose composable and Vue 3 component for `notifications` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Exports** | Expose composable and Vue 3 component for `exports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Workflow actions** | Expose composable and Vue 3 component for `workflow actions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **CRM adapters** | Expose composable and Vue 3 component for `crm adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/form-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Spam/rate controls**
+- **Consent**
+- **Submissions**
+- **Encryption**
+- **Retention**
+- **Notifications**
+- **Exports**
+- **Workflow actions**
+- **CRM adapters**
 
 ### Observed domain and transport source evidence
 

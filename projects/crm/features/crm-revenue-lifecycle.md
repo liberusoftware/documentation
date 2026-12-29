@@ -90,21 +90,19 @@ The Crm Revenue Lifecycle module owns crm revenue lifecycle domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Opportunity-to-order orchestration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `opportunity-to-order orchestration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assets/installed products** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assets/installed products`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Entitlements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `entitlements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Renewals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `renewals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Upgrades** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `upgrades`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Downgrades** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `downgrades`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cancellation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cancellation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Usage signals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `usage signals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fallout queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fallout queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Opportunity-to-order orchestration**
+- **Assets/installed products**
+- **Entitlements**
+- **Renewals**
+- **Upgrades**
+- **Downgrades**
+- **Cancellation**
+- **Usage signals**
+- **Fallout queues**
 
 ### Technology delivery matrix
 

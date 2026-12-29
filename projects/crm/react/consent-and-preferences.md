@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Lawful basis:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Subscriptions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel/topic preferences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Suppression:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Quiet hours:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recording consent:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Proof:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Expiry:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Withdrawal:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Policy evaluation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lawful basis`, `Subscriptions`, `Channel/topic preferences`, `Suppression`, `Quiet hours`, `Recording consent`, `Proof`, `Expiry`, `Withdrawal`, `Policy evaluation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `lawful-basis`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `subscriptions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `channel-topic-preferences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `suppression`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `quiet-hours`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recording-consent`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `proof`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `expiry`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `withdrawal`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `policy-evaluation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-consent-and-preferences-react-inertia`](https://github.com/liberusoftware/module-crm-consent-and-preferences-react-inertia) (`@liberusoftware/module-crm-consent-and-preferences-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/consent-and-preferences.md) · [Core plan](../core/consent-and-preferences.md) · [API plan](../api/consent-and-preferences.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Lawful basis** | Render `lawful basis` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Subscriptions** | Render `subscriptions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Channel/topic preferences** | Render `channel/topic preferences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Suppression** | Render `suppression` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Quiet hours** | Render `quiet hours` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recording consent** | Render `recording consent` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Proof** | Render `proof` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Expiry** | Render `expiry` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Withdrawal** | Render `withdrawal` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Policy evaluation** | Render `policy evaluation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lawful basis**
+- **Subscriptions**
+- **Channel/topic preferences**
+- **Suppression**
+- **Quiet hours**
+- **Recording consent**
+- **Proof**
+- **Expiry**
+- **Withdrawal**
+- **Policy evaluation**
 
 ### Observed domain and transport source evidence
 

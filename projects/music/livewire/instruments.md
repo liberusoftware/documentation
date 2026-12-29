@@ -31,16 +31,15 @@ Test voice stealing, sustained notes, missing samples and deterministic seeded p
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/instruments.md) · [API plan](../api/instruments.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Built-in synth** | Expose a focused Livewire 4 component and namespaced Blade default view for `built-in synth` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drum machine** | Expose a focused Livewire 4 component and namespaced Blade default view for `drum machine` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sampler** | Expose a focused Livewire 4 component and namespaced Blade default view for `sampler` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Multisamples** | Expose a focused Livewire 4 component and namespaced Blade default view for `multisamples` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Voice allocation** | Expose a focused Livewire 4 component and namespaced Blade default view for `voice allocation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Portable instrument presets** | Expose a focused Livewire 4 component and namespaced Blade default view for `portable instrument presets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Built-in synth**
+- **Drum machine**
+- **Sampler**
+- **Multisamples**
+- **Voice allocation**
+- **Portable instrument presets**
 
 ### Observed domain and transport source evidence
 

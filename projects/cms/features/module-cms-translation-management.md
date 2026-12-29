@@ -91,22 +91,20 @@ The Module Cms Translation Management module owns module cms translation managem
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Jobs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `jobs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source changes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source changes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assignments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assignments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Vendor adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `vendor adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Machine translation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `machine translation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Memory/glossaries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `memory/glossaries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Jobs**
+- **Source changes**
+- **Assignments**
+- **Vendor adapters**
+- **Machine translation**
+- **Review**
+- **Memory/glossaries**
+- **Status**
+- **Cost**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

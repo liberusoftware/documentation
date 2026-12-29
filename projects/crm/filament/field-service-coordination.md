@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Work types:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Service appointments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dispatch references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Technician/contractor visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Asset/service history:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Maintenance module handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Work types`, `Service appointments`, `Dispatch references`, `Technician/contractor visibility`, `Asset/service history`, `Maintenance module handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `work-types`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `service-appointments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dispatch-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `technician-contractor-visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `asset-service-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `maintenance-module-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-field-service-coordination-filament`](https://github.com/liberusoftware/module-crm-field-service-coordination-filament) (`liberusoftware/crm-field-service-coordination-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/field-service-coordination.md) · [API plan](../api/field-service-coordination.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Work types** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `work types`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Service appointments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service appointments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dispatch references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dispatch references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Technician/contractor visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `technician/contractor visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Asset/service history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `asset/service history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Maintenance module handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `maintenance module handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Work types**
+- **Service appointments**
+- **Dispatch references**
+- **Technician/contractor visibility**
+- **Asset/service history**
+- **Maintenance module handoff**
 
 ### Observed domain and transport source evidence
 

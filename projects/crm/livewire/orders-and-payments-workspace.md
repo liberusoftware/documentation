@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Payment links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deposits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order/subscription references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Invoice/payment status:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Refunds/disputes visibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Billing/Ecommerce handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Payment links`, `Deposits`, `Order/subscription references`, `Invoice/payment status`, `Refunds/disputes visibility`, `Billing/Ecommerce handoff`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `payment-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deposits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-subscription-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `invoice-payment-status`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `refunds-disputes-visibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `billing-ecommerce-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/orders-and-payments-workspace.md) · [API plan](../api/orders-and-payments-workspace.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Payment links** | Expose a focused Livewire 4 component and namespaced Blade default view for `payment links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deposits** | Expose a focused Livewire 4 component and namespaced Blade default view for `deposits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order/subscription references** | Expose a focused Livewire 4 component and namespaced Blade default view for `order/subscription references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Invoice/payment status** | Expose a focused Livewire 4 component and namespaced Blade default view for `invoice/payment status` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Refunds/disputes visibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `refunds/disputes visibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Billing/Ecommerce handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `billing/ecommerce handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment links**
+- **Deposits**
+- **Order/subscription references**
+- **Invoice/payment status**
+- **Refunds/disputes visibility**
+- **Billing/Ecommerce handoff**
 
 ### Observed domain and transport source evidence
 

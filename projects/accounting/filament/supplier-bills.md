@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Draft/approved/posted bills:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capture sources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Line coding:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Due dates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Duplicate detection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Matching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Credits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Documents:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Draft/approved/posted bills`, `Capture sources`, `Line coding`, `Tax`, `Due dates`, `Duplicate detection`, `Matching`, `Credits`, `Documents`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `draft-approved-posted-bills`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capture-sources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `line-coding`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `due-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `duplicate-detection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `matching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `credits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-supplier-bills-filament`](https://github.com/liberusoftware/module-accounting-supplier-bills-filament) (`liberusoftware/accounting-supplier-bills-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/supplier-bills.md) · [API plan](../api/supplier-bills.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Draft/approved/posted bills** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `draft/approved/posted bills`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capture sources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capture sources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Line coding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `line coding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Due dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `due dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Duplicate detection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duplicate detection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Matching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `matching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Credits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `credits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Draft/approved/posted bills**
+- **Capture sources**
+- **Line coding**
+- **Tax**
+- **Due dates**
+- **Duplicate detection**
+- **Matching**
+- **Credits**
+- **Documents**
 
 ### Observed domain and transport source evidence
 

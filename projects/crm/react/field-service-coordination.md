@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Work types:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Service appointments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dispatch references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Technician/contractor visibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Asset/service history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Maintenance module handoff:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Work types`, `Service appointments`, `Dispatch references`, `Technician/contractor visibility`, `Asset/service history`, `Maintenance module handoff`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `work-types`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `service-appointments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dispatch-references`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `technician-contractor-visibility`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `asset-service-history`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `maintenance-module-handoff`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-field-service-coordination-react-inertia`](https://github.com/liberusoftware/module-crm-field-service-coordination-react-inertia) (`@liberusoftware/module-crm-field-service-coordination-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/field-service-coordination.md) · [Core plan](../core/field-service-coordination.md) · [API plan](../api/field-service-coordination.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Work types** | Render `work types` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Service appointments** | Render `service appointments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dispatch references** | Render `dispatch references` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Technician/contractor visibility** | Render `technician/contractor visibility` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Asset/service history** | Render `asset/service history` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Maintenance module handoff** | Render `maintenance module handoff` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Work types**
+- **Service appointments**
+- **Dispatch references**
+- **Technician/contractor visibility**
+- **Asset/service history**
+- **Maintenance module handoff**
 
 ### Observed domain and transport source evidence
 

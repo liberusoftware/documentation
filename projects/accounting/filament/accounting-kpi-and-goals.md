@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Governed metrics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Targets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Owners:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Thresholds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Periods:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alerts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Commentary:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed metrics`, `Targets`, `Owners`, `Thresholds`, `Periods`, `Alerts`, `Commentary`, `History`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `governed-metrics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `targets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `owners`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `thresholds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `periods`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alerts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `commentary`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-kpi-and-goals-filament`](https://github.com/liberusoftware/module-accounting-kpi-and-goals-filament) (`liberusoftware/accounting-kpi-and-goals-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-kpi-and-goals.md) · [API plan](../api/accounting-kpi-and-goals.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Governed metrics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `governed metrics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Targets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `targets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Owners** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `owners`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Thresholds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `thresholds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Periods** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `periods`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alerts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alerts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Commentary** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `commentary`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed metrics**
+- **Targets**
+- **Owners**
+- **Thresholds**
+- **Periods**
+- **Alerts**
+- **Commentary**
+- **History**
 
 ### Observed domain and transport source evidence
 

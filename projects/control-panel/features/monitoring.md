@@ -96,20 +96,18 @@ The Monitoring module owns Metrics, logs, uptime, capacity, alerts, incidents, m
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Metrics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `metrics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Logs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `logs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Uptime** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `uptime`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Capacity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capacity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Alerts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `alerts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Incidents** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `incidents`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Maintenance windows** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `maintenance windows`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Metrics**
+- **Logs**
+- **Uptime**
+- **Capacity**
+- **Alerts**
+- **Incidents**
+- **Maintenance windows**
+- **Status**
 
 ### Technology delivery matrix
 

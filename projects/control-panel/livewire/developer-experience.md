@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Local setup:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fixtures:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Factories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quality scripts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CI:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Architecture tests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Docs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Upgrade automation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Local setup`, `Fixtures`, `Factories`, `Quality scripts`, `CI`, `Architecture tests`, `Docs`, `Upgrade automation`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `local-setup`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fixtures`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `factories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quality-scripts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ci`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `architecture-tests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `docs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `upgrade-automation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/developer-experience.md) · [API plan](../api/developer-experience.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Local setup** | Expose a focused Livewire 4 component and namespaced Blade default view for `local setup` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fixtures** | Expose a focused Livewire 4 component and namespaced Blade default view for `fixtures` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Factories** | Expose a focused Livewire 4 component and namespaced Blade default view for `factories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quality scripts** | Expose a focused Livewire 4 component and namespaced Blade default view for `quality scripts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CI** | Expose a focused Livewire 4 component and namespaced Blade default view for `ci` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Architecture tests** | Expose a focused Livewire 4 component and namespaced Blade default view for `architecture tests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Docs** | Expose a focused Livewire 4 component and namespaced Blade default view for `docs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Upgrade automation** | Expose a focused Livewire 4 component and namespaced Blade default view for `upgrade automation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local setup**
+- **Fixtures**
+- **Factories**
+- **Quality scripts**
+- **CI**
+- **Architecture tests**
+- **Docs**
+- **Upgrade automation**
 
 ### Observed domain and transport source evidence
 

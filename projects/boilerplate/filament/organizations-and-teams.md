@@ -31,18 +31,17 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-organizations-teams-filament`](https://github.com/liberusoftware/module-organizations-teams-filament) (`liberusoftware/organizations-teams-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/organizations-and-teams.md) · [API plan](../api/organizations-and-teams.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Organizations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `organizations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Teams** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `teams`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Memberships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `memberships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invitations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invitations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Switching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `switching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transfer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Organizations**
+- **Teams**
+- **Memberships**
+- **Invitations**
+- **Ownership**
+- **Switching**
+- **Transfer**
+- **Lifecycle**
 
 ### Observed domain and transport source evidence
 

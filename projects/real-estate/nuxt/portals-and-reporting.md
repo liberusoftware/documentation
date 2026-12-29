@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Party self-service plus pipeline:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Conversion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Source:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fee:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Time-to-complete:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Occupancy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compliance metrics:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Party self-service plus pipeline`, `Conversion`, `Source`, `Fee`, `Time-to-complete`, `Occupancy`, `Compliance metrics`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `party-self-service-plus-pipeline`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `conversion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `source`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fee`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `time-to-complete`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `occupancy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compliance-metrics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) (or `/api/v1` parity on `project-real-estate-laravel-go` / `project-real-estate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/portals-and-reporting.md)) |
 | Capability Nuxt module skeleton | [`module-real-estate-portals-and-reporting-nuxt`](https://github.com/liberusoftware/module-real-estate-portals-and-reporting-nuxt) (`@liberusoftware/module-real-estate-portals-and-reporting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Party self-service plus pipeline** | Expose composable and Vue 3 component for `party self-service plus pipeline` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/portals-and-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Conversion** | Expose composable and Vue 3 component for `conversion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/portals-and-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Source** | Expose composable and Vue 3 component for `source` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/portals-and-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Fee** | Expose composable and Vue 3 component for `fee` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/portals-and-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Time-to-complete** | Expose composable and Vue 3 component for `time-to-complete` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/portals-and-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Occupancy** | Expose composable and Vue 3 component for `occupancy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/portals-and-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Compliance metrics** | Expose composable and Vue 3 component for `compliance metrics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/portals-and-reporting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Party self-service plus pipeline**
+- **Conversion**
+- **Source**
+- **Fee**
+- **Time-to-complete**
+- **Occupancy**
+- **Compliance metrics**
 
 ### Observed domain and transport source evidence
 

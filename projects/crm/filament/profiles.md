@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Names:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Avatars:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contact preferences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locale/timezone:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Completion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Controlled profile updates:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Names`, `Avatars`, `Contact preferences`, `Locale/timezone`, `Completion`, `Controlled profile updates`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `names`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `avatars`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contact-preferences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locale-timezone`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `completion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `controlled-profile-updates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-profiles-filament`](https://github.com/liberusoftware/module-profiles-filament) (`liberusoftware/profiles-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/profiles.md) · [API plan](../api/profiles.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Names** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `names`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Avatars** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `avatars`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contact preferences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contact preferences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locale/timezone** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locale/timezone`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Completion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `completion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Controlled profile updates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `controlled profile updates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Names**
+- **Avatars**
+- **Contact preferences**
+- **Locale/timezone**
+- **Completion**
+- **Controlled profile updates**
 
 ### Observed domain and transport source evidence
 

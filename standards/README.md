@@ -21,7 +21,8 @@ This folder contains reusable coding, framework, full-stack runtime, frontend, A
 | [Next.js](NEXTJS.md)                        | Independently deployed React App Router applications consuming `/api/v1`                  |
 | [Nuxt](NUXT.md)                             | Nuxt 4 SSR and API-consuming Vue applications                                             |
 | [React Native](REACT-NATIVE.md)             | React Native and Expo mobile clients                                                      |
-| [Flutter](FLUTTER.md)                       | Flutter and Dart mobile and desktop clients                                               |
+| [Flutter](FLUTTER.md)                       | Flutter mobile and desktop clients                                                       |
+| [Dart](DART.md)                               | Separate Dart Desktop and Dart Mobile hosts and reusable pub packages                   |
 | [Mobile](MOBILE.md)                         | Cross-platform mobile UX, security, offline, and release practices                        |
 | [Frontend testing](FRONTEND-TESTING.md)     | Testing JavaScript presentation layers and mobile clients                                 |
 | [JavaScript](../technologies/JAVASCRIPT.md) | JavaScript language and browser-runtime standards                                         |

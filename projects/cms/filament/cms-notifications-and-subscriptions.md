@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Follow content/terms/authors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Publication/update digests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Frequency:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel preferences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Unsubscribe:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery state:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Follow content/terms/authors`, `Publication/update digests`, `Frequency`, `Channel preferences`, `Unsubscribe`, `Delivery state`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `follow-content-terms-authors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `publication-update-digests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `frequency`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-preferences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `unsubscribe`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-notifications-and-subscriptions-filament`](https://github.com/liberusoftware/module-cms-notifications-and-subscriptions-filament) (`liberusoftware/cms-notifications-and-subscriptions-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-notifications-and-subscriptions.md) · [API plan](../api/cms-notifications-and-subscriptions.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Follow content/terms/authors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `follow content/terms/authors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Publication/update digests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `publication/update digests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Frequency** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `frequency`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel preferences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel preferences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unsubscribe** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unsubscribe`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Follow content/terms/authors**
+- **Publication/update digests**
+- **Frequency**
+- **Channel preferences**
+- **Unsubscribe**
+- **Delivery state**
 
 ### Observed domain and transport source evidence
 

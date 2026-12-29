@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Hosting accounts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Plans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Control-panel adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **SSL:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Resources:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Lifecycle operations:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hosting accounts`, `Plans`, `Control-panel adapters`, `SSL`, `Resources`, `Lifecycle operations`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `hosting-accounts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `plans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `control-panel-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ssl`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `resources`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `lifecycle-operations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/hosting.md)) |
 | Capability Nuxt module skeleton | [`module-billing-hosting-nuxt`](https://github.com/liberusoftware/module-billing-hosting-nuxt) (`@liberusoftware/module-billing-hosting-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Hosting accounts** | Expose composable and Vue 3 component for `hosting accounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Plans** | Expose composable and Vue 3 component for `plans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Control-panel adapters** | Expose composable and Vue 3 component for `control-panel adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **SSL** | Expose composable and Vue 3 component for `ssl` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Resources** | Expose composable and Vue 3 component for `resources` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Lifecycle operations** | Expose composable and Vue 3 component for `lifecycle operations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hosting.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hosting accounts**
+- **Plans**
+- **Control-panel adapters**
+- **SSL**
+- **Resources**
+- **Lifecycle operations**
 
 ### Observed domain and transport source evidence
 

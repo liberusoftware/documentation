@@ -96,20 +96,18 @@ The Fulfillment module owns Allocation, pick/pack/ship, partial shipments, digit
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Pick/pack/ship** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pick/pack/ship`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partial shipments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partial shipments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Digital/service fulfillment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `digital/service fulfillment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Substitutions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `substitutions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Proof** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `proof`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer notification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer notification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Allocation**
+- **Pick/pack/ship**
+- **Partial shipments**
+- **Digital/service fulfillment**
+- **Substitutions**
+- **Proof**
+- **Status**
+- **Customer notification**
 
 ### Technology delivery matrix
 

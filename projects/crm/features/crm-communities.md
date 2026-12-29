@@ -91,22 +91,20 @@ The Crm Communities module owns crm communities domain behavior. It is the autho
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Customer/partner groups** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer/partner groups`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Spaces** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `spaces`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Memberships** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `memberships`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Posts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `posts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Comments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `comments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Moderation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `moderation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Gamification** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gamification`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Knowledge links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `knowledge links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CRM profile activity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `crm profile activity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Customer/partner groups**
+- **Spaces**
+- **Memberships**
+- **Posts**
+- **Comments**
+- **Events**
+- **Moderation**
+- **Gamification**
+- **Knowledge links**
+- **CRM profile activity**
 
 ### Technology delivery matrix
 

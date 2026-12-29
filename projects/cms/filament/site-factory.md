@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Site templates/recipes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provisioning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Domain verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Initial content/configuration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cloning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Suspension:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Archival:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Teardown:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Site templates/recipes`, `Provisioning`, `Domain verification`, `Initial content/configuration`, `Cloning`, `Suspension`, `Archival`, `Teardown`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `site-templates-recipes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provisioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `domain-verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `initial-content-configuration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cloning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `suspension`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `archival`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `teardown`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-site-factory-filament`](https://github.com/liberusoftware/module-cms-site-factory-filament) (`liberusoftware/cms-site-factory-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/site-factory.md) · [API plan](../api/site-factory.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Site templates/recipes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `site templates/recipes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provisioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provisioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Domain verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `domain verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Initial content/configuration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `initial content/configuration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cloning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cloning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Suspension** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suspension`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Archival** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `archival`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Teardown** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `teardown`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site templates/recipes**
+- **Provisioning**
+- **Domain verification**
+- **Initial content/configuration**
+- **Cloning**
+- **Suspension**
+- **Archival**
+- **Teardown**
 
 ### Observed domain and transport source evidence
 

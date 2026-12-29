@@ -18,20 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Campaign hierarchy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Briefs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Objectives:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Budget:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Assets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Channels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audience:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Owners:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calendar:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tasks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Costs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Responses:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Influence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **ROI:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Campaign hierarchy`, `Briefs`, `Objectives`, `Budget`, `Assets`, `Channels`, `Audience`, `Owners`, `Calendar`, `Tasks`, `Costs`, `Responses`, `Influence`, `ROI`.
 
 ## 3. Livewire 4 implementation
 
@@ -42,20 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `campaign-hierarchy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `briefs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `objectives`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `budget`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `assets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `channels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audience`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `owners`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calendar`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tasks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `costs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `responses`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `influence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `roi`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -78,24 +52,23 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/campaigns.md) · [API plan](../api/campaigns.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Campaign hierarchy** | Expose a focused Livewire 4 component and namespaced Blade default view for `campaign hierarchy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Briefs** | Expose a focused Livewire 4 component and namespaced Blade default view for `briefs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Objectives** | Expose a focused Livewire 4 component and namespaced Blade default view for `objectives` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Budget** | Expose a focused Livewire 4 component and namespaced Blade default view for `budget` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Assets** | Expose a focused Livewire 4 component and namespaced Blade default view for `assets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Channels** | Expose a focused Livewire 4 component and namespaced Blade default view for `channels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audience** | Expose a focused Livewire 4 component and namespaced Blade default view for `audience` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Owners** | Expose a focused Livewire 4 component and namespaced Blade default view for `owners` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calendar** | Expose a focused Livewire 4 component and namespaced Blade default view for `calendar` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tasks** | Expose a focused Livewire 4 component and namespaced Blade default view for `tasks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Costs** | Expose a focused Livewire 4 component and namespaced Blade default view for `costs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Responses** | Expose a focused Livewire 4 component and namespaced Blade default view for `responses` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Influence** | Expose a focused Livewire 4 component and namespaced Blade default view for `influence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **ROI** | Expose a focused Livewire 4 component and namespaced Blade default view for `roi` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Campaign hierarchy**
+- **Briefs**
+- **Objectives**
+- **Budget**
+- **Assets**
+- **Channels**
+- **Audience**
+- **Owners**
+- **Calendar**
+- **Tasks**
+- **Costs**
+- **Responses**
+- **Influence**
+- **ROI**
 
 ### Observed domain and transport source evidence
 

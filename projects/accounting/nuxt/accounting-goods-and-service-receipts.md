@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Receipts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Service confirmation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quantities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Variance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Returns:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attachments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Inventory/project references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Accrual events:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receipts`, `Service confirmation`, `Quantities`, `Variance`, `Returns`, `Attachments`, `Inventory/project references`, `Accrual events`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `receipts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `service-confirmation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quantities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `variance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `returns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attachments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `inventory-project-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `accrual-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-goods-and-service-receipts.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-goods-and-service-receipts-nuxt`](https://github.com/liberusoftware/module-accounting-goods-and-service-receipts-nuxt) (`@liberusoftware/module-accounting-goods-and-service-receipts-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Receipts** | Expose composable and Vue 3 component for `receipts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Service confirmation** | Expose composable and Vue 3 component for `service confirmation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Quantities** | Expose composable and Vue 3 component for `quantities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Variance** | Expose composable and Vue 3 component for `variance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Returns** | Expose composable and Vue 3 component for `returns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Attachments** | Expose composable and Vue 3 component for `attachments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Inventory/project references** | Expose composable and Vue 3 component for `inventory/project references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Accrual events** | Expose composable and Vue 3 component for `accrual events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-goods-and-service-receipts.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipts**
+- **Service confirmation**
+- **Quantities**
+- **Variance**
+- **Returns**
+- **Attachments**
+- **Inventory/project references**
+- **Accrual events**
 
 ### Observed domain and transport source evidence
 

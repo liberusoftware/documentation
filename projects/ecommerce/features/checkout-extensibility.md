@@ -94,19 +94,17 @@ The Checkout Extensibility module owns Validated extension points, UI blocks, de
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Validated extension points** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validated extension points`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **UI blocks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ui blocks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery/payment customization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery/payment customization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Business rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `business rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scopes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scopes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compatibility** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compatibility`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Failure fallback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `failure fallback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Validated extension points**
+- **UI blocks**
+- **Delivery/payment customization**
+- **Business rules**
+- **Scopes**
+- **Compatibility**
+- **Failure fallback**
 
 ### Technology delivery matrix
 

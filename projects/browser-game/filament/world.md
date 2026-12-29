@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Regions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Maps:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Travel:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Encounters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **NPCs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Resources:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Weather:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Unlocks:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Regions`, `Locations`, `Maps`, `Travel`, `Encounters`, `NPCs`, `Resources`, `Weather`, `Unlocks`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `regions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `maps`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `travel`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `encounters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `npcs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `resources`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `weather`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `unlocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-world-filament`](https://github.com/liberusoftware/module-browser-game-world-filament) (`liberusoftware/browser-game-world-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/world.md) · [API plan](../api/world.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Regions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `regions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Maps** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `maps`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Travel** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `travel`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Encounters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `encounters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **NPCs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `npcs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resources** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resources`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Weather** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `weather`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unlocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unlocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Regions**
+- **Locations**
+- **Maps**
+- **Travel**
+- **Encounters**
+- **NPCs**
+- **Resources**
+- **Weather**
+- **Unlocks**
 
 ### Observed domain and transport source evidence
 

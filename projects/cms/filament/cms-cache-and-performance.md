@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Page/render/query/object cache contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cache tags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Warming:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invalidation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Asset optimization hooks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Diagnostics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Page/render/query/object cache contracts`, `Cache tags`, `Warming`, `Invalidation`, `Asset optimization hooks`, `Diagnostics`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `page-render-query-object-cache-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cache-tags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `warming`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invalidation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `asset-optimization-hooks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `diagnostics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-cache-and-performance-filament`](https://github.com/liberusoftware/module-cms-cache-and-performance-filament) (`liberusoftware/cms-cache-and-performance-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-cache-and-performance.md) · [API plan](../api/cms-cache-and-performance.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Page/render/query/object cache contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `page/render/query/object cache contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cache tags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cache tags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Warming** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `warming`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invalidation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invalidation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Asset optimization hooks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `asset optimization hooks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Page/render/query/object cache contracts**
+- **Cache tags**
+- **Warming**
+- **Invalidation**
+- **Asset optimization hooks**
+- **Diagnostics**
 
 ### Observed domain and transport source evidence
 

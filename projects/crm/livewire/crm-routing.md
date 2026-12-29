@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Rule:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Territory:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Skill:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Language:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Availability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Workload:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Value:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **SLA:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Round-robin assignment with fallback and acceptance timers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Rule`, `Territory`, `Skill`, `Language`, `Availability`, `Workload`, `Value`, `SLA`, `Round-robin assignment with fallback and acceptance timers`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `rule`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `territory`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `skill`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `language`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `availability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `workload`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `value`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sla`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `round-robin-assignment-with-fallback-and-acceptance-timers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-routing.md) · [API plan](../api/crm-routing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Rule** | Expose a focused Livewire 4 component and namespaced Blade default view for `rule` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Territory** | Expose a focused Livewire 4 component and namespaced Blade default view for `territory` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Skill** | Expose a focused Livewire 4 component and namespaced Blade default view for `skill` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Language** | Expose a focused Livewire 4 component and namespaced Blade default view for `language` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Availability** | Expose a focused Livewire 4 component and namespaced Blade default view for `availability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Workload** | Expose a focused Livewire 4 component and namespaced Blade default view for `workload` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Value** | Expose a focused Livewire 4 component and namespaced Blade default view for `value` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **SLA** | Expose a focused Livewire 4 component and namespaced Blade default view for `sla` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Round-robin assignment with fallback and acceptance timers** | Expose a focused Livewire 4 component and namespaced Blade default view for `round-robin assignment with fallback and acceptance timers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rule**
+- **Territory**
+- **Skill**
+- **Language**
+- **Availability**
+- **Workload**
+- **Value**
+- **SLA**
+- **Round-robin assignment with fallback and acceptance timers**
 
 ### Observed domain and transport source evidence
 

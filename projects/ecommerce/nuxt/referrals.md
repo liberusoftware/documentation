@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Advocate links/codes via ReferralAttributionContract:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Referred customers and checkout attribution:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Order qualification via ConversionRecorderContract:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Two-sided rewards via RewardFulfillmentContract:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attribution and status tracking:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Advocate links/codes via ReferralAttributionContract`, `Referred customers and checkout attribution`, `Order qualification via ConversionRecorderContract`, `Two-sided rewards via RewardFulfillmentContract`, `Duplicate/fraud rules via FraudAndSelfReferralPolicyContract`, `Attribution and status tracking`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `advocate-links-codes-via-referralattributioncontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `referred-customers-and-checkout-attribution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `order-qualification-via-conversionrecordercontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `two-sided-rewards-via-rewardfulfillmentcontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `duplicate-fraud-rules-via-fraudandselfreferralpolicycontract`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attribution-and-status-tracking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/referrals.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-referrals-nuxt`](https://github.com/liberusoftware/module-ecommerce-referrals-nuxt) (`@liberusoftware/module-ecommerce-referrals-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Advocate links/codes via ReferralAttributionContract** | Expose composable and Vue 3 component for `advocate links/codes via referralattributioncontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Referred customers and checkout attribution** | Expose composable and Vue 3 component for `referred customers and checkout attribution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Order qualification via ConversionRecorderContract** | Expose composable and Vue 3 component for `order qualification via conversionrecordercontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Two-sided rewards via RewardFulfillmentContract** | Expose composable and Vue 3 component for `two-sided rewards via rewardfulfillmentcontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract** | Expose composable and Vue 3 component for `duplicate/fraud rules via fraudandselfreferralpolicycontract` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Attribution and status tracking** | Expose composable and Vue 3 component for `attribution and status tracking` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/referrals.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Advocate links/codes via ReferralAttributionContract**
+- **Referred customers and checkout attribution**
+- **Order qualification via ConversionRecorderContract**
+- **Two-sided rewards via RewardFulfillmentContract**
+- **Duplicate/fraud rules via FraudAndSelfReferralPolicyContract**
+- **Attribution and status tracking**
 
 ### Observed domain and transport source evidence
 

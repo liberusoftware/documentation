@@ -19,11 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **GoCardless Billing Requests and Instant Bank Pay (Open Banking):** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS):** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bank payment collection, cancellation, retry, and refunds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **GoCardless Webhook-Signature HMAC-SHA256 verification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Late failure, chargeback claim, and payout batch reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `GoCardless Billing Requests and Instant Bank Pay (Open Banking)`, `Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)`, `Bank payment collection, cancellation, retry, and refunds`, `GoCardless Webhook-Signature HMAC-SHA256 verification`, `Late failure, chargeback claim, and payout batch reconciliation`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,11 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `gocardless-billing-requests-and-instant-bank-pay-open-banking`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `direct-debit-mandate-lifecycle-bacs-sepa-ach-pad-becs`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `bank-payment-collection-cancellation-retry-and-refunds`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `gocardless-webhook-signature-hmac-sha256-verification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `late-failure-chargeback-claim-and-payout-batch-reconciliation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -68,15 +60,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-payment-gocardless-vue-inertia` (`@liberusoftware/module-payment-gocardless-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/payment-gocardless.md) · [Core plan](../core/payment-gocardless.md) · [API plan](../api/payment-gocardless.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **GoCardless Billing Requests and Instant Bank Pay (Open Banking)** | Render `gocardless billing requests and instant bank pay (open banking)` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)** | Render `direct debit mandate lifecycle (bacs, sepa, ach, pad, becs)` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Bank payment collection, cancellation, retry, and refunds** | Render `bank payment collection, cancellation, retry, and refunds` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **GoCardless Webhook-Signature HMAC-SHA256 verification** | Render `gocardless webhook-signature hmac-sha256 verification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Late failure, chargeback claim, and payout batch reconciliation** | Render `late failure, chargeback claim, and payout batch reconciliation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GoCardless Billing Requests and Instant Bank Pay (Open Banking)**
+- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)**
+- **Bank payment collection, cancellation, retry, and refunds**
+- **GoCardless Webhook-Signature HMAC-SHA256 verification**
+- **Late failure, chargeback claim, and payout batch reconciliation**
 
 ### Observed domain and transport source evidence
 

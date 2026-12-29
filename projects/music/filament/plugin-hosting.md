@@ -31,16 +31,15 @@ Crash a scanner/worker and reopen a session with the plugin absent. Verify the s
 | Capability Filament package | [`module-music-plugin-hosting-filament`](https://github.com/liberusoftware/module-music-plugin-hosting-filament) (`liberusoftware/music-plugin-hosting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/plugin-hosting.md) · [API plan](../api/plugin-hosting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Plugin discovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `plugin discovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scanning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scanning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Process isolation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `process isolation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **State snapshots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `state snapshots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compatibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compatibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Missing-plugin recovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `missing-plugin recovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Plugin discovery**
+- **Scanning**
+- **Process isolation**
+- **State snapshots**
+- **Compatibility**
+- **Missing-plugin recovery**
 
 ### Observed domain and transport source evidence
 

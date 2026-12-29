@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Authorized indexing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Facets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Spelling:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Synonyms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Relevance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Autocomplete:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Federated sources:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reindex:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Search analytics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Authorized indexing`, `Facets`, `Spelling`, `Synonyms`, `Relevance`, `Autocomplete`, `Federated sources`, `Reindex`, `Search analytics`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `authorized-indexing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `facets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `spelling`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `synonyms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `relevance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `autocomplete`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `federated-sources`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reindex`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `search-analytics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-content-search.md) · [API plan](../api/module-cms-content-search.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Authorized indexing** | Expose a focused Livewire 4 component and namespaced Blade default view for `authorized indexing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Facets** | Expose a focused Livewire 4 component and namespaced Blade default view for `facets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Spelling** | Expose a focused Livewire 4 component and namespaced Blade default view for `spelling` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Synonyms** | Expose a focused Livewire 4 component and namespaced Blade default view for `synonyms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Relevance** | Expose a focused Livewire 4 component and namespaced Blade default view for `relevance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Autocomplete** | Expose a focused Livewire 4 component and namespaced Blade default view for `autocomplete` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Federated sources** | Expose a focused Livewire 4 component and namespaced Blade default view for `federated sources` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reindex** | Expose a focused Livewire 4 component and namespaced Blade default view for `reindex` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Search analytics** | Expose a focused Livewire 4 component and namespaced Blade default view for `search analytics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Authorized indexing**
+- **Facets**
+- **Spelling**
+- **Synonyms**
+- **Relevance**
+- **Autocomplete**
+- **Federated sources**
+- **Reindex**
+- **Search analytics**
 
 ### Observed domain and transport source evidence
 

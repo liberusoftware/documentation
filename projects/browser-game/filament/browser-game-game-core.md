@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Worlds/shards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Game clock:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rulesets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Content versions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Feature flags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Maintenance state:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Worlds/shards`, `Game clock`, `Rulesets`, `Content versions`, `Feature flags`, `Maintenance state`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `worlds-shards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `game-clock`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rulesets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `content-versions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `feature-flags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `maintenance-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-game-core-filament`](https://github.com/liberusoftware/module-browser-game-game-core-filament) (`liberusoftware/browser-game-game-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/browser-game-game-core.md) · [API plan](../api/browser-game-game-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Worlds/shards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `worlds/shards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Game clock** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `game clock`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rulesets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rulesets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Content versions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content versions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Feature flags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `feature flags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Maintenance state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `maintenance state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Worlds/shards**
+- **Game clock**
+- **Rulesets**
+- **Content versions**
+- **Feature flags**
+- **Maintenance state**
 
 ### Observed domain and transport source evidence
 

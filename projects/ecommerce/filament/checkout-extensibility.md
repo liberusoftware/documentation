@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Validated extension points:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **UI blocks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery/payment customization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Business rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scopes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compatibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Failure fallback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Validated extension points`, `UI blocks`, `Delivery/payment customization`, `Business rules`, `Scopes`, `Compatibility`, `Failure fallback`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `validated-extension-points`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ui-blocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-payment-customization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `business-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scopes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compatibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `failure-fallback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-checkout-extensibility-filament`](https://github.com/liberusoftware/module-ecommerce-checkout-extensibility-filament) (`liberusoftware/ecommerce-checkout-extensibility-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/checkout-extensibility.md) · [API plan](../api/checkout-extensibility.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Validated extension points** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validated extension points`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **UI blocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ui blocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery/payment customization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery/payment customization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Business rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `business rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scopes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scopes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compatibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compatibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Failure fallback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `failure fallback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Validated extension points**
+- **UI blocks**
+- **Delivery/payment customization**
+- **Business rules**
+- **Scopes**
+- **Compatibility**
+- **Failure fallback**
 
 ### Observed domain and transport source evidence
 

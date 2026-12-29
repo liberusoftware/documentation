@@ -18,8 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Liberu revenue and care orchestration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Liberu revenue and care orchestration lifecycle:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Liberu revenue and care orchestration`, `Liberu revenue and care orchestration lifecycle`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -30,8 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `liberu-revenue-and-care-orchestration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `liberu-revenue-and-care-orchestration-lifecycle`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -74,12 +72,11 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-module-liberu-revenue-and-care-orchestration-5c59bca7-react-inertia`](https://github.com/liberusoftware/module-module-liberu-revenue-and-care-orchestration-5c59bca7-react-inertia) (`@liberusoftware/module-module-liberu-revenue-and-care-orchestration-5c59bca7-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/module-liberu-revenue-and-care-orchestration.md) · [Core plan](../core/module-liberu-revenue-and-care-orchestration.md) · [API plan](../api/module-liberu-revenue-and-care-orchestration.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Liberu revenue and care orchestration** | Render `liberu revenue and care orchestration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Liberu revenue and care orchestration lifecycle** | Render `liberu revenue and care orchestration lifecycle` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Liberu revenue and care orchestration**
+- **Liberu revenue and care orchestration lifecycle**
 
 ### Observed domain and transport source evidence
 

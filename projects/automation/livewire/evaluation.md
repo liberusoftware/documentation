@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Quality suites:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Regression comparison:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Latency/cost metrics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Safety checks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Release gates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Quality suites`, `Regression comparison`, `Latency/cost metrics`, `Safety checks`, `Release gates`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `quality-suites`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `regression-comparison`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `latency-cost-metrics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `safety-checks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `release-gates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/evaluation.md) · [API plan](../api/evaluation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Quality suites** | Expose a focused Livewire 4 component and namespaced Blade default view for `quality suites` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Regression comparison** | Expose a focused Livewire 4 component and namespaced Blade default view for `regression comparison` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Latency/cost metrics** | Expose a focused Livewire 4 component and namespaced Blade default view for `latency/cost metrics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Safety checks** | Expose a focused Livewire 4 component and namespaced Blade default view for `safety checks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Release gates** | Expose a focused Livewire 4 component and namespaced Blade default view for `release gates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quality suites**
+- **Regression comparison**
+- **Latency/cost metrics**
+- **Safety checks**
+- **Release gates**
 
 ### Observed domain and transport source evidence
 

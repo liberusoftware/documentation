@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Partner-submitted leads/deals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Duplicate/conflict checks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Territory rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Protection windows:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Collaboration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Attribution:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Partner-submitted leads/deals`, `Duplicate/conflict checks`, `Territory rules`, `Approval`, `Protection windows`, `Collaboration`, `Attribution`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `partner-submitted-leads-deals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `duplicate-conflict-checks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `territory-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `protection-windows`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `collaboration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `attribution`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-deal-registration-filament`](https://github.com/liberusoftware/module-crm-deal-registration-filament) (`liberusoftware/crm-deal-registration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/deal-registration.md) · [API plan](../api/deal-registration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Partner-submitted leads/deals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partner-submitted leads/deals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Duplicate/conflict checks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duplicate/conflict checks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Territory rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `territory rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Protection windows** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `protection windows`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collaboration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collaboration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Attribution** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `attribution`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Partner-submitted leads/deals**
+- **Duplicate/conflict checks**
+- **Territory rules**
+- **Approval**
+- **Protection windows**
+- **Collaboration**
+- **Attribution**
 
 ### Observed domain and transport source evidence
 

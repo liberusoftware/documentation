@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Full/incremental builds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Route manifests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cache invalidation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deployment adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Preview builds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rollback:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Build diagnostics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Full/incremental builds`, `Route manifests`, `Cache invalidation`, `Deployment adapters`, `Preview builds`, `Rollback`, `Build diagnostics`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `full-incremental-builds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `route-manifests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cache-invalidation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deployment-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `preview-builds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rollback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `build-diagnostics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-static-publishing-filament`](https://github.com/liberusoftware/module-cms-static-publishing-filament) (`liberusoftware/cms-static-publishing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-static-publishing.md) · [API plan](../api/cms-static-publishing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Full/incremental builds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `full/incremental builds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Route manifests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `route manifests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cache invalidation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cache invalidation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deployment adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deployment adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Preview builds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `preview builds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rollback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rollback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Build diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `build diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Full/incremental builds**
+- **Route manifests**
+- **Cache invalidation**
+- **Deployment adapters**
+- **Preview builds**
+- **Rollback**
+- **Build diagnostics**
 
 ### Observed domain and transport source evidence
 

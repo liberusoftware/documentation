@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Unified fulfillment/tracking timeline:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery estimates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exceptions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Subscriptions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Guest access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Carrier fallback:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Unified fulfillment/tracking timeline`, `Delivery estimates`, `Exceptions`, `Subscriptions`, `Guest access`, `Carrier fallback`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `unified-fulfillment-tracking-timeline`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delivery-estimates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exceptions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `subscriptions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `guest-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `carrier-fallback`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-order-tracking-react-inertia`](https://github.com/liberusoftware/module-ecommerce-order-tracking-react-inertia) (`@liberusoftware/module-ecommerce-order-tracking-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/order-tracking.md) · [Core plan](../core/order-tracking.md) · [API plan](../api/order-tracking.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Unified fulfillment/tracking timeline** | Render `unified fulfillment/tracking timeline` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delivery estimates** | Render `delivery estimates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exceptions** | Render `exceptions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Subscriptions** | Render `subscriptions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Guest access** | Render `guest access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Carrier fallback** | Render `carrier fallback` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unified fulfillment/tracking timeline**
+- **Delivery estimates**
+- **Exceptions**
+- **Subscriptions**
+- **Guest access**
+- **Carrier fallback**
 
 ### Observed domain and transport source evidence
 

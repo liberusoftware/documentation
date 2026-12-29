@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Supplier items:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Prices:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quantities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Issue:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Receipts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Partials:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Changes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Closure:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Commitments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Supplier items`, `Prices`, `Quantities`, `Delivery`, `Approval`, `Issue`, `Receipts`, `Partials`, `Changes`, `Closure`, `Commitments`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `supplier-items`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `prices`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quantities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `issue`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `receipts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `partials`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `changes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `closure`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `commitments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/purchase-orders.md) · [API plan](../api/purchase-orders.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Supplier items** | Expose a focused Livewire 4 component and namespaced Blade default view for `supplier items` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Prices** | Expose a focused Livewire 4 component and namespaced Blade default view for `prices` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quantities** | Expose a focused Livewire 4 component and namespaced Blade default view for `quantities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Issue** | Expose a focused Livewire 4 component and namespaced Blade default view for `issue` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Receipts** | Expose a focused Livewire 4 component and namespaced Blade default view for `receipts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Partials** | Expose a focused Livewire 4 component and namespaced Blade default view for `partials` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Changes** | Expose a focused Livewire 4 component and namespaced Blade default view for `changes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Closure** | Expose a focused Livewire 4 component and namespaced Blade default view for `closure` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Commitments** | Expose a focused Livewire 4 component and namespaced Blade default view for `commitments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Supplier items**
+- **Prices**
+- **Quantities**
+- **Delivery**
+- **Approval**
+- **Issue**
+- **Receipts**
+- **Partials**
+- **Changes**
+- **Closure**
+- **Commitments**
 
 ### Observed domain and transport source evidence
 

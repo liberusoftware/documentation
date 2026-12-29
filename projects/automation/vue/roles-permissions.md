@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Permission definitions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Assignments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Contextual scope:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Policies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Caches:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Safeguards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audit:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission definitions`, `Assignments`, `Contextual scope`, `Policies`, `Caches`, `Safeguards`, `Audit`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `permission-definitions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `assignments`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `contextual-scope`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `policies`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `caches`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `safeguards`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `audit`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-roles-permissions-vue-inertia`](https://github.com/liberusoftware/module-roles-permissions-vue-inertia) (`@liberusoftware/module-roles-permissions-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/roles-permissions.md) · [Core plan](../core/roles-permissions.md) · [API plan](../api/roles-permissions.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Permission definitions** | Render `permission definitions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Assignments** | Render `assignments` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Contextual scope** | Render `contextual scope` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Policies** | Render `policies` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Caches** | Render `caches` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Safeguards** | Render `safeguards` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Audit** | Render `audit` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission definitions**
+- **Assignments**
+- **Contextual scope**
+- **Policies**
+- **Caches**
+- **Safeguards**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

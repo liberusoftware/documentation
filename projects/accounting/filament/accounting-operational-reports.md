@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Receivables/payables:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sales/purchases:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bank:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Assets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expenses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Projects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payroll:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exception reports:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receivables/payables`, `Sales/purchases`, `Tax`, `Bank`, `Inventory`, `Assets`, `Expenses`, `Projects`, `Payroll`, `Exception reports`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `receivables-payables`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sales-purchases`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bank`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `assets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expenses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `projects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payroll`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exception-reports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-operational-reports-filament`](https://github.com/liberusoftware/module-accounting-operational-reports-filament) (`liberusoftware/accounting-operational-reports-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-operational-reports.md) · [API plan](../api/accounting-operational-reports.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Receivables/payables** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receivables/payables`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sales/purchases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sales/purchases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bank** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bank`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Assets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `assets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expenses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expenses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Projects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `projects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payroll** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payroll`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exception reports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exception reports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receivables/payables**
+- **Sales/purchases**
+- **Tax**
+- **Bank**
+- **Inventory**
+- **Assets**
+- **Expenses**
+- **Projects**
+- **Payroll**
+- **Exception reports**
 
 ### Observed domain and transport source evidence
 

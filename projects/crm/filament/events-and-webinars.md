@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Physical/virtual events:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Registration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capacity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tickets/attendance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sessions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Speakers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reminders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Check-in:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recording links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Follow-up:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Physical/virtual events`, `Registration`, `Capacity`, `Tickets/attendance`, `Sessions`, `Speakers`, `Reminders`, `Check-in`, `Recording links`, `Follow-up`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `physical-virtual-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `registration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capacity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tickets-attendance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sessions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `speakers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reminders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `check-in`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recording-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `follow-up`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-events-and-webinars-filament`](https://github.com/liberusoftware/module-crm-events-and-webinars-filament) (`liberusoftware/crm-events-and-webinars-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/events-and-webinars.md) · [API plan](../api/events-and-webinars.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Physical/virtual events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `physical/virtual events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Registration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `registration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capacity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capacity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tickets/attendance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tickets/attendance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sessions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sessions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Speakers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `speakers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reminders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reminders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Check-in** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `check-in`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recording links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recording links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Follow-up** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `follow-up`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Physical/virtual events**
+- **Registration**
+- **Capacity**
+- **Tickets/attendance**
+- **Sessions**
+- **Speakers**
+- **Reminders**
+- **Check-in**
+- **Recording links**
+- **Follow-up**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

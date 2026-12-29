@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Custom collections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hierarchical and flat taxonomies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Term assignments and ordering:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Filterable archive queries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Localized term slugs:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Custom collections`, `Hierarchical and flat taxonomies`, `Term assignments and ordering`, `Filterable archive queries`, `Localized term slugs`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `custom-collections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hierarchical-and-flat-taxonomies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `term-assignments-and-ordering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `filterable-archive-queries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `localized-term-slugs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-collections-filament`](https://github.com/liberusoftware/module-cms-collections-filament) (`liberusoftware/cms-collections-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-collections.md) · [API plan](../api/cms-collections.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Custom collections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `custom collections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hierarchical and flat taxonomies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hierarchical and flat taxonomies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Term assignments and ordering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `term assignments and ordering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Filterable archive queries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `filterable archive queries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Localized term slugs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `localized term slugs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Custom collections**
+- **Hierarchical and flat taxonomies**
+- **Term assignments and ordering**
+- **Filterable archive queries**
+- **Localized term slugs**
 
 ### Observed domain and transport source evidence
 

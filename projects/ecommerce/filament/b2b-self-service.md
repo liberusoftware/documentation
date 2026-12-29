@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Company/location switching:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Users/roles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared addresses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Catalogs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quotes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invoices references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reordering:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Company/location switching`, `Users/roles`, `Shared addresses`, `Catalogs`, `Quotes`, `Orders`, `Invoices references`, `Returns`, `Reordering`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `company-location-switching`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `users-roles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-addresses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `catalogs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quotes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invoices-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reordering`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-b2b-self-service-filament`](https://github.com/liberusoftware/module-ecommerce-b2b-self-service-filament) (`liberusoftware/ecommerce-b2b-self-service-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/b2b-self-service.md) · [API plan](../api/b2b-self-service.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Company/location switching** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `company/location switching`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Users/roles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `users/roles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared addresses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared addresses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Catalogs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `catalogs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quotes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quotes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invoices references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invoices references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reordering** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reordering`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Company/location switching**
+- **Users/roles**
+- **Shared addresses**
+- **Catalogs**
+- **Quotes**
+- **Orders**
+- **Invoices references**
+- **Returns**
+- **Reordering**
 
 ### Observed domain and transport source evidence
 

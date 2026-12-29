@@ -92,18 +92,16 @@ The Tree Viewer module owns Pedigree, descendants, fan/chart views, navigation, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Pedigree** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `pedigree`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Descendants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `descendants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fan/chart views** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fan/chart views`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Navigation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `navigation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Filters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `filters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Large-tree rendering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `large-tree rendering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Pedigree**
+- **Descendants**
+- **Fan/chart views**
+- **Navigation**
+- **Filters**
+- **Large-tree rendering**
 
 ### Technology delivery matrix
 

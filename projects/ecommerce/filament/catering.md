@@ -29,17 +29,16 @@ Test customer and staff journeys, keyboard/screen-reader or native semantics, ti
 | Capability Filament package | `module-ecommerce-catering-filament` (`liberusoftware/ecommerce-catering-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/catering.md) · [API plan](../api/catering.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Meals and ingredient composition** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `meals and ingredient composition`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recipes and preparation yields** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recipes and preparation yields`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Staff-managed catering packages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `staff-managed catering packages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Event requirements and venue context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `event requirements and venue context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Immutable menu revisions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `immutable menu revisions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reproducible quotation context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reproducible quotation context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability confirmation and order conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability confirmation and order conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Meals and ingredient composition**
+- **Recipes and preparation yields**
+- **Staff-managed catering packages**
+- **Event requirements and venue context**
+- **Immutable menu revisions**
+- **Reproducible quotation context**
+- **Availability confirmation and order conversion**
 
 ### Observed domain and transport source evidence
 

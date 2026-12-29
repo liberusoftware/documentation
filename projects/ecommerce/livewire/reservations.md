@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Cart/checkout/order reservations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Extension:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Conversion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Release:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Concurrency:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Oversell prevention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Cart/checkout/order reservations`, `Expiry`, `Extension`, `Conversion`, `Release`, `Concurrency`, `Oversell prevention`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `cart-checkout-order-reservations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `extension`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `conversion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `release`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `concurrency`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `oversell-prevention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/reservations.md) · [API plan](../api/reservations.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Cart/checkout/order reservations** | Expose a focused Livewire 4 component and namespaced Blade default view for `cart/checkout/order reservations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Extension** | Expose a focused Livewire 4 component and namespaced Blade default view for `extension` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Release** | Expose a focused Livewire 4 component and namespaced Blade default view for `release` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Concurrency** | Expose a focused Livewire 4 component and namespaced Blade default view for `concurrency` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Oversell prevention** | Expose a focused Livewire 4 component and namespaced Blade default view for `oversell prevention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cart/checkout/order reservations**
+- **Expiry**
+- **Extension**
+- **Conversion**
+- **Release**
+- **Concurrency**
+- **Oversell prevention**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

@@ -91,22 +91,20 @@ The Crm Channel Gateway module owns crm channel gateway domain behavior. It is t
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Provider-neutral email** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider-neutral email`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SMS/MMS** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sms/mms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **WhatsApp** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `whatsapp`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Web chat** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `web chat`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Social messaging** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `social messaging`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Push contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `push contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Health** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `health`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider selection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider selection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Provider-neutral email**
+- **SMS/MMS**
+- **WhatsApp**
+- **Web chat**
+- **Social messaging**
+- **Push contracts**
+- **Routing**
+- **Templates**
+- **Health**
+- **Provider selection**
 
 ### Technology delivery matrix
 

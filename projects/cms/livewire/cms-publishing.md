@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Immediate/scheduled publishing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Embargo:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Expiry:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Unpublish/archive:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recurring review:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Atomic release:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cache/index events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Immediate/scheduled publishing`, `Embargo`, `Expiry`, `Unpublish/archive`, `Recurring review`, `Atomic release`, `Cache/index events`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `immediate-scheduled-publishing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `embargo`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `expiry`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `unpublish-archive`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recurring-review`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `atomic-release`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cache-index-events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-publishing.md) · [API plan](../api/cms-publishing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Immediate/scheduled publishing** | Expose a focused Livewire 4 component and namespaced Blade default view for `immediate/scheduled publishing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Embargo** | Expose a focused Livewire 4 component and namespaced Blade default view for `embargo` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Expiry** | Expose a focused Livewire 4 component and namespaced Blade default view for `expiry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Unpublish/archive** | Expose a focused Livewire 4 component and namespaced Blade default view for `unpublish/archive` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recurring review** | Expose a focused Livewire 4 component and namespaced Blade default view for `recurring review` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Atomic release** | Expose a focused Livewire 4 component and namespaced Blade default view for `atomic release` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cache/index events** | Expose a focused Livewire 4 component and namespaced Blade default view for `cache/index events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Immediate/scheduled publishing**
+- **Embargo**
+- **Expiry**
+- **Unpublish/archive**
+- **Recurring review**
+- **Atomic release**
+- **Cache/index events**
 
 ### Observed domain and transport source evidence
 

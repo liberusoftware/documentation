@@ -94,19 +94,17 @@ The Orders module owns Quotes, carts, checkout, fraud review, agreements, order 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Quotes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quotes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Carts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `carts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Checkout** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `checkout`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fraud review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fraud review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Agreements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `agreements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Order state** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `order state`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Change orders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `change orders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Quotes**
+- **Carts**
+- **Checkout**
+- **Fraud review**
+- **Agreements**
+- **Order state**
+- **Change orders**
 
 ### Technology delivery matrix
 

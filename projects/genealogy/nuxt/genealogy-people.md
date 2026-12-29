@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Names:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Identities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attributes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Life events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Living/deceased status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Merge candidates:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Names`, `Identities`, `Attributes`, `Life events`, `Living/deceased status`, `Merge candidates`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `names`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `identities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attributes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `life-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `living-deceased-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `merge-candidates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-genealogy-laravel-api`](https://github.com/liberusoftware/project-genealogy-laravel-api) (or `/api/v1` parity on `project-genealogy-laravel-go` / `project-genealogy-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/genealogy-people.md)) |
 | Capability Nuxt module skeleton | [`module-genealogy-people-nuxt`](https://github.com/liberusoftware/module-genealogy-people-nuxt) (`@liberusoftware/module-genealogy-people-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Names** | Expose composable and Vue 3 component for `names` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-people.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Identities** | Expose composable and Vue 3 component for `identities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-people.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Attributes** | Expose composable and Vue 3 component for `attributes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-people.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Life events** | Expose composable and Vue 3 component for `life events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-people.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Living/deceased status** | Expose composable and Vue 3 component for `living/deceased status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-people.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Merge candidates** | Expose composable and Vue 3 component for `merge candidates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-people.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Names**
+- **Identities**
+- **Attributes**
+- **Life events**
+- **Living/deceased status**
+- **Merge candidates**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Candidate generation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ranking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Chronological mode:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Filters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pagination:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Explanations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Controls:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Candidate generation`, `Ranking`, `Chronological mode`, `Filters`, `Pagination`, `Explanations`, `Controls`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `candidate-generation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ranking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `chronological-mode`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `filters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pagination`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `explanations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-social-network-feed-filament`](https://github.com/liberusoftware/module-social-network-feed-filament) (`liberusoftware/social-network-feed-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/social-network-feed.md) · [API plan](../api/social-network-feed.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Candidate generation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `candidate generation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ranking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ranking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Chronological mode** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `chronological mode`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Filters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `filters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pagination** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pagination`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Explanations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `explanations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Candidate generation**
+- **Ranking**
+- **Chronological mode**
+- **Filters**
+- **Pagination**
+- **Explanations**
+- **Controls**
 
 ### Observed domain and transport source evidence
 

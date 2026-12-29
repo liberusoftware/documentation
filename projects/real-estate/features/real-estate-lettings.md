@@ -89,20 +89,18 @@ The Real Estate Lettings module owns real estate lettings domain behavior. It is
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Applications** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `applications`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Referencing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `referencing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deposits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deposits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Agreements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `agreements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Move-in/out** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `move-in/out`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Renewals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `renewals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rent changes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rent changes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Notices** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `notices`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Applications**
+- **Referencing**
+- **Deposits**
+- **Agreements**
+- **Move-in/out**
+- **Renewals**
+- **Rent changes**
+- **Notices**
 
 ### Technology delivery matrix
 

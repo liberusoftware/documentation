@@ -19,12 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **WebAuthn registration ceremonies:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Discoverable credentials and passwordless sign-in:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cryptographic step-up authentication:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Attestation and signature-counter clone detection:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Passkey lifecycle, naming, and revocation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Account recovery and security audit evidence:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `WebAuthn registration ceremonies`, `Discoverable credentials and passwordless sign-in`, `Cryptographic step-up authentication`, `Attestation and signature-counter clone detection`, `Passkey lifecycle, naming, and revocation`, `Account recovery and security audit evidence`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,12 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `webauthn-registration-ceremonies`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `discoverable-credentials-and-passwordless-sign-in`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `cryptographic-step-up-authentication`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `attestation-and-signature-counter-clone-detection`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `passkey-lifecycle-naming-and-revocation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `account-recovery-and-security-audit-evidence`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -70,16 +60,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-passkeys-vue-inertia` (`@liberusoftware/module-passkeys-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/passkeys.md) · [Core plan](../core/passkeys.md) · [API plan](../api/passkeys.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **WebAuthn registration ceremonies** | Render `webauthn registration ceremonies` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Discoverable credentials and passwordless sign-in** | Render `discoverable credentials and passwordless sign-in` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Cryptographic step-up authentication** | Render `cryptographic step-up authentication` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Attestation and signature-counter clone detection** | Render `attestation and signature-counter clone detection` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Passkey lifecycle, naming, and revocation** | Render `passkey lifecycle, naming, and revocation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Account recovery and security audit evidence** | Render `account recovery and security audit evidence` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WebAuthn registration ceremonies**
+- **Discoverable credentials and passwordless sign-in**
+- **Cryptographic step-up authentication**
+- **Attestation and signature-counter clone detection**
+- **Passkey lifecycle, naming, and revocation**
+- **Account recovery and security audit evidence**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Return preparation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Diagnostics:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Submission adapter:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Receipt/status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Amendments:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Return preparation`, `Source reconciliation`, `Diagnostics`, `Review`, `Approval`, `Submission adapter`, `Receipt/status`, `Payment`, `Amendments`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `return-preparation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source-reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `diagnostics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `submission-adapter`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `receipt-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `amendments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-tax-returns-filament`](https://github.com/liberusoftware/module-accounting-tax-returns-filament) (`liberusoftware/accounting-tax-returns-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-tax-returns.md) · [API plan](../api/accounting-tax-returns.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Return preparation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `return preparation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Submission adapter** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `submission adapter`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Receipt/status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipt/status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Amendments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `amendments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Return preparation**
+- **Source reconciliation**
+- **Diagnostics**
+- **Review**
+- **Approval**
+- **Submission adapter**
+- **Receipt/status**
+- **Payment**
+- **Amendments**
 
 ### Observed domain and transport source evidence
 

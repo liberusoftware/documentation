@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Drag-and-drop and code templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Personalization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dynamic content:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Test sends:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Inbox previews:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deliverability controls:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scheduling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Throttling:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Analytics:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Drag-and-drop and code templates`, `Personalization`, `Dynamic content`, `Test sends`, `Inbox previews`, `Deliverability controls`, `Scheduling`, `Throttling`, `Analytics`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `drag-and-drop-and-code-templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `personalization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dynamic-content`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `test-sends`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `inbox-previews`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deliverability-controls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scheduling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `throttling`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `analytics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-email-marketing.md)) |
 | Capability Nuxt module skeleton | [`module-crm-email-marketing-nuxt`](https://github.com/liberusoftware/module-crm-email-marketing-nuxt) (`@liberusoftware/module-crm-email-marketing-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Drag-and-drop and code templates** | Expose composable and Vue 3 component for `drag-and-drop and code templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Personalization** | Expose composable and Vue 3 component for `personalization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Dynamic content** | Expose composable and Vue 3 component for `dynamic content` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Test sends** | Expose composable and Vue 3 component for `test sends` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Inbox previews** | Expose composable and Vue 3 component for `inbox previews` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Deliverability controls** | Expose composable and Vue 3 component for `deliverability controls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Scheduling** | Expose composable and Vue 3 component for `scheduling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Throttling** | Expose composable and Vue 3 component for `throttling` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Analytics** | Expose composable and Vue 3 component for `analytics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-email-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Drag-and-drop and code templates**
+- **Personalization**
+- **Dynamic content**
+- **Test sends**
+- **Inbox previews**
+- **Deliverability controls**
+- **Scheduling**
+- **Throttling**
+- **Analytics**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Domains:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Mailboxes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Aliases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quotas:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Spam/virus controls:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **DKIM:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery diagnostics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Domains`, `Mailboxes`, `Aliases`, `Routing`, `Quotas`, `Spam/virus controls`, `DKIM`, `Delivery diagnostics`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `domains`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `mailboxes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `aliases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quotas`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `spam-virus-controls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `dkim`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-diagnostics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/control-panel-mail.md) · [API plan](../api/control-panel-mail.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Domains** | Expose a focused Livewire 4 component and namespaced Blade default view for `domains` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Mailboxes** | Expose a focused Livewire 4 component and namespaced Blade default view for `mailboxes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Aliases** | Expose a focused Livewire 4 component and namespaced Blade default view for `aliases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quotas** | Expose a focused Livewire 4 component and namespaced Blade default view for `quotas` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Spam/virus controls** | Expose a focused Livewire 4 component and namespaced Blade default view for `spam/virus controls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **DKIM** | Expose a focused Livewire 4 component and namespaced Blade default view for `dkim` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery diagnostics** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery diagnostics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Domains**
+- **Mailboxes**
+- **Aliases**
+- **Routing**
+- **Quotas**
+- **Spam/virus controls**
+- **DKIM**
+- **Delivery diagnostics**
 
 ### Observed domain and transport source evidence
 

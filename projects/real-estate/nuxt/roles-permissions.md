@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Permission definitions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assignments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contextual scope:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Policies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Caches:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Safeguards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audit:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission definitions`, `Assignments`, `Contextual scope`, `Policies`, `Caches`, `Safeguards`, `Audit`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `permission-definitions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assignments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contextual-scope`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `policies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `caches`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `safeguards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-real-estate-laravel-api`](https://github.com/liberusoftware/project-real-estate-laravel-api) (or `/api/v1` parity on `project-real-estate-laravel-go` / `project-real-estate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/roles-permissions.md)) |
 | Capability Nuxt module skeleton | [`module-roles-permissions-nuxt`](https://github.com/liberusoftware/module-roles-permissions-nuxt) (`@liberusoftware/module-roles-permissions-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Permission definitions** | Expose composable and Vue 3 component for `permission definitions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/roles-permissions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Assignments** | Expose composable and Vue 3 component for `assignments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/roles-permissions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Contextual scope** | Expose composable and Vue 3 component for `contextual scope` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/roles-permissions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Policies** | Expose composable and Vue 3 component for `policies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/roles-permissions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Caches** | Expose composable and Vue 3 component for `caches` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/roles-permissions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Safeguards** | Expose composable and Vue 3 component for `safeguards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/roles-permissions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
-| **Audit** | Expose composable and Vue 3 component for `audit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/roles-permissions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-real-estate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission definitions**
+- **Assignments**
+- **Contextual scope**
+- **Policies**
+- **Caches**
+- **Safeguards**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

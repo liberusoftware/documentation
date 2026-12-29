@@ -31,15 +31,14 @@ Unplug an active interface, deny microphone permission and verify safe recovery.
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/audio-devices.md)) |
 | Capability Nuxt module skeleton | [`module-music-audio-devices-nuxt`](https://github.com/liberusoftware/module-music-audio-devices-nuxt) (`@liberusoftware/module-music-audio-devices-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Device discovery** | Expose composable and Vue 3 component for `device discovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Input/output channel mapping** | Expose composable and Vue 3 component for `input/output channel mapping` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Sample rates** | Expose composable and Vue 3 component for `sample rates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Buffer sizes** | Expose composable and Vue 3 component for `buffer sizes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Direct/software monitoring** | Expose composable and Vue 3 component for `direct/software monitoring` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/audio-devices.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Device discovery**
+- **Input/output channel mapping**
+- **Sample rates**
+- **Buffer sizes**
+- **Direct/software monitoring**
 
 ### Observed domain and transport source evidence
 

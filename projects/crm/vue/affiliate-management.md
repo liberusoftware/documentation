@@ -18,14 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Affiliates and partner profiles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Applications and onboarding approval:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Links, promo codes, and campaigns:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Clicks and first-party touch attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conversions and cross-product clawback ledger:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Commission rules and tiered calculation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payout approvals/exports via PayoutSettlementContract:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Disputes, fraud controls, assets, and partner portal:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Affiliates and partner profiles`, `Applications and onboarding approval`, `Links, promo codes, and campaigns`, `Clicks and first-party touch attribution`, `Conversions and cross-product clawback ledger`, `Commission rules and tiered calculation`, `Payout approvals/exports via PayoutSettlementContract`, `Disputes, fraud controls, assets, and partner portal`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `affiliates-and-partner-profiles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `applications-and-onboarding-approval`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `links-promo-codes-and-campaigns`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `clicks-and-first-party-touch-attribution`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `conversions-and-cross-product-clawback-ledger`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `commission-rules-and-tiered-calculation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `payout-approvals-exports-via-payoutsettlementcontract`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `disputes-fraud-controls-assets-and-partner-portal`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-crm-affiliate-management-vue-inertia`](https://github.com/liberusoftware/module-crm-affiliate-management-vue-inertia) (`@liberusoftware/module-crm-affiliate-management-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/affiliate-management.md) · [Core plan](../core/affiliate-management.md) · [API plan](../api/affiliate-management.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Affiliates and partner profiles** | Render `affiliates and partner profiles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Applications and onboarding approval** | Render `applications and onboarding approval` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Links, promo codes, and campaigns** | Render `links, promo codes, and campaigns` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Clicks and first-party touch attribution** | Render `clicks and first-party touch attribution` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Conversions and cross-product clawback ledger** | Render `conversions and cross-product clawback ledger` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Commission rules and tiered calculation** | Render `commission rules and tiered calculation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Payout approvals/exports via PayoutSettlementContract** | Render `payout approvals/exports via payoutsettlementcontract` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Disputes, fraud controls, assets, and partner portal** | Render `disputes, fraud controls, assets, and partner portal` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliates and partner profiles**
+- **Applications and onboarding approval**
+- **Links, promo codes, and campaigns**
+- **Clicks and first-party touch attribution**
+- **Conversions and cross-product clawback ledger**
+- **Commission rules and tiered calculation**
+- **Payout approvals/exports via PayoutSettlementContract**
+- **Disputes, fraud controls, assets, and partner portal**
 
 ### Observed domain and transport source evidence
 

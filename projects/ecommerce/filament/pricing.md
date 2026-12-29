@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Base/sale prices:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Price lists/books:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Currencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Markets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Customer groups:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tiers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **MAP:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Snapshots:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Base/sale prices`, `Price lists/books`, `Currencies`, `Markets`, `Channels`, `Customer groups`, `Schedules`, `Tiers`, `Cost`, `MAP`, `Snapshots`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `base-sale-prices`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `price-lists-books`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `currencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `markets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `customer-groups`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tiers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `map`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `snapshots`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-pricing-filament`](https://github.com/liberusoftware/module-ecommerce-pricing-filament) (`liberusoftware/ecommerce-pricing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/pricing.md) · [API plan](../api/pricing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Base/sale prices** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `base/sale prices`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Price lists/books** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `price lists/books`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Currencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `currencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Markets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `markets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Customer groups** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer groups`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tiers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tiers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **MAP** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `map`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Snapshots** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `snapshots`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Base/sale prices**
+- **Price lists/books**
+- **Currencies**
+- **Markets**
+- **Channels**
+- **Customer groups**
+- **Schedules**
+- **Tiers**
+- **Cost**
+- **MAP**
+- **Snapshots**
 
 ### Observed domain and transport source evidence
 

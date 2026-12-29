@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **1099-style thresholds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Classifications:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payee validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Forms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Electronic filing adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Corrections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `1099-style thresholds`, `Classifications`, `Payee validation`, `Forms`, `Electronic filing adapters`, `Corrections`, `Evidence`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `1099-style-thresholds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `classifications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payee-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `forms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `electronic-filing-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `corrections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-contractor-reporting-filament`](https://github.com/liberusoftware/module-accounting-contractor-reporting-filament) (`liberusoftware/accounting-contractor-reporting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-contractor-reporting.md) · [API plan](../api/accounting-contractor-reporting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **1099-style thresholds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `1099-style thresholds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Classifications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `classifications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payee validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payee validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Forms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Electronic filing adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `electronic filing adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Corrections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `corrections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **1099-style thresholds**
+- **Classifications**
+- **Payee validation**
+- **Forms**
+- **Electronic filing adapters**
+- **Corrections**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

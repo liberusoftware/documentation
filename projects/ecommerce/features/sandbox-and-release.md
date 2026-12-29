@@ -94,19 +94,17 @@ The Sandbox and Release module owns Test stores/data policy, configuration/catal
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Test stores/data policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `test stores/data policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Configuration/catalog snapshots** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `configuration/catalog snapshots`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Dependency comparison** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dependency comparison`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Staging** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `staging`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Promotion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `promotion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rollback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rollback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Smoke tests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `smoke tests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Test stores/data policy**
+- **Configuration/catalog snapshots**
+- **Dependency comparison**
+- **Staging**
+- **Promotion**
+- **Rollback**
+- **Smoke tests**
 
 ### Technology delivery matrix
 

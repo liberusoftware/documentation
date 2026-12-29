@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Funds/campaigns:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **One-time/recurring gifts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suggested/custom amount:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Donor preferences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Receipts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Anonymity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CRM/accounting references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Funds/campaigns`, `One-time/recurring gifts`, `Suggested/custom amount`, `Donor preferences`, `Receipts`, `Anonymity`, `CRM/accounting references`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `funds-campaigns`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `one-time-recurring-gifts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suggested-custom-amount`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `donor-preferences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `receipts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `anonymity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `crm-accounting-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/donations.md) · [API plan](../api/donations.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Funds/campaigns** | Expose a focused Livewire 4 component and namespaced Blade default view for `funds/campaigns` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **One-time/recurring gifts** | Expose a focused Livewire 4 component and namespaced Blade default view for `one-time/recurring gifts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suggested/custom amount** | Expose a focused Livewire 4 component and namespaced Blade default view for `suggested/custom amount` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Donor preferences** | Expose a focused Livewire 4 component and namespaced Blade default view for `donor preferences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Receipts** | Expose a focused Livewire 4 component and namespaced Blade default view for `receipts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Anonymity** | Expose a focused Livewire 4 component and namespaced Blade default view for `anonymity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CRM/accounting references** | Expose a focused Livewire 4 component and namespaced Blade default view for `crm/accounting references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Funds/campaigns**
+- **One-time/recurring gifts**
+- **Suggested/custom amount**
+- **Donor preferences**
+- **Receipts**
+- **Anonymity**
+- **CRM/accounting references**
 
 ### Observed domain and transport source evidence
 

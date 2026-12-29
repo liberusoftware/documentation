@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Home directories:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Permissions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **SFTP:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **File operations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quotas:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scanning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Home directories`, `Permissions`, `SFTP`, `File operations`, `Quotas`, `Scanning`, `Retention`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `home-directories`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `permissions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sftp`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `file-operations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quotas`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scanning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/control-panel-files.md) · [API plan](../api/control-panel-files.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Home directories** | Expose a focused Livewire 4 component and namespaced Blade default view for `home directories` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Permissions** | Expose a focused Livewire 4 component and namespaced Blade default view for `permissions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **SFTP** | Expose a focused Livewire 4 component and namespaced Blade default view for `sftp` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **File operations** | Expose a focused Livewire 4 component and namespaced Blade default view for `file operations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quotas** | Expose a focused Livewire 4 component and namespaced Blade default view for `quotas` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scanning** | Expose a focused Livewire 4 component and namespaced Blade default view for `scanning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retention** | Expose a focused Livewire 4 component and namespaced Blade default view for `retention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Home directories**
+- **Permissions**
+- **SFTP**
+- **File operations**
+- **Quotas**
+- **Scanning**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

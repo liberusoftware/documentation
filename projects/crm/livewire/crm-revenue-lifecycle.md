@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Opportunity-to-order orchestration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Assets/installed products:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Entitlements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Renewals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Upgrades:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Downgrades:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cancellation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Usage signals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fallout queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Opportunity-to-order orchestration`, `Assets/installed products`, `Entitlements`, `Renewals`, `Upgrades`, `Downgrades`, `Cancellation`, `Usage signals`, `Fallout queues`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `opportunity-to-order-orchestration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `assets-installed-products`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `entitlements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `renewals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `upgrades`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `downgrades`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cancellation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `usage-signals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fallout-queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-revenue-lifecycle.md) · [API plan](../api/crm-revenue-lifecycle.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Opportunity-to-order orchestration** | Expose a focused Livewire 4 component and namespaced Blade default view for `opportunity-to-order orchestration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Assets/installed products** | Expose a focused Livewire 4 component and namespaced Blade default view for `assets/installed products` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Entitlements** | Expose a focused Livewire 4 component and namespaced Blade default view for `entitlements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Renewals** | Expose a focused Livewire 4 component and namespaced Blade default view for `renewals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Upgrades** | Expose a focused Livewire 4 component and namespaced Blade default view for `upgrades` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Downgrades** | Expose a focused Livewire 4 component and namespaced Blade default view for `downgrades` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cancellation** | Expose a focused Livewire 4 component and namespaced Blade default view for `cancellation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Usage signals** | Expose a focused Livewire 4 component and namespaced Blade default view for `usage signals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fallout queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `fallout queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Opportunity-to-order orchestration**
+- **Assets/installed products**
+- **Entitlements**
+- **Renewals**
+- **Upgrades**
+- **Downgrades**
+- **Cancellation**
+- **Usage signals**
+- **Fallout queues**
 
 ### Observed domain and transport source evidence
 

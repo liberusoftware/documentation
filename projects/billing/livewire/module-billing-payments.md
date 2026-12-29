@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Unified payment-contracts and payment-core integration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Methods and vaulted payment instruments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Mandates and Direct Debit lifecycles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gateway drivers and capability discovery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Capture and allocation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Refunds and disputes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Unified payment-contracts and payment-core integration`, `Methods and vaulted payment instruments`, `Mandates and Direct Debit lifecycles`, `Gateway drivers and capability discovery`, `Capture and allocation`, `Refunds and disputes`, `Reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `unified-payment-contracts-and-payment-core-integration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `methods-and-vaulted-payment-instruments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `mandates-and-direct-debit-lifecycles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gateway-drivers-and-capability-discovery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `capture-and-allocation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `refunds-and-disputes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-billing-payments.md) · [API plan](../api/module-billing-payments.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Unified payment-contracts and payment-core integration** | Expose a focused Livewire 4 component and namespaced Blade default view for `unified payment-contracts and payment-core integration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Methods and vaulted payment instruments** | Expose a focused Livewire 4 component and namespaced Blade default view for `methods and vaulted payment instruments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Mandates and Direct Debit lifecycles** | Expose a focused Livewire 4 component and namespaced Blade default view for `mandates and direct debit lifecycles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gateway drivers and capability discovery** | Expose a focused Livewire 4 component and namespaced Blade default view for `gateway drivers and capability discovery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capture and allocation** | Expose a focused Livewire 4 component and namespaced Blade default view for `capture and allocation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Refunds and disputes** | Expose a focused Livewire 4 component and namespaced Blade default view for `refunds and disputes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unified payment-contracts and payment-core integration**
+- **Methods and vaulted payment instruments**
+- **Mandates and Direct Debit lifecycles**
+- **Gateway drivers and capability discovery**
+- **Capture and allocation**
+- **Refunds and disputes**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

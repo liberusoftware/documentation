@@ -27,19 +27,17 @@ The Catering module owns meals, recipes and yields, staff-managed catering packa
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Meals and ingredient composition** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `meals and ingredient composition`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recipes and preparation yields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recipes and preparation yields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Staff-managed catering packages** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `staff-managed catering packages`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Event requirements and venue context** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `event requirements and venue context`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Immutable menu revisions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `immutable menu revisions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reproducible quotation context** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reproducible quotation context`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Availability confirmation and order conversion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `availability confirmation and order conversion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Meals and ingredient composition**
+- **Recipes and preparation yields**
+- **Staff-managed catering packages**
+- **Event requirements and venue context**
+- **Immutable menu revisions**
+- **Reproducible quotation context**
+- **Availability confirmation and order conversion**
 
 ### Technology delivery matrix
 

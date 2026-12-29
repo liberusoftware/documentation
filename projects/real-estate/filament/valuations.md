@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Appraisals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Comparables:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pricing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recommendations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Follow-up:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Appraisals`, `Comparables`, `Pricing`, `Fees`, `Recommendations`, `Follow-up`, `Conversion`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `appraisals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `comparables`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pricing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recommendations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `follow-up`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-valuations-filament`](https://github.com/liberusoftware/module-real-estate-valuations-filament) (`liberusoftware/real-estate-valuations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/valuations.md) · [API plan](../api/valuations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Appraisals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `appraisals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Comparables** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `comparables`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pricing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pricing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recommendations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recommendations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Follow-up** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `follow-up`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Appraisals**
+- **Comparables**
+- **Pricing**
+- **Fees**
+- **Recommendations**
+- **Follow-up**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

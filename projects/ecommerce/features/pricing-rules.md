@@ -98,21 +98,19 @@ The Pricing Rules module owns Catalog/cart rules, conditions/actions, priorities
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Catalog/cart rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `catalog/cart rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conditions/actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conditions/actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Priorities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `priorities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stacking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stacking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exclusivity** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exclusivity`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Usage budgets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `usage budgets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Effective dates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `effective dates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Simulation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `simulation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Explanation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `explanation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Catalog/cart rules**
+- **Conditions/actions**
+- **Priorities**
+- **Stacking**
+- **Exclusivity**
+- **Usage budgets**
+- **Effective dates**
+- **Simulation**
+- **Explanation**
 
 ### Technology delivery matrix
 

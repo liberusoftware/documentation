@@ -86,17 +86,15 @@ The Analytics Contracts module owns analytics contracts domain behavior. It is t
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Destination adapter interface contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `destination adapter interface contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Versioned analytics event envelope DTOs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versioned analytics event envelope dtos`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Actor and consent context value objects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `actor and consent context value objects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Delivery status and retry result contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `delivery status and retry result contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Redaction and field-minimization rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `redaction and field-minimization rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Destination adapter interface contracts**
+- **Versioned analytics event envelope DTOs**
+- **Actor and consent context value objects**
+- **Delivery status and retry result contracts**
+- **Redaction and field-minimization rules**
 
 ### Technology delivery matrix
 

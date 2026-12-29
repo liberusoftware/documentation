@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Wallet/provider accelerated checkout:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Known-customer context:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shipping/payment callbacks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Totals validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fallback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Wallet/provider accelerated checkout`, `Known-customer context`, `Shipping/payment callbacks`, `Totals validation`, `Fallback`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `wallet-provider-accelerated-checkout`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `known-customer-context`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shipping-payment-callbacks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `totals-validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fallback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-express-checkout-filament`](https://github.com/liberusoftware/module-ecommerce-express-checkout-filament) (`liberusoftware/ecommerce-express-checkout-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/express-checkout.md) · [API plan](../api/express-checkout.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Wallet/provider accelerated checkout** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `wallet/provider accelerated checkout`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Known-customer context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `known-customer context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shipping/payment callbacks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shipping/payment callbacks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Totals validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `totals validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fallback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fallback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Wallet/provider accelerated checkout**
+- **Known-customer context**
+- **Shipping/payment callbacks**
+- **Totals validation**
+- **Fallback**
 
 ### Observed domain and transport source evidence
 

@@ -18,10 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Canonical content/view/conversion events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Consent-aware analytics mappings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dashboards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Boilerplate analytics adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Canonical content/view/conversion events`, `Consent-aware analytics mappings`, `Dashboards`, `Boilerplate analytics adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -32,10 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `canonical-content-view-conversion-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `consent-aware-analytics-mappings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dashboards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `boilerplate-analytics-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -66,14 +60,13 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cms-analytics-integration.md)) |
 | Capability Nuxt module skeleton | [`module-cms-analytics-integration-nuxt`](https://github.com/liberusoftware/module-cms-analytics-integration-nuxt) (`@liberusoftware/module-cms-analytics-integration-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Canonical content/view/conversion events** | Expose composable and Vue 3 component for `canonical content/view/conversion events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-analytics-integration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Consent-aware analytics mappings** | Expose composable and Vue 3 component for `consent-aware analytics mappings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-analytics-integration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Dashboards** | Expose composable and Vue 3 component for `dashboards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-analytics-integration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Boilerplate analytics adapters** | Expose composable and Vue 3 component for `boilerplate analytics adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-analytics-integration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Canonical content/view/conversion events**
+- **Consent-aware analytics mappings**
+- **Dashboards**
+- **Boilerplate analytics adapters**
 
 ### Observed domain and transport source evidence
 

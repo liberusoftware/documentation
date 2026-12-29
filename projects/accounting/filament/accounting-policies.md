@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Effective-dated recognition:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capitalization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Depreciation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **FX:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rounding:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Write-off:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Materiality:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval rules:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Effective-dated recognition`, `Capitalization`, `Depreciation`, `FX`, `Tax`, `Rounding`, `Write-off`, `Materiality`, `Approval rules`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `effective-dated-recognition`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capitalization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `depreciation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fx`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rounding`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `write-off`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `materiality`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-policies-filament`](https://github.com/liberusoftware/module-accounting-policies-filament) (`liberusoftware/accounting-policies-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-policies.md) · [API plan](../api/accounting-policies.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Effective-dated recognition** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `effective-dated recognition`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capitalization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capitalization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Depreciation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `depreciation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **FX** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fx`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rounding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rounding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Write-off** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `write-off`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Materiality** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `materiality`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Effective-dated recognition**
+- **Capitalization**
+- **Depreciation**
+- **FX**
+- **Tax**
+- **Rounding**
+- **Write-off**
+- **Materiality**
+- **Approval rules**
 
 ### Observed domain and transport source evidence
 

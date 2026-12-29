@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Receipt inbox:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Matching to bank/card/expense/bill:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Missing-receipt requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Annotations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retention:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receipt inbox`, `Matching to bank/card/expense/bill`, `Missing-receipt requests`, `Annotations`, `Retention`, `Audit`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `receipt-inbox`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `matching-to-bank-card-expense-bill`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `missing-receipt-requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `annotations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retention`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-receipt-management-filament`](https://github.com/liberusoftware/module-accounting-receipt-management-filament) (`liberusoftware/accounting-receipt-management-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/receipt-management.md) · [API plan](../api/receipt-management.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Receipt inbox** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipt inbox`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Matching to bank/card/expense/bill** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `matching to bank/card/expense/bill`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Missing-receipt requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `missing-receipt requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Annotations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `annotations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retention** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retention`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipt inbox**
+- **Matching to bank/card/expense/bill**
+- **Missing-receipt requests**
+- **Annotations**
+- **Retention**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

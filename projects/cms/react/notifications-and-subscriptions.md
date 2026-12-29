@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Follow content/terms/authors:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Publication/update digests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Frequency:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel preferences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Unsubscribe:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delivery state:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Follow content/terms/authors`, `Publication/update digests`, `Frequency`, `Channel preferences`, `Unsubscribe`, `Delivery state`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `follow-content-terms-authors`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `publication-update-digests`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `frequency`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `channel-preferences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `unsubscribe`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delivery-state`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-notifications-and-subscriptions-react-inertia`](https://github.com/liberusoftware/module-cms-notifications-and-subscriptions-react-inertia) (`@liberusoftware/module-cms-notifications-and-subscriptions-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/notifications-and-subscriptions.md) · [Core plan](../core/notifications-and-subscriptions.md) · [API plan](../api/notifications-and-subscriptions.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Follow content/terms/authors** | Render `follow content/terms/authors` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Publication/update digests** | Render `publication/update digests` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Frequency** | Render `frequency` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Channel preferences** | Render `channel preferences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Unsubscribe** | Render `unsubscribe` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delivery state** | Render `delivery state` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Follow content/terms/authors**
+- **Publication/update digests**
+- **Frequency**
+- **Channel preferences**
+- **Unsubscribe**
+- **Delivery state**
 
 ### Observed domain and transport source evidence
 

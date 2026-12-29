@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Simple:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Configurable/variant:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Grouped:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bundle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Kit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Virtual:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Downloadable:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Service:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Subscription:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gift card:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Custom type contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Simple`, `Configurable/variant`, `Grouped`, `Bundle`, `Kit`, `Virtual`, `Downloadable`, `Service`, `Subscription`, `Gift card`, `Custom type contracts`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `simple`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `configurable-variant`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `grouped`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bundle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `kit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `virtual`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `downloadable`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `service`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `subscription`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gift-card`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `custom-type-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/product-types.md) · [API plan](../api/product-types.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Simple** | Expose a focused Livewire 4 component and namespaced Blade default view for `simple` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Configurable/variant** | Expose a focused Livewire 4 component and namespaced Blade default view for `configurable/variant` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Grouped** | Expose a focused Livewire 4 component and namespaced Blade default view for `grouped` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bundle** | Expose a focused Livewire 4 component and namespaced Blade default view for `bundle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Kit** | Expose a focused Livewire 4 component and namespaced Blade default view for `kit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Virtual** | Expose a focused Livewire 4 component and namespaced Blade default view for `virtual` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Downloadable** | Expose a focused Livewire 4 component and namespaced Blade default view for `downloadable` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Service** | Expose a focused Livewire 4 component and namespaced Blade default view for `service` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Subscription** | Expose a focused Livewire 4 component and namespaced Blade default view for `subscription` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gift card** | Expose a focused Livewire 4 component and namespaced Blade default view for `gift card` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Custom type contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `custom type contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Simple**
+- **Configurable/variant**
+- **Grouped**
+- **Bundle**
+- **Kit**
+- **Virtual**
+- **Downloadable**
+- **Service**
+- **Subscription**
+- **Gift card**
+- **Custom type contracts**
 
 ### Observed domain and transport source evidence
 

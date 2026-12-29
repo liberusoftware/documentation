@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Receivables/payables:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sales/purchases:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bank:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Inventory:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Expenses:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Projects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payroll:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exception reports:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receivables/payables`, `Sales/purchases`, `Tax`, `Bank`, `Inventory`, `Assets`, `Expenses`, `Projects`, `Payroll`, `Exception reports`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `receivables-payables`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sales-purchases`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bank`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `inventory`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `expenses`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `projects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payroll`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exception-reports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/operational-reports.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-operational-reports-nuxt`](https://github.com/liberusoftware/module-accounting-operational-reports-nuxt) (`@liberusoftware/module-accounting-operational-reports-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Receivables/payables** | Expose composable and Vue 3 component for `receivables/payables` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Sales/purchases** | Expose composable and Vue 3 component for `sales/purchases` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Tax** | Expose composable and Vue 3 component for `tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Bank** | Expose composable and Vue 3 component for `bank` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Inventory** | Expose composable and Vue 3 component for `inventory` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Assets** | Expose composable and Vue 3 component for `assets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Expenses** | Expose composable and Vue 3 component for `expenses` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Projects** | Expose composable and Vue 3 component for `projects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Payroll** | Expose composable and Vue 3 component for `payroll` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Exception reports** | Expose composable and Vue 3 component for `exception reports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/operational-reports.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receivables/payables**
+- **Sales/purchases**
+- **Tax**
+- **Bank**
+- **Inventory**
+- **Assets**
+- **Expenses**
+- **Projects**
+- **Payroll**
+- **Exception reports**
 
 ### Observed domain and transport source evidence
 

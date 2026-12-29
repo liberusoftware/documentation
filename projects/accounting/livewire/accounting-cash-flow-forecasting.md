@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Direct forecast:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Opening cash:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Receivable/payable timing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Recurring items:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scenarios:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Manual assumptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Variance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Confidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Direct forecast`, `Opening cash`, `Receivable/payable timing`, `Recurring items`, `Scenarios`, `Manual assumptions`, `Variance`, `Confidence`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `direct-forecast`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `opening-cash`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `receivable-payable-timing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `recurring-items`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scenarios`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `manual-assumptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `variance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `confidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-cash-flow-forecasting.md) · [API plan](../api/accounting-cash-flow-forecasting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Direct forecast** | Expose a focused Livewire 4 component and namespaced Blade default view for `direct forecast` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Opening cash** | Expose a focused Livewire 4 component and namespaced Blade default view for `opening cash` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Receivable/payable timing** | Expose a focused Livewire 4 component and namespaced Blade default view for `receivable/payable timing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Recurring items** | Expose a focused Livewire 4 component and namespaced Blade default view for `recurring items` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scenarios** | Expose a focused Livewire 4 component and namespaced Blade default view for `scenarios` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Manual assumptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `manual assumptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Variance** | Expose a focused Livewire 4 component and namespaced Blade default view for `variance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Confidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `confidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Direct forecast**
+- **Opening cash**
+- **Receivable/payable timing**
+- **Recurring items**
+- **Scenarios**
+- **Manual assumptions**
+- **Variance**
+- **Confidence**
 
 ### Observed domain and transport source evidence
 

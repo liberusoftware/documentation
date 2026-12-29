@@ -102,23 +102,21 @@ The Pricing module owns Base/sale prices, price lists/books, currencies, markets
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Base/sale prices** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `base/sale prices`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Price lists/books** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `price lists/books`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Currencies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `currencies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Markets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `markets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Channels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `channels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Customer groups** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer groups`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tiers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tiers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **MAP** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `map`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Snapshots** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `snapshots`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Base/sale prices**
+- **Price lists/books**
+- **Currencies**
+- **Markets**
+- **Channels**
+- **Customer groups**
+- **Schedules**
+- **Tiers**
+- **Cost**
+- **MAP**
+- **Snapshots**
 
 ### Technology delivery matrix
 

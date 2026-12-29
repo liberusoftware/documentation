@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Vocabularies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Hierarchical terms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Synonyms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Relationships:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ordering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Permissions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Localization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Term merging:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Vocabularies`, `Hierarchical terms`, `Synonyms`, `Relationships`, `Ordering`, `Permissions`, `Localization`, `Term merging`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `vocabularies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hierarchical-terms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `synonyms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `relationships`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ordering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `permissions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `localization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `term-merging`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-taxonomy.md) · [API plan](../api/cms-taxonomy.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Vocabularies** | Expose a focused Livewire 4 component and namespaced Blade default view for `vocabularies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Hierarchical terms** | Expose a focused Livewire 4 component and namespaced Blade default view for `hierarchical terms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Synonyms** | Expose a focused Livewire 4 component and namespaced Blade default view for `synonyms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Relationships** | Expose a focused Livewire 4 component and namespaced Blade default view for `relationships` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ordering** | Expose a focused Livewire 4 component and namespaced Blade default view for `ordering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Permissions** | Expose a focused Livewire 4 component and namespaced Blade default view for `permissions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Localization** | Expose a focused Livewire 4 component and namespaced Blade default view for `localization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Term merging** | Expose a focused Livewire 4 component and namespaced Blade default view for `term merging` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Vocabularies**
+- **Hierarchical terms**
+- **Synonyms**
+- **Relationships**
+- **Ordering**
+- **Permissions**
+- **Localization**
+- **Term merging**
 
 ### Observed domain and transport source evidence
 

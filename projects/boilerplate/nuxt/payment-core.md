@@ -19,12 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Payment gateway registry and tenant/currency routing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment intent orchestration and state machine:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Idempotency locking and immutable transaction ledger:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tokenized payment method vault and mandate directory:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Verified webhook inbox and out-of-order reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dispute management and settlement batch reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment gateway registry and tenant/currency routing`, `Payment intent orchestration and state machine`, `Idempotency locking and immutable transaction ledger`, `Tokenized payment method vault and mandate directory`, `Verified webhook inbox and out-of-order reconciliation`, `Dispute management and settlement batch reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,12 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `payment-gateway-registry-and-tenant-currency-routing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment-intent-orchestration-and-state-machine`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `idempotency-locking-and-immutable-transaction-ledger`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tokenized-payment-method-vault-and-mandate-directory`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `verified-webhook-inbox-and-out-of-order-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dispute-management-and-settlement-batch-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-core.md)) |
 | Capability Nuxt module skeleton | `module-payment-core-nuxt` (`@liberusoftware/module-payment-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Payment gateway registry and tenant/currency routing** | Expose composable and Vue 3 component for `payment gateway registry and tenant/currency routing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Payment intent orchestration and state machine** | Expose composable and Vue 3 component for `payment intent orchestration and state machine` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Idempotency locking and immutable transaction ledger** | Expose composable and Vue 3 component for `idempotency locking and immutable transaction ledger` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Tokenized payment method vault and mandate directory** | Expose composable and Vue 3 component for `tokenized payment method vault and mandate directory` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Verified webhook inbox and out-of-order reconciliation** | Expose composable and Vue 3 component for `verified webhook inbox and out-of-order reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Dispute management and settlement batch reconciliation** | Expose composable and Vue 3 component for `dispute management and settlement batch reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment gateway registry and tenant/currency routing**
+- **Payment intent orchestration and state machine**
+- **Idempotency locking and immutable transaction ledger**
+- **Tokenized payment method vault and mandate directory**
+- **Verified webhook inbox and out-of-order reconciliation**
+- **Dispute management and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 

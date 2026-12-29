@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Lease records:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Payment schedules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Right-of-use assets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Liabilities:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Interest/depreciation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Modifications:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Disclosures (optional):** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lease records`, `Payment schedules`, `Right-of-use assets`, `Liabilities`, `Interest/depreciation`, `Modifications`, `Disclosures (optional)`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `lease-records`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `payment-schedules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `right-of-use-assets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `liabilities`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `interest-depreciation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `modifications`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `disclosures-optional`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-leases-react-inertia`](https://github.com/liberusoftware/module-accounting-leases-react-inertia) (`@liberusoftware/module-accounting-leases-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-leases.md) · [Core plan](../core/accounting-leases.md) · [API plan](../api/accounting-leases.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Lease records** | Render `lease records` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Payment schedules** | Render `payment schedules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Right-of-use assets** | Render `right-of-use assets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Liabilities** | Render `liabilities` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Interest/depreciation** | Render `interest/depreciation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Modifications** | Render `modifications` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Disclosures (optional)** | Render `disclosures (optional)` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lease records**
+- **Payment schedules**
+- **Right-of-use assets**
+- **Liabilities**
+- **Interest/depreciation**
+- **Modifications**
+- **Disclosures (optional)**
 
 ### Observed domain and transport source evidence
 

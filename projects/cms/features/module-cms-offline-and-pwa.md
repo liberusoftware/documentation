@@ -86,17 +86,15 @@ The Module Cms Offline And Pwa module owns module cms offline and pwa domain beh
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Manifest/service-worker integration points** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `manifest/service-worker integration points`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Content caching policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `content caching policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Offline pages** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `offline pages`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Update behavior** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `update behavior`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Install metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `install metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Manifest/service-worker integration points**
+- **Content caching policy**
+- **Offline pages**
+- **Update behavior**
+- **Install metadata**
 
 ### Technology delivery matrix
 

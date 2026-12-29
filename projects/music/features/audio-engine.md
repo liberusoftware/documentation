@@ -40,18 +40,16 @@ See the [core plan](../core/audio-engine.md), [API plan](../api/audio-engine.md)
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Native audio graph** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `native audio graph`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sample clock** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sample clock`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Play/stop/seek** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `play/stop/seek`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Buffers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `buffers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Latency compensation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `latency compensation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Offline graph rendering** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `offline graph rendering`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Native audio graph**
+- **Sample clock**
+- **Play/stop/seek**
+- **Buffers**
+- **Latency compensation**
+- **Offline graph rendering**
 
 ### Technology delivery matrix
 

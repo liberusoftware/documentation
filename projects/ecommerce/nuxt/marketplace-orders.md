@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Seller allocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Acceptance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fulfillment SLA:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Communication:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cancellation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Returns:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Disputes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Aggregate customer status:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Seller allocation`, `Acceptance`, `Fulfillment SLA`, `Communication`, `Cancellation`, `Returns`, `Disputes`, `Aggregate customer status`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `seller-allocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `acceptance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fulfillment-sla`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `communication`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cancellation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `returns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `disputes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `aggregate-customer-status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/marketplace-orders.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-marketplace-orders-nuxt`](https://github.com/liberusoftware/module-ecommerce-marketplace-orders-nuxt) (`@liberusoftware/module-ecommerce-marketplace-orders-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Seller allocation** | Expose composable and Vue 3 component for `seller allocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Acceptance** | Expose composable and Vue 3 component for `acceptance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fulfillment SLA** | Expose composable and Vue 3 component for `fulfillment sla` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Communication** | Expose composable and Vue 3 component for `communication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Cancellation** | Expose composable and Vue 3 component for `cancellation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Returns** | Expose composable and Vue 3 component for `returns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Disputes** | Expose composable and Vue 3 component for `disputes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Aggregate customer status** | Expose composable and Vue 3 component for `aggregate customer status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/marketplace-orders.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Seller allocation**
+- **Acceptance**
+- **Fulfillment SLA**
+- **Communication**
+- **Cancellation**
+- **Returns**
+- **Disputes**
+- **Aggregate customer status**
 
 ### Observed domain and transport source evidence
 

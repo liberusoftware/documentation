@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Queue conventions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Unique/idempotent jobs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Locks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Failures:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Graceful deployment:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Queue conventions`, `Unique/idempotent jobs`, `Schedules`, `Locks`, `Retries`, `Failures`, `Graceful deployment`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `queue-conventions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `unique-idempotent-jobs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `locks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `failures`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `graceful-deployment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-genealogy-laravel-api`](https://github.com/liberusoftware/project-genealogy-laravel-api) (or `/api/v1` parity on `project-genealogy-laravel-go` / `project-genealogy-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/scheduler-queues.md)) |
 | Capability Nuxt module skeleton | [`module-scheduler-queues-nuxt`](https://github.com/liberusoftware/module-scheduler-queues-nuxt) (`@liberusoftware/module-scheduler-queues-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Queue conventions** | Expose composable and Vue 3 component for `queue conventions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduler-queues.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Unique/idempotent jobs** | Expose composable and Vue 3 component for `unique/idempotent jobs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduler-queues.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Schedules** | Expose composable and Vue 3 component for `schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduler-queues.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Locks** | Expose composable and Vue 3 component for `locks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduler-queues.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Retries** | Expose composable and Vue 3 component for `retries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduler-queues.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Failures** | Expose composable and Vue 3 component for `failures` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduler-queues.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Graceful deployment** | Expose composable and Vue 3 component for `graceful deployment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/scheduler-queues.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Queue conventions**
+- **Unique/idempotent jobs**
+- **Schedules**
+- **Locks**
+- **Retries**
+- **Failures**
+- **Graceful deployment**
 
 ### Observed domain and transport source evidence
 

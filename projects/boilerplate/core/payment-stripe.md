@@ -32,19 +32,20 @@ Test domain rules, contract compliance, actions, policies, validation, persisten
 API, Filament, Livewire, React, Vue, Next.js, Nuxt, React Native, and Flutter/Dart consumers use only this package's public contracts. See [PAYMENTS.md](../../../architecture/PAYMENTS.md), [DDD patterns](../../../standards/DOMAIN-DRIVEN-DESIGN-PATTERNS.md), and [testing](../../../standards/TESTING.md).
 
 <!-- core-implementation-plan:start -->
-## Module features, domain aspects, and source architecture
+## Module-specific implementation evidence
 
-### Feature and domain aspect implementation matrix
+This section records observed source evidence. Proposed behavior must be explicitly marked as proposed; do not infer schemas, actions, queries, events or transitions from a feature label.
 
-| Feature / aspect | Domain model & invariant ownership | Application action, query, persistence & event contract |
-| --- | --- | --- |
-| **Latest Stripe SDK client and pinned API version** | Model `latest stripe sdk client and pinned api version` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation** | Model `paymentintents, checkout sessions, and 3ds2/sca confirmation` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **SetupIntents and PaymentMethod vaulting** | Model `setupintents and paymentmethod vaulting` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Full/partial capture, cancellation, and idempotent refunds** | Model `full/partial capture, cancellation, and idempotent refunds` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Stripe-Signature webhook verification and normalization** | Model `stripe-signature webhook verification and normalization` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
-| **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation** | Model `stripe disputes, terminal pos, and balancetransaction reconciliation` with explicit value objects, state transitions, and invariant guards inside the domain boundary. | Provide a dedicated application action/query, enforce policy and tenant context, persist inside module-owned tables, and publish post-commit events. |
+Shared DDD, Laravel, security, tenancy, testing and release requirements live in [module architecture](../../../architecture/MODULES.md) and the [engineering standards](../../../standards/README.md); this file records only capability-specific evidence.
 
+### Declared capability scope
+
+- **Latest Stripe SDK client and pinned API version**
+- **PaymentIntents, Checkout Sessions, and 3DS2/SCA confirmation**
+- **SetupIntents and PaymentMethod vaulting**
+- **Full/partial capture, cancellation, and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Stripe disputes, Terminal POS, and BalanceTransaction reconciliation**
 ### Observed domain and transport source evidence
 
 No dedicated source files were matched in the pinned module roots for this spelling. Consult the [project source map](../SOURCE-MAPPING.md) and owning domain/API plans before implementing new callables or routes.

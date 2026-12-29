@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Chart/tracking categories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Contacts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Items:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Invoices/bills/credits/payments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bank:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tax:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Assets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Projects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Expense claims:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attachments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Source IDs:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Chart/tracking categories`, `Contacts`, `Items`, `Invoices/bills/credits/payments`, `Bank`, `Tax`, `Assets`, `Projects`, `Expense claims`, `Attachments`, `Source IDs`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `chart-tracking-categories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `contacts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `items`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `invoices-bills-credits-payments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bank`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tax`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `assets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `projects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `expense-claims`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attachments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `source-ids`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/xero-migration.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-xero-migration-nuxt`](https://github.com/liberusoftware/module-accounting-xero-migration-nuxt) (`@liberusoftware/module-accounting-xero-migration-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Chart/tracking categories** | Expose composable and Vue 3 component for `chart/tracking categories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Contacts** | Expose composable and Vue 3 component for `contacts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Items** | Expose composable and Vue 3 component for `items` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Invoices/bills/credits/payments** | Expose composable and Vue 3 component for `invoices/bills/credits/payments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Bank** | Expose composable and Vue 3 component for `bank` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Tax** | Expose composable and Vue 3 component for `tax` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Assets** | Expose composable and Vue 3 component for `assets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Projects** | Expose composable and Vue 3 component for `projects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Expense claims** | Expose composable and Vue 3 component for `expense claims` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Attachments** | Expose composable and Vue 3 component for `attachments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Source IDs** | Expose composable and Vue 3 component for `source ids` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/xero-migration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Chart/tracking categories**
+- **Contacts**
+- **Items**
+- **Invoices/bills/credits/payments**
+- **Bank**
+- **Tax**
+- **Assets**
+- **Projects**
+- **Expense claims**
+- **Attachments**
+- **Source IDs**
 
 ### Observed domain and transport source evidence
 

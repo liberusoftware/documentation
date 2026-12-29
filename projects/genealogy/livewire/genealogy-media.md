@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Documents:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Photographs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audio/video:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transcription:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rights:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preservation metadata:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Documents`, `Photographs`, `Audio/video`, `Transcription`, `Rights`, `Links`, `Preservation metadata`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `documents`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `photographs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audio-video`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transcription`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rights`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preservation-metadata`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/genealogy-media.md) · [API plan](../api/genealogy-media.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Documents** | Expose a focused Livewire 4 component and namespaced Blade default view for `documents` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Photographs** | Expose a focused Livewire 4 component and namespaced Blade default view for `photographs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audio/video** | Expose a focused Livewire 4 component and namespaced Blade default view for `audio/video` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transcription** | Expose a focused Livewire 4 component and namespaced Blade default view for `transcription` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rights** | Expose a focused Livewire 4 component and namespaced Blade default view for `rights` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Links** | Expose a focused Livewire 4 component and namespaced Blade default view for `links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preservation metadata** | Expose a focused Livewire 4 component and namespaced Blade default view for `preservation metadata` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Documents**
+- **Photographs**
+- **Audio/video**
+- **Transcription**
+- **Rights**
+- **Links**
+- **Preservation metadata**
 
 ### Observed domain and transport source evidence
 

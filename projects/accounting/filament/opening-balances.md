@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Migration date:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Account/customer/supplier/bank/item balances:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Outstanding documents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Migration date`, `Account/customer/supplier/bank/item balances`, `Outstanding documents`, `Validation`, `Approval`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `migration-date`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `account-customer-supplier-bank-item-balances`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `outstanding-documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-opening-balances-filament`](https://github.com/liberusoftware/module-accounting-opening-balances-filament) (`liberusoftware/accounting-opening-balances-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/opening-balances.md) · [API plan](../api/opening-balances.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Migration date** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `migration date`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Account/customer/supplier/bank/item balances** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account/customer/supplier/bank/item balances`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Outstanding documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `outstanding documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Migration date**
+- **Account/customer/supplier/bank/item balances**
+- **Outstanding documents**
+- **Validation**
+- **Approval**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

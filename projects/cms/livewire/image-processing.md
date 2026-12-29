@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Orientation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Crops/focal points:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Responsive variants:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Format conversion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quality:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Optimization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CDN URLs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Validation`, `Orientation`, `Crops/focal points`, `Responsive variants`, `Format conversion`, `Quality`, `Optimization`, `CDN URLs`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `orientation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `crops-focal-points`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `responsive-variants`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `format-conversion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quality`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `optimization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cdn-urls`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/image-processing.md) · [API plan](../api/image-processing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Orientation** | Expose a focused Livewire 4 component and namespaced Blade default view for `orientation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Crops/focal points** | Expose a focused Livewire 4 component and namespaced Blade default view for `crops/focal points` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Responsive variants** | Expose a focused Livewire 4 component and namespaced Blade default view for `responsive variants` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Format conversion** | Expose a focused Livewire 4 component and namespaced Blade default view for `format conversion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quality** | Expose a focused Livewire 4 component and namespaced Blade default view for `quality` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Optimization** | Expose a focused Livewire 4 component and namespaced Blade default view for `optimization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CDN URLs** | Expose a focused Livewire 4 component and namespaced Blade default view for `cdn urls` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Validation**
+- **Orientation**
+- **Crops/focal points**
+- **Responsive variants**
+- **Format conversion**
+- **Quality**
+- **Optimization**
+- **CDN URLs**
 
 ### Observed domain and transport source evidence
 

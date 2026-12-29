@@ -31,18 +31,17 @@ The package is optional and installable independently. Applications may omit it,
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/developer-experience.md)) |
 | Capability Nuxt module skeleton | [`module-developer-experience-nuxt`](https://github.com/liberusoftware/module-developer-experience-nuxt) (`@liberusoftware/module-developer-experience-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Local setup** | Expose composable and Vue 3 component for `local setup` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Fixtures** | Expose composable and Vue 3 component for `fixtures` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Factories** | Expose composable and Vue 3 component for `factories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Quality scripts** | Expose composable and Vue 3 component for `quality scripts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **CI** | Expose composable and Vue 3 component for `ci` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Architecture tests** | Expose composable and Vue 3 component for `architecture tests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Docs** | Expose composable and Vue 3 component for `docs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Upgrade automation** | Expose composable and Vue 3 component for `upgrade automation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/developer-experience.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local setup**
+- **Fixtures**
+- **Factories**
+- **Quality scripts**
+- **CI**
+- **Architecture tests**
+- **Docs**
+- **Upgrade automation**
 
 ### Observed domain and transport source evidence
 

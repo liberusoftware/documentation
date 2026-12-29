@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Payment links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deposits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Order/subscription references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invoice/payment status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refunds/disputes visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Billing/Ecommerce handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payment links`, `Deposits`, `Order/subscription references`, `Invoice/payment status`, `Refunds/disputes visibility`, `Billing/Ecommerce handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `payment-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deposits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `order-subscription-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invoice-payment-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refunds-disputes-visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `billing-ecommerce-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-orders-and-payments-workspace-filament`](https://github.com/liberusoftware/module-crm-orders-and-payments-workspace-filament) (`liberusoftware/crm-orders-and-payments-workspace-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-orders-and-payments-workspace.md) · [API plan](../api/crm-orders-and-payments-workspace.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Payment links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deposits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deposits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Order/subscription references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `order/subscription references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invoice/payment status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invoice/payment status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refunds/disputes visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refunds/disputes visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Billing/Ecommerce handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `billing/ecommerce handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment links**
+- **Deposits**
+- **Order/subscription references**
+- **Invoice/payment status**
+- **Refunds/disputes visibility**
+- **Billing/Ecommerce handoff**
 
 ### Observed domain and transport source evidence
 

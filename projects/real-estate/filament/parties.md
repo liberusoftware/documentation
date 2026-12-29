@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Applicants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Vendors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Landlords:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tenants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Buyers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Solicitors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contractors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Relationships:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Consent:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Applicants`, `Vendors`, `Landlords`, `Tenants`, `Buyers`, `Solicitors`, `Contractors`, `Relationships`, `Consent`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `applicants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `vendors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `landlords`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tenants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `buyers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `solicitors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contractors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `relationships`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `consent`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-parties-filament`](https://github.com/liberusoftware/module-real-estate-parties-filament) (`liberusoftware/real-estate-parties-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/parties.md) · [API plan](../api/parties.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Applicants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `applicants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Vendors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `vendors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Landlords** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `landlords`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tenants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tenants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Buyers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `buyers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Solicitors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `solicitors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contractors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contractors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Relationships** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `relationships`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Consent** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Applicants**
+- **Vendors**
+- **Landlords**
+- **Tenants**
+- **Buyers**
+- **Solicitors**
+- **Contractors**
+- **Relationships**
+- **Consent**
 
 ### Observed domain and transport source evidence
 

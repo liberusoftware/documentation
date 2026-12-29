@@ -37,16 +37,15 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [PAYMENT
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-core.md)) |
 | Capability React Native module skeleton | `module-payment-core-react-native` (`@liberusoftware/module-payment-core-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Payment gateway registry and tenant/currency routing** | Progressive mobile list/detail/sheet flow for `payment gateway registry and tenant/currency routing` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Payment intent orchestration and state machine** | Progressive mobile list/detail/sheet flow for `payment intent orchestration and state machine` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Idempotency locking and immutable transaction ledger** | Progressive mobile list/detail/sheet flow for `idempotency locking and immutable transaction ledger` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Tokenized payment method vault and mandate directory** | Progressive mobile list/detail/sheet flow for `tokenized payment method vault and mandate directory` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Verified webhook inbox and out-of-order reconciliation** | Progressive mobile list/detail/sheet flow for `verified webhook inbox and out-of-order reconciliation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Dispute management and settlement batch reconciliation** | Progressive mobile list/detail/sheet flow for `dispute management and settlement batch reconciliation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-boilerplate-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payment gateway registry and tenant/currency routing**
+- **Payment intent orchestration and state machine**
+- **Idempotency locking and immutable transaction ledger**
+- **Tokenized payment method vault and mandate directory**
+- **Verified webhook inbox and out-of-order reconciliation**
+- **Dispute management and settlement batch reconciliation**
 
 ### Observed domain and transport source evidence
 

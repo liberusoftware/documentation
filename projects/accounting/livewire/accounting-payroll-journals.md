@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Gross pay:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Taxes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deductions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Benefits:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Employer costs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Net pay:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Liabilities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Allocation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Posting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reversal:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Corrections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Gross pay`, `Taxes`, `Deductions`, `Benefits`, `Employer costs`, `Net pay`, `Liabilities`, `Allocation`, `Posting`, `Reversal`, `Corrections`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `gross-pay`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `taxes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deductions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `benefits`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `employer-costs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `net-pay`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `liabilities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `allocation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `posting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reversal`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `corrections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-payroll-journals.md) · [API plan](../api/accounting-payroll-journals.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Gross pay** | Expose a focused Livewire 4 component and namespaced Blade default view for `gross pay` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Taxes** | Expose a focused Livewire 4 component and namespaced Blade default view for `taxes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deductions** | Expose a focused Livewire 4 component and namespaced Blade default view for `deductions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Benefits** | Expose a focused Livewire 4 component and namespaced Blade default view for `benefits` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Employer costs** | Expose a focused Livewire 4 component and namespaced Blade default view for `employer costs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Net pay** | Expose a focused Livewire 4 component and namespaced Blade default view for `net pay` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Liabilities** | Expose a focused Livewire 4 component and namespaced Blade default view for `liabilities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Allocation** | Expose a focused Livewire 4 component and namespaced Blade default view for `allocation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Posting** | Expose a focused Livewire 4 component and namespaced Blade default view for `posting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reversal** | Expose a focused Livewire 4 component and namespaced Blade default view for `reversal` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Corrections** | Expose a focused Livewire 4 component and namespaced Blade default view for `corrections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Gross pay**
+- **Taxes**
+- **Deductions**
+- **Benefits**
+- **Employer costs**
+- **Net pay**
+- **Liabilities**
+- **Allocation**
+- **Posting**
+- **Reversal**
+- **Corrections**
 
 ### Observed domain and transport source evidence
 

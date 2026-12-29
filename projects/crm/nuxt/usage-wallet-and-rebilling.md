@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Provider usage imports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Wallets/credits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Threshold reloads:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cost/markup rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Client charges:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exceptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Billing/Accounting handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider usage imports`, `Wallets/credits`, `Threshold reloads`, `Cost/markup rules`, `Client charges`, `Exceptions`, `Reconciliation`, `Billing/Accounting handoff`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `provider-usage-imports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `wallets-credits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `threshold-reloads`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cost-markup-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `client-charges`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exceptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `billing-accounting-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/usage-wallet-and-rebilling.md)) |
 | Capability Nuxt module skeleton | [`module-crm-usage-wallet-and-rebilling-nuxt`](https://github.com/liberusoftware/module-crm-usage-wallet-and-rebilling-nuxt) (`@liberusoftware/module-crm-usage-wallet-and-rebilling-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Provider usage imports** | Expose composable and Vue 3 component for `provider usage imports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Wallets/credits** | Expose composable and Vue 3 component for `wallets/credits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Threshold reloads** | Expose composable and Vue 3 component for `threshold reloads` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Cost/markup rules** | Expose composable and Vue 3 component for `cost/markup rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Client charges** | Expose composable and Vue 3 component for `client charges` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Exceptions** | Expose composable and Vue 3 component for `exceptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Billing/Accounting handoff** | Expose composable and Vue 3 component for `billing/accounting handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/usage-wallet-and-rebilling.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider usage imports**
+- **Wallets/credits**
+- **Threshold reloads**
+- **Cost/markup rules**
+- **Client charges**
+- **Exceptions**
+- **Reconciliation**
+- **Billing/Accounting handoff**
 
 ### Observed domain and transport source evidence
 

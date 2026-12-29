@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Inclusive/exclusive pricing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Classes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Nexus/registration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Destination/origin rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exemptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rounding:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Calculation adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reports:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Inclusive/exclusive pricing`, `Classes`, `Nexus/registration`, `Destination/origin rules`, `Exemptions`, `Evidence`, `Rounding`, `Calculation adapters`, `Reports`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `inclusive-exclusive-pricing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `classes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `nexus-registration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `destination-origin-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exemptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rounding`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `calculation-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-tax-filament`](https://github.com/liberusoftware/module-ecommerce-tax-filament) (`liberusoftware/ecommerce-tax-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/tax.md) · [API plan](../api/tax.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Inclusive/exclusive pricing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inclusive/exclusive pricing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Classes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `classes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Nexus/registration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nexus/registration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Destination/origin rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `destination/origin rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exemptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exemptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rounding** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rounding`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Calculation adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `calculation adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Inclusive/exclusive pricing**
+- **Classes**
+- **Nexus/registration**
+- **Destination/origin rules**
+- **Exemptions**
+- **Evidence**
+- **Rounding**
+- **Calculation adapters**
+- **Reports**
 
 ### Observed domain and transport source evidence
 

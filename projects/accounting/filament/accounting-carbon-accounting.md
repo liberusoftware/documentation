@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Activity-data imports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Factors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scopes/categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Calculations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Estimates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dashboards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Export (optional):** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Activity-data imports`, `Factors`, `Scopes/categories`, `Calculations`, `Evidence`, `Estimates`, `Dashboards`, `Export (optional)`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `activity-data-imports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `factors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scopes-categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `calculations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `estimates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dashboards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `export-optional`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-carbon-accounting-filament`](https://github.com/liberusoftware/module-accounting-carbon-accounting-filament) (`liberusoftware/accounting-carbon-accounting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-carbon-accounting.md) · [API plan](../api/accounting-carbon-accounting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Activity-data imports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `activity-data imports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Factors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `factors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scopes/categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scopes/categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Calculations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `calculations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Estimates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `estimates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dashboards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dashboards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Export (optional)** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `export (optional)`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Activity-data imports**
+- **Factors**
+- **Scopes/categories**
+- **Calculations**
+- **Evidence**
+- **Estimates**
+- **Dashboards**
+- **Export (optional)**
 
 ### Observed domain and transport source evidence
 

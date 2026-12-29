@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Zones:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Methods:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Packages:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Restrictions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Free shipping:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Table rates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Carrier adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery estimates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Zones`, `Methods`, `Rates`, `Packages`, `Restrictions`, `Free shipping`, `Table rates`, `Carrier adapters`, `Delivery estimates`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `zones`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `methods`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `packages`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `restrictions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `free-shipping`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `table-rates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `carrier-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery-estimates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/shipping.md) · [API plan](../api/shipping.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Zones** | Expose a focused Livewire 4 component and namespaced Blade default view for `zones` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Methods** | Expose a focused Livewire 4 component and namespaced Blade default view for `methods` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Packages** | Expose a focused Livewire 4 component and namespaced Blade default view for `packages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Restrictions** | Expose a focused Livewire 4 component and namespaced Blade default view for `restrictions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Free shipping** | Expose a focused Livewire 4 component and namespaced Blade default view for `free shipping` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Table rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `table rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Carrier adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `carrier adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery estimates** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery estimates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Zones**
+- **Methods**
+- **Rates**
+- **Packages**
+- **Restrictions**
+- **Free shipping**
+- **Table rates**
+- **Carrier adapters**
+- **Delivery estimates**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Lifecycle stages:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fit/engagement scoring:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **MQL/PQL/SQL/service-qualified rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Qualification frameworks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disqualification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Nurture:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lifecycle stages`, `Fit/engagement scoring`, `MQL/PQL/SQL/service-qualified rules`, `Qualification frameworks`, `Disqualification`, `Nurture`, `Conversion`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `lifecycle-stages`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fit-engagement-scoring`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mql-pql-sql-service-qualified-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qualification-frameworks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disqualification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `nurture`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-lead-qualification-filament`](https://github.com/liberusoftware/module-crm-lead-qualification-filament) (`liberusoftware/crm-lead-qualification-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/lead-qualification.md) · [API plan](../api/lead-qualification.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Lifecycle stages** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lifecycle stages`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fit/engagement scoring** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fit/engagement scoring`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **MQL/PQL/SQL/service-qualified rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mql/pql/sql/service-qualified rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Qualification frameworks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qualification frameworks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disqualification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disqualification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Nurture** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nurture`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lifecycle stages**
+- **Fit/engagement scoring**
+- **MQL/PQL/SQL/service-qualified rules**
+- **Qualification frameworks**
+- **Disqualification**
+- **Nurture**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

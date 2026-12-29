@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Menu locations and trees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Internal and external link targets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Visibility and audience rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Breadcrumbs and active state:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Localized navigation structures:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Menu locations and trees`, `Internal and external link targets`, `Visibility and audience rules`, `Breadcrumbs and active state`, `Localized navigation structures`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `menu-locations-and-trees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `internal-and-external-link-targets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `visibility-and-audience-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `breadcrumbs-and-active-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `localized-navigation-structures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-menus-filament`](https://github.com/liberusoftware/module-cms-menus-filament) (`liberusoftware/cms-menus-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-menus.md) · [API plan](../api/cms-menus.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Menu locations and trees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `menu locations and trees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Internal and external link targets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `internal and external link targets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Visibility and audience rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `visibility and audience rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Breadcrumbs and active state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `breadcrumbs and active state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Localized navigation structures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `localized navigation structures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Menu locations and trees**
+- **Internal and external link targets**
+- **Visibility and audience rules**
+- **Breadcrumbs and active state**
+- **Localized navigation structures**
 
 ### Observed domain and transport source evidence
 

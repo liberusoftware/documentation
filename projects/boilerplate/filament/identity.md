@@ -31,17 +31,16 @@ The package is optional and installable independently. Applications may omit it,
 | Capability Filament package | [`module-identity-core-filament`](https://github.com/liberusoftware/module-identity-core-filament) (`liberusoftware/identity-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/identity.md) · [API plan](../api/identity.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Registration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `registration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authentication** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authentication`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Logout** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `logout`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Password recovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `password recovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Identity linking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `identity linking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Security events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `security events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Registration**
+- **Authentication**
+- **Logout**
+- **Password recovery**
+- **Verification**
+- **Identity linking**
+- **Security events**
 
 ### Observed domain and transport source evidence
 

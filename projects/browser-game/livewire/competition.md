@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **PvP modes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Matchmaking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Seasons:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rankings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Leaderboards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rewards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Anti-collusion:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `PvP modes`, `Matchmaking`, `Seasons`, `Rankings`, `Leaderboards`, `Rewards`, `Anti-collusion`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `pvp-modes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `matchmaking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `seasons`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rankings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `leaderboards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rewards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `anti-collusion`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/competition.md) · [API plan](../api/competition.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **PvP modes** | Expose a focused Livewire 4 component and namespaced Blade default view for `pvp modes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Matchmaking** | Expose a focused Livewire 4 component and namespaced Blade default view for `matchmaking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Seasons** | Expose a focused Livewire 4 component and namespaced Blade default view for `seasons` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rankings** | Expose a focused Livewire 4 component and namespaced Blade default view for `rankings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Leaderboards** | Expose a focused Livewire 4 component and namespaced Blade default view for `leaderboards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rewards** | Expose a focused Livewire 4 component and namespaced Blade default view for `rewards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Anti-collusion** | Expose a focused Livewire 4 component and namespaced Blade default view for `anti-collusion` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **PvP modes**
+- **Matchmaking**
+- **Seasons**
+- **Rankings**
+- **Leaderboards**
+- **Rewards**
+- **Anti-collusion**
 
 ### Observed domain and transport source evidence
 

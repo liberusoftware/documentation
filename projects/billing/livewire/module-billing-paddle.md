@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Paddle Billing transactions and Merchant-of-Record checkout:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Transaction capture and full/partial refund adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Saved payment methods and subscription renewal bridge:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Paddle-Signature webhook verification and normalization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider references, MoR tax/fee breakdown, and settlement reconciliation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Paddle Billing transactions and Merchant-of-Record checkout`, `Transaction capture and full/partial refund adjustments`, `Saved payment methods and subscription renewal bridge`, `Paddle-Signature webhook verification and normalization`, `Provider references, MoR tax/fee breakdown, and settlement reconciliation`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `paddle-billing-transactions-and-merchant-of-record-checkout`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `transaction-capture-and-full-partial-refund-adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `saved-payment-methods-and-subscription-renewal-bridge`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `paddle-signature-webhook-verification-and-normalization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-references-mor-tax-fee-breakdown-and-settlement-reconciliation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-billing-paddle.md) · [API plan](../api/module-billing-paddle.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Paddle Billing transactions and Merchant-of-Record checkout** | Expose a focused Livewire 4 component and namespaced Blade default view for `paddle billing transactions and merchant-of-record checkout` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Transaction capture and full/partial refund adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `transaction capture and full/partial refund adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Saved payment methods and subscription renewal bridge** | Expose a focused Livewire 4 component and namespaced Blade default view for `saved payment methods and subscription renewal bridge` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Paddle-Signature webhook verification and normalization** | Expose a focused Livewire 4 component and namespaced Blade default view for `paddle-signature webhook verification and normalization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider references, MoR tax/fee breakdown, and settlement reconciliation** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider references, mor tax/fee breakdown, and settlement reconciliation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Paddle Billing transactions and Merchant-of-Record checkout**
+- **Transaction capture and full/partial refund adjustments**
+- **Saved payment methods and subscription renewal bridge**
+- **Paddle-Signature webhook verification and normalization**
+- **Provider references, MoR tax/fee breakdown, and settlement reconciliation**
 
 ### Observed domain and transport source evidence
 

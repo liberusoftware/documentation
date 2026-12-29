@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Payee/text/amount/account conditions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Split/category/tax/dimension actions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Priority:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Suggestions/automation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Testing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **History:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Payee/text/amount/account conditions`, `Split/category/tax/dimension actions`, `Priority`, `Suggestions/automation`, `Testing`, `History`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `payee-text-amount-account-conditions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `split-category-tax-dimension-actions`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `priority`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `suggestions-automation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `testing`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `history`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-accounting-bank-rules-vue-inertia`](https://github.com/liberusoftware/module-accounting-bank-rules-vue-inertia) (`@liberusoftware/module-accounting-bank-rules-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/accounting-bank-rules.md) · [Core plan](../core/accounting-bank-rules.md) · [API plan](../api/accounting-bank-rules.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Payee/text/amount/account conditions** | Render `payee/text/amount/account conditions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Split/category/tax/dimension actions** | Render `split/category/tax/dimension actions` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Priority** | Render `priority` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Suggestions/automation** | Render `suggestions/automation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Testing** | Render `testing` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **History** | Render `history` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Payee/text/amount/account conditions**
+- **Split/category/tax/dimension actions**
+- **Priority**
+- **Suggestions/automation**
+- **Testing**
+- **History**
 
 ### Observed domain and transport source evidence
 

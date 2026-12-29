@@ -31,16 +31,15 @@ The package is optional and installable independently. Applications may omit it,
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/localization.md)) |
 | Capability Nuxt module skeleton | [`module-localization-core-nuxt`](https://github.com/liberusoftware/module-localization-core-nuxt) (`@liberusoftware/module-localization-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Locale negotiation** | Expose composable and Vue 3 component for `locale negotiation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Translations** | Expose composable and Vue 3 component for `translations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Pluralization** | Expose composable and Vue 3 component for `pluralization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Rtl direction** | Expose composable and Vue 3 component for `rtl direction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Timezone** | Expose composable and Vue 3 component for `timezone` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Localized formatting** | Expose composable and Vue 3 component for `localized formatting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Locale negotiation**
+- **Translations**
+- **Pluralization**
+- **Rtl direction**
+- **Timezone**
+- **Localized formatting**
 
 ### Observed domain and transport source evidence
 

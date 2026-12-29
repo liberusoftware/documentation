@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Storefront plans/options:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Signup:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Trial:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Prepaid terms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Add-ons:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Customer changes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cancellation/retention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Billing handoff:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Storefront plans/options`, `Signup`, `Trial`, `Prepaid terms`, `Add-ons`, `Customer changes`, `Cancellation/retention`, `Billing handoff`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `storefront-plans-options`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `signup`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `trial`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `prepaid-terms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `add-ons`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `customer-changes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cancellation-retention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `billing-handoff`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/subscription-commerce.md) · [API plan](../api/subscription-commerce.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Storefront plans/options** | Expose a focused Livewire 4 component and namespaced Blade default view for `storefront plans/options` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Signup** | Expose a focused Livewire 4 component and namespaced Blade default view for `signup` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Trial** | Expose a focused Livewire 4 component and namespaced Blade default view for `trial` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Prepaid terms** | Expose a focused Livewire 4 component and namespaced Blade default view for `prepaid terms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Add-ons** | Expose a focused Livewire 4 component and namespaced Blade default view for `add-ons` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Customer changes** | Expose a focused Livewire 4 component and namespaced Blade default view for `customer changes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cancellation/retention** | Expose a focused Livewire 4 component and namespaced Blade default view for `cancellation/retention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Billing handoff** | Expose a focused Livewire 4 component and namespaced Blade default view for `billing handoff` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Storefront plans/options**
+- **Signup**
+- **Trial**
+- **Prepaid terms**
+- **Add-ons**
+- **Customer changes**
+- **Cancellation/retention**
+- **Billing handoff**
 
 ### Observed domain and transport source evidence
 

@@ -87,18 +87,16 @@ The Profiles module owns profiles domain behavior. It is the authoritative bound
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Names** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `names`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Avatars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `avatars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Contact preferences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `contact preferences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locale/timezone** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locale/timezone`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Completion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `completion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Controlled profile updates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `controlled profile updates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Names**
+- **Avatars**
+- **Contact preferences**
+- **Locale/timezone**
+- **Completion**
+- **Controlled profile updates**
 
 ### Technology delivery matrix
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Wishlists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Favorites:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gift registries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Requisition lists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Repeat-order lists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sharing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Privacy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alerts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cart conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Wishlists`, `Favorites`, `Gift registries`, `Requisition lists`, `Repeat-order lists`, `Sharing`, `Privacy`, `Alerts`, `Cart conversion`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `wishlists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `favorites`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gift-registries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `requisition-lists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `repeat-order-lists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sharing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `privacy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alerts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cart-conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-saved-lists-filament`](https://github.com/liberusoftware/module-ecommerce-saved-lists-filament) (`liberusoftware/ecommerce-saved-lists-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/saved-lists.md) · [API plan](../api/saved-lists.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Wishlists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `wishlists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Favorites** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `favorites`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gift registries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gift registries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Requisition lists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `requisition lists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Repeat-order lists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `repeat-order lists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sharing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sharing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privacy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privacy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alerts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alerts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cart conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cart conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Wishlists**
+- **Favorites**
+- **Gift registries**
+- **Requisition lists**
+- **Repeat-order lists**
+- **Sharing**
+- **Privacy**
+- **Alerts**
+- **Cart conversion**
 
 ### Observed domain and transport source evidence
 

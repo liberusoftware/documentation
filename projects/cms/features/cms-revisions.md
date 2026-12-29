@@ -89,20 +89,18 @@ The Cms Revisions module owns cms revisions domain behavior. It is the authorita
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Immutable revisions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `immutable revisions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Autosave** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `autosave`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compare** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compare`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Restore** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `restore`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Branching** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `branching`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Attribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `attribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Published-versus-working copies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `published-versus-working copies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Immutable revisions**
+- **Autosave**
+- **Compare**
+- **Restore**
+- **Branching**
+- **Attribution**
+- **Retention**
+- **Published-versus-working copies**
 
 ### Technology delivery matrix
 

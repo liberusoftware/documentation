@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Email/chat/social/phone intake:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Agent workspace:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Macros:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Suggested replies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Swarming:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Collision control:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Complete interaction history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Email/chat/social/phone intake`, `Routing`, `Agent workspace`, `Macros`, `Suggested replies`, `Swarming`, `Collision control`, `Complete interaction history`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `email-chat-social-phone-intake`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `agent-workspace`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `macros`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `suggested-replies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `swarming`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `collision-control`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `complete-interaction-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-omnichannel-service-filament`](https://github.com/liberusoftware/module-crm-omnichannel-service-filament) (`liberusoftware/crm-omnichannel-service-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-omnichannel-service.md) · [API plan](../api/crm-omnichannel-service.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Email/chat/social/phone intake** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `email/chat/social/phone intake`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Agent workspace** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agent workspace`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Macros** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `macros`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Suggested replies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `suggested replies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Swarming** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `swarming`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collision control** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collision control`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Complete interaction history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `complete interaction history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Email/chat/social/phone intake**
+- **Routing**
+- **Agent workspace**
+- **Macros**
+- **Suggested replies**
+- **Swarming**
+- **Collision control**
+- **Complete interaction history**
 
 ### Observed domain and transport source evidence
 

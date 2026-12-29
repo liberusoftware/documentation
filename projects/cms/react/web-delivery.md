@@ -18,14 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Canonical route rendering:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Response metadata:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Cache tags:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preview mode:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Redirects:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Errors:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Maintenance:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Edge invalidation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Canonical route rendering`, `Response metadata`, `Cache tags`, `Preview mode`, `Redirects`, `Errors`, `Maintenance`, `Edge invalidation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -36,14 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `canonical-route-rendering`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `response-metadata`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `cache-tags`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `preview-mode`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `redirects`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `errors`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `maintenance`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `edge-invalidation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -86,18 +72,17 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-web-delivery-react-inertia`](https://github.com/liberusoftware/module-cms-web-delivery-react-inertia) (`@liberusoftware/module-cms-web-delivery-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/web-delivery.md) · [Core plan](../core/web-delivery.md) · [API plan](../api/web-delivery.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Canonical route rendering** | Render `canonical route rendering` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Response metadata** | Render `response metadata` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Cache tags** | Render `cache tags` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Preview mode** | Render `preview mode` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Redirects** | Render `redirects` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Errors** | Render `errors` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Maintenance** | Render `maintenance` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Edge invalidation** | Render `edge invalidation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Canonical route rendering**
+- **Response metadata**
+- **Cache tags**
+- **Preview mode**
+- **Redirects**
+- **Errors**
+- **Maintenance**
+- **Edge invalidation**
 
 ### Observed domain and transport source evidence
 

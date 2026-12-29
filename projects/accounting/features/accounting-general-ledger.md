@@ -90,21 +90,19 @@ The Accounting General Ledger module owns accounting general ledger domain behav
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Journals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `journals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Balanced postings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `balanced postings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recurring journals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recurring journals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reversals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reversals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Corrections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `corrections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Accruals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accruals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Prepayments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `prepayments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Balances** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `balances`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Journals**
+- **Balanced postings**
+- **Recurring journals**
+- **Reversals**
+- **Corrections**
+- **Allocations**
+- **Accruals**
+- **Prepayments**
+- **Balances**
 
 ### Technology delivery matrix
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Email/chat/social/phone intake:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Agent workspace:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Macros:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suggested replies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Swarming:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Collision control:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Complete interaction history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Email/chat/social/phone intake`, `Routing`, `Agent workspace`, `Macros`, `Suggested replies`, `Swarming`, `Collision control`, `Complete interaction history`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `email-chat-social-phone-intake`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `agent-workspace`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `macros`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suggested-replies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `swarming`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `collision-control`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `complete-interaction-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-omnichannel-service.md) · [API plan](../api/crm-omnichannel-service.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Email/chat/social/phone intake** | Expose a focused Livewire 4 component and namespaced Blade default view for `email/chat/social/phone intake` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Agent workspace** | Expose a focused Livewire 4 component and namespaced Blade default view for `agent workspace` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Macros** | Expose a focused Livewire 4 component and namespaced Blade default view for `macros` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suggested replies** | Expose a focused Livewire 4 component and namespaced Blade default view for `suggested replies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Swarming** | Expose a focused Livewire 4 component and namespaced Blade default view for `swarming` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Collision control** | Expose a focused Livewire 4 component and namespaced Blade default view for `collision control` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Complete interaction history** | Expose a focused Livewire 4 component and namespaced Blade default view for `complete interaction history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Email/chat/social/phone intake**
+- **Routing**
+- **Agent workspace**
+- **Macros**
+- **Suggested replies**
+- **Swarming**
+- **Collision control**
+- **Complete interaction history**
 
 ### Observed domain and transport source evidence
 

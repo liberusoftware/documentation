@@ -86,17 +86,15 @@ The Module Cms Translation Assistant module owns module cms translation assistan
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Draft translations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `draft translations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Glossary/style enforcement** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `glossary/style enforcement`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Confidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `confidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Provider/model provenance** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider/model provenance`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Draft translations**
+- **Glossary/style enforcement**
+- **Confidence**
+- **Review**
+- **Provider/model provenance**
 
 ### Technology delivery matrix
 

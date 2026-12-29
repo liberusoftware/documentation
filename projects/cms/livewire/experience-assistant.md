@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Layout/block suggestions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Brand/design constraints:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Responsive/accessibility checks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Preview:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Layout/block suggestions`, `Brand/design constraints`, `Responsive/accessibility checks`, `Preview`, `Approval`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `layout-block-suggestions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `brand-design-constraints`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `responsive-accessibility-checks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `preview`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/experience-assistant.md) · [API plan](../api/experience-assistant.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Layout/block suggestions** | Expose a focused Livewire 4 component and namespaced Blade default view for `layout/block suggestions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Brand/design constraints** | Expose a focused Livewire 4 component and namespaced Blade default view for `brand/design constraints` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Responsive/accessibility checks** | Expose a focused Livewire 4 component and namespaced Blade default view for `responsive/accessibility checks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Preview** | Expose a focused Livewire 4 component and namespaced Blade default view for `preview` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Layout/block suggestions**
+- **Brand/design constraints**
+- **Responsive/accessibility checks**
+- **Preview**
+- **Approval**
 
 ### Observed domain and transport source evidence
 

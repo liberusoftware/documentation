@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Generation/editing requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Source assets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Moderation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Variants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Generation/editing requests`, `Source assets`, `Moderation`, `Provenance`, `Variants`, `Delivery`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `generation-editing-requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `source-assets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `moderation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `variants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-automation-image-filament`](https://github.com/liberusoftware/module-automation-image-filament) (`liberusoftware/automation-image-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/image.md) · [API plan](../api/image.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Generation/editing requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `generation/editing requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Source assets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `source assets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Moderation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `moderation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Variants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `variants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Generation/editing requests**
+- **Source assets**
+- **Moderation**
+- **Provenance**
+- **Variants**
+- **Delivery**
 
 ### Observed domain and transport source evidence
 

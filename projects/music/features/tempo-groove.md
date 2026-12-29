@@ -40,18 +40,16 @@ See the [core plan](../core/tempo-groove.md), [API plan](../api/tempo-groove.md)
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Tempo maps** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tempo maps`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Meter changes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `meter changes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Groove templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `groove templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Swing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `swing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Metronome** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `metronome`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Musical/sample-time conversion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `musical/sample-time conversion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Tempo maps**
+- **Meter changes**
+- **Groove templates**
+- **Swing**
+- **Metronome**
+- **Musical/sample-time conversion**
 
 ### Technology delivery matrix
 

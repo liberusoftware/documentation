@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Service contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Coverage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Business calendars:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Response/resolution targets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Milestones:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pauses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Warnings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Breaches:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Escalations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Service contracts`, `Coverage`, `Business calendars`, `Response/resolution targets`, `Milestones`, `Pauses`, `Warnings`, `Breaches`, `Escalations`, `Exceptions`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `service-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `coverage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `business-calendars`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `response-resolution-targets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `milestones`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pauses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `warnings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `breaches`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `escalations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-sla-and-entitlements-filament`](https://github.com/liberusoftware/module-crm-sla-and-entitlements-filament) (`liberusoftware/crm-sla-and-entitlements-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-sla-and-entitlements.md) · [API plan](../api/crm-sla-and-entitlements.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Service contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Coverage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `coverage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Business calendars** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `business calendars`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Response/resolution targets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `response/resolution targets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Milestones** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `milestones`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pauses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pauses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Warnings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `warnings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Breaches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `breaches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Escalations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `escalations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Service contracts**
+- **Coverage**
+- **Business calendars**
+- **Response/resolution targets**
+- **Milestones**
+- **Pauses**
+- **Warnings**
+- **Breaches**
+- **Escalations**
+- **Exceptions**
 
 ### Observed domain and transport source evidence
 

@@ -19,13 +19,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Affiliate program and commission tier rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partner applications, KYC/tax readiness, and approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tracking links, campaign parameters, and promo codes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Authoritative conversion ingestion and hold ledger:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Automated refund, cancellation, and dispute clawbacks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Self-referral, velocity, and fraud screening:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payout approval batches and settlement handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Affiliate program and commission tier rules`, `Partner applications, KYC/tax readiness, and approval`, `Tracking links, campaign parameters, and promo codes`, `Authoritative conversion ingestion and hold ledger`, `Automated refund, cancellation, and dispute clawbacks`, `Self-referral, velocity, and fraud screening`, `Payout approval batches and settlement handoff`.
 
 ## 3. Filament 5 implementation
 
@@ -36,13 +30,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `affiliate-program-and-commission-tier-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partner-applications-kyc-tax-readiness-and-approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tracking-links-campaign-parameters-and-promo-codes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `authoritative-conversion-ingestion-and-hold-ledger`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `automated-refund-cancellation-and-dispute-clawbacks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `self-referral-velocity-and-fraud-screening`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payout-approval-batches-and-settlement-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -59,17 +47,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | `module-affiliates-filament` (`liberusoftware/affiliates-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/affiliates.md) · [API plan](../api/affiliates.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Affiliate program and commission tier rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `affiliate program and commission tier rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partner applications, KYC/tax readiness, and approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partner applications, kyc/tax readiness, and approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tracking links, campaign parameters, and promo codes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tracking links, campaign parameters, and promo codes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Authoritative conversion ingestion and hold ledger** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authoritative conversion ingestion and hold ledger`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Automated refund, cancellation, and dispute clawbacks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `automated refund, cancellation, and dispute clawbacks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Self-referral, velocity, and fraud screening** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `self-referral, velocity, and fraud screening`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payout approval batches and settlement handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payout approval batches and settlement handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Affiliate program and commission tier rules**
+- **Partner applications, KYC/tax readiness, and approval**
+- **Tracking links, campaign parameters, and promo codes**
+- **Authoritative conversion ingestion and hold ledger**
+- **Automated refund, cancellation, and dispute clawbacks**
+- **Self-referral, velocity, and fraud screening**
+- **Payout approval batches and settlement handoff**
 
 ### Observed domain and transport source evidence
 

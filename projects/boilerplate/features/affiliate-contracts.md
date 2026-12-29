@@ -95,18 +95,16 @@ The Affiliate Contracts module owns product-neutral PHP interfaces, immutable at
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **AffiliateProgramContract and attribution window DTOs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `affiliateprogramcontract and attribution window dtos`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **ReferralAttributionContract and signed touch tokens** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `referralattributioncontract and signed touch tokens`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **ConversionRecorderContract and idempotent clawbacks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conversionrecordercontract and idempotent clawbacks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CommissionCalculatorContract and tiered rate rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commissioncalculatorcontract and tiered rate rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **FraudAndSelfReferralPolicyContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fraudandselfreferralpolicycontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **PayoutSettlementContract and RewardFulfillmentContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payoutsettlementcontract and rewardfulfillmentcontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **AffiliateProgramContract and attribution window DTOs**
+- **ReferralAttributionContract and signed touch tokens**
+- **ConversionRecorderContract and idempotent clawbacks**
+- **CommissionCalculatorContract and tiered rate rules**
+- **FraudAndSelfReferralPolicyContract**
+- **PayoutSettlementContract and RewardFulfillmentContract**
 
 ### Technology delivery matrix
 

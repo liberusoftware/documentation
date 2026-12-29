@@ -89,20 +89,18 @@ The Module Cms Blocks module owns module cms blocks domain behavior. It is the a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Typed content blocks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `typed content blocks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Nesting rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `nesting rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Patterns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `patterns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reusable/global blocks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reusable/global blocks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transforms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transforms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Previews** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `previews`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Revision-safe data** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `revision-safe data`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Typed content blocks**
+- **Nesting rules**
+- **Patterns**
+- **Reusable/global blocks**
+- **Locking**
+- **Transforms**
+- **Previews**
+- **Revision-safe data**
 
 ### Technology delivery matrix
 

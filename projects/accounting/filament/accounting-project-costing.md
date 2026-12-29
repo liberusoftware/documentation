@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Labor:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Expense:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bill:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Subcontractor:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Overhead:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Commitments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **WIP:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cost-to-complete:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Variance:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Labor`, `Expense`, `Bill`, `Inventory`, `Subcontractor`, `Overhead`, `Commitments`, `WIP`, `Cost-to-complete`, `Variance`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `labor`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `expense`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bill`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `subcontractor`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `overhead`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `commitments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `wip`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cost-to-complete`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `variance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-project-costing-filament`](https://github.com/liberusoftware/module-accounting-project-costing-filament) (`liberusoftware/accounting-project-costing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-project-costing.md) · [API plan](../api/accounting-project-costing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Labor** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `labor`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Expense** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `expense`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bill** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bill`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Subcontractor** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `subcontractor`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Overhead** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `overhead`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Commitments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `commitments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **WIP** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `wip`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cost-to-complete** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cost-to-complete`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Variance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `variance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Labor**
+- **Expense**
+- **Bill**
+- **Inventory**
+- **Subcontractor**
+- **Overhead**
+- **Commitments**
+- **WIP**
+- **Cost-to-complete**
+- **Variance**
 
 ### Observed domain and transport source evidence
 

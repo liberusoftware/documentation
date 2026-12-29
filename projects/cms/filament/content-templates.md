@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Starter content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Presets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Default fields/blocks/layouts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Template locking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Versioning:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Controlled rollout:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Starter content`, `Presets`, `Default fields/blocks/layouts`, `Template locking`, `Versioning`, `Controlled rollout`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `starter-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `presets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `default-fields-blocks-layouts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `template-locking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `versioning`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `controlled-rollout`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-content-templates-filament`](https://github.com/liberusoftware/module-cms-content-templates-filament) (`liberusoftware/cms-content-templates-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/content-templates.md) · [API plan](../api/content-templates.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Starter content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `starter content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Presets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `presets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Default fields/blocks/layouts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `default fields/blocks/layouts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Template locking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `template locking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Versioning** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `versioning`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Controlled rollout** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `controlled rollout`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Starter content**
+- **Presets**
+- **Default fields/blocks/layouts**
+- **Template locking**
+- **Versioning**
+- **Controlled rollout**
 
 ### Observed domain and transport source evidence
 

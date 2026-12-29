@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Metrics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Logs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Uptime:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Capacity:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Alerts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Incidents:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Maintenance windows:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Status:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Metrics`, `Logs`, `Uptime`, `Capacity`, `Alerts`, `Incidents`, `Maintenance windows`, `Status`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `metrics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `logs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `uptime`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `capacity`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `alerts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `incidents`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `maintenance-windows`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `status`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/control-panel-monitoring.md) · [API plan](../api/control-panel-monitoring.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Metrics** | Expose a focused Livewire 4 component and namespaced Blade default view for `metrics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Logs** | Expose a focused Livewire 4 component and namespaced Blade default view for `logs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Uptime** | Expose a focused Livewire 4 component and namespaced Blade default view for `uptime` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capacity** | Expose a focused Livewire 4 component and namespaced Blade default view for `capacity` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Alerts** | Expose a focused Livewire 4 component and namespaced Blade default view for `alerts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Incidents** | Expose a focused Livewire 4 component and namespaced Blade default view for `incidents` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Maintenance windows** | Expose a focused Livewire 4 component and namespaced Blade default view for `maintenance windows` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Status** | Expose a focused Livewire 4 component and namespaced Blade default view for `status` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Metrics**
+- **Logs**
+- **Uptime**
+- **Capacity**
+- **Alerts**
+- **Incidents**
+- **Maintenance windows**
+- **Status**
 
 ### Observed domain and transport source evidence
 

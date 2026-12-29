@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Content type definitions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Typed field groups and repeaters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Validation and reference rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schema versioning and migrations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **API projection rules:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content type definitions`, `Typed field groups and repeaters`, `Validation and reference rules`, `Schema versioning and migrations`, `API projection rules`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `content-type-definitions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `typed-field-groups-and-repeaters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `validation-and-reference-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schema-versioning-and-migrations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `api-projection-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-content-types-filament`](https://github.com/liberusoftware/module-cms-content-types-filament) (`liberusoftware/cms-content-types-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-content-types.md) · [API plan](../api/cms-content-types.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Content type definitions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content type definitions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Typed field groups and repeaters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed field groups and repeaters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Validation and reference rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation and reference rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schema versioning and migrations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schema versioning and migrations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **API projection rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `api projection rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content type definitions**
+- **Typed field groups and repeaters**
+- **Validation and reference rules**
+- **Schema versioning and migrations**
+- **API projection rules**
 
 ### Observed domain and transport source evidence
 

@@ -19,11 +19,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Referral programs and two-sided reward rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Advocate share links and referral codes:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Referred signup and subscription qualification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Duplicate, household, and self-referral prevention:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Automated reward fulfillment and clawback handling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Referral programs and two-sided reward rules`, `Advocate share links and referral codes`, `Referred signup and subscription qualification`, `Duplicate, household, and self-referral prevention`, `Automated reward fulfillment and clawback handling`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,11 +30,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `referral-programs-and-two-sided-reward-rules`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `advocate-share-links-and-referral-codes`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `referred-signup-and-subscription-qualification`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `duplicate-household-and-self-referral-prevention`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `automated-reward-fulfillment-and-clawback-handling`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -68,15 +60,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | `module-billing-referrals-vue-inertia` (`@liberusoftware/module-billing-referrals-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/referrals.md) · [Core plan](../core/referrals.md) · [API plan](../api/referrals.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Referral programs and two-sided reward rules** | Render `referral programs and two-sided reward rules` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Advocate share links and referral codes** | Render `advocate share links and referral codes` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Referred signup and subscription qualification** | Render `referred signup and subscription qualification` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Duplicate, household, and self-referral prevention** | Render `duplicate, household, and self-referral prevention` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Automated reward fulfillment and clawback handling** | Render `automated reward fulfillment and clawback handling` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Referral programs and two-sided reward rules**
+- **Advocate share links and referral codes**
+- **Referred signup and subscription qualification**
+- **Duplicate, household, and self-referral prevention**
+- **Automated reward fulfillment and clawback handling**
 
 ### Observed domain and transport source evidence
 

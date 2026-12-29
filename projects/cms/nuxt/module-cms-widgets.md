@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Reusable widget areas:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dynamic query and callout widgets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Placement and visibility rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cache tags and invalidation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Theme-safe widget templates:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reusable widget areas`, `Dynamic query and callout widgets`, `Placement and visibility rules`, `Cache tags and invalidation`, `Theme-safe widget templates`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `reusable-widget-areas`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dynamic-query-and-callout-widgets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `placement-and-visibility-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cache-tags-and-invalidation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `theme-safe-widget-templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-cms-widgets.md)) |
 | Capability Nuxt module skeleton | [`module-cms-widgets-nuxt`](https://github.com/liberusoftware/module-cms-widgets-nuxt) (`@liberusoftware/module-cms-widgets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Reusable widget areas** | Expose composable and Vue 3 component for `reusable widget areas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Dynamic query and callout widgets** | Expose composable and Vue 3 component for `dynamic query and callout widgets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Placement and visibility rules** | Expose composable and Vue 3 component for `placement and visibility rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Cache tags and invalidation** | Expose composable and Vue 3 component for `cache tags and invalidation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Theme-safe widget templates** | Expose composable and Vue 3 component for `theme-safe widget templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-cms-widgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reusable widget areas**
+- **Dynamic query and callout widgets**
+- **Placement and visibility rules**
+- **Cache tags and invalidation**
+- **Theme-safe widget templates**
 
 ### Observed domain and transport source evidence
 

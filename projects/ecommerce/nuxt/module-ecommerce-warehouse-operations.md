@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Waves/batches:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pick paths:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Packing stations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Scans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Labels:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Manifests:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exceptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Warehouse-system adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Waves/batches`, `Pick paths`, `Packing stations`, `Scans`, `Labels`, `Manifests`, `Exceptions`, `Warehouse-system adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `waves-batches`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pick-paths`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `packing-stations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `scans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `labels`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `manifests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exceptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `warehouse-system-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-ecommerce-warehouse-operations.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-module-ecommerce-warehouse-operations-nuxt`](https://github.com/liberusoftware/module-ecommerce-module-ecommerce-warehouse-operations-nuxt) (`@liberusoftware/module-ecommerce-module-ecommerce-warehouse-operations-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Waves/batches** | Expose composable and Vue 3 component for `waves/batches` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Pick paths** | Expose composable and Vue 3 component for `pick paths` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Packing stations** | Expose composable and Vue 3 component for `packing stations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Scans** | Expose composable and Vue 3 component for `scans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Labels** | Expose composable and Vue 3 component for `labels` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Manifests** | Expose composable and Vue 3 component for `manifests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Exceptions** | Expose composable and Vue 3 component for `exceptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Warehouse-system adapters** | Expose composable and Vue 3 component for `warehouse-system adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-ecommerce-warehouse-operations.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Waves/batches**
+- **Pick paths**
+- **Packing stations**
+- **Scans**
+- **Labels**
+- **Manifests**
+- **Exceptions**
+- **Warehouse-system adapters**
 
 ### Observed domain and transport source evidence
 

@@ -87,18 +87,16 @@ The Localization Mymemory module owns localization mymemory domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **MyMemory provider configuration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mymemory provider configuration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Segment translation requests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `segment translation requests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Language-pair and locale validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `language-pair and locale validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Translation response caching** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `translation response caching`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rate limit and quota fallback handling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rate limit and quota fallback handling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Translation provenance and review diagnostics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `translation provenance and review diagnostics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **MyMemory provider configuration**
+- **Segment translation requests**
+- **Language-pair and locale validation**
+- **Translation response caching**
+- **Rate limit and quota fallback handling**
+- **Translation provenance and review diagnostics**
 
 ### Technology delivery matrix
 

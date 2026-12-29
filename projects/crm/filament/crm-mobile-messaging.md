@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Consent-aware SMS/MMS/WhatsApp/push campaigns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Short links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Keywords:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Opt-in/out:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quiet hours:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sender governance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery/reply handling:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consent-aware SMS/MMS/WhatsApp/push campaigns`, `Templates`, `Short links`, `Keywords`, `Opt-in/out`, `Quiet hours`, `Sender governance`, `Delivery/reply handling`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `consent-aware-sms-mms-whatsapp-push-campaigns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `short-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `keywords`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `opt-in-out`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quiet-hours`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sender-governance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-reply-handling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-mobile-messaging-filament`](https://github.com/liberusoftware/module-crm-mobile-messaging-filament) (`liberusoftware/crm-mobile-messaging-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-mobile-messaging.md) · [API plan](../api/crm-mobile-messaging.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Consent-aware SMS/MMS/WhatsApp/push campaigns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent-aware sms/mms/whatsapp/push campaigns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Short links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `short links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Keywords** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `keywords`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Opt-in/out** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `opt-in/out`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quiet hours** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quiet hours`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sender governance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sender governance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery/reply handling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery/reply handling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consent-aware SMS/MMS/WhatsApp/push campaigns**
+- **Templates**
+- **Short links**
+- **Keywords**
+- **Opt-in/out**
+- **Quiet hours**
+- **Sender governance**
+- **Delivery/reply handling**
 
 ### Observed domain and transport source evidence
 

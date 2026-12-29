@@ -96,20 +96,18 @@ The Collaboration module owns Record comments, mentions, followers, shared work 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Record comments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `record comments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mentions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mentions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Followers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `followers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shared work queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shared work queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approvals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approvals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Handoffs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `handoffs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Internal channels** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `internal channels`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Collaboration-provider adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `collaboration-provider adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Record comments**
+- **Mentions**
+- **Followers**
+- **Shared work queues**
+- **Approvals**
+- **Handoffs**
+- **Internal channels**
+- **Collaboration-provider adapters**
 
 ### Technology delivery matrix
 

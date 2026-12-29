@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Trees:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ownership:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Identifiers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Privacy defaults:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Terminology:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Shared events:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Trees`, `Ownership`, `Identifiers`, `Privacy defaults`, `Terminology`, `Shared events`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `trees`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ownership`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `identifiers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `privacy-defaults`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `terminology`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `shared-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-genealogy-laravel-api`](https://github.com/liberusoftware/project-genealogy-laravel-api) (or `/api/v1` parity on `project-genealogy-laravel-go` / `project-genealogy-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/genealogy-core.md)) |
 | Capability Nuxt module skeleton | [`module-genealogy-core-nuxt`](https://github.com/liberusoftware/module-genealogy-core-nuxt) (`@liberusoftware/module-genealogy-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Trees** | Expose composable and Vue 3 component for `trees` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Ownership** | Expose composable and Vue 3 component for `ownership` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Identifiers** | Expose composable and Vue 3 component for `identifiers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Privacy defaults** | Expose composable and Vue 3 component for `privacy defaults` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Terminology** | Expose composable and Vue 3 component for `terminology` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
-| **Shared events** | Expose composable and Vue 3 component for `shared events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/genealogy-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-genealogy-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Trees**
+- **Ownership**
+- **Identifiers**
+- **Privacy defaults**
+- **Terminology**
+- **Shared events**
 
 ### Observed domain and transport source evidence
 

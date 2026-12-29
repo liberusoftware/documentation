@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Reminder schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statement runs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Promise-to-pay:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Disputes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Late fees/interest policy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Collection stages:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Write-offs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Agency adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Reminder schedules`, `Statement runs`, `Promise-to-pay`, `Disputes`, `Late fees/interest policy`, `Collection stages`, `Write-offs`, `Agency adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `reminder-schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statement-runs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `promise-to-pay`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `disputes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `late-fees-interest-policy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `collection-stages`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `write-offs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `agency-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-collections.md) · [API plan](../api/accounting-collections.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Reminder schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `reminder schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statement runs** | Expose a focused Livewire 4 component and namespaced Blade default view for `statement runs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Promise-to-pay** | Expose a focused Livewire 4 component and namespaced Blade default view for `promise-to-pay` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Disputes** | Expose a focused Livewire 4 component and namespaced Blade default view for `disputes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Late fees/interest policy** | Expose a focused Livewire 4 component and namespaced Blade default view for `late fees/interest policy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Collection stages** | Expose a focused Livewire 4 component and namespaced Blade default view for `collection stages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Write-offs** | Expose a focused Livewire 4 component and namespaced Blade default view for `write-offs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Agency adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `agency adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reminder schedules**
+- **Statement runs**
+- **Promise-to-pay**
+- **Disputes**
+- **Late fees/interest policy**
+- **Collection stages**
+- **Write-offs**
+- **Agency adapters**
 
 ### Observed domain and transport source evidence
 

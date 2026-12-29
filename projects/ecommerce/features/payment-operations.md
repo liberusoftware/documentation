@@ -93,18 +93,16 @@ The Payment Operations module owns Capture/refund queues, disputes/chargebacks, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Capture/refund queues over payment-contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capture/refund queues over payment-contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Disputes/chargebacks via DisputeAndChargebackHandlerContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `disputes/chargebacks via disputeandchargebackhandlercontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Manual review and fraud-hold release** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `manual review and fraud-hold release`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Verified provider webhooks via MerchantWebhookVerifierContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `verified provider webhooks via merchantwebhookverifiercontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Settlement reconciliation via PayoutAndSettlementReconcilerContract** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `settlement reconciliation via payoutandsettlementreconcilercontract`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exception handling and operator replay** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exception handling and operator replay`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Capture/refund queues over payment-contracts**
+- **Disputes/chargebacks via DisputeAndChargebackHandlerContract**
+- **Manual review and fraud-hold release**
+- **Verified provider webhooks via MerchantWebhookVerifierContract**
+- **Settlement reconciliation via PayoutAndSettlementReconcilerContract**
+- **Exception handling and operator replay**
 
 ### Technology delivery matrix
 

@@ -19,16 +19,15 @@ Expose public website entry points and authenticated staff/customer views over t
 | Shared product API backend | [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) (or `/api/v1` parity on `project-liberu-official-laravel-go` / `project-liberu-official-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/revenue-and-care-orchestration.md)) |
 | Capability Nuxt module skeleton | [`module-planned-liberu-revenue-and-care-orchestration-40451d50-nuxt`](https://github.com/liberusoftware/module-planned-liberu-revenue-and-care-orchestration-40451d50-nuxt) (`@liberusoftware/module-planned-liberu-revenue-and-care-orchestration-40451d50-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Customer health constellation** | Expose composable and Vue 3 component for `customer health constellation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-and-care-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Revenue-aware service recovery** | Expose composable and Vue 3 component for `revenue-aware service recovery` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-and-care-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Contact-protection ledger** | Expose composable and Vue 3 component for `contact-protection ledger` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-and-care-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Cross-brand consent and quiet-hour evaluation** | Expose composable and Vue 3 component for `cross-brand consent and quiet-hour evaluation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-and-care-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Approval-gated AI recommendations** | Expose composable and Vue 3 component for `approval-gated ai recommendations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-and-care-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
-| **Mobile-ready daily queues** | Expose composable and Vue 3 component for `mobile-ready daily queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revenue-and-care-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-liberu-official-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer health constellation**
+- **Revenue-aware service recovery**
+- **Contact-protection ledger**
+- **Cross-brand consent and quiet-hour evaluation**
+- **Approval-gated AI recommendations**
+- **Mobile-ready daily queues**
 
 ### Observed domain and transport source evidence
 

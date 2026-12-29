@@ -102,23 +102,21 @@ The Conversation Intelligence module owns Call/meeting recording, transcription,
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Call/meeting recording** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `call/meeting recording`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transcription** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transcription`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Summaries** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `summaries`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Topics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `topics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Questions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `questions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Objections** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `objections`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Competitors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `competitors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sentiment policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sentiment policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Action items** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `action items`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Highlights** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `highlights`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Searchable evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `searchable evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Call/meeting recording**
+- **Transcription**
+- **Summaries**
+- **Topics**
+- **Questions**
+- **Objections**
+- **Competitors**
+- **Sentiment policy**
+- **Action items**
+- **Highlights**
+- **Searchable evidence**
 
 ### Technology delivery matrix
 

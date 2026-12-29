@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Achievements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Titles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reputation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Mounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Housing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cosmetics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Collection progress:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Achievements`, `Titles`, `Reputation`, `Pets`, `Mounts`, `Housing`, `Cosmetics`, `Collection progress`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `achievements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `titles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reputation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `mounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `housing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cosmetics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `collection-progress`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/collections.md) · [API plan](../api/collections.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Achievements** | Expose a focused Livewire 4 component and namespaced Blade default view for `achievements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Titles** | Expose a focused Livewire 4 component and namespaced Blade default view for `titles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reputation** | Expose a focused Livewire 4 component and namespaced Blade default view for `reputation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pets** | Expose a focused Livewire 4 component and namespaced Blade default view for `pets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Mounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `mounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Housing** | Expose a focused Livewire 4 component and namespaced Blade default view for `housing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cosmetics** | Expose a focused Livewire 4 component and namespaced Blade default view for `cosmetics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Collection progress** | Expose a focused Livewire 4 component and namespaced Blade default view for `collection progress` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Achievements**
+- **Titles**
+- **Reputation**
+- **Pets**
+- **Mounts**
+- **Housing**
+- **Cosmetics**
+- **Collection progress**
 
 ### Observed domain and transport source evidence
 

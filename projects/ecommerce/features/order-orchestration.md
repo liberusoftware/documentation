@@ -98,21 +98,19 @@ The Order Orchestration module owns Dependencies, split/routing decisions, holds
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Dependencies** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `dependencies`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Split/routing decisions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `split/routing decisions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Holds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `holds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Releases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `releases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Backorders** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `backorders`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partial operations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partial operations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fallout queues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fallout queues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compensation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compensation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status aggregation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status aggregation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Dependencies**
+- **Split/routing decisions**
+- **Holds**
+- **Releases**
+- **Backorders**
+- **Partial operations**
+- **Fallout queues**
+- **Compensation**
+- **Status aggregation**
 
 ### Technology delivery matrix
 

@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Workflow run registry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **State mapping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation rules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recovery coordination:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit timeline:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Workflow run registry`, `State mapping`, `Reconciliation rules`, `Recovery coordination`, `Audit timeline`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `workflow-run-registry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `state-mapping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation-rules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recovery-coordination`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit-timeline`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-module-liberu-business-workflow-reconciliation-3b42eab6-filament`](https://github.com/liberusoftware/module-module-liberu-business-workflow-reconciliation-3b42eab6-filament) (`liberusoftware/module-liberu-business-workflow-reconciliation-3b42eab6-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/liberu-business-workflow-reconciliation.md) · [API plan](../api/liberu-business-workflow-reconciliation.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Workflow run registry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `workflow run registry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **State mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `state mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation rules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation rules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recovery coordination** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recovery coordination`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit timeline** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit timeline`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Workflow run registry**
+- **State mapping**
+- **Reconciliation rules**
+- **Recovery coordination**
+- **Audit timeline**
 
 ### Observed domain and transport source evidence
 

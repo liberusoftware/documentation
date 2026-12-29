@@ -96,20 +96,18 @@ The Reservations module owns Cart/checkout/order reservations, expiry, extension
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Cart/checkout/order reservations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cart/checkout/order reservations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expiry** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expiry`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Extension** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `extension`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conversion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conversion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Release** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `release`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Concurrency** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `concurrency`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Oversell prevention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `oversell prevention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reconciliation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reconciliation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Cart/checkout/order reservations**
+- **Expiry**
+- **Extension**
+- **Conversion**
+- **Release**
+- **Concurrency**
+- **Oversell prevention**
+- **Reconciliation**
 
 ### Technology delivery matrix
 

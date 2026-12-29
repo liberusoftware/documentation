@@ -18,17 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Clusters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Nodes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Namespaces:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **RBAC:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Workloads:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ingress:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Helm:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Storage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Autoscaling:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Upgrades:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Multi-cluster views:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Clusters`, `Nodes`, `Namespaces`, `RBAC`, `Workloads`, `Ingress`, `Helm`, `Storage`, `Autoscaling`, `Upgrades`, `Multi-cluster views`.
 
 ## 3. Filament 5 implementation
 
@@ -39,17 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `clusters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `nodes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `namespaces`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rbac`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `workloads`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ingress`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `helm`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `storage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `autoscaling`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `upgrades`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `multi-cluster-views`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-kubernetes-filament`](https://github.com/liberusoftware/module-control-panel-kubernetes-filament) (`liberusoftware/control-panel-kubernetes-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/control-panel-kubernetes.md) · [API plan](../api/control-panel-kubernetes.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Clusters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `clusters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Nodes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `nodes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Namespaces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `namespaces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **RBAC** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rbac`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Workloads** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `workloads`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ingress** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ingress`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Helm** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `helm`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Storage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `storage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Autoscaling** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `autoscaling`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Upgrades** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `upgrades`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Multi-cluster views** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `multi-cluster views`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Clusters**
+- **Nodes**
+- **Namespaces**
+- **RBAC**
+- **Workloads**
+- **Ingress**
+- **Helm**
+- **Storage**
+- **Autoscaling**
+- **Upgrades**
+- **Multi-cluster views**
 
 ### Observed domain and transport source evidence
 

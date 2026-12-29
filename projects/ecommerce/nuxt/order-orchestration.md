@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Dependencies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Split/routing decisions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Holds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Releases:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Backorders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Partial operations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fallout queues:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compensation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Status aggregation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Dependencies`, `Split/routing decisions`, `Holds`, `Releases`, `Backorders`, `Partial operations`, `Fallout queues`, `Compensation`, `Status aggregation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `dependencies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `split-routing-decisions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `holds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `releases`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `backorders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `partial-operations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fallout-queues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compensation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `status-aggregation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/order-orchestration.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-order-orchestration-nuxt`](https://github.com/liberusoftware/module-ecommerce-order-orchestration-nuxt) (`@liberusoftware/module-ecommerce-order-orchestration-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Dependencies** | Expose composable and Vue 3 component for `dependencies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Split/routing decisions** | Expose composable and Vue 3 component for `split/routing decisions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Holds** | Expose composable and Vue 3 component for `holds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Releases** | Expose composable and Vue 3 component for `releases` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Backorders** | Expose composable and Vue 3 component for `backorders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Partial operations** | Expose composable and Vue 3 component for `partial operations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Fallout queues** | Expose composable and Vue 3 component for `fallout queues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Compensation** | Expose composable and Vue 3 component for `compensation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Status aggregation** | Expose composable and Vue 3 component for `status aggregation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/order-orchestration.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Dependencies**
+- **Split/routing decisions**
+- **Holds**
+- **Releases**
+- **Backorders**
+- **Partial operations**
+- **Fallout queues**
+- **Compensation**
+- **Status aggregation**
 
 ### Observed domain and transport source evidence
 

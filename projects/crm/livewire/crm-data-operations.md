@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Imports/exports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Field mapping:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Normalization:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Enrichment orchestration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Duplicate detection/merge:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Formatting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quality rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Schedules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exception queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Imports/exports`, `Field mapping`, `Normalization`, `Enrichment orchestration`, `Duplicate detection/merge`, `Formatting`, `Quality rules`, `Schedules`, `Exception queues`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `imports-exports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `field-mapping`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `normalization`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `enrichment-orchestration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `duplicate-detection-merge`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `formatting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quality-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `schedules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exception-queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-data-operations.md) · [API plan](../api/crm-data-operations.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Imports/exports** | Expose a focused Livewire 4 component and namespaced Blade default view for `imports/exports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Field mapping** | Expose a focused Livewire 4 component and namespaced Blade default view for `field mapping` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Normalization** | Expose a focused Livewire 4 component and namespaced Blade default view for `normalization` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Enrichment orchestration** | Expose a focused Livewire 4 component and namespaced Blade default view for `enrichment orchestration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Duplicate detection/merge** | Expose a focused Livewire 4 component and namespaced Blade default view for `duplicate detection/merge` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Formatting** | Expose a focused Livewire 4 component and namespaced Blade default view for `formatting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quality rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `quality rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Schedules** | Expose a focused Livewire 4 component and namespaced Blade default view for `schedules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exception queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `exception queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Imports/exports**
+- **Field mapping**
+- **Normalization**
+- **Enrichment orchestration**
+- **Duplicate detection/merge**
+- **Formatting**
+- **Quality rules**
+- **Schedules**
+- **Exception queues**
 
 ### Observed domain and transport source evidence
 

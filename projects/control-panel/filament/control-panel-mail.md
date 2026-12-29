@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Domains:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Mailboxes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Aliases:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quotas:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Spam/virus controls:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **DKIM:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery diagnostics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Domains`, `Mailboxes`, `Aliases`, `Routing`, `Quotas`, `Spam/virus controls`, `DKIM`, `Delivery diagnostics`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `domains`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `mailboxes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `aliases`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quotas`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `spam-virus-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dkim`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-diagnostics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-control-panel-mail-filament`](https://github.com/liberusoftware/module-control-panel-mail-filament) (`liberusoftware/control-panel-mail-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/control-panel-mail.md) · [API plan](../api/control-panel-mail.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Domains** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `domains`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mailboxes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mailboxes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Aliases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `aliases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quotas** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quotas`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Spam/virus controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `spam/virus controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **DKIM** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dkim`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery diagnostics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery diagnostics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Domains**
+- **Mailboxes**
+- **Aliases**
+- **Routing**
+- **Quotas**
+- **Spam/virus controls**
+- **DKIM**
+- **Delivery diagnostics**
 
 ### Observed domain and transport source evidence
 

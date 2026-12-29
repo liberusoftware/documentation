@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Rule:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Territory:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Skill:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Language:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Availability:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Workload:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Value:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SLA:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Round-robin assignment with fallback and acceptance timers:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Rule`, `Territory`, `Skill`, `Language`, `Availability`, `Workload`, `Value`, `SLA`, `Round-robin assignment with fallback and acceptance timers`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `rule`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `territory`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `skill`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `language`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `availability`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `workload`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `value`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sla`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `round-robin-assignment-with-fallback-and-acceptance-timers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-routing-filament`](https://github.com/liberusoftware/module-crm-routing-filament) (`liberusoftware/crm-routing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-routing.md) · [API plan](../api/crm-routing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Rule** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rule`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Territory** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `territory`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Skill** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `skill`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Language** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `language`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Availability** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `availability`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Workload** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `workload`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Value** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `value`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SLA** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sla`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Round-robin assignment with fallback and acceptance timers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `round-robin assignment with fallback and acceptance timers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Rule**
+- **Territory**
+- **Skill**
+- **Language**
+- **Availability**
+- **Workload**
+- **Value**
+- **SLA**
+- **Round-robin assignment with fallback and acceptance timers**
 
 ### Observed domain and transport source evidence
 

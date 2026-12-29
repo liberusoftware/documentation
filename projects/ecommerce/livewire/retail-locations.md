@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Store hierarchy:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Hours:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Market:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stock source:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pickup:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Registers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Staff assignments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fulfillment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Location reporting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Store hierarchy`, `Hours`, `Market`, `Stock source`, `Pickup`, `Registers`, `Staff assignments`, `Fulfillment`, `Location reporting`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `store-hierarchy`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `hours`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `market`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stock-source`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pickup`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `registers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `staff-assignments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fulfillment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `location-reporting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/retail-locations.md) · [API plan](../api/retail-locations.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Store hierarchy** | Expose a focused Livewire 4 component and namespaced Blade default view for `store hierarchy` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Hours** | Expose a focused Livewire 4 component and namespaced Blade default view for `hours` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Market** | Expose a focused Livewire 4 component and namespaced Blade default view for `market` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stock source** | Expose a focused Livewire 4 component and namespaced Blade default view for `stock source` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pickup** | Expose a focused Livewire 4 component and namespaced Blade default view for `pickup` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Registers** | Expose a focused Livewire 4 component and namespaced Blade default view for `registers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Staff assignments** | Expose a focused Livewire 4 component and namespaced Blade default view for `staff assignments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fulfillment** | Expose a focused Livewire 4 component and namespaced Blade default view for `fulfillment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Location reporting** | Expose a focused Livewire 4 component and namespaced Blade default view for `location reporting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Store hierarchy**
+- **Hours**
+- **Market**
+- **Stock source**
+- **Pickup**
+- **Registers**
+- **Staff assignments**
+- **Fulfillment**
+- **Location reporting**
 
 ### Observed domain and transport source evidence
 

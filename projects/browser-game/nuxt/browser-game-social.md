@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Friends:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Parties:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Chat:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mail:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Guilds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Alliances:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Permissions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Activity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reporting:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Friends`, `Parties`, `Chat`, `Mail`, `Guilds`, `Alliances`, `Permissions`, `Activity`, `Reporting`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `friends`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `parties`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `chat`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mail`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `guilds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `alliances`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `permissions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `activity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reporting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/browser-game-social.md)) |
 | Capability Nuxt module skeleton | [`module-browser-game-social-nuxt`](https://github.com/liberusoftware/module-browser-game-social-nuxt) (`@liberusoftware/module-browser-game-social-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Friends** | Expose composable and Vue 3 component for `friends` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Parties** | Expose composable and Vue 3 component for `parties` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Chat** | Expose composable and Vue 3 component for `chat` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Mail** | Expose composable and Vue 3 component for `mail` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Guilds** | Expose composable and Vue 3 component for `guilds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Alliances** | Expose composable and Vue 3 component for `alliances` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Permissions** | Expose composable and Vue 3 component for `permissions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Activity** | Expose composable and Vue 3 component for `activity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Reporting** | Expose composable and Vue 3 component for `reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/browser-game-social.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Friends**
+- **Parties**
+- **Chat**
+- **Mail**
+- **Guilds**
+- **Alliances**
+- **Permissions**
+- **Activity**
+- **Reporting**
 
 ### Observed domain and transport source evidence
 

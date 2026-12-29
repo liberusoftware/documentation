@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Unified fulfillment/tracking timeline:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Delivery estimates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Subscriptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Guest access:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Carrier fallback:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Unified fulfillment/tracking timeline`, `Delivery estimates`, `Exceptions`, `Subscriptions`, `Guest access`, `Carrier fallback`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `unified-fulfillment-tracking-timeline`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `delivery-estimates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `subscriptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `guest-access`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `carrier-fallback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-order-tracking-filament`](https://github.com/liberusoftware/module-ecommerce-order-tracking-filament) (`liberusoftware/ecommerce-order-tracking-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/order-tracking.md) · [API plan](../api/order-tracking.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Unified fulfillment/tracking timeline** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unified fulfillment/tracking timeline`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Delivery estimates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `delivery estimates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Subscriptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `subscriptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Guest access** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `guest access`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Carrier fallback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `carrier fallback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Unified fulfillment/tracking timeline**
+- **Delivery estimates**
+- **Exceptions**
+- **Subscriptions**
+- **Guest access**
+- **Carrier fallback**
 
 ### Observed domain and transport source evidence
 

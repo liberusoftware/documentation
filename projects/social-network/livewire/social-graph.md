@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Follow/friend models:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Requests:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lists:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suggestions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Blocks:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Relationship visibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Follow/friend models`, `Requests`, `Lists`, `Suggestions`, `Blocks`, `Relationship visibility`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `follow-friend-models`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `requests`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lists`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suggestions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `blocks`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `relationship-visibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/social-graph.md) · [API plan](../api/social-graph.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Follow/friend models** | Expose a focused Livewire 4 component and namespaced Blade default view for `follow/friend models` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Requests** | Expose a focused Livewire 4 component and namespaced Blade default view for `requests` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lists** | Expose a focused Livewire 4 component and namespaced Blade default view for `lists` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suggestions** | Expose a focused Livewire 4 component and namespaced Blade default view for `suggestions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Blocks** | Expose a focused Livewire 4 component and namespaced Blade default view for `blocks` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Relationship visibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `relationship visibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Follow/friend models**
+- **Requests**
+- **Lists**
+- **Suggestions**
+- **Blocks**
+- **Relationship visibility**
 
 ### Observed domain and transport source evidence
 

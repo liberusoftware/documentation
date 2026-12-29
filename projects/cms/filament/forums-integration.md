@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Forum/community provider contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Content/profile references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recent discussions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Moderation links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SSO context:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Forum/community provider contracts`, `Content/profile references`, `Recent discussions`, `Moderation links`, `SSO context`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `forum-community-provider-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `content-profile-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recent-discussions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `moderation-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sso-context`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-forums-integration-filament`](https://github.com/liberusoftware/module-cms-forums-integration-filament) (`liberusoftware/cms-forums-integration-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/forums-integration.md) · [API plan](../api/forums-integration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Forum/community provider contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forum/community provider contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Content/profile references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content/profile references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recent discussions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recent discussions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Moderation links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `moderation links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SSO context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sso context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Forum/community provider contracts**
+- **Content/profile references**
+- **Recent discussions**
+- **Moderation links**
+- **SSO context**
 
 ### Observed domain and transport source evidence
 

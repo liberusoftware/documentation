@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Record comments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Mentions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Followers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared work queues:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approvals:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Handoffs:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Internal channels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Collaboration-provider adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Record comments`, `Mentions`, `Followers`, `Shared work queues`, `Approvals`, `Handoffs`, `Internal channels`, `Collaboration-provider adapters`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `record-comments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `mentions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `followers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-work-queues`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approvals`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `handoffs`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `internal-channels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `collaboration-provider-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/collaboration.md) · [API plan](../api/collaboration.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Record comments** | Expose a focused Livewire 4 component and namespaced Blade default view for `record comments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Mentions** | Expose a focused Livewire 4 component and namespaced Blade default view for `mentions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Followers** | Expose a focused Livewire 4 component and namespaced Blade default view for `followers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared work queues** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared work queues` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approvals** | Expose a focused Livewire 4 component and namespaced Blade default view for `approvals` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Handoffs** | Expose a focused Livewire 4 component and namespaced Blade default view for `handoffs` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Internal channels** | Expose a focused Livewire 4 component and namespaced Blade default view for `internal channels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Collaboration-provider adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `collaboration-provider adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Record comments**
+- **Mentions**
+- **Followers**
+- **Shared work queues**
+- **Approvals**
+- **Handoffs**
+- **Internal channels**
+- **Collaboration-provider adapters**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Capture/refund queues over payment-contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes/chargebacks via DisputeAndChargebackHandlerContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Manual review and fraud-hold release:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Verified provider webhooks via MerchantWebhookVerifierContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Settlement reconciliation via PayoutAndSettlementReconcilerContract:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exception handling and operator replay:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Capture/refund queues over payment-contracts`, `Disputes/chargebacks via DisputeAndChargebackHandlerContract`, `Manual review and fraud-hold release`, `Verified provider webhooks via MerchantWebhookVerifierContract`, `Settlement reconciliation via PayoutAndSettlementReconcilerContract`, `Exception handling and operator replay`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `capture-refund-queues-over-payment-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes-chargebacks-via-disputeandchargebackhandlercontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `manual-review-and-fraud-hold-release`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `verified-provider-webhooks-via-merchantwebhookverifiercontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `settlement-reconciliation-via-payoutandsettlementreconcilercontract`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exception-handling-and-operator-replay`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-payment-operations-filament`](https://github.com/liberusoftware/module-ecommerce-payment-operations-filament) (`liberusoftware/ecommerce-payment-operations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/payment-operations.md) · [API plan](../api/payment-operations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Capture/refund queues over payment-contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capture/refund queues over payment-contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes/chargebacks via DisputeAndChargebackHandlerContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes/chargebacks via disputeandchargebackhandlercontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Manual review and fraud-hold release** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `manual review and fraud-hold release`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Verified provider webhooks via MerchantWebhookVerifierContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `verified provider webhooks via merchantwebhookverifiercontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Settlement reconciliation via PayoutAndSettlementReconcilerContract** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `settlement reconciliation via payoutandsettlementreconcilercontract`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exception handling and operator replay** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exception handling and operator replay`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Capture/refund queues over payment-contracts**
+- **Disputes/chargebacks via DisputeAndChargebackHandlerContract**
+- **Manual review and fraud-hold release**
+- **Verified provider webhooks via MerchantWebhookVerifierContract**
+- **Settlement reconciliation via PayoutAndSettlementReconcilerContract**
+- **Exception handling and operator replay**
 
 ### Observed domain and transport source evidence
 

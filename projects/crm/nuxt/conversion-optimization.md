@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **A/B and multivariate tests:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Traffic allocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Goals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Statistical policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Popups:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Banners:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CTAs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Personalization rules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Experiment reporting:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `A/B and multivariate tests`, `Traffic allocation`, `Goals`, `Statistical policy`, `Popups`, `Banners`, `CTAs`, `Personalization rules`, `Experiment reporting`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `a-b-and-multivariate-tests`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `traffic-allocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `goals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `statistical-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `popups`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `banners`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ctas`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `personalization-rules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `experiment-reporting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/conversion-optimization.md)) |
 | Capability Nuxt module skeleton | [`module-crm-conversion-optimization-nuxt`](https://github.com/liberusoftware/module-crm-conversion-optimization-nuxt) (`@liberusoftware/module-crm-conversion-optimization-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **A/B and multivariate tests** | Expose composable and Vue 3 component for `a/b and multivariate tests` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Traffic allocation** | Expose composable and Vue 3 component for `traffic allocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Goals** | Expose composable and Vue 3 component for `goals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Statistical policy** | Expose composable and Vue 3 component for `statistical policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Popups** | Expose composable and Vue 3 component for `popups` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Banners** | Expose composable and Vue 3 component for `banners` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **CTAs** | Expose composable and Vue 3 component for `ctas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Personalization rules** | Expose composable and Vue 3 component for `personalization rules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Experiment reporting** | Expose composable and Vue 3 component for `experiment reporting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/conversion-optimization.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **A/B and multivariate tests**
+- **Traffic allocation**
+- **Goals**
+- **Statistical policy**
+- **Popups**
+- **Banners**
+- **CTAs**
+- **Personalization rules**
+- **Experiment reporting**
 
 ### Observed domain and transport source evidence
 

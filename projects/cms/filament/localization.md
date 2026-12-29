@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Content/configuration/menu/taxonomy translation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locale variants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fallback:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Localized slugs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Direction:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Completeness:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content/configuration/menu/taxonomy translation`, `Locale variants`, `Fallback`, `Localized slugs`, `Direction`, `Completeness`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `content-configuration-menu-taxonomy-translation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locale-variants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fallback`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `localized-slugs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `direction`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `completeness`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-localization-filament`](https://github.com/liberusoftware/module-cms-localization-filament) (`liberusoftware/cms-localization-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/localization.md) · [API plan](../api/localization.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Content/configuration/menu/taxonomy translation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content/configuration/menu/taxonomy translation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locale variants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locale variants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fallback** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fallback`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Localized slugs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `localized slugs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Direction** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `direction`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Completeness** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `completeness`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content/configuration/menu/taxonomy translation**
+- **Locale variants**
+- **Fallback**
+- **Localized slugs**
+- **Direction**
+- **Completeness**
 
 ### Observed domain and transport source evidence
 

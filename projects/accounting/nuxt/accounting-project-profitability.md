@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Revenue:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cost:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Margin:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Estimates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Committed/actual:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Unbilled WIP:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Realization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dashboards:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Drill-through:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Revenue`, `Cost`, `Margin`, `Estimates`, `Committed/actual`, `Unbilled WIP`, `Realization`, `Dashboards`, `Drill-through`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `revenue`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cost`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `margin`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `estimates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `committed-actual`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `unbilled-wip`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `realization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dashboards`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `drill-through`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-project-profitability.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-project-profitability-nuxt`](https://github.com/liberusoftware/module-accounting-project-profitability-nuxt) (`@liberusoftware/module-accounting-project-profitability-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Revenue** | Expose composable and Vue 3 component for `revenue` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Cost** | Expose composable and Vue 3 component for `cost` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Margin** | Expose composable and Vue 3 component for `margin` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Estimates** | Expose composable and Vue 3 component for `estimates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Committed/actual** | Expose composable and Vue 3 component for `committed/actual` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Unbilled WIP** | Expose composable and Vue 3 component for `unbilled wip` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Realization** | Expose composable and Vue 3 component for `realization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Dashboards** | Expose composable and Vue 3 component for `dashboards` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Drill-through** | Expose composable and Vue 3 component for `drill-through` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-project-profitability.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Revenue**
+- **Cost**
+- **Margin**
+- **Estimates**
+- **Committed/actual**
+- **Unbilled WIP**
+- **Realization**
+- **Dashboards**
+- **Drill-through**
 
 ### Observed domain and transport source evidence
 

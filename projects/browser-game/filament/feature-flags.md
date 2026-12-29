@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Typed flags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Environment/tenant/user targeting:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rollout:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Telemetry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cleanup:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Typed flags`, `Environment/tenant/user targeting`, `Rollout`, `Telemetry`, `Ownership`, `Cleanup`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `typed-flags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `environment-tenant-user-targeting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rollout`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `telemetry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cleanup`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-feature-flags-filament`](https://github.com/liberusoftware/module-feature-flags-filament) (`liberusoftware/feature-flags-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/feature-flags.md) · [API plan](../api/feature-flags.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Typed flags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `typed flags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Environment/tenant/user targeting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `environment/tenant/user targeting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rollout** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rollout`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Telemetry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `telemetry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cleanup** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cleanup`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Typed flags**
+- **Environment/tenant/user targeting**
+- **Rollout**
+- **Telemetry**
+- **Ownership**
+- **Cleanup**
 
 ### Observed domain and transport source evidence
 

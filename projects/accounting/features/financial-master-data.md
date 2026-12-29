@@ -100,22 +100,20 @@ The Financial Master Data module owns Customers, suppliers, items/services, acco
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Customers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Suppliers** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `suppliers`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Items/services** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `items/services`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Accounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax profiles** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax profiles`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment terms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment terms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Addresses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `addresses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bank details references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank details references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deduplication** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deduplication`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Customers**
+- **Suppliers**
+- **Items/services**
+- **Accounts**
+- **Tax profiles**
+- **Payment terms**
+- **Addresses**
+- **Bank details references**
+- **Lifecycle**
+- **Deduplication**
 
 ### Technology delivery matrix
 

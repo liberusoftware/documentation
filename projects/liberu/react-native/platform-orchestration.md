@@ -37,15 +37,14 @@ See [React Native + Expo standard](../../../standards/REACT-NATIVE.md), [mobile 
 | Shared product API backend | [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) (or `/api/v1` parity on `project-liberu-official-laravel-go` / `project-liberu-official-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/platform-orchestration.md)) |
 | Capability React Native module skeleton | [`module-planned-liberu-platform-orchestration-081c1f70-react-native`](https://github.com/liberusoftware/module-planned-liberu-platform-orchestration-081c1f70-react-native) (`@liberusoftware/module-planned-liberu-platform-orchestration-081c1f70-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Composition manifest** | Progressive mobile list/detail/sheet flow for `composition manifest` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Capability graph** | Progressive mobile list/detail/sheet flow for `capability graph` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Lifecycle coordination** | Progressive mobile list/detail/sheet flow for `lifecycle coordination` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Release gates** | Progressive mobile list/detail/sheet flow for `release gates` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Ownership registry** | Progressive mobile list/detail/sheet flow for `ownership registry` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Composition manifest**
+- **Capability graph**
+- **Lifecycle coordination**
+- **Release gates**
+- **Ownership registry**
 
 ### Observed domain and transport source evidence
 

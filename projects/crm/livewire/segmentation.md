@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Static/dynamic audiences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Nested conditions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Behavioral events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Calculated attributes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exclusions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Estimated counts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Refresh:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lineage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Static/dynamic audiences`, `Nested conditions`, `Behavioral events`, `Calculated attributes`, `Exclusions`, `Estimated counts`, `Refresh`, `Lineage`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `static-dynamic-audiences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `nested-conditions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `behavioral-events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `calculated-attributes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exclusions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `estimated-counts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `refresh`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lineage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/segmentation.md) · [API plan](../api/segmentation.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Static/dynamic audiences** | Expose a focused Livewire 4 component and namespaced Blade default view for `static/dynamic audiences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Nested conditions** | Expose a focused Livewire 4 component and namespaced Blade default view for `nested conditions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Behavioral events** | Expose a focused Livewire 4 component and namespaced Blade default view for `behavioral events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Calculated attributes** | Expose a focused Livewire 4 component and namespaced Blade default view for `calculated attributes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exclusions** | Expose a focused Livewire 4 component and namespaced Blade default view for `exclusions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Estimated counts** | Expose a focused Livewire 4 component and namespaced Blade default view for `estimated counts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Refresh** | Expose a focused Livewire 4 component and namespaced Blade default view for `refresh` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lineage** | Expose a focused Livewire 4 component and namespaced Blade default view for `lineage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Static/dynamic audiences**
+- **Nested conditions**
+- **Behavioral events**
+- **Calculated attributes**
+- **Exclusions**
+- **Estimated counts**
+- **Refresh**
+- **Lineage**
 
 ### Observed domain and transport source evidence
 

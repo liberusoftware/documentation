@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Queue conventions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Unique/idempotent jobs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Retries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Failures:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Graceful deployment:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Queue conventions`, `Unique/idempotent jobs`, `Schedules`, `Locks`, `Retries`, `Failures`, `Graceful deployment`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `queue-conventions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `unique-idempotent-jobs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `retries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `failures`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `graceful-deployment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-scheduler-queues-filament`](https://github.com/liberusoftware/module-scheduler-queues-filament) (`liberusoftware/scheduler-queues-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/scheduler-queues.md) · [API plan](../api/scheduler-queues.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Queue conventions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `queue conventions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Unique/idempotent jobs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `unique/idempotent jobs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Retries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `retries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Failures** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `failures`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Graceful deployment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `graceful deployment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Queue conventions**
+- **Unique/idempotent jobs**
+- **Schedules**
+- **Locks**
+- **Retries**
+- **Failures**
+- **Graceful deployment**
 
 ### Observed domain and transport source evidence
 

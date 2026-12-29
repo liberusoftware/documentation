@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Content and media repository contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Block and rendering pipeline interfaces:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Publication state and revision DTOs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Menu and taxonomy query contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Headless delivery and webhook event interfaces:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Content and media repository contracts`, `Block and rendering pipeline interfaces`, `Publication state and revision DTOs`, `Menu and taxonomy query contracts`, `Headless delivery and webhook event interfaces`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `content-and-media-repository-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `block-and-rendering-pipeline-interfaces`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `publication-state-and-revision-dtos`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `menu-and-taxonomy-query-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `headless-delivery-and-webhook-event-interfaces`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-contracts-filament`](https://github.com/liberusoftware/module-cms-contracts-filament) (`liberusoftware/cms-contracts-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/cms-contracts.md) · [API plan](../api/cms-contracts.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Content and media repository contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content and media repository contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Block and rendering pipeline interfaces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `block and rendering pipeline interfaces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Publication state and revision DTOs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `publication state and revision dtos`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Menu and taxonomy query contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `menu and taxonomy query contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Headless delivery and webhook event interfaces** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `headless delivery and webhook event interfaces`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Content and media repository contracts**
+- **Block and rendering pipeline interfaces**
+- **Publication state and revision DTOs**
+- **Menu and taxonomy query contracts**
+- **Headless delivery and webhook event interfaces**
 
 ### Observed domain and transport source evidence
 

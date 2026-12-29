@@ -96,20 +96,18 @@ The Project Billing module owns Fixed fee, time/material, milestone, progress, r
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Fixed fee** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fixed fee`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Time/material** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `time/material`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Milestone** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `milestone`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Progress** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `progress`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retainer** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retainer`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Billable time/expense** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `billable time/expense`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Write-up/down** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `write-up/down`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Invoice handoff** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invoice handoff`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Fixed fee**
+- **Time/material**
+- **Milestone**
+- **Progress**
+- **Retainer**
+- **Billable time/expense**
+- **Write-up/down**
+- **Invoice handoff**
 
 ### Technology delivery matrix
 

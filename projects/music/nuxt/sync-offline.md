@@ -31,15 +31,14 @@ Test expired credentials, interrupted uploads, full disk and divergent offline r
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/sync-offline.md)) |
 | Capability Nuxt module skeleton | [`module-music-sync-offline-nuxt`](https://github.com/liberusoftware/module-music-sync-offline-nuxt) (`@liberusoftware/module-music-sync-offline-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Local journals** | Expose composable and Vue 3 component for `local journals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sync-offline.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Pinned assets** | Expose composable and Vue 3 component for `pinned assets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sync-offline.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Resumable transfer** | Expose composable and Vue 3 component for `resumable transfer` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sync-offline.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Revision reconciliation** | Expose composable and Vue 3 component for `revision reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sync-offline.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Storage quotas** | Expose composable and Vue 3 component for `storage quotas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/sync-offline.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local journals**
+- **Pinned assets**
+- **Resumable transfer**
+- **Revision reconciliation**
+- **Storage quotas**
 
 ### Observed domain and transport source evidence
 

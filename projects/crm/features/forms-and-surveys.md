@@ -100,22 +100,20 @@ The Forms and Surveys module owns Drag-and-drop schemas, conditional fields, pro
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Drag-and-drop schemas** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drag-and-drop schemas`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Conditional fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `conditional fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Progressive profiling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `progressive profiling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Spam controls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `spam controls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Consent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `consent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Hidden attribution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `hidden attribution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Embedding** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `embedding`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Submissions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `submissions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Follow-up** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `follow-up`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Drag-and-drop schemas**
+- **Conditional fields**
+- **Progressive profiling**
+- **Validation**
+- **Spam controls**
+- **Consent**
+- **Hidden attribution**
+- **Embedding**
+- **Submissions**
+- **Follow-up**
 
 ### Technology delivery matrix
 

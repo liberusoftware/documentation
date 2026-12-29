@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Consolidate into shared liberusoftware/payment-stripe:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **PaymentIntent and SetupIntent orchestration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment capture and idempotent refunds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Stripe-Signature webhook verification and normalization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dispute defense and settlement reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider references and gateway driver bridge:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consolidate into shared liberusoftware/payment-stripe`, `PaymentIntent and SetupIntent orchestration`, `Payment capture and idempotent refunds`, `Stripe-Signature webhook verification and normalization`, `Dispute defense and settlement reconciliation`, `Provider references and gateway driver bridge`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `consolidate-into-shared-liberusoftware-payment-stripe`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `paymentintent-and-setupintent-orchestration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment-capture-and-idempotent-refunds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `stripe-signature-webhook-verification-and-normalization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dispute-defense-and-settlement-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-references-and-gateway-driver-bridge`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-billing-laravel-api`](https://github.com/liberusoftware/project-billing-laravel-api) (or `/api/v1` parity on `project-billing-laravel-go` / `project-billing-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/module-billing-stripe.md)) |
 | Capability Nuxt module skeleton | [`module-billing-stripe-nuxt`](https://github.com/liberusoftware/module-billing-stripe-nuxt) (`@liberusoftware/module-billing-stripe-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Consolidate into shared liberusoftware/payment-stripe** | Expose composable and Vue 3 component for `consolidate into shared liberusoftware/payment-stripe` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **PaymentIntent and SetupIntent orchestration** | Expose composable and Vue 3 component for `paymentintent and setupintent orchestration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Payment capture and idempotent refunds** | Expose composable and Vue 3 component for `payment capture and idempotent refunds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Stripe-Signature webhook verification and normalization** | Expose composable and Vue 3 component for `stripe-signature webhook verification and normalization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Dispute defense and settlement reconciliation** | Expose composable and Vue 3 component for `dispute defense and settlement reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
-| **Provider references and gateway driver bridge** | Expose composable and Vue 3 component for `provider references and gateway driver bridge` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/module-billing-stripe.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-billing-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consolidate into shared liberusoftware/payment-stripe**
+- **PaymentIntent and SetupIntent orchestration**
+- **Payment capture and idempotent refunds**
+- **Stripe-Signature webhook verification and normalization**
+- **Dispute defense and settlement reconciliation**
+- **Provider references and gateway driver bridge**
 
 ### Observed domain and transport source evidence
 

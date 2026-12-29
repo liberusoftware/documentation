@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Input/output VAT:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reverse charge:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Partial exemption hooks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Import/export:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schemes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Boxes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Adjustments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Digital records:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Audit trail:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Input/output VAT`, `Reverse charge`, `Partial exemption hooks`, `Import/export`, `Schemes`, `Boxes`, `Adjustments`, `Digital records`, `Audit trail`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `input-output-vat`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reverse-charge`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `partial-exemption-hooks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `import-export`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schemes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `boxes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `adjustments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `digital-records`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `audit-trail`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-vat-filament`](https://github.com/liberusoftware/module-accounting-vat-filament) (`liberusoftware/accounting-vat-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/vat.md) · [API plan](../api/vat.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Input/output VAT** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `input/output vat`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reverse charge** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reverse charge`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Partial exemption hooks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `partial exemption hooks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Import/export** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `import/export`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schemes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schemes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Boxes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `boxes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Adjustments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `adjustments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Digital records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `digital records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Audit trail** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `audit trail`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Input/output VAT**
+- **Reverse charge**
+- **Partial exemption hooks**
+- **Import/export**
+- **Schemes**
+- **Boxes**
+- **Adjustments**
+- **Digital records**
+- **Audit trail**
 
 ### Observed domain and transport source evidence
 

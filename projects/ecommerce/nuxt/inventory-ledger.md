@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Receipts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Issues:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adjustments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Transfers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reservations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Releases:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Returns:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Counts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reason codes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cost references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Audit:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Receipts`, `Issues`, `Adjustments`, `Transfers`, `Reservations`, `Releases`, `Returns`, `Counts`, `Reason codes`, `Cost references`, `Audit`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `receipts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `issues`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adjustments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `transfers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reservations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `releases`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `returns`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `counts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reason-codes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cost-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `audit`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/inventory-ledger.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-inventory-ledger-nuxt`](https://github.com/liberusoftware/module-ecommerce-inventory-ledger-nuxt) (`@liberusoftware/module-ecommerce-inventory-ledger-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Receipts** | Expose composable and Vue 3 component for `receipts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Issues** | Expose composable and Vue 3 component for `issues` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Adjustments** | Expose composable and Vue 3 component for `adjustments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Transfers** | Expose composable and Vue 3 component for `transfers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reservations** | Expose composable and Vue 3 component for `reservations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Releases** | Expose composable and Vue 3 component for `releases` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Returns** | Expose composable and Vue 3 component for `returns` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Counts** | Expose composable and Vue 3 component for `counts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reason codes** | Expose composable and Vue 3 component for `reason codes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Cost references** | Expose composable and Vue 3 component for `cost references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Audit** | Expose composable and Vue 3 component for `audit` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/inventory-ledger.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipts**
+- **Issues**
+- **Adjustments**
+- **Transfers**
+- **Reservations**
+- **Releases**
+- **Returns**
+- **Counts**
+- **Reason codes**
+- **Cost references**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

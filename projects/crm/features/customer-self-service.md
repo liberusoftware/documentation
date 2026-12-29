@@ -98,21 +98,19 @@ The Customer Self-Service module owns Customer portal, case submission/status, k
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Customer portal** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `customer portal`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Case submission/status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `case submission/status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Knowledge search** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `knowledge search`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Community links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `community links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Appointments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `appointments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Documents** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `documents`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Invoices/orders references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invoices/orders references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Profile** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `profile`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preferences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preferences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Customer portal**
+- **Case submission/status**
+- **Knowledge search**
+- **Community links**
+- **Appointments**
+- **Documents**
+- **Invoices/orders references**
+- **Profile**
+- **Preferences**
 
 ### Technology delivery matrix
 

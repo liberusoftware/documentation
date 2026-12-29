@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Manual/rule/search-driven relationships:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Similarity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recency:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Taxonomy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Exclusions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Explainability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fallback:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Manual/rule/search-driven relationships`, `Similarity`, `Recency`, `Taxonomy`, `Exclusions`, `Explainability`, `Fallback`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `manual-rule-search-driven-relationships`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `similarity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recency`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `taxonomy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `exclusions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `explainability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fallback`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/related-content.md)) |
 | Capability Nuxt module skeleton | [`module-cms-related-content-nuxt`](https://github.com/liberusoftware/module-cms-related-content-nuxt) (`@liberusoftware/module-cms-related-content-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Manual/rule/search-driven relationships** | Expose composable and Vue 3 component for `manual/rule/search-driven relationships` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/related-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Similarity** | Expose composable and Vue 3 component for `similarity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/related-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Recency** | Expose composable and Vue 3 component for `recency` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/related-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Taxonomy** | Expose composable and Vue 3 component for `taxonomy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/related-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Exclusions** | Expose composable and Vue 3 component for `exclusions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/related-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Explainability** | Expose composable and Vue 3 component for `explainability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/related-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Fallback** | Expose composable and Vue 3 component for `fallback` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/related-content.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Manual/rule/search-driven relationships**
+- **Similarity**
+- **Recency**
+- **Taxonomy**
+- **Exclusions**
+- **Explainability**
+- **Fallback**
 
 ### Observed domain and transport source evidence
 

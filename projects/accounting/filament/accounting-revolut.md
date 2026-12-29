@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Account synchronization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transaction synchronization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Single payments:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Bulk payment drafts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Token refresh:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Account synchronization`, `Transaction synchronization`, `Single payments`, `Bulk payment drafts`, `Token refresh`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `account-synchronization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transaction-synchronization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `single-payments`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `bulk-payment-drafts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `token-refresh`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-revolut-filament`](https://github.com/liberusoftware/module-accounting-revolut-filament) (`liberusoftware/accounting-revolut-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-revolut.md) · [API plan](../api/accounting-revolut.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Account synchronization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account synchronization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transaction synchronization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transaction synchronization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Single payments** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `single payments`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Bulk payment drafts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `bulk payment drafts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Token refresh** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `token refresh`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Account synchronization**
+- **Transaction synchronization**
+- **Single payments**
+- **Bulk payment drafts**
+- **Token refresh**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Premium membership:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Entitlements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Store:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Regional pricing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Receipts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Refunds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Parental controls:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Premium membership`, `Entitlements`, `Store`, `Regional pricing`, `Receipts`, `Refunds`, `Parental controls`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `premium-membership`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `entitlements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `store`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `regional-pricing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `receipts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `refunds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `parental-controls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-browser-game-commerce-filament`](https://github.com/liberusoftware/module-browser-game-commerce-filament) (`liberusoftware/browser-game-commerce-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/commerce.md) · [API plan](../api/commerce.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Premium membership** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `premium membership`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Entitlements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `entitlements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Store** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `store`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Regional pricing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `regional pricing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Receipts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `receipts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Refunds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `refunds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Parental controls** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `parental controls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Premium membership**
+- **Entitlements**
+- **Store**
+- **Regional pricing**
+- **Receipts**
+- **Refunds**
+- **Parental controls**
 
 ### Observed domain and transport source evidence
 

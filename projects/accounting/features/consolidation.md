@@ -94,19 +94,17 @@ The Consolidation module owns Group hierarchy, mappings, currency translation, i
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Group hierarchy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `group hierarchy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Mappings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mappings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Currency translation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `currency translation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Intercompany eliminations** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `intercompany eliminations`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ownership/minority interests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ownership/minority interests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adjustments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adjustments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Group close** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `group close`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Group hierarchy**
+- **Mappings**
+- **Currency translation**
+- **Intercompany eliminations**
+- **Ownership/minority interests**
+- **Adjustments**
+- **Group close**
 
 ### Technology delivery matrix
 

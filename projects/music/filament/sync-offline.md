@@ -31,15 +31,14 @@ Test expired credentials, interrupted uploads, full disk and divergent offline r
 | Capability Filament package | [`module-music-sync-offline-filament`](https://github.com/liberusoftware/module-music-sync-offline-filament) (`liberusoftware/music-sync-offline-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/sync-offline.md) · [API plan](../api/sync-offline.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Local journals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `local journals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pinned assets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pinned assets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Resumable transfer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `resumable transfer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revision reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revision reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Storage quotas** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `storage quotas`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local journals**
+- **Pinned assets**
+- **Resumable transfer**
+- **Revision reconciliation**
+- **Storage quotas**
 
 ### Observed domain and transport source evidence
 

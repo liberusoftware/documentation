@@ -31,15 +31,14 @@ Unplug an active interface, deny microphone permission and verify safe recovery.
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/audio-devices.md) · [API plan](../api/audio-devices.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Device discovery** | Expose a focused Livewire 4 component and namespaced Blade default view for `device discovery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Input/output channel mapping** | Expose a focused Livewire 4 component and namespaced Blade default view for `input/output channel mapping` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sample rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `sample rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Buffer sizes** | Expose a focused Livewire 4 component and namespaced Blade default view for `buffer sizes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Direct/software monitoring** | Expose a focused Livewire 4 component and namespaced Blade default view for `direct/software monitoring` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Device discovery**
+- **Input/output channel mapping**
+- **Sample rates**
+- **Buffer sizes**
+- **Direct/software monitoring**
 
 ### Observed domain and transport source evidence
 

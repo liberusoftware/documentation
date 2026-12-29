@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Tax types/codes/rates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Inclusive/exclusive treatment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Jurisdictions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Effective dates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exemptions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rounding:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Control accounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Tax types/codes/rates`, `Inclusive/exclusive treatment`, `Jurisdictions`, `Effective dates`, `Exemptions`, `Rounding`, `Evidence`, `Control accounts`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `tax-types-codes-rates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `inclusive-exclusive-treatment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `jurisdictions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `effective-dates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exemptions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rounding`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `control-accounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-tax-core.md) · [API plan](../api/accounting-tax-core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Tax types/codes/rates** | Expose a focused Livewire 4 component and namespaced Blade default view for `tax types/codes/rates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Inclusive/exclusive treatment** | Expose a focused Livewire 4 component and namespaced Blade default view for `inclusive/exclusive treatment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Jurisdictions** | Expose a focused Livewire 4 component and namespaced Blade default view for `jurisdictions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Effective dates** | Expose a focused Livewire 4 component and namespaced Blade default view for `effective dates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exemptions** | Expose a focused Livewire 4 component and namespaced Blade default view for `exemptions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rounding** | Expose a focused Livewire 4 component and namespaced Blade default view for `rounding` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Control accounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `control accounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tax types/codes/rates**
+- **Inclusive/exclusive treatment**
+- **Jurisdictions**
+- **Effective dates**
+- **Exemptions**
+- **Rounding**
+- **Evidence**
+- **Control accounts**
 
 ### Observed domain and transport source evidence
 

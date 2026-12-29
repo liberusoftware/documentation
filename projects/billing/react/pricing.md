@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Recurring/one-time/usage/tiered pricing:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Discounts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Proration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Snapshots:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Recurring/one-time/usage/tiered pricing`, `Contracts`, `Discounts`, `Proration`, `Snapshots`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `recurring-one-time-usage-tiered-pricing`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `contracts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `discounts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `proration`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `snapshots`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-billing-pricing-react-inertia`](https://github.com/liberusoftware/module-billing-pricing-react-inertia) (`@liberusoftware/module-billing-pricing-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/pricing.md) · [Core plan](../core/pricing.md) · [API plan](../api/pricing.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Recurring/one-time/usage/tiered pricing** | Render `recurring/one-time/usage/tiered pricing` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Contracts** | Render `contracts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Discounts** | Render `discounts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Proration** | Render `proration` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Snapshots** | Render `snapshots` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Recurring/one-time/usage/tiered pricing**
+- **Contracts**
+- **Discounts**
+- **Proration**
+- **Snapshots**
 
 ### Observed domain and transport source evidence
 

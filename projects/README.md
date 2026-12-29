@@ -36,8 +36,12 @@ Use the [repository catalog](REPOSITORIES.md) to choose a project skeleton by pr
 - [Vue + Inertia module implementations](../modules/vue/README.md)
 - [Mobile module implementations](../modules/mobile/README.md)
 - [React Native + Expo module implementations](../modules/react-native/README.md)
-- [Flutter + Dart module implementations](../modules/flutter/README.md)
+- [Flutter module implementations](../modules/flutter/README.md)
+- [Dart Desktop module implementations](../modules/dart-desktop/README.md) · [Dart Mobile module implementations](../modules/dart-mobile/README.md)
 - [Technology map](../TECHNOLOGIES.md)
 - [Architecture decisions](../architecture/README.md)
 - [Observed source inventories](../architecture/SOURCE-INVENTORY.md)
 - [Next.js presentation plans](../modules/nextjs/README.md)
+
+
+See the [technology implementation status audit](../architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md) for the difference between provisioned repositories, host scaffolds and source-verified feature implementations.

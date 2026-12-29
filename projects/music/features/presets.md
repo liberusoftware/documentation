@@ -38,16 +38,14 @@ See the [core plan](../core/presets.md), [API plan](../api/presets.md) and [surf
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Versioned instrument/effect presets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `versioned instrument/effect presets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Device racks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `device racks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Macros** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `macros`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reusable session templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reusable session templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Versioned instrument/effect presets**
+- **Device racks**
+- **Macros**
+- **Reusable session templates**
 
 ### Technology delivery matrix
 

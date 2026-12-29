@@ -96,20 +96,18 @@ The Image Processing module owns Validation, orientation, crops/focal points, re
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Orientation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `orientation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Crops/focal points** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `crops/focal points`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Responsive variants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `responsive variants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Format conversion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `format conversion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quality** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quality`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Optimization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `optimization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CDN URLs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cdn urls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Validation**
+- **Orientation**
+- **Crops/focal points**
+- **Responsive variants**
+- **Format conversion**
+- **Quality**
+- **Optimization**
+- **CDN URLs**
 
 ### Technology delivery matrix
 

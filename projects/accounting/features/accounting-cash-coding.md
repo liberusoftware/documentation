@@ -88,19 +88,17 @@ The Accounting Cash Coding module owns accounting cash coding domain behavior. I
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **High-volume statement coding** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `high-volume statement coding`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bulk rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bulk rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax/dimensions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax/dimensions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payee creation policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payee creation policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Review** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `review`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Posting** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `posting`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Undo constraints** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `undo constraints`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **High-volume statement coding**
+- **Bulk rules**
+- **Tax/dimensions**
+- **Payee creation policy**
+- **Review**
+- **Posting**
+- **Undo constraints**
 
 ### Technology delivery matrix
 

@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Products:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Variants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Collections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Brands:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Vendors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channel publication:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Visibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Effective dates:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Products`, `Variants`, `Categories`, `Collections`, `Tags`, `Brands`, `Vendors`, `Channel publication`, `Visibility`, `Effective dates`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `products`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `variants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `collections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `brands`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `vendors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channel-publication`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `visibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `effective-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-catalog-filament`](https://github.com/liberusoftware/module-ecommerce-catalog-filament) (`liberusoftware/ecommerce-catalog-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/catalog.md) · [API plan](../api/catalog.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Products** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `products`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Variants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `variants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Collections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `collections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Brands** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `brands`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Vendors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `vendors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channel publication** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channel publication`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Visibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `visibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Effective dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `effective dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Products**
+- **Variants**
+- **Categories**
+- **Collections**
+- **Tags**
+- **Brands**
+- **Vendors**
+- **Channel publication**
+- **Visibility**
+- **Effective dates**
 
 ### Observed domain and transport source evidence
 

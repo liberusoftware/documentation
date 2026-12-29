@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Site network:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared/isolated content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Domains:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Site admins:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quotas:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Site lifecycle:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Network operations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Safe cross-site references:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Site network`, `Shared/isolated content`, `Domains`, `Site admins`, `Quotas`, `Site lifecycle`, `Network operations`, `Safe cross-site references`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `site-network`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-isolated-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `domains`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `site-admins`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quotas`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `site-lifecycle`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `network-operations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `safe-cross-site-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-multisite-filament`](https://github.com/liberusoftware/module-cms-multisite-filament) (`liberusoftware/cms-multisite-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/multisite.md) · [API plan](../api/multisite.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Site network** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `site network`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared/isolated content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared/isolated content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Domains** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `domains`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Site admins** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `site admins`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quotas** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quotas`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Site lifecycle** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `site lifecycle`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Network operations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `network operations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Safe cross-site references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `safe cross-site references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site network**
+- **Shared/isolated content**
+- **Domains**
+- **Site admins**
+- **Quotas**
+- **Site lifecycle**
+- **Network operations**
+- **Safe cross-site references**
 
 ### Observed domain and transport source evidence
 

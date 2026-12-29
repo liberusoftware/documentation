@@ -18,18 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Quotas:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ramps:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Crediting:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Splits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Territories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attainment:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Commission plans:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Accelerators:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Adjustments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Disputes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payroll/export adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Quotas`, `Ramps`, `Crediting`, `Splits`, `Territories`, `Attainment`, `Commission plans`, `Accelerators`, `Adjustments`, `Disputes`, `Approvals`, `Payroll/export adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -40,18 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `quotas`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ramps`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `crediting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `splits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `territories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attainment`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `commission-plans`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `accelerators`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `adjustments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `disputes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payroll-export-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -82,22 +60,21 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/quotas-and-incentives.md)) |
 | Capability Nuxt module skeleton | [`module-crm-quotas-and-incentives-nuxt`](https://github.com/liberusoftware/module-crm-quotas-and-incentives-nuxt) (`@liberusoftware/module-crm-quotas-and-incentives-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Quotas** | Expose composable and Vue 3 component for `quotas` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Ramps** | Expose composable and Vue 3 component for `ramps` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Crediting** | Expose composable and Vue 3 component for `crediting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Splits** | Expose composable and Vue 3 component for `splits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Territories** | Expose composable and Vue 3 component for `territories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Attainment** | Expose composable and Vue 3 component for `attainment` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Commission plans** | Expose composable and Vue 3 component for `commission plans` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Accelerators** | Expose composable and Vue 3 component for `accelerators` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Adjustments** | Expose composable and Vue 3 component for `adjustments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Disputes** | Expose composable and Vue 3 component for `disputes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Approvals** | Expose composable and Vue 3 component for `approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Payroll/export adapters** | Expose composable and Vue 3 component for `payroll/export adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/quotas-and-incentives.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Quotas**
+- **Ramps**
+- **Crediting**
+- **Splits**
+- **Territories**
+- **Attainment**
+- **Commission plans**
+- **Accelerators**
+- **Adjustments**
+- **Disputes**
+- **Approvals**
+- **Payroll/export adapters**
 
 ### Observed domain and transport source evidence
 

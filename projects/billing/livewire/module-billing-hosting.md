@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Hosting accounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Plans:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Control-panel adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **SSL:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Resources:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Lifecycle operations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Hosting accounts`, `Plans`, `Control-panel adapters`, `SSL`, `Resources`, `Lifecycle operations`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `hosting-accounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `plans`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `control-panel-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ssl`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `resources`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `lifecycle-operations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-billing-hosting.md) · [API plan](../api/module-billing-hosting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Hosting accounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `hosting accounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Plans** | Expose a focused Livewire 4 component and namespaced Blade default view for `plans` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Control-panel adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `control-panel adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **SSL** | Expose a focused Livewire 4 component and namespaced Blade default view for `ssl` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Resources** | Expose a focused Livewire 4 component and namespaced Blade default view for `resources` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Lifecycle operations** | Expose a focused Livewire 4 component and namespaced Blade default view for `lifecycle operations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hosting accounts**
+- **Plans**
+- **Control-panel adapters**
+- **SSL**
+- **Resources**
+- **Lifecycle operations**
 
 ### Observed domain and transport source evidence
 

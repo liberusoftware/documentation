@@ -90,21 +90,19 @@ The Cms Rich Text Editor module owns cms rich text editor domain behavior. It is
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Semantic rich text** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `semantic rich text`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tables** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tables`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Embeds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `embeds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Code** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `code`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Paste cleanup** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `paste cleanup`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Accessibility hints** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accessibility hints`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Formats** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `formats`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sanitization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sanitization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Semantic rich text**
+- **Links**
+- **Tables**
+- **Embeds**
+- **Code**
+- **Paste cleanup**
+- **Accessibility hints**
+- **Formats**
+- **Sanitization**
 
 ### Technology delivery matrix
 

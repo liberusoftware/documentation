@@ -8,6 +8,8 @@ See the [project inventory](SOURCE-MODULES.md) for source commits, compatibility
 
 ## Read the mapping
 
+The following stable section anchors are retained for compatibility with generated adapter indexes: <a id="features"></a>features, <a id="api"></a>API, <a id="filament"></a>Filament, and <a id="livewire"></a>Livewire. They identify the corresponding source-mapping dimensions, not individual feature records.
+
 Core/API/Filament/Livewire columns show dedicated observed identities where names match. JavaScript/mobile source matches are recorded in the JSON index and individual annotations when present. An adapter can also be application-owned or ship assets through a PHP package; absence of a dedicated npm manifest does not establish absence of UI.
 
 Multiple matches are left visible for review. Repeated design spellings may point to the same package; they must not become independent competing owners. Installation uses the observed manifest name, not a generated design slug.

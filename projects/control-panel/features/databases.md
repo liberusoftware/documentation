@@ -96,20 +96,18 @@ The Databases module owns Engines, databases, users, privileges, backups, upgrad
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Engines** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `engines`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Databases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `databases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Users** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `users`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Privileges** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `privileges`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Backups** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `backups`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Upgrades** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `upgrades`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Health** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `health`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Remote access** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `remote access`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Engines**
+- **Databases**
+- **Users**
+- **Privileges**
+- **Backups**
+- **Upgrades**
+- **Health**
+- **Remote access**
 
 ### Technology delivery matrix
 

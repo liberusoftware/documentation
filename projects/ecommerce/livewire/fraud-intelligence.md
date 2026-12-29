@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Risk features:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Model/provider scores:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Decision explanations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Drift:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Review quality:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Chargeback feedback:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Risk features`, `Model/provider scores`, `Decision explanations`, `Drift`, `Review quality`, `Chargeback feedback`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `risk-features`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `model-provider-scores`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `decision-explanations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `drift`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `review-quality`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `chargeback-feedback`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/fraud-intelligence.md) · [API plan](../api/fraud-intelligence.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Risk features** | Expose a focused Livewire 4 component and namespaced Blade default view for `risk features` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Model/provider scores** | Expose a focused Livewire 4 component and namespaced Blade default view for `model/provider scores` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Decision explanations** | Expose a focused Livewire 4 component and namespaced Blade default view for `decision explanations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drift** | Expose a focused Livewire 4 component and namespaced Blade default view for `drift` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Review quality** | Expose a focused Livewire 4 component and namespaced Blade default view for `review quality` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Chargeback feedback** | Expose a focused Livewire 4 component and namespaced Blade default view for `chargeback feedback` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Risk features**
+- **Model/provider scores**
+- **Decision explanations**
+- **Drift**
+- **Review quality**
+- **Chargeback feedback**
 
 ### Observed domain and transport source evidence
 

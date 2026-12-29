@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Applications:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Referencing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deposits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Agreements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Move-in/out:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Renewals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Rent changes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Notices:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Applications`, `Referencing`, `Deposits`, `Agreements`, `Move-in/out`, `Renewals`, `Rent changes`, `Notices`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `applications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `referencing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deposits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `agreements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `move-in-out`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `renewals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `rent-changes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `notices`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-real-estate-lettings-filament`](https://github.com/liberusoftware/module-real-estate-lettings-filament) (`liberusoftware/real-estate-lettings-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/real-estate-lettings.md) · [API plan](../api/real-estate-lettings.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Applications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `applications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Referencing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `referencing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deposits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deposits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Agreements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `agreements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Move-in/out** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `move-in/out`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Renewals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `renewals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Rent changes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `rent changes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Notices** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `notices`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Applications**
+- **Referencing**
+- **Deposits**
+- **Agreements**
+- **Move-in/out**
+- **Renewals**
+- **Rent changes**
+- **Notices**
 
 ### Observed domain and transport source evidence
 

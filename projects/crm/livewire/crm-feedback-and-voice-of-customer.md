@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **CSAT:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **NPS:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **CES:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Custom surveys:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sampling:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Delivery:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Responses:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Text analysis:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Alerts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Close-the-loop cases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Trend reporting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `CSAT`, `NPS`, `CES`, `Custom surveys`, `Sampling`, `Delivery`, `Responses`, `Text analysis`, `Alerts`, `Close-the-loop cases`, `Trend reporting`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `csat`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `nps`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ces`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `custom-surveys`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sampling`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `delivery`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `responses`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `text-analysis`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `alerts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `close-the-loop-cases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `trend-reporting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-feedback-and-voice-of-customer.md) · [API plan](../api/crm-feedback-and-voice-of-customer.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **CSAT** | Expose a focused Livewire 4 component and namespaced Blade default view for `csat` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **NPS** | Expose a focused Livewire 4 component and namespaced Blade default view for `nps` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **CES** | Expose a focused Livewire 4 component and namespaced Blade default view for `ces` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Custom surveys** | Expose a focused Livewire 4 component and namespaced Blade default view for `custom surveys` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sampling** | Expose a focused Livewire 4 component and namespaced Blade default view for `sampling` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Delivery** | Expose a focused Livewire 4 component and namespaced Blade default view for `delivery` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Responses** | Expose a focused Livewire 4 component and namespaced Blade default view for `responses` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Text analysis** | Expose a focused Livewire 4 component and namespaced Blade default view for `text analysis` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Alerts** | Expose a focused Livewire 4 component and namespaced Blade default view for `alerts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Close-the-loop cases** | Expose a focused Livewire 4 component and namespaced Blade default view for `close-the-loop cases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Trend reporting** | Expose a focused Livewire 4 component and namespaced Blade default view for `trend reporting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **CSAT**
+- **NPS**
+- **CES**
+- **Custom surveys**
+- **Sampling**
+- **Delivery**
+- **Responses**
+- **Text analysis**
+- **Alerts**
+- **Close-the-loop cases**
+- **Trend reporting**
 
 ### Observed domain and transport source evidence
 

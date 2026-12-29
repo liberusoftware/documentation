@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Topics:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Objections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Competitors:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Talk ratios:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Questions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Outcomes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Coaching moments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Quality scorecards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Trend comparison:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Topics`, `Objections`, `Competitors`, `Talk ratios`, `Questions`, `Outcomes`, `Coaching moments`, `Quality scorecards`, `Trend comparison`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `topics`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `objections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `competitors`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `talk-ratios`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `questions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `outcomes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `coaching-moments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `quality-scorecards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `trend-comparison`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-conversation-analytics.md) · [API plan](../api/crm-conversation-analytics.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Topics** | Expose a focused Livewire 4 component and namespaced Blade default view for `topics` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Objections** | Expose a focused Livewire 4 component and namespaced Blade default view for `objections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Competitors** | Expose a focused Livewire 4 component and namespaced Blade default view for `competitors` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Talk ratios** | Expose a focused Livewire 4 component and namespaced Blade default view for `talk ratios` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Questions** | Expose a focused Livewire 4 component and namespaced Blade default view for `questions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Outcomes** | Expose a focused Livewire 4 component and namespaced Blade default view for `outcomes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Coaching moments** | Expose a focused Livewire 4 component and namespaced Blade default view for `coaching moments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Quality scorecards** | Expose a focused Livewire 4 component and namespaced Blade default view for `quality scorecards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Trend comparison** | Expose a focused Livewire 4 component and namespaced Blade default view for `trend comparison` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Topics**
+- **Objections**
+- **Competitors**
+- **Talk ratios**
+- **Questions**
+- **Outcomes**
+- **Coaching moments**
+- **Quality scorecards**
+- **Trend comparison**
 
 ### Observed domain and transport source evidence
 

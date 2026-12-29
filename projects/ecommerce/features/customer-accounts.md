@@ -94,19 +94,17 @@ The Customer Accounts module owns Registration/guest conversion, order history, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Registration/guest conversion** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `registration/guest conversion`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Order history** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `order history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Returns** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `returns`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Saved carts/lists** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `saved carts/lists`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payment-method references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payment-method references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Preferences** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `preferences`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Privacy requests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `privacy requests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Registration/guest conversion**
+- **Order history**
+- **Returns**
+- **Saved carts/lists**
+- **Payment-method references**
+- **Preferences**
+- **Privacy requests**
 
 ### Technology delivery matrix
 

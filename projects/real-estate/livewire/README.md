@@ -8,7 +8,7 @@ Each file defines the optional Livewire 4 presentation package for exactly one m
 
 | Module document | Source/target reference | Related plans |
 | --- | --- | --- |
-| [.graphify source index reference](.graphify.md) | [Target/source map](../SOURCE-MAPPING.md#.graphify) | [core](../core/.graphify.md) · [api](../api/.graphify.md) · [nextjs](../nextjs/.graphify.md) |
+| [.graphify source index reference](.graphify.md) | [Target/source map](../SOURCE-MAPPING.md) | [core](../core/.graphify.md) · [api](../api/.graphify.md) · [nextjs](../nextjs/.graphify.md) |
 | [Activity Comments Livewire](activity-comments.md) | [liberusoftware/activity-comments-livewire](../../../modules/source/liberusoftware--activity-comments-livewire.md) | [core](../core/activity-comments.md) · [api](../api/activity-comments.md) · [nextjs](../nextjs/activity-comments.md) |
 | [Analytics Core Livewire](analytics-core.md) | [liberusoftware/analytics-core-livewire](../../../modules/source/liberusoftware--analytics-core-livewire.md) | [core](../core/analytics-core.md) · [api](../api/analytics-core.md) · [nextjs](../nextjs/analytics-core.md) |
 | [Analytics Google Livewire](analytics-google.md) | [liberusoftware/analytics-google-livewire](../../../modules/source/liberusoftware--analytics-google-livewire.md) | [core](../core/analytics-google.md) · [api](../api/analytics-google.md) · [nextjs](../nextjs/analytics-google.md) |

@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Authoring checks for headings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tables:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Alternatives:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contrast metadata:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Language:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Captions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Authoring checks for headings`, `Links`, `Tables`, `Alternatives`, `Contrast metadata`, `Language`, `Captions`, `Exceptions`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `authoring-checks-for-headings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tables`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `alternatives`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contrast-metadata`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `language`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `captions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-accessibility-assistant-filament`](https://github.com/liberusoftware/module-cms-accessibility-assistant-filament) (`liberusoftware/cms-accessibility-assistant-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accessibility-assistant.md) · [API plan](../api/accessibility-assistant.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Authoring checks for headings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `authoring checks for headings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tables** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tables`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Alternatives** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `alternatives`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contrast metadata** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contrast metadata`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Language** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `language`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Captions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `captions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Authoring checks for headings**
+- **Links**
+- **Tables**
+- **Alternatives**
+- **Contrast metadata**
+- **Language**
+- **Captions**
+- **Exceptions**
 
 ### Observed domain and transport source evidence
 

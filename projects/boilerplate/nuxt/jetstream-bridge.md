@@ -31,16 +31,15 @@ The package is optional and installable independently. Applications may omit it,
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/jetstream-bridge.md)) |
 | Capability Nuxt module skeleton | [`module-jetstream-bridge-nuxt`](https://github.com/liberusoftware/module-jetstream-bridge-nuxt) (`@liberusoftware/module-jetstream-bridge-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Jetstream-compatible profile** | Expose composable and Vue 3 component for `jetstream-compatible profile` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/jetstream-bridge.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Security** | Expose composable and Vue 3 component for `security` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/jetstream-bridge.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Team** | Expose composable and Vue 3 component for `team` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/jetstream-bridge.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Token** | Expose composable and Vue 3 component for `token` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/jetstream-bridge.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Session** | Expose composable and Vue 3 component for `session` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/jetstream-bridge.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Account-deletion action contracts** | Expose composable and Vue 3 component for `account-deletion action contracts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/jetstream-bridge.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Jetstream-compatible profile**
+- **Security**
+- **Team**
+- **Token**
+- **Session**
+- **Account-deletion action contracts**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Search:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hashtags:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Trends:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recommendations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Directories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Privacy-aware indexing:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Search`, `Hashtags`, `Trends`, `Recommendations`, `Directories`, `Privacy-aware indexing`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `search`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hashtags`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `trends`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recommendations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `directories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `privacy-aware-indexing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-social-network-discovery-filament`](https://github.com/liberusoftware/module-social-network-discovery-filament) (`liberusoftware/social-network-discovery-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/social-network-discovery.md) · [API plan](../api/social-network-discovery.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Search** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `search`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hashtags** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hashtags`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Trends** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trends`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recommendations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recommendations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Directories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `directories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Privacy-aware indexing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `privacy-aware indexing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Search**
+- **Hashtags**
+- **Trends**
+- **Recommendations**
+- **Directories**
+- **Privacy-aware indexing**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Owners/stewards:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Policy labels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Review cycles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Retention:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Legal hold:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sensitive-content classification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Compliance evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Owners/stewards`, `Policy labels`, `Review cycles`, `Retention`, `Legal hold`, `Sensitive-content classification`, `Compliance evidence`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `owners-stewards`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `policy-labels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `review-cycles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `retention`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `legal-hold`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sensitive-content-classification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `compliance-evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-content-governance.md) · [API plan](../api/cms-content-governance.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Owners/stewards** | Expose a focused Livewire 4 component and namespaced Blade default view for `owners/stewards` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Policy labels** | Expose a focused Livewire 4 component and namespaced Blade default view for `policy labels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Review cycles** | Expose a focused Livewire 4 component and namespaced Blade default view for `review cycles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Retention** | Expose a focused Livewire 4 component and namespaced Blade default view for `retention` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Legal hold** | Expose a focused Livewire 4 component and namespaced Blade default view for `legal hold` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sensitive-content classification** | Expose a focused Livewire 4 component and namespaced Blade default view for `sensitive-content classification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Compliance evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `compliance evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Owners/stewards**
+- **Policy labels**
+- **Review cycles**
+- **Retention**
+- **Legal hold**
+- **Sensitive-content classification**
+- **Compliance evidence**
 
 ### Observed domain and transport source evidence
 

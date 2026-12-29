@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Manual/rule/model recommendations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Related/up-sell/cross-sell:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recently viewed:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Popularity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Context:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exclusions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Explanation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Manual/rule/model recommendations`, `Related/up-sell/cross-sell`, `Recently viewed`, `Popularity`, `Context`, `Exclusions`, `Explanation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `manual-rule-model-recommendations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `related-up-sell-cross-sell`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recently-viewed`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `popularity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `context`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exclusions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `explanation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-recommendations-filament`](https://github.com/liberusoftware/module-ecommerce-recommendations-filament) (`liberusoftware/ecommerce-recommendations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/recommendations.md) · [API plan](../api/recommendations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Manual/rule/model recommendations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `manual/rule/model recommendations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Related/up-sell/cross-sell** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `related/up-sell/cross-sell`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recently viewed** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recently viewed`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Popularity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `popularity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Context** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `context`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exclusions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exclusions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Explanation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `explanation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Manual/rule/model recommendations**
+- **Related/up-sell/cross-sell**
+- **Recently viewed**
+- **Popularity**
+- **Context**
+- **Exclusions**
+- **Explanation**
 
 ### Observed domain and transport source evidence
 

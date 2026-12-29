@@ -87,18 +87,16 @@ The Integrations module owns integrations domain behavior. It is the authoritati
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Provider credentials** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `provider credentials`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Capabilities** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `capabilities`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **OAuth callbacks** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `oauth callbacks`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Secret rotation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `secret rotation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Connection tests** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `connection tests`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sync** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sync`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Provider credentials**
+- **Capabilities**
+- **OAuth callbacks**
+- **Secret rotation**
+- **Connection tests**
+- **Sync**
 
 ### Technology delivery matrix
 

@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **In-stock/backorder/preorder policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Safety stock:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Lead times:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Incoming supply:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sellable-to-promise:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Channel buffers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Availability messages:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `In-stock/backorder/preorder policy`, `Safety stock`, `Lead times`, `Incoming supply`, `Sellable-to-promise`, `Channel buffers`, `Availability messages`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `in-stock-backorder-preorder-policy`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `safety-stock`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `lead-times`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `incoming-supply`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `sellable-to-promise`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `channel-buffers`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `availability-messages`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-availability-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-availability-vue-inertia) (`@liberusoftware/module-ecommerce-availability-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/availability.md) · [Core plan](../core/availability.md) · [API plan](../api/availability.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **In-stock/backorder/preorder policy** | Render `in-stock/backorder/preorder policy` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Safety stock** | Render `safety stock` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Lead times** | Render `lead times` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Incoming supply** | Render `incoming supply` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Sellable-to-promise** | Render `sellable-to-promise` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Channel buffers** | Render `channel buffers` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Availability messages** | Render `availability messages` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **In-stock/backorder/preorder policy**
+- **Safety stock**
+- **Lead times**
+- **Incoming supply**
+- **Sellable-to-promise**
+- **Channel buffers**
+- **Availability messages**
 
 ### Observed domain and transport source evidence
 

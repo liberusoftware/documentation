@@ -86,17 +86,15 @@ The Localization Contracts module owns localization contracts domain behavior. I
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Translation provider interface contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `translation provider interface contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locale and language-pair value objects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locale and language-pair value objects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Segment translation request and result DTOs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `segment translation request and result dtos`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fallback and quota error contracts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fallback and quota error contracts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Catalog synchronization metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `catalog synchronization metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Translation provider interface contracts**
+- **Locale and language-pair value objects**
+- **Segment translation request and result DTOs**
+- **Fallback and quota error contracts**
+- **Catalog synchronization metadata**
 
 ### Technology delivery matrix
 

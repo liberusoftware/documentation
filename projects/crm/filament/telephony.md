@@ -18,19 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Numbers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Caller ID:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **IVR:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Queues:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Business hours:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Skills:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recording:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Voicemail:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Transfers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Dispositions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Click-to-call:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Call logging:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Numbers`, `Caller ID`, `IVR`, `Queues`, `Business hours`, `Skills`, `Recording`, `Voicemail`, `Transfers`, `Dispositions`, `Click-to-call`, `Call logging`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -41,19 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `numbers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `caller-id`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ivr`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `queues`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `business-hours`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `skills`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recording`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `voicemail`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `transfers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `dispositions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `click-to-call`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `call-logging`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -76,23 +52,22 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-telephony-filament`](https://github.com/liberusoftware/module-crm-telephony-filament) (`liberusoftware/crm-telephony-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/telephony.md) · [API plan](../api/telephony.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Numbers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `numbers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Caller ID** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `caller id`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **IVR** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ivr`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Business hours** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `business hours`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Skills** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `skills`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recording** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recording`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Voicemail** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `voicemail`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Transfers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Dispositions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `dispositions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Click-to-call** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `click-to-call`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Call logging** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `call logging`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Numbers**
+- **Caller ID**
+- **IVR**
+- **Queues**
+- **Business hours**
+- **Skills**
+- **Recording**
+- **Voicemail**
+- **Transfers**
+- **Dispositions**
+- **Click-to-call**
+- **Call logging**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

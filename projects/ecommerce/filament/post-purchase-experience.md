@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Branded status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Instructions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Documents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Product registration:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review/referral prompts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Support links:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Relevant recommendations:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Branded status`, `Instructions`, `Documents`, `Product registration`, `Review/referral prompts`, `Support links`, `Relevant recommendations`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `branded-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `instructions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `product-registration`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review-referral-prompts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `support-links`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `relevant-recommendations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-post-purchase-experience-filament`](https://github.com/liberusoftware/module-ecommerce-post-purchase-experience-filament) (`liberusoftware/ecommerce-post-purchase-experience-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/post-purchase-experience.md) · [API plan](../api/post-purchase-experience.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Branded status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `branded status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Instructions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `instructions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Product registration** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `product registration`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review/referral prompts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review/referral prompts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Support links** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `support links`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Relevant recommendations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `relevant recommendations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Branded status**
+- **Instructions**
+- **Documents**
+- **Product registration**
+- **Review/referral prompts**
+- **Support links**
+- **Relevant recommendations**
 
 ### Observed domain and transport source evidence
 

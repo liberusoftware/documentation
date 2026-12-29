@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Immutable revisions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Autosave:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compare:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Restore:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Branching:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attribution:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retention:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Published-versus-working copies:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Immutable revisions`, `Autosave`, `Compare`, `Restore`, `Branching`, `Attribution`, `Retention`, `Published-versus-working copies`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `immutable-revisions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `autosave`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compare`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `restore`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `branching`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attribution`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `published-versus-working-copies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/revisions.md)) |
 | Capability Nuxt module skeleton | [`module-cms-revisions-nuxt`](https://github.com/liberusoftware/module-cms-revisions-nuxt) (`@liberusoftware/module-cms-revisions-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Immutable revisions** | Expose composable and Vue 3 component for `immutable revisions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Autosave** | Expose composable and Vue 3 component for `autosave` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Compare** | Expose composable and Vue 3 component for `compare` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Restore** | Expose composable and Vue 3 component for `restore` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Branching** | Expose composable and Vue 3 component for `branching` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Attribution** | Expose composable and Vue 3 component for `attribution` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Retention** | Expose composable and Vue 3 component for `retention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Published-versus-working copies** | Expose composable and Vue 3 component for `published-versus-working copies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/revisions.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Immutable revisions**
+- **Autosave**
+- **Compare**
+- **Restore**
+- **Branching**
+- **Attribution**
+- **Retention**
+- **Published-versus-working copies**
 
 ### Observed domain and transport source evidence
 

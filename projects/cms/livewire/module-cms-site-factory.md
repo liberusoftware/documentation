@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Site templates/recipes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provisioning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Domain verification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Initial content/configuration:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cloning:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Suspension:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Archival:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Teardown:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Site templates/recipes`, `Provisioning`, `Domain verification`, `Initial content/configuration`, `Cloning`, `Suspension`, `Archival`, `Teardown`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `site-templates-recipes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provisioning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `domain-verification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `initial-content-configuration`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cloning`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `suspension`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `archival`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `teardown`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/module-cms-site-factory.md) · [API plan](../api/module-cms-site-factory.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Site templates/recipes** | Expose a focused Livewire 4 component and namespaced Blade default view for `site templates/recipes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provisioning** | Expose a focused Livewire 4 component and namespaced Blade default view for `provisioning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Domain verification** | Expose a focused Livewire 4 component and namespaced Blade default view for `domain verification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Initial content/configuration** | Expose a focused Livewire 4 component and namespaced Blade default view for `initial content/configuration` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cloning** | Expose a focused Livewire 4 component and namespaced Blade default view for `cloning` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Suspension** | Expose a focused Livewire 4 component and namespaced Blade default view for `suspension` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Archival** | Expose a focused Livewire 4 component and namespaced Blade default view for `archival` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Teardown** | Expose a focused Livewire 4 component and namespaced Blade default view for `teardown` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Site templates/recipes**
+- **Provisioning**
+- **Domain verification**
+- **Initial content/configuration**
+- **Cloning**
+- **Suspension**
+- **Archival**
+- **Teardown**
 
 ### Observed domain and transport source evidence
 

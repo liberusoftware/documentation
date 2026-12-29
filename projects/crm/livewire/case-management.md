@@ -18,17 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Tickets/cases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Types:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pipelines:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Statuses:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Priorities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Ownership:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Parent/child cases:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Related assets/orders:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Entitlements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Escalation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Audit:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Tickets/cases`, `Types`, `Pipelines`, `Statuses`, `Priorities`, `Ownership`, `Parent/child cases`, `Related assets/orders`, `Entitlements`, `Escalation`, `Audit`.
 
 ## 3. Livewire 4 implementation
 
@@ -39,17 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `tickets-cases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `types`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pipelines`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `statuses`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `priorities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `ownership`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `parent-child-cases`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `related-assets-orders`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `entitlements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `escalation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `audit`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -72,21 +52,20 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/case-management.md) · [API plan](../api/case-management.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Tickets/cases** | Expose a focused Livewire 4 component and namespaced Blade default view for `tickets/cases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Types** | Expose a focused Livewire 4 component and namespaced Blade default view for `types` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pipelines** | Expose a focused Livewire 4 component and namespaced Blade default view for `pipelines` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Statuses** | Expose a focused Livewire 4 component and namespaced Blade default view for `statuses` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Priorities** | Expose a focused Livewire 4 component and namespaced Blade default view for `priorities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Ownership** | Expose a focused Livewire 4 component and namespaced Blade default view for `ownership` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Parent/child cases** | Expose a focused Livewire 4 component and namespaced Blade default view for `parent/child cases` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Related assets/orders** | Expose a focused Livewire 4 component and namespaced Blade default view for `related assets/orders` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Entitlements** | Expose a focused Livewire 4 component and namespaced Blade default view for `entitlements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Escalation** | Expose a focused Livewire 4 component and namespaced Blade default view for `escalation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Audit** | Expose a focused Livewire 4 component and namespaced Blade default view for `audit` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Tickets/cases**
+- **Types**
+- **Pipelines**
+- **Statuses**
+- **Priorities**
+- **Ownership**
+- **Parent/child cases**
+- **Related assets/orders**
+- **Entitlements**
+- **Escalation**
+- **Audit**
 
 ### Observed domain and transport source evidence
 

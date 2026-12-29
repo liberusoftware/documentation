@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Cutoffs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Processing/transit calendars:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Capacity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Inventory/source selection:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Postcode coverage:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Promise dates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recalculation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Cutoffs`, `Processing/transit calendars`, `Capacity`, `Inventory/source selection`, `Postcode coverage`, `Promise dates`, `Recalculation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `cutoffs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `processing-transit-calendars`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `capacity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `inventory-source-selection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `postcode-coverage`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `promise-dates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recalculation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-delivery-promises-filament`](https://github.com/liberusoftware/module-ecommerce-delivery-promises-filament) (`liberusoftware/ecommerce-delivery-promises-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/delivery-promises.md) · [API plan](../api/delivery-promises.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Cutoffs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cutoffs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Processing/transit calendars** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `processing/transit calendars`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Capacity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `capacity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Inventory/source selection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `inventory/source selection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Postcode coverage** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `postcode coverage`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Promise dates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `promise dates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recalculation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recalculation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Cutoffs**
+- **Processing/transit calendars**
+- **Capacity**
+- **Inventory/source selection**
+- **Postcode coverage**
+- **Promise dates**
+- **Recalculation**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Undeposited funds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Grouped deposits:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payment-provider clearing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Fees:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Payouts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Timing differences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Undeposited funds`, `Grouped deposits`, `Payment-provider clearing`, `Fees`, `Payouts`, `Timing differences`, `Reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `undeposited-funds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `grouped-deposits`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payment-provider-clearing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `fees`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `payouts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `timing-differences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-deposits-and-clearing.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-deposits-and-clearing-nuxt`](https://github.com/liberusoftware/module-accounting-deposits-and-clearing-nuxt) (`@liberusoftware/module-accounting-deposits-and-clearing-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Undeposited funds** | Expose composable and Vue 3 component for `undeposited funds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-deposits-and-clearing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Grouped deposits** | Expose composable and Vue 3 component for `grouped deposits` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-deposits-and-clearing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Payment-provider clearing** | Expose composable and Vue 3 component for `payment-provider clearing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-deposits-and-clearing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Fees** | Expose composable and Vue 3 component for `fees` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-deposits-and-clearing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Payouts** | Expose composable and Vue 3 component for `payouts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-deposits-and-clearing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Timing differences** | Expose composable and Vue 3 component for `timing differences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-deposits-and-clearing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Reconciliation** | Expose composable and Vue 3 component for `reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-deposits-and-clearing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Undeposited funds**
+- **Grouped deposits**
+- **Payment-provider clearing**
+- **Fees**
+- **Payouts**
+- **Timing differences**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

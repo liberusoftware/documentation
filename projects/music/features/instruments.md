@@ -40,18 +40,16 @@ See the [core plan](../core/instruments.md), [API plan](../api/instruments.md) a
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Built-in synth** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `built-in synth`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drum machine** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drum machine`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sampler** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sampler`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Multisamples** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `multisamples`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Voice allocation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `voice allocation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Portable instrument presets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `portable instrument presets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Built-in synth**
+- **Drum machine**
+- **Sampler**
+- **Multisamples**
+- **Voice allocation**
+- **Portable instrument presets**
 
 ### Technology delivery matrix
 

@@ -18,11 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Brand/domain/email/application settings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Theme selection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Custom client experience:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider abstraction:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Safe platform attribution policy:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Brand/domain/email/application settings`, `Theme selection`, `Custom client experience`, `Provider abstraction`, `Safe platform attribution policy`.
 
 ## 3. Nuxt 4 implementation
 
@@ -33,11 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `brand-domain-email-application-settings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `theme-selection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `custom-client-experience`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-abstraction`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `safe-platform-attribution-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -68,15 +60,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-white-label.md)) |
 | Capability Nuxt module skeleton | [`module-crm-white-label-nuxt`](https://github.com/liberusoftware/module-crm-white-label-nuxt) (`@liberusoftware/module-crm-white-label-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Brand/domain/email/application settings** | Expose composable and Vue 3 component for `brand/domain/email/application settings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-white-label.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Theme selection** | Expose composable and Vue 3 component for `theme selection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-white-label.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Custom client experience** | Expose composable and Vue 3 component for `custom client experience` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-white-label.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Provider abstraction** | Expose composable and Vue 3 component for `provider abstraction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-white-label.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Safe platform attribution policy** | Expose composable and Vue 3 component for `safe platform attribution policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-white-label.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Brand/domain/email/application settings**
+- **Theme selection**
+- **Custom client experience**
+- **Provider abstraction**
+- **Safe platform attribution policy**
 
 ### Observed domain and transport source evidence
 

@@ -22,16 +22,15 @@ Test tenant/brand isolation, field visibility, authorization, stale/empty/error/
 | Capability Filament package | [`module-planned-liberu-revenue-and-care-orchestration-40451d50-filament`](https://github.com/liberusoftware/module-planned-liberu-revenue-and-care-orchestration-40451d50-filament) (`liberusoftware/planned-liberu-revenue-and-care-orchestration-40451d50-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/revenue-and-care-orchestration.md) · [API plan](../api/revenue-and-care-orchestration.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Customer health constellation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customer health constellation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revenue-aware service recovery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revenue-aware service recovery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contact-protection ledger** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contact-protection ledger`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cross-brand consent and quiet-hour evaluation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cross-brand consent and quiet-hour evaluation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval-gated AI recommendations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval-gated ai recommendations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Mobile-ready daily queues** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `mobile-ready daily queues`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer health constellation**
+- **Revenue-aware service recovery**
+- **Contact-protection ledger**
+- **Cross-brand consent and quiet-hour evaluation**
+- **Approval-gated AI recommendations**
+- **Mobile-ready daily queues**
 
 ### Observed domain and transport source evidence
 

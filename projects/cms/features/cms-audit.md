@@ -88,19 +88,17 @@ The Cms Audit module owns cms audit domain behavior. It is the authoritative bou
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Actor** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `actor`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tenant** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tenant`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Request context** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `request context`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Material changes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `material changes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Privileged actions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `privileged actions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Retention** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `retention`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tamper evidence** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tamper evidence`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Actor**
+- **Tenant**
+- **Request context**
+- **Material changes**
+- **Privileged actions**
+- **Retention**
+- **Tamper evidence**
 
 ### Technology delivery matrix
 

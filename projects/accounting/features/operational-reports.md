@@ -100,22 +100,20 @@ The Operational Reports module owns Receivables/payables, sales/purchases, tax, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Receivables/payables** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `receivables/payables`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sales/purchases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sales/purchases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Tax** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `tax`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Bank** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Inventory** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `inventory`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Expenses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `expenses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Projects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `projects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Payroll** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `payroll`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exception reports** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exception reports`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Receivables/payables**
+- **Sales/purchases**
+- **Tax**
+- **Bank**
+- **Inventory**
+- **Assets**
+- **Expenses**
+- **Projects**
+- **Payroll**
+- **Exception reports**
 
 ### Technology delivery matrix
 

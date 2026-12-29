@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Groups/pages:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Memberships:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Roles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Feeds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Files:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Questions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Moderation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Groups/pages`, `Memberships`, `Roles`, `Rules`, `Feeds`, `Files`, `Questions`, `Moderation`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `groups-pages`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `memberships`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `roles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `feeds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `files`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `questions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `moderation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/social-network-communities.md) · [API plan](../api/social-network-communities.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Groups/pages** | Expose a focused Livewire 4 component and namespaced Blade default view for `groups/pages` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Memberships** | Expose a focused Livewire 4 component and namespaced Blade default view for `memberships` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Roles** | Expose a focused Livewire 4 component and namespaced Blade default view for `roles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Feeds** | Expose a focused Livewire 4 component and namespaced Blade default view for `feeds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Files** | Expose a focused Livewire 4 component and namespaced Blade default view for `files` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Questions** | Expose a focused Livewire 4 component and namespaced Blade default view for `questions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Moderation** | Expose a focused Livewire 4 component and namespaced Blade default view for `moderation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Groups/pages**
+- **Memberships**
+- **Roles**
+- **Rules**
+- **Feeds**
+- **Files**
+- **Questions**
+- **Moderation**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **MyMemory provider configuration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Segment translation requests:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Language-pair and locale validation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Translation response caching:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Rate limit and quota fallback handling:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Translation provenance and review diagnostics:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `MyMemory provider configuration`, `Segment translation requests`, `Language-pair and locale validation`, `Translation response caching`, `Rate limit and quota fallback handling`, `Translation provenance and review diagnostics`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `mymemory-provider-configuration`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `segment-translation-requests`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `language-pair-and-locale-validation`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `translation-response-caching`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `rate-limit-and-quota-fallback-handling`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `translation-provenance-and-review-diagnostics`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-localization-mymemory-vue-inertia`](https://github.com/liberusoftware/module-localization-mymemory-vue-inertia) (`@liberusoftware/module-localization-mymemory-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/localization-mymemory.md) · [Core plan](../core/localization-mymemory.md) · [API plan](../api/localization-mymemory.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **MyMemory provider configuration** | Render `mymemory provider configuration` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Segment translation requests** | Render `segment translation requests` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Language-pair and locale validation** | Render `language-pair and locale validation` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Translation response caching** | Render `translation response caching` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Rate limit and quota fallback handling** | Render `rate limit and quota fallback handling` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Translation provenance and review diagnostics** | Render `translation provenance and review diagnostics` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **MyMemory provider configuration**
+- **Segment translation requests**
+- **Language-pair and locale validation**
+- **Translation response caching**
+- **Rate limit and quota fallback handling**
+- **Translation provenance and review diagnostics**
 
 ### Observed domain and transport source evidence
 

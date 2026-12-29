@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Locale negotiation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Translations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pluralization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **RTL direction:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Timezone:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Localized formatting:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Locale negotiation`, `Translations`, `Pluralization`, `RTL direction`, `Timezone`, `Localized formatting`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `locale-negotiation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `translations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pluralization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `rtl-direction`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `timezone`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `localized-formatting`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-browser-game-laravel-api`](https://github.com/liberusoftware/project-browser-game-laravel-api) (or `/api/v1` parity on `project-browser-game-laravel-go` / `project-browser-game-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/localization-core.md)) |
 | Capability Nuxt module skeleton | [`module-localization-core-nuxt`](https://github.com/liberusoftware/module-localization-core-nuxt) (`@liberusoftware/module-localization-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Locale negotiation** | Expose composable and Vue 3 component for `locale negotiation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Translations** | Expose composable and Vue 3 component for `translations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Pluralization** | Expose composable and Vue 3 component for `pluralization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **RTL direction** | Expose composable and Vue 3 component for `rtl direction` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Timezone** | Expose composable and Vue 3 component for `timezone` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
-| **Localized formatting** | Expose composable and Vue 3 component for `localized formatting` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/localization-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-browser-game-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Locale negotiation**
+- **Translations**
+- **Pluralization**
+- **RTL direction**
+- **Timezone**
+- **Localized formatting**
 
 ### Observed domain and transport source evidence
 

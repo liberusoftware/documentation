@@ -92,23 +92,21 @@ The Crm Lead Capture module owns crm lead capture domain behavior. It is the aut
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Leads inbox** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `leads inbox`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Manual/import/API capture** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `manual/import/api capture`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Forms** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `forms`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Surveys** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `surveys`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **QR codes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `qr codes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Chat** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `chat`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calls** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calls`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Advertisements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `advertisements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Events** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `events`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Referrals** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `referrals`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Source metadata** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `source metadata`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Leads inbox**
+- **Manual/import/API capture**
+- **Forms**
+- **Surveys**
+- **QR codes**
+- **Chat**
+- **Calls**
+- **Advertisements**
+- **Events**
+- **Referrals**
+- **Source metadata**
 
 ### Technology delivery matrix
 

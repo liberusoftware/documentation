@@ -92,23 +92,21 @@ The Crm Learning And Courses module owns crm learning and courses domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Courses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `courses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lessons** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lessons`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Media** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `media`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cohorts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cohorts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Enrollment** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `enrollment`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Access** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `access`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Progress** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `progress`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Assessments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `assessments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Certificates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `certificates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Drip schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `drip schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Product/contract entitlements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `product/contract entitlements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Courses**
+- **Lessons**
+- **Media**
+- **Cohorts**
+- **Enrollment**
+- **Access**
+- **Progress**
+- **Assessments**
+- **Certificates**
+- **Drip schedules**
+- **Product/contract entitlements**
 
 ### Technology delivery matrix
 

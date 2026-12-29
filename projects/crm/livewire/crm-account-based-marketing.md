@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Target accounts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Tiers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Buying committees:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Intent:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Engagement rollups:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Account audiences:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Plays:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Coverage:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pipeline influence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Measurement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Target accounts`, `Tiers`, `Buying committees`, `Intent`, `Engagement rollups`, `Account audiences`, `Plays`, `Coverage`, `Pipeline influence`, `Measurement`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `target-accounts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `tiers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `buying-committees`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `intent`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `engagement-rollups`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `account-audiences`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `plays`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `coverage`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pipeline-influence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `measurement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/crm-account-based-marketing.md) · [API plan](../api/crm-account-based-marketing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Target accounts** | Expose a focused Livewire 4 component and namespaced Blade default view for `target accounts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Tiers** | Expose a focused Livewire 4 component and namespaced Blade default view for `tiers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Buying committees** | Expose a focused Livewire 4 component and namespaced Blade default view for `buying committees` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Intent** | Expose a focused Livewire 4 component and namespaced Blade default view for `intent` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Engagement rollups** | Expose a focused Livewire 4 component and namespaced Blade default view for `engagement rollups` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Account audiences** | Expose a focused Livewire 4 component and namespaced Blade default view for `account audiences` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Plays** | Expose a focused Livewire 4 component and namespaced Blade default view for `plays` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Coverage** | Expose a focused Livewire 4 component and namespaced Blade default view for `coverage` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pipeline influence** | Expose a focused Livewire 4 component and namespaced Blade default view for `pipeline influence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Measurement** | Expose a focused Livewire 4 component and namespaced Blade default view for `measurement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Target accounts**
+- **Tiers**
+- **Buying committees**
+- **Intent**
+- **Engagement rollups**
+- **Account audiences**
+- **Plays**
+- **Coverage**
+- **Pipeline influence**
+- **Measurement**
 
 ### Observed domain and transport source evidence
 

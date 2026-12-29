@@ -94,19 +94,17 @@ The Feed Management module owns Search/ad/affiliate product feeds, field mapping
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Search/ad/affiliate product feeds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `search/ad/affiliate product feeds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Field mappings** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `field mappings`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Rules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `rules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schedules** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schedules`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Destination errors** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `destination errors`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Diagnostics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `diagnostics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Search/ad/affiliate product feeds**
+- **Field mappings**
+- **Rules**
+- **Schedules**
+- **Validation**
+- **Destination errors**
+- **Diagnostics**
 
 ### Technology delivery matrix
 

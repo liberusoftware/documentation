@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Governed chat/voice agents:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approved knowledge/tools:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Qualification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Booking:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Summaries:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Live handoff:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Testing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Human-approval policy:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Governed chat/voice agents`, `Approved knowledge/tools`, `Qualification`, `Booking`, `Summaries`, `Confidence`, `Live handoff`, `Testing`, `Human-approval policy`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `governed-chat-voice-agents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approved-knowledge-tools`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qualification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `booking`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `summaries`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `live-handoff`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `testing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `human-approval-policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-ai-reception-and-conversation-filament`](https://github.com/liberusoftware/module-crm-ai-reception-and-conversation-filament) (`liberusoftware/crm-ai-reception-and-conversation-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/ai-reception-and-conversation.md) · [API plan](../api/ai-reception-and-conversation.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Governed chat/voice agents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `governed chat/voice agents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approved knowledge/tools** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approved knowledge/tools`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Qualification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qualification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Booking** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `booking`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Summaries** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `summaries`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Live handoff** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `live handoff`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Testing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `testing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Human-approval policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `human-approval policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed chat/voice agents**
+- **Approved knowledge/tools**
+- **Qualification**
+- **Booking**
+- **Summaries**
+- **Confidence**
+- **Live handoff**
+- **Testing**
+- **Human-approval policy**
 
 ### Observed domain and transport source evidence
 

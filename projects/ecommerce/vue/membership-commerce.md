@@ -18,13 +18,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ## 2. Module-specific surfaces
 
-- **Membership products:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Access grants:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Tiers:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Bundles:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Renewal references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Member pricing/content:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Portal integration:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Membership products`, `Access grants`, `Tiers`, `Bundles`, `Renewal references`, `Member pricing/content`, `Portal integration`.
 
 ## 3. Vue 3 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional Vue 3 + Inertia 3 presentation package adapts the matching domain 
 
 ### Capability mapping
 
-- `membership-products`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `access-grants`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `tiers`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `bundles`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `renewal-references`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `member-pricing-content`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
-- `portal-integration`: map the matching API query/action to a focused Vue page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability Vue Inertia module skeleton | [`module-ecommerce-membership-commerce-vue-inertia`](https://github.com/liberusoftware/module-ecommerce-membership-commerce-vue-inertia) (`@liberusoftware/module-ecommerce-membership-commerce-vue-inertia`) | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |
 | Shared Vue reuse | [Nuxt plan](../nuxt/membership-commerce.md) · [Core plan](../core/membership-commerce.md) · [API plan](../api/membership-commerce.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |
 
-### Vue 3 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Membership products** | Render `membership products` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Access grants** | Render `access grants` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Tiers** | Render `tiers` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Bundles** | Render `bundles` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Renewal references** | Render `renewal references` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Member pricing/content** | Render `member pricing/content` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
-| **Portal integration** | Render `portal integration` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Membership products**
+- **Access grants**
+- **Tiers**
+- **Bundles**
+- **Renewal references**
+- **Member pricing/content**
+- **Portal integration**
 
 ### Observed domain and transport source evidence
 

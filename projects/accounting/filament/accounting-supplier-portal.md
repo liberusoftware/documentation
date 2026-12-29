@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Profile/bank-change requests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Purchase orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Invoices:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statements:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disputes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment status:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Secure documents:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Profile/bank-change requests`, `Purchase orders`, `Invoices`, `Statements`, `Disputes`, `Payment status`, `Secure documents`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `profile-bank-change-requests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `purchase-orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `invoices`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disputes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-status`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `secure-documents`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-supplier-portal-filament`](https://github.com/liberusoftware/module-accounting-supplier-portal-filament) (`liberusoftware/accounting-supplier-portal-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-supplier-portal.md) · [API plan](../api/accounting-supplier-portal.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Profile/bank-change requests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `profile/bank-change requests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Purchase orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `purchase orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Invoices** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `invoices`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disputes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disputes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment status** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment status`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Secure documents** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `secure documents`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Profile/bank-change requests**
+- **Purchase orders**
+- **Invoices**
+- **Statements**
+- **Disputes**
+- **Payment status**
+- **Secure documents**
 
 ### Observed domain and transport source evidence
 

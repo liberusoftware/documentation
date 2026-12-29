@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Customers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contacts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sites:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Access details:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Hazards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Service windows:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Customers`, `Contacts`, `Sites`, `Locations`, `Access details`, `Hazards`, `Service windows`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `customers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contacts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sites`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `access-details`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `hazards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `service-windows`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-customers-and-sites-filament`](https://github.com/liberusoftware/module-maintenance-customers-and-sites-filament) (`liberusoftware/maintenance-customers-and-sites-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-maintenance-customers-and-sites.md) · [API plan](../api/module-maintenance-customers-and-sites.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Customers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `customers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contacts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contacts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sites** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sites`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Access details** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `access details`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Hazards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hazards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Service windows** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `service windows`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customers**
+- **Contacts**
+- **Sites**
+- **Locations**
+- **Access details**
+- **Hazards**
+- **Service windows**
 
 ### Observed domain and transport source evidence
 

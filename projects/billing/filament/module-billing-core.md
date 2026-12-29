@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Accounts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contacts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Currencies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tax profiles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sequences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Terms:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Billing settings:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Accounts`, `Contacts`, `Currencies`, `Tax profiles`, `Sequences`, `Terms`, `Billing settings`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `accounts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contacts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `currencies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tax-profiles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sequences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `terms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `billing-settings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-billing-billing-core-filament`](https://github.com/liberusoftware/module-billing-billing-core-filament) (`liberusoftware/billing-billing-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-billing-core.md) · [API plan](../api/module-billing-core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Accounts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `accounts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contacts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contacts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Currencies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `currencies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tax profiles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tax profiles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sequences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sequences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Terms** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `terms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Billing settings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `billing settings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Accounts**
+- **Contacts**
+- **Currencies**
+- **Tax profiles**
+- **Sequences**
+- **Terms**
+- **Billing settings**
 
 ### Observed domain and transport source evidence
 

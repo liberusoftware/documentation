@@ -18,16 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Provider-neutral email:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **SMS/MMS:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **WhatsApp:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Web chat:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Social messaging:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Push contracts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Health:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider selection:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Provider-neutral email`, `SMS/MMS`, `WhatsApp`, `Web chat`, `Social messaging`, `Push contracts`, `Routing`, `Templates`, `Health`, `Provider selection`.
 
 ## 3. Filament 5 implementation
 
@@ -38,16 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `provider-neutral-email`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sms-mms`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `whatsapp`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `web-chat`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `social-messaging`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `push-contracts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `health`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-selection`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-channel-gateway-filament`](https://github.com/liberusoftware/module-crm-channel-gateway-filament) (`liberusoftware/crm-channel-gateway-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-channel-gateway.md) · [API plan](../api/crm-channel-gateway.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Provider-neutral email** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider-neutral email`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **SMS/MMS** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sms/mms`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **WhatsApp** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `whatsapp`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Web chat** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `web chat`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Social messaging** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `social messaging`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Push contracts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `push contracts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Health** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `health`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider selection** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider selection`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider-neutral email**
+- **SMS/MMS**
+- **WhatsApp**
+- **Web chat**
+- **Social messaging**
+- **Push contracts**
+- **Routing**
+- **Templates**
+- **Health**
+- **Provider selection**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Lifecycle stages:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Fit/engagement scoring:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **MQL/PQL/SQL/service-qualified rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Qualification frameworks:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Disqualification:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Nurture:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conversion:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lifecycle stages`, `Fit/engagement scoring`, `MQL/PQL/SQL/service-qualified rules`, `Qualification frameworks`, `Disqualification`, `Nurture`, `Conversion`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `lifecycle-stages`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `fit-engagement-scoring`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `mql-pql-sql-service-qualified-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `qualification-frameworks`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `disqualification`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `nurture`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conversion`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-lead-qualification-react-inertia`](https://github.com/liberusoftware/module-crm-lead-qualification-react-inertia) (`@liberusoftware/module-crm-lead-qualification-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/lead-qualification.md) · [Core plan](../core/lead-qualification.md) · [API plan](../api/lead-qualification.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Lifecycle stages** | Render `lifecycle stages` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Fit/engagement scoring** | Render `fit/engagement scoring` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **MQL/PQL/SQL/service-qualified rules** | Render `mql/pql/sql/service-qualified rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Qualification frameworks** | Render `qualification frameworks` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Disqualification** | Render `disqualification` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Nurture** | Render `nurture` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conversion** | Render `conversion` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lifecycle stages**
+- **Fit/engagement scoring**
+- **MQL/PQL/SQL/service-qualified rules**
+- **Qualification frameworks**
+- **Disqualification**
+- **Nurture**
+- **Conversion**
 
 ### Observed domain and transport source evidence
 

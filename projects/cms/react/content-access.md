@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Per-site/type/record/field visibility:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Audience rules:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scheduled access:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Private links:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Content partitioning:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Preview authorization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Per-site/type/record/field visibility`, `Audience rules`, `Scheduled access`, `Private links`, `Content partitioning`, `Preview authorization`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `per-site-type-record-field-visibility`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `audience-rules`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scheduled-access`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `private-links`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `content-partitioning`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `preview-authorization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-content-access-react-inertia`](https://github.com/liberusoftware/module-cms-content-access-react-inertia) (`@liberusoftware/module-cms-content-access-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/content-access.md) · [Core plan](../core/content-access.md) · [API plan](../api/content-access.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Per-site/type/record/field visibility** | Render `per-site/type/record/field visibility` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Audience rules** | Render `audience rules` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scheduled access** | Render `scheduled access` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Private links** | Render `private links` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Content partitioning** | Render `content partitioning` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Preview authorization** | Render `preview authorization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Per-site/type/record/field visibility**
+- **Audience rules**
+- **Scheduled access**
+- **Private links**
+- **Content partitioning**
+- **Preview authorization**
 
 ### Observed domain and transport source evidence
 

@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Transfer:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Improvement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Revaluation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Impairment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disposal:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Sale:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Write-off:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Gain/loss:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Complete history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Transfer`, `Improvement`, `Revaluation`, `Impairment`, `Disposal`, `Sale`, `Write-off`, `Gain/loss`, `Complete history`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `transfer`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `improvement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `revaluation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `impairment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disposal`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `sale`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `write-off`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `gain-loss`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `complete-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-asset-events-filament`](https://github.com/liberusoftware/module-accounting-asset-events-filament) (`liberusoftware/accounting-asset-events-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/asset-events.md) · [API plan](../api/asset-events.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Transfer** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `transfer`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Improvement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `improvement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Revaluation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `revaluation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Impairment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `impairment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disposal** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disposal`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Sale** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sale`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Write-off** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `write-off`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Gain/loss** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `gain/loss`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Complete history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `complete history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Transfer**
+- **Improvement**
+- **Revaluation**
+- **Impairment**
+- **Disposal**
+- **Sale**
+- **Write-off**
+- **Gain/loss**
+- **Complete history**
 
 ### Observed domain and transport source evidence
 

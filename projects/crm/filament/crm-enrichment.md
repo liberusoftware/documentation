@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Company/contact firmographic:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Demographic:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Technographic:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Social:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Verification:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Change monitoring:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Confidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Field-level provenance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Company/contact firmographic`, `Demographic`, `Technographic`, `Social`, `Verification`, `Change monitoring`, `Confidence`, `Field-level provenance`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `company-contact-firmographic`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `demographic`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `technographic`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `social`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `verification`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `change-monitoring`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `confidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `field-level-provenance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-enrichment-filament`](https://github.com/liberusoftware/module-crm-enrichment-filament) (`liberusoftware/crm-enrichment-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-enrichment.md) · [API plan](../api/crm-enrichment.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Company/contact firmographic** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `company/contact firmographic`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Demographic** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `demographic`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Technographic** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `technographic`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Social** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `social`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Verification** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `verification`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Change monitoring** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `change monitoring`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Confidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `confidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Field-level provenance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `field-level provenance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Company/contact firmographic**
+- **Demographic**
+- **Technographic**
+- **Social**
+- **Verification**
+- **Change monitoring**
+- **Confidence**
+- **Field-level provenance**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

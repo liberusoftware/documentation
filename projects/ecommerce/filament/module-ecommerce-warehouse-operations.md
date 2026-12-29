@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Waves/batches:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pick paths:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Packing stations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Scans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Labels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Manifests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Exceptions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Warehouse-system adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Waves/batches`, `Pick paths`, `Packing stations`, `Scans`, `Labels`, `Manifests`, `Exceptions`, `Warehouse-system adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `waves-batches`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pick-paths`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `packing-stations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `scans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `labels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `manifests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `exceptions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `warehouse-system-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-module-ecommerce-warehouse-operations-filament`](https://github.com/liberusoftware/module-ecommerce-module-ecommerce-warehouse-operations-filament) (`liberusoftware/ecommerce-module-ecommerce-warehouse-operations-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-ecommerce-warehouse-operations.md) · [API plan](../api/module-ecommerce-warehouse-operations.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Waves/batches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `waves/batches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pick paths** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pick paths`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Packing stations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `packing stations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Scans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `scans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Labels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `labels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Manifests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `manifests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Exceptions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `exceptions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Warehouse-system adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `warehouse-system adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Waves/batches**
+- **Pick paths**
+- **Packing stations**
+- **Scans**
+- **Labels**
+- **Manifests**
+- **Exceptions**
+- **Warehouse-system adapters**
 
 ### Observed domain and transport source evidence
 

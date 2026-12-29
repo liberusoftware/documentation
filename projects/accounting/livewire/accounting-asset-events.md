@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Transfer:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Improvement:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Revaluation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Impairment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Disposal:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Sale:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Write-off:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gain/loss:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Complete history:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Transfer`, `Improvement`, `Revaluation`, `Impairment`, `Disposal`, `Sale`, `Write-off`, `Gain/loss`, `Complete history`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `transfer`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `improvement`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `revaluation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `impairment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `disposal`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sale`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `write-off`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gain-loss`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `complete-history`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-asset-events.md) · [API plan](../api/accounting-asset-events.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Transfer** | Expose a focused Livewire 4 component and namespaced Blade default view for `transfer` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Improvement** | Expose a focused Livewire 4 component and namespaced Blade default view for `improvement` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Revaluation** | Expose a focused Livewire 4 component and namespaced Blade default view for `revaluation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Impairment** | Expose a focused Livewire 4 component and namespaced Blade default view for `impairment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Disposal** | Expose a focused Livewire 4 component and namespaced Blade default view for `disposal` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Sale** | Expose a focused Livewire 4 component and namespaced Blade default view for `sale` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Write-off** | Expose a focused Livewire 4 component and namespaced Blade default view for `write-off` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gain/loss** | Expose a focused Livewire 4 component and namespaced Blade default view for `gain/loss` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Complete history** | Expose a focused Livewire 4 component and namespaced Blade default view for `complete history` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Transfer**
+- **Improvement**
+- **Revaluation**
+- **Impairment**
+- **Disposal**
+- **Sale**
+- **Write-off**
+- **Gain/loss**
+- **Complete history**
 
 ### Observed domain and transport source evidence
 

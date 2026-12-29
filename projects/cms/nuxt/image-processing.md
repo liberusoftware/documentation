@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Validation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Orientation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Crops/focal points:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Responsive variants:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Format conversion:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Quality:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Optimization:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **CDN URLs:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Validation`, `Orientation`, `Crops/focal points`, `Responsive variants`, `Format conversion`, `Quality`, `Optimization`, `CDN URLs`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `validation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `orientation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `crops-focal-points`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `responsive-variants`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `format-conversion`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `quality`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `optimization`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cdn-urls`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/image-processing.md)) |
 | Capability Nuxt module skeleton | [`module-cms-image-processing-nuxt`](https://github.com/liberusoftware/module-cms-image-processing-nuxt) (`@liberusoftware/module-cms-image-processing-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Validation** | Expose composable and Vue 3 component for `validation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Orientation** | Expose composable and Vue 3 component for `orientation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Crops/focal points** | Expose composable and Vue 3 component for `crops/focal points` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Responsive variants** | Expose composable and Vue 3 component for `responsive variants` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Format conversion** | Expose composable and Vue 3 component for `format conversion` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Quality** | Expose composable and Vue 3 component for `quality` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Optimization** | Expose composable and Vue 3 component for `optimization` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **CDN URLs** | Expose composable and Vue 3 component for `cdn urls` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/image-processing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Validation**
+- **Orientation**
+- **Crops/focal points**
+- **Responsive variants**
+- **Format conversion**
+- **Quality**
+- **Optimization**
+- **CDN URLs**
 
 ### Observed domain and transport source evidence
 

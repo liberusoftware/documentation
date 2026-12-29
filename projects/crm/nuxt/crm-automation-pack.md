@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **CRM triggers/actions/conditions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recipes:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Enrollment history:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Versioning:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Simulation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval gates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Generic Automation module adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `CRM triggers/actions/conditions`, `Recipes`, `Enrollment history`, `Versioning`, `Simulation`, `Approval gates`, `Generic Automation module adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `crm-triggers-actions-conditions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recipes`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `enrollment-history`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `versioning`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `simulation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval-gates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `generic-automation-module-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-automation-pack.md)) |
 | Capability Nuxt module skeleton | [`module-crm-automation-pack-nuxt`](https://github.com/liberusoftware/module-crm-automation-pack-nuxt) (`@liberusoftware/module-crm-automation-pack-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **CRM triggers/actions/conditions** | Expose composable and Vue 3 component for `crm triggers/actions/conditions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-automation-pack.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Recipes** | Expose composable and Vue 3 component for `recipes` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-automation-pack.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Enrollment history** | Expose composable and Vue 3 component for `enrollment history` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-automation-pack.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Versioning** | Expose composable and Vue 3 component for `versioning` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-automation-pack.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Simulation** | Expose composable and Vue 3 component for `simulation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-automation-pack.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Approval gates** | Expose composable and Vue 3 component for `approval gates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-automation-pack.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Generic Automation module adapters** | Expose composable and Vue 3 component for `generic automation module adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-automation-pack.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **CRM triggers/actions/conditions**
+- **Recipes**
+- **Enrollment history**
+- **Versioning**
+- **Simulation**
+- **Approval gates**
+- **Generic Automation module adapters**
 
 ### Observed domain and transport source evidence
 

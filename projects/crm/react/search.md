@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Permission-aware global search:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Saved views:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Filters:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Related-record search:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recents:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Suggestions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Index reconciliation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-aware global search`, `Saved views`, `Filters`, `Related-record search`, `Recents`, `Suggestions`, `Index reconciliation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `permission-aware-global-search`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `saved-views`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `filters`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `related-record-search`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recents`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `suggestions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `index-reconciliation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-search-react-inertia`](https://github.com/liberusoftware/module-search-react-inertia) (`@liberusoftware/module-search-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/search.md) · [Core plan](../core/search.md) · [API plan](../api/search.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Permission-aware global search** | Render `permission-aware global search` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Saved views** | Render `saved views` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Filters** | Render `filters` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Related-record search** | Render `related-record search` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recents** | Render `recents` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Suggestions** | Render `suggestions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Index reconciliation** | Render `index reconciliation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-aware global search**
+- **Saved views**
+- **Filters**
+- **Related-record search**
+- **Recents**
+- **Suggestions**
+- **Index reconciliation**
 
 ### Observed domain and transport source evidence
 

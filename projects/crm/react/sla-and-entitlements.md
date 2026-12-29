@@ -18,16 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Service contracts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Coverage:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Business calendars:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Response/resolution targets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Milestones:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Pauses:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Warnings:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Breaches:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Escalations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exceptions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Service contracts`, `Coverage`, `Business calendars`, `Response/resolution targets`, `Milestones`, `Pauses`, `Warnings`, `Breaches`, `Escalations`, `Exceptions`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -38,16 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `service-contracts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `coverage`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `business-calendars`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `response-resolution-targets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `milestones`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `pauses`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `warnings`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `breaches`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `escalations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exceptions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -90,20 +72,19 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-sla-and-entitlements-react-inertia`](https://github.com/liberusoftware/module-crm-sla-and-entitlements-react-inertia) (`@liberusoftware/module-crm-sla-and-entitlements-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/sla-and-entitlements.md) · [Core plan](../core/sla-and-entitlements.md) · [API plan](../api/sla-and-entitlements.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Service contracts** | Render `service contracts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Coverage** | Render `coverage` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Business calendars** | Render `business calendars` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Response/resolution targets** | Render `response/resolution targets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Milestones** | Render `milestones` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Pauses** | Render `pauses` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Warnings** | Render `warnings` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Breaches** | Render `breaches` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Escalations** | Render `escalations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exceptions** | Render `exceptions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Service contracts**
+- **Coverage**
+- **Business calendars**
+- **Response/resolution targets**
+- **Milestones**
+- **Pauses**
+- **Warnings**
+- **Breaches**
+- **Escalations**
+- **Exceptions**
 
 ### Observed domain and transport source evidence
 

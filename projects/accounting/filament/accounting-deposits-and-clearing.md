@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Undeposited funds:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Grouped deposits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment-provider clearing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payouts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Timing differences:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Undeposited funds`, `Grouped deposits`, `Payment-provider clearing`, `Fees`, `Payouts`, `Timing differences`, `Reconciliation`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `undeposited-funds`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `grouped-deposits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-provider-clearing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payouts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `timing-differences`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-deposits-and-clearing-filament`](https://github.com/liberusoftware/module-accounting-deposits-and-clearing-filament) (`liberusoftware/accounting-deposits-and-clearing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-deposits-and-clearing.md) · [API plan](../api/accounting-deposits-and-clearing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Undeposited funds** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `undeposited funds`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Grouped deposits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `grouped deposits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment-provider clearing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment-provider clearing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payouts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payouts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Timing differences** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `timing differences`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Undeposited funds**
+- **Grouped deposits**
+- **Payment-provider clearing**
+- **Fees**
+- **Payouts**
+- **Timing differences**
+- **Reconciliation**
 
 ### Observed domain and transport source evidence
 

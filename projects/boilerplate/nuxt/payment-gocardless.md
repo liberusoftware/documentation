@@ -19,11 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **GoCardless Billing Requests and Instant Bank Pay (Open Banking):** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS):** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Bank payment collection, cancellation, retry, and refunds:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **GoCardless Webhook-Signature HMAC-SHA256 verification:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Late failure, chargeback claim, and payout batch reconciliation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `GoCardless Billing Requests and Instant Bank Pay (Open Banking)`, `Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)`, `Bank payment collection, cancellation, retry, and refunds`, `GoCardless Webhook-Signature HMAC-SHA256 verification`, `Late failure, chargeback claim, and payout batch reconciliation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,11 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `gocardless-billing-requests-and-instant-bank-pay-open-banking`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `direct-debit-mandate-lifecycle-bacs-sepa-ach-pad-becs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `bank-payment-collection-cancellation-retry-and-refunds`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `gocardless-webhook-signature-hmac-sha256-verification`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `late-failure-chargeback-claim-and-payout-batch-reconciliation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -54,15 +46,14 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/payment-gocardless.md)) |
 | Capability Nuxt module skeleton | `module-payment-gocardless-nuxt` (`@liberusoftware/module-payment-gocardless-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **GoCardless Billing Requests and Instant Bank Pay (Open Banking)** | Expose composable and Vue 3 component for `gocardless billing requests and instant bank pay (open banking)` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-gocardless.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)** | Expose composable and Vue 3 component for `direct debit mandate lifecycle (bacs, sepa, ach, pad, becs)` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-gocardless.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Bank payment collection, cancellation, retry, and refunds** | Expose composable and Vue 3 component for `bank payment collection, cancellation, retry, and refunds` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-gocardless.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **GoCardless Webhook-Signature HMAC-SHA256 verification** | Expose composable and Vue 3 component for `gocardless webhook-signature hmac-sha256 verification` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-gocardless.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Late failure, chargeback claim, and payout batch reconciliation** | Expose composable and Vue 3 component for `late failure, chargeback claim, and payout batch reconciliation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/payment-gocardless.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **GoCardless Billing Requests and Instant Bank Pay (Open Banking)**
+- **Direct Debit Mandate lifecycle (Bacs, SEPA, ACH, PAD, BECS)**
+- **Bank payment collection, cancellation, retry, and refunds**
+- **GoCardless Webhook-Signature HMAC-SHA256 verification**
+- **Late failure, chargeback claim, and payout batch reconciliation**
 
 ### Observed domain and transport source evidence
 

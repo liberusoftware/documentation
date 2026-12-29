@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Consent/connections:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Institutions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Account mapping:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cursors:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Imports:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Duplicates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Pending/posted state:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Health:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Consent/connections`, `Institutions`, `Account mapping`, `Cursors`, `Imports`, `Duplicates`, `Pending/posted state`, `Health`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `consent-connections`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `institutions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `account-mapping`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cursors`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `imports`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `duplicates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pending-posted-state`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `health`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-bank-feeds-filament`](https://github.com/liberusoftware/module-accounting-bank-feeds-filament) (`liberusoftware/accounting-bank-feeds-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-bank-feeds.md) · [API plan](../api/accounting-bank-feeds.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Consent/connections** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `consent/connections`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Institutions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `institutions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Account mapping** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `account mapping`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cursors** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cursors`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Imports** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `imports`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Duplicates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `duplicates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Pending/posted state** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pending/posted state`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Health** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `health`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Consent/connections**
+- **Institutions**
+- **Account mapping**
+- **Cursors**
+- **Imports**
+- **Duplicates**
+- **Pending/posted state**
+- **Health**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

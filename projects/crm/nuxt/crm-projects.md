@@ -18,18 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Post-sale projects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Templates:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Milestones:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tasks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Dependencies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Owners:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Time:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Files:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Status:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Risks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Client visibility:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Opportunity handoff:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Post-sale projects`, `Templates`, `Milestones`, `Tasks`, `Dependencies`, `Owners`, `Time`, `Files`, `Status`, `Risks`, `Client visibility`, `Opportunity handoff`.
 
 ## 3. Nuxt 4 implementation
 
@@ -40,18 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `post-sale-projects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `templates`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `milestones`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tasks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `dependencies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `owners`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `time`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `files`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `status`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `risks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `client-visibility`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `opportunity-handoff`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -82,22 +60,21 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-projects.md)) |
 | Capability Nuxt module skeleton | [`module-crm-projects-nuxt`](https://github.com/liberusoftware/module-crm-projects-nuxt) (`@liberusoftware/module-crm-projects-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Post-sale projects** | Expose composable and Vue 3 component for `post-sale projects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Templates** | Expose composable and Vue 3 component for `templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Milestones** | Expose composable and Vue 3 component for `milestones` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Tasks** | Expose composable and Vue 3 component for `tasks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Dependencies** | Expose composable and Vue 3 component for `dependencies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Owners** | Expose composable and Vue 3 component for `owners` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Time** | Expose composable and Vue 3 component for `time` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Files** | Expose composable and Vue 3 component for `files` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Status** | Expose composable and Vue 3 component for `status` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Risks** | Expose composable and Vue 3 component for `risks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Client visibility** | Expose composable and Vue 3 component for `client visibility` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Opportunity handoff** | Expose composable and Vue 3 component for `opportunity handoff` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-projects.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Post-sale projects**
+- **Templates**
+- **Milestones**
+- **Tasks**
+- **Dependencies**
+- **Owners**
+- **Time**
+- **Files**
+- **Status**
+- **Risks**
+- **Client visibility**
+- **Opportunity handoff**
 
 ### Observed domain and transport source evidence
 

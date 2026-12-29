@@ -87,18 +87,16 @@ The Accounting Cash Collection Assistant module owns accounting cash collection 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Invoice-risk prioritization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `invoice-risk prioritization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reminder drafts/timing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reminder drafts/timing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Promise tracking** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `promise tracking`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Approval** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `approval`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Outcome feedback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `outcome feedback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Invoice-risk prioritization**
+- **Reminder drafts/timing**
+- **Promise tracking**
+- **Policy**
+- **Approval**
+- **Outcome feedback**
 
 ### Technology delivery matrix
 

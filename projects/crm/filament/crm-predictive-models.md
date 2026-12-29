@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Lead/opportunity scoring:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Churn/renewal risk:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Next action/product:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Forecast:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Routing:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Model registry:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Evaluation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Drift:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Explanations:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lead/opportunity scoring`, `Churn/renewal risk`, `Next action/product`, `Forecast`, `Routing`, `Model registry`, `Evaluation`, `Drift`, `Explanations`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `lead-opportunity-scoring`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `churn-renewal-risk`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `next-action-product`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `forecast`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `routing`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `model-registry`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `evaluation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `drift`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `explanations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-predictive-models-filament`](https://github.com/liberusoftware/module-crm-predictive-models-filament) (`liberusoftware/crm-predictive-models-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-predictive-models.md) · [API plan](../api/crm-predictive-models.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Lead/opportunity scoring** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lead/opportunity scoring`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Churn/renewal risk** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `churn/renewal risk`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Next action/product** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `next action/product`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Forecast** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `forecast`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Routing** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `routing`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Model registry** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `model registry`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Evaluation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `evaluation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Drift** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `drift`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Explanations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `explanations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lead/opportunity scoring**
+- **Churn/renewal risk**
+- **Next action/product**
+- **Forecast**
+- **Routing**
+- **Model registry**
+- **Evaluation**
+- **Drift**
+- **Explanations**
 
 ### Observed domain and transport source evidence
 

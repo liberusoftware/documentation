@@ -93,24 +93,22 @@ The Crm Service Analytics module owns crm service analytics domain behavior. It 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Volume** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `volume`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Backlog** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `backlog`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deflection** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deflection`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **First response** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `first response`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Resolution** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `resolution`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Reopen** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `reopen`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Transfer** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `transfer`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SLA** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sla`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Satisfaction** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `satisfaction`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Quality** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `quality`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Staffing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `staffing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost-to-serve** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost-to-serve`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Volume**
+- **Backlog**
+- **Deflection**
+- **First response**
+- **Resolution**
+- **Reopen**
+- **Transfer**
+- **SLA**
+- **Satisfaction**
+- **Quality**
+- **Staffing**
+- **Cost-to-serve**
 
 ### Technology delivery matrix
 

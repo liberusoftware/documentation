@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Product/category/attribute/checkout/email/document translations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Units:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Addresses:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Names:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Dates:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Right-to-left support:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Product/category/attribute/checkout/email/document translations`, `Units`, `Addresses`, `Names`, `Dates`, `Right-to-left support`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `product-category-attribute-checkout-email-document-translations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `units`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `addresses`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `names`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `dates`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `right-to-left-support`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-localization-react-inertia`](https://github.com/liberusoftware/module-ecommerce-localization-react-inertia) (`@liberusoftware/module-ecommerce-localization-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/localization.md) · [Core plan](../core/localization.md) · [API plan](../api/localization.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Product/category/attribute/checkout/email/document translations** | Render `product/category/attribute/checkout/email/document translations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Units** | Render `units` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Addresses** | Render `addresses` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Names** | Render `names` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Dates** | Render `dates` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Right-to-left support** | Render `right-to-left support` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Product/category/attribute/checkout/email/document translations**
+- **Units**
+- **Addresses**
+- **Names**
+- **Dates**
+- **Right-to-left support**
 
 ### Observed domain and transport source evidence
 

@@ -19,12 +19,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **WebAuthn registration ceremonies:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Discoverable credentials and passwordless sign-in:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cryptographic step-up authentication:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attestation and signature-counter clone detection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Passkey lifecycle, naming, and revocation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Account recovery and security audit evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `WebAuthn registration ceremonies`, `Discoverable credentials and passwordless sign-in`, `Cryptographic step-up authentication`, `Attestation and signature-counter clone detection`, `Passkey lifecycle, naming, and revocation`, `Account recovery and security audit evidence`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,12 +30,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `webauthn-registration-ceremonies`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `discoverable-credentials-and-passwordless-sign-in`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cryptographic-step-up-authentication`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attestation-and-signature-counter-clone-detection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `passkey-lifecycle-naming-and-revocation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `account-recovery-and-security-audit-evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/passkeys.md) · [API plan](../api/passkeys.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **WebAuthn registration ceremonies** | Expose a focused Livewire 4 component and namespaced Blade default view for `webauthn registration ceremonies` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Discoverable credentials and passwordless sign-in** | Expose a focused Livewire 4 component and namespaced Blade default view for `discoverable credentials and passwordless sign-in` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cryptographic step-up authentication** | Expose a focused Livewire 4 component and namespaced Blade default view for `cryptographic step-up authentication` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attestation and signature-counter clone detection** | Expose a focused Livewire 4 component and namespaced Blade default view for `attestation and signature-counter clone detection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Passkey lifecycle, naming, and revocation** | Expose a focused Livewire 4 component and namespaced Blade default view for `passkey lifecycle, naming, and revocation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Account recovery and security audit evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `account recovery and security audit evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WebAuthn registration ceremonies**
+- **Discoverable credentials and passwordless sign-in**
+- **Cryptographic step-up authentication**
+- **Attestation and signature-counter clone detection**
+- **Passkey lifecycle, naming, and revocation**
+- **Account recovery and security audit evidence**
 
 ### Observed domain and transport source evidence
 

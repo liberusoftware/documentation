@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Amazon/eBay/social-marketplace-style listings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Offers:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fees:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Orders:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Cancellations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Fulfillment:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Returns:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Provider adapters:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Amazon/eBay/social-marketplace-style listings`, `Offers`, `Fees`, `Orders`, `Cancellations`, `Fulfillment`, `Returns`, `Provider adapters`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `amazon-ebay-social-marketplace-style-listings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `offers`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fees`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `orders`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cancellations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `fulfillment`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `returns`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `provider-adapters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-marketplace-channels-filament`](https://github.com/liberusoftware/module-ecommerce-marketplace-channels-filament) (`liberusoftware/ecommerce-marketplace-channels-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/marketplace-channels.md) · [API plan](../api/marketplace-channels.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Amazon/eBay/social-marketplace-style listings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `amazon/ebay/social-marketplace-style listings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Offers** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `offers`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fees** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fees`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Orders** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `orders`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Cancellations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cancellations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Fulfillment** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `fulfillment`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Returns** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `returns`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Provider adapters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `provider adapters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Amazon/eBay/social-marketplace-style listings**
+- **Offers**
+- **Fees**
+- **Orders**
+- **Cancellations**
+- **Fulfillment**
+- **Returns**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

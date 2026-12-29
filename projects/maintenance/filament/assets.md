@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Hierarchies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Categories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Specifications:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Meters:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Warranties:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Condition:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **QR/barcodes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **History:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hierarchies`, `Categories`, `Specifications`, `Meters`, `Warranties`, `Condition`, `QR/barcodes`, `History`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `hierarchies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `categories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `specifications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `meters`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `warranties`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `condition`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qr-barcodes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-maintenance-assets-filament`](https://github.com/liberusoftware/module-maintenance-assets-filament) (`liberusoftware/maintenance-assets-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/assets.md) · [API plan](../api/assets.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Hierarchies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hierarchies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Categories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `categories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Specifications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `specifications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Meters** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `meters`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Warranties** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `warranties`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Condition** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `condition`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **QR/barcodes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qr/barcodes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **History** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hierarchies**
+- **Categories**
+- **Specifications**
+- **Meters**
+- **Warranties**
+- **Condition**
+- **QR/barcodes**
+- **History**
 
 ### Observed domain and transport source evidence
 

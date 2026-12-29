@@ -18,11 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Articles and editorial posts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Authors and contributor attribution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Series and category assignments:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scheduled publication and feeds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reading metadata and SEO:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Articles and editorial posts`, `Authors and contributor attribution`, `Series and category assignments`, `Scheduled publication and feeds`, `Reading metadata and SEO`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -33,11 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `articles-and-editorial-posts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `authors-and-contributor-attribution`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `series-and-category-assignments`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scheduled-publication-and-feeds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reading-metadata-and-seo`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -80,15 +72,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-cms-posts-react-inertia`](https://github.com/liberusoftware/module-cms-posts-react-inertia) (`@liberusoftware/module-cms-posts-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/cms-posts.md) · [Core plan](../core/cms-posts.md) · [API plan](../api/cms-posts.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Articles and editorial posts** | Render `articles and editorial posts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Authors and contributor attribution** | Render `authors and contributor attribution` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Series and category assignments** | Render `series and category assignments` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scheduled publication and feeds** | Render `scheduled publication and feeds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reading metadata and SEO** | Render `reading metadata and seo` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Articles and editorial posts**
+- **Authors and contributor attribution**
+- **Series and category assignments**
+- **Scheduled publication and feeds**
+- **Reading metadata and SEO**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Definitions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Inventory:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Equipment:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Durability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Binding:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Containers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Stack rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provenance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Definitions`, `Inventory`, `Equipment`, `Durability`, `Binding`, `Containers`, `Stack rules`, `Provenance`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `definitions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `inventory`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `equipment`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `durability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `binding`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `containers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `stack-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provenance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/items.md) · [API plan](../api/items.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Definitions** | Expose a focused Livewire 4 component and namespaced Blade default view for `definitions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Inventory** | Expose a focused Livewire 4 component and namespaced Blade default view for `inventory` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Equipment** | Expose a focused Livewire 4 component and namespaced Blade default view for `equipment` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Durability** | Expose a focused Livewire 4 component and namespaced Blade default view for `durability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Binding** | Expose a focused Livewire 4 component and namespaced Blade default view for `binding` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Containers** | Expose a focused Livewire 4 component and namespaced Blade default view for `containers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Stack rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `stack rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provenance** | Expose a focused Livewire 4 component and namespaced Blade default view for `provenance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Definitions**
+- **Inventory**
+- **Equipment**
+- **Durability**
+- **Binding**
+- **Containers**
+- **Stack rules**
+- **Provenance**
 
 ### Observed domain and transport source evidence
 

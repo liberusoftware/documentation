@@ -96,20 +96,18 @@ The Dropshipping module owns Supplier/source routing, purchase references, order
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Supplier/source routing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `supplier/source routing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Purchase references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `purchase references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Order transmission** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `order transmission`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Acknowledgements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `acknowledgements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shipment sync** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shipment sync`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SLA** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sla`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Exceptions** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `exceptions`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Supplier/source routing**
+- **Purchase references**
+- **Order transmission**
+- **Acknowledgements**
+- **Shipment sync**
+- **Cost**
+- **SLA**
+- **Exceptions**
 
 ### Technology delivery matrix
 

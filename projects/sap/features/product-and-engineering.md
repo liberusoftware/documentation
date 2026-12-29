@@ -100,21 +100,19 @@ The Product and Engineering module owns Products, roadmaps, requirements, releas
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Products** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `products`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Roadmaps** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `roadmaps`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Requirements** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `requirements`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Releases** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `releases`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Licenses** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `licenses`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Repositories** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `repositories`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Issues** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `issues`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **CI/CD links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ci/cd links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Support feedback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `support feedback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Products**
+- **Roadmaps**
+- **Requirements**
+- **Releases**
+- **Licenses**
+- **Repositories**
+- **Issues**
+- **CI/CD links**
+- **Support feedback**
 
 ### Technology delivery matrix
 

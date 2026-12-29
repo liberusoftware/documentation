@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Fixed/configurable bundles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Component rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Availability:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Pricing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Inventory behavior:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Substitutions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Fulfillment decomposition:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Fixed/configurable bundles`, `Component rules`, `Availability`, `Pricing`, `Inventory behavior`, `Substitutions`, `Fulfillment decomposition`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `fixed-configurable-bundles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `component-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `availability`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `pricing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `inventory-behavior`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `substitutions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `fulfillment-decomposition`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/bundles-and-kits.md) · [API plan](../api/bundles-and-kits.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Fixed/configurable bundles** | Expose a focused Livewire 4 component and namespaced Blade default view for `fixed/configurable bundles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Component rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `component rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Availability** | Expose a focused Livewire 4 component and namespaced Blade default view for `availability` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Pricing** | Expose a focused Livewire 4 component and namespaced Blade default view for `pricing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Inventory behavior** | Expose a focused Livewire 4 component and namespaced Blade default view for `inventory behavior` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Substitutions** | Expose a focused Livewire 4 component and namespaced Blade default view for `substitutions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Fulfillment decomposition** | Expose a focused Livewire 4 component and namespaced Blade default view for `fulfillment decomposition` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Fixed/configurable bundles**
+- **Component rules**
+- **Availability**
+- **Pricing**
+- **Inventory behavior**
+- **Substitutions**
+- **Fulfillment decomposition**
 
 ### Observed domain and transport source evidence
 

@@ -18,13 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **1099-style thresholds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Classifications:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Payee validation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Forms:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Electronic filing adapters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Corrections:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Evidence:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `1099-style thresholds`, `Classifications`, `Payee validation`, `Forms`, `Electronic filing adapters`, `Corrections`, `Evidence`.
 
 ## 3. Livewire 4 implementation
 
@@ -35,13 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `1099-style-thresholds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `classifications`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `payee-validation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `forms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `electronic-filing-adapters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `corrections`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `evidence`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-contractor-reporting.md) · [API plan](../api/accounting-contractor-reporting.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **1099-style thresholds** | Expose a focused Livewire 4 component and namespaced Blade default view for `1099-style thresholds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Classifications** | Expose a focused Livewire 4 component and namespaced Blade default view for `classifications` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Payee validation** | Expose a focused Livewire 4 component and namespaced Blade default view for `payee validation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Forms** | Expose a focused Livewire 4 component and namespaced Blade default view for `forms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Electronic filing adapters** | Expose a focused Livewire 4 component and namespaced Blade default view for `electronic filing adapters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Corrections** | Expose a focused Livewire 4 component and namespaced Blade default view for `corrections` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Evidence** | Expose a focused Livewire 4 component and namespaced Blade default view for `evidence` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **1099-style thresholds**
+- **Classifications**
+- **Payee validation**
+- **Forms**
+- **Electronic filing adapters**
+- **Corrections**
+- **Evidence**
 
 ### Observed domain and transport source evidence
 

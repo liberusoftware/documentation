@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Manual/rule/model recommendations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Related/up-sell/cross-sell:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Recently viewed:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Popularity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Context:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Exclusions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Explanation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Manual/rule/model recommendations`, `Related/up-sell/cross-sell`, `Recently viewed`, `Popularity`, `Context`, `Exclusions`, `Explanation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `manual-rule-model-recommendations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `related-up-sell-cross-sell`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `recently-viewed`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `popularity`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `context`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `exclusions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `explanation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-recommendations-react-inertia`](https://github.com/liberusoftware/module-ecommerce-recommendations-react-inertia) (`@liberusoftware/module-ecommerce-recommendations-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/recommendations.md) · [Core plan](../core/recommendations.md) · [API plan](../api/recommendations.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Manual/rule/model recommendations** | Render `manual/rule/model recommendations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Related/up-sell/cross-sell** | Render `related/up-sell/cross-sell` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Recently viewed** | Render `recently viewed` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Popularity** | Render `popularity` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Context** | Render `context` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Exclusions** | Render `exclusions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Explanation** | Render `explanation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Manual/rule/model recommendations**
+- **Related/up-sell/cross-sell**
+- **Recently viewed**
+- **Popularity**
+- **Context**
+- **Exclusions**
+- **Explanation**
 
 ### Observed domain and transport source evidence
 

@@ -94,19 +94,17 @@ The Sales Orders module owns Accepted demand, allocation/fulfillment references,
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Accepted demand** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `accepted demand`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Allocation/fulfillment references** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `allocation/fulfillment references`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Deposits** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `deposits`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partial invoicing** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partial invoicing`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Status** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `status`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cancellation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cancellation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Billing/Ecommerce integration** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `billing/ecommerce integration`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Accepted demand**
+- **Allocation/fulfillment references**
+- **Deposits**
+- **Partial invoicing**
+- **Status**
+- **Cancellation**
+- **Billing/Ecommerce integration**
 
 ### Technology delivery matrix
 

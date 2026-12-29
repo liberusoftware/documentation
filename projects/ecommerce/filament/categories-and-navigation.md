@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Hierarchies:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Menus:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Landing references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Layered navigation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Permissions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Merchandising positions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Redirects:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hierarchies`, `Menus`, `Landing references`, `Layered navigation`, `Permissions`, `Merchandising positions`, `Redirects`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `hierarchies`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `menus`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `landing-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `layered-navigation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `permissions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `merchandising-positions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `redirects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-ecommerce-categories-and-navigation-filament`](https://github.com/liberusoftware/module-ecommerce-categories-and-navigation-filament) (`liberusoftware/ecommerce-categories-and-navigation-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/categories-and-navigation.md) · [API plan](../api/categories-and-navigation.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Hierarchies** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `hierarchies`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Menus** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `menus`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Landing references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `landing references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Layered navigation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `layered navigation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Permissions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `permissions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Merchandising positions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `merchandising positions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Redirects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `redirects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hierarchies**
+- **Menus**
+- **Landing references**
+- **Layered navigation**
+- **Permissions**
+- **Merchandising positions**
+- **Redirects**
 
 ### Observed domain and transport source evidence
 

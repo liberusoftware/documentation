@@ -41,19 +41,17 @@ See the [core plan](../core/recording.md), [API plan](../api/recording.md) and [
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Track arming** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `track arming`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Count-in** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `count-in`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Punch** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `punch`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Loop recording** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `loop recording`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Take lanes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `take lanes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Comp segments** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `comp segments`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Recoverable disk writes** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `recoverable disk writes`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Track arming**
+- **Count-in**
+- **Punch**
+- **Loop recording**
+- **Take lanes**
+- **Comp segments**
+- **Recoverable disk writes**
 
 ### Technology delivery matrix
 

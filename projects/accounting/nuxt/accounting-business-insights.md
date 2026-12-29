@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Trends:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ratios:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Working capital:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Profitability:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cash runway:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Anomalies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Benchmarks adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Explanations:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Trends`, `Ratios`, `Working capital`, `Profitability`, `Cash runway`, `Anomalies`, `Benchmarks adapters`, `Explanations`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `trends`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ratios`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `working-capital`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `profitability`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cash-runway`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `anomalies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `benchmarks-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `explanations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/accounting-business-insights.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-business-insights-nuxt`](https://github.com/liberusoftware/module-accounting-business-insights-nuxt) (`@liberusoftware/module-accounting-business-insights-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Trends** | Expose composable and Vue 3 component for `trends` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Ratios** | Expose composable and Vue 3 component for `ratios` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Working capital** | Expose composable and Vue 3 component for `working capital` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Profitability** | Expose composable and Vue 3 component for `profitability` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Cash runway** | Expose composable and Vue 3 component for `cash runway` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Anomalies** | Expose composable and Vue 3 component for `anomalies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Benchmarks adapters** | Expose composable and Vue 3 component for `benchmarks adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Explanations** | Expose composable and Vue 3 component for `explanations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/accounting-business-insights.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Trends**
+- **Ratios**
+- **Working capital**
+- **Profitability**
+- **Cash runway**
+- **Anomalies**
+- **Benchmarks adapters**
+- **Explanations**
 
 ### Observed domain and transport source evidence
 

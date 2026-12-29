@@ -31,17 +31,16 @@ Round-trip supported MIDI events and test note-off cleanup after stop or device 
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/midi-sequencing.md) · [API plan](../api/midi-sequencing.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Piano roll** | Expose a focused Livewire 4 component and namespaced Blade default view for `piano roll` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Drum editor** | Expose a focused Livewire 4 component and namespaced Blade default view for `drum editor` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Step entry** | Expose a focused Livewire 4 component and namespaced Blade default view for `step entry` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Controller lanes** | Expose a focused Livewire 4 component and namespaced Blade default view for `controller lanes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Note expression** | Expose a focused Livewire 4 component and namespaced Blade default view for `note expression` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **MPE** | Expose a focused Livewire 4 component and namespaced Blade default view for `mpe` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **MIDI import/export** | Expose a focused Livewire 4 component and namespaced Blade default view for `midi import/export` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Piano roll**
+- **Drum editor**
+- **Step entry**
+- **Controller lanes**
+- **Note expression**
+- **MPE**
+- **MIDI import/export**
 
 ### Observed domain and transport source evidence
 

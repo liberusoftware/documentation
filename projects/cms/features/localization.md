@@ -92,18 +92,16 @@ The Localization module owns Content/configuration/menu/taxonomy translation, lo
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Content/configuration/menu/taxonomy translation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `content/configuration/menu/taxonomy translation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Locale variants** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `locale variants`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fallback** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fallback`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Localized slugs** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `localized slugs`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Direction** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `direction`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Completeness** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `completeness`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Content/configuration/menu/taxonomy translation**
+- **Locale variants**
+- **Fallback**
+- **Localized slugs**
+- **Direction**
+- **Completeness**
 
 ### Technology delivery matrix
 

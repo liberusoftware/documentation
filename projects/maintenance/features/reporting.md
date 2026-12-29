@@ -98,21 +98,19 @@ The Reporting module owns Backlog, response, first-time fix, downtime, cost, uti
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Backlog** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `backlog`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Response** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `response`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **First-time fix** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `first-time fix`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Downtime** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `downtime`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Cost** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `cost`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Utilization** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `utilization`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Stock** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `stock`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **SLA** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sla`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Compliance metrics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `compliance metrics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Backlog**
+- **Response**
+- **First-time fix**
+- **Downtime**
+- **Cost**
+- **Utilization**
+- **Stock**
+- **SLA**
+- **Compliance metrics**
 
 ### Technology delivery matrix
 

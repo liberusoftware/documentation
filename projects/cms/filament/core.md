@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Sites:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Channels:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Content identity:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Aliases:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ownership:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Shared terminology:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Settings:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Domain events:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Sites`, `Channels`, `Content identity`, `Aliases`, `Ownership`, `Shared terminology`, `Settings`, `Domain events`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `sites`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `channels`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `content-identity`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `aliases`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ownership`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `shared-terminology`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `settings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `domain-events`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-core-filament`](https://github.com/liberusoftware/module-cms-core-filament) (`liberusoftware/cms-core-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/core.md) · [API plan](../api/core.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Sites** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `sites`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Channels** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `channels`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Content identity** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `content identity`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Aliases** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `aliases`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ownership** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ownership`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Shared terminology** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `shared terminology`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Settings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `settings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Domain events** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `domain events`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Sites**
+- **Channels**
+- **Content identity**
+- **Aliases**
+- **Ownership**
+- **Shared terminology**
+- **Settings**
+- **Domain events**
 
 ### Observed domain and transport source evidence
 

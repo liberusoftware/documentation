@@ -96,20 +96,18 @@ The Customer Data Model module owns Standard/custom objects, fields, relationshi
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Standard/custom objects** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `standard/custom objects`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Relationships** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `relationships`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Layouts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `layouts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Calculated fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `calculated fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Required-by-stage fields** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `required-by-stage fields`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Schema versioning** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `schema versioning`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Standard/custom objects**
+- **Fields**
+- **Relationships**
+- **Layouts**
+- **Validation**
+- **Calculated fields**
+- **Required-by-stage fields**
+- **Schema versioning**
 
 ### Technology delivery matrix
 

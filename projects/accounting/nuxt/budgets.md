@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Annual/rolling budgets:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Accounts/dimensions/projects:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Imports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Versions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approvals:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Phasing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Actual comparison:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Revisions:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Annual/rolling budgets`, `Accounts/dimensions/projects`, `Imports`, `Versions`, `Approvals`, `Phasing`, `Actual comparison`, `Revisions`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `annual-rolling-budgets`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `accounts-dimensions-projects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `imports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `versions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approvals`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `phasing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `actual-comparison`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `revisions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-accounting-erp-laravel-api`](https://github.com/liberusoftware/project-accounting-erp-laravel-api) (or `/api/v1` parity on `project-accounting-erp-laravel-go` / `project-accounting-erp-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/budgets.md)) |
 | Capability Nuxt module skeleton | [`module-accounting-budgets-nuxt`](https://github.com/liberusoftware/module-accounting-budgets-nuxt) (`@liberusoftware/module-accounting-budgets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Annual/rolling budgets** | Expose composable and Vue 3 component for `annual/rolling budgets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Accounts/dimensions/projects** | Expose composable and Vue 3 component for `accounts/dimensions/projects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Imports** | Expose composable and Vue 3 component for `imports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Versions** | Expose composable and Vue 3 component for `versions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Approvals** | Expose composable and Vue 3 component for `approvals` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Phasing** | Expose composable and Vue 3 component for `phasing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Actual comparison** | Expose composable and Vue 3 component for `actual comparison` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
-| **Revisions** | Expose composable and Vue 3 component for `revisions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/budgets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-accounting-erp-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Annual/rolling budgets**
+- **Accounts/dimensions/projects**
+- **Imports**
+- **Versions**
+- **Approvals**
+- **Phasing**
+- **Actual comparison**
+- **Revisions**
 
 ### Observed domain and transport source evidence
 

@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Audience/campaign/content assistance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Variations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Journey recommendations:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Brand/consent checks:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Experiments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Approval workflow:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Audience/campaign/content assistance`, `Variations`, `Journey recommendations`, `Brand/consent checks`, `Experiments`, `Approval workflow`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `audience-campaign-content-assistance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `variations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `journey-recommendations`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `brand-consent-checks`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `experiments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `approval-workflow`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-marketing-agent.md)) |
 | Capability Nuxt module skeleton | [`module-crm-marketing-agent-nuxt`](https://github.com/liberusoftware/module-crm-marketing-agent-nuxt) (`@liberusoftware/module-crm-marketing-agent-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Audience/campaign/content assistance** | Expose composable and Vue 3 component for `audience/campaign/content assistance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-marketing-agent.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Variations** | Expose composable and Vue 3 component for `variations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-marketing-agent.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Journey recommendations** | Expose composable and Vue 3 component for `journey recommendations` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-marketing-agent.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Brand/consent checks** | Expose composable and Vue 3 component for `brand/consent checks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-marketing-agent.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Experiments** | Expose composable and Vue 3 component for `experiments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-marketing-agent.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Approval workflow** | Expose composable and Vue 3 component for `approval workflow` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-marketing-agent.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Audience/campaign/content assistance**
+- **Variations**
+- **Journey recommendations**
+- **Brand/consent checks**
+- **Experiments**
+- **Approval workflow**
 
 ### Observed domain and transport source evidence
 

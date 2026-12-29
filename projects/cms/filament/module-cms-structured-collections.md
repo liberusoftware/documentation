@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Reusable records:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Directories:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **FAQs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Testimonials:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Profiles:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Locations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Datasets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Custom collection types:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Reusable records`, `Directories`, `FAQs`, `Testimonials`, `Profiles`, `Locations`, `Datasets`, `Custom collection types`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `reusable-records`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `directories`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `faqs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `testimonials`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `profiles`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `locations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `datasets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `custom-collection-types`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-structured-collections-filament`](https://github.com/liberusoftware/module-cms-structured-collections-filament) (`liberusoftware/cms-structured-collections-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/module-cms-structured-collections.md) · [API plan](../api/module-cms-structured-collections.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Reusable records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reusable records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Directories** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `directories`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **FAQs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `faqs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Testimonials** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `testimonials`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Profiles** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `profiles`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Locations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `locations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Datasets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `datasets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Custom collection types** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `custom collection types`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Reusable records**
+- **Directories**
+- **FAQs**
+- **Testimonials**
+- **Profiles**
+- **Locations**
+- **Datasets**
+- **Custom collection types**
 
 ### Observed domain and transport source evidence
 

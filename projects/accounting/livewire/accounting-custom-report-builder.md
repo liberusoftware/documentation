@@ -18,15 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Governed measures/dimensions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Filters:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Grouping:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Formulas:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Comparisons:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Layouts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Permissions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Saved variants:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Exports:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Governed measures/dimensions`, `Filters`, `Grouping`, `Formulas`, `Comparisons`, `Layouts`, `Permissions`, `Saved variants`, `Exports`.
 
 ## 3. Livewire 4 implementation
 
@@ -37,15 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `governed-measures-dimensions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `filters`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `grouping`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `formulas`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `comparisons`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `layouts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `permissions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `saved-variants`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `exports`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-custom-report-builder.md) · [API plan](../api/accounting-custom-report-builder.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Governed measures/dimensions** | Expose a focused Livewire 4 component and namespaced Blade default view for `governed measures/dimensions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Filters** | Expose a focused Livewire 4 component and namespaced Blade default view for `filters` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Grouping** | Expose a focused Livewire 4 component and namespaced Blade default view for `grouping` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Formulas** | Expose a focused Livewire 4 component and namespaced Blade default view for `formulas` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Comparisons** | Expose a focused Livewire 4 component and namespaced Blade default view for `comparisons` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Layouts** | Expose a focused Livewire 4 component and namespaced Blade default view for `layouts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Permissions** | Expose a focused Livewire 4 component and namespaced Blade default view for `permissions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Saved variants** | Expose a focused Livewire 4 component and namespaced Blade default view for `saved variants` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Exports** | Expose a focused Livewire 4 component and namespaced Blade default view for `exports` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Governed measures/dimensions**
+- **Filters**
+- **Grouping**
+- **Formulas**
+- **Comparisons**
+- **Layouts**
+- **Permissions**
+- **Saved variants**
+- **Exports**
 
 ### Observed domain and transport source evidence
 

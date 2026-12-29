@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Funds/campaigns:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **One-time/recurring gifts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Suggested/custom amount:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Donor preferences:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Receipts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Anonymity:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **CRM/accounting references:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Funds/campaigns`, `One-time/recurring gifts`, `Suggested/custom amount`, `Donor preferences`, `Receipts`, `Anonymity`, `CRM/accounting references`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `funds-campaigns`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `one-time-recurring-gifts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `suggested-custom-amount`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `donor-preferences`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `receipts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `anonymity`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `crm-accounting-references`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-donations-react-inertia`](https://github.com/liberusoftware/module-ecommerce-donations-react-inertia) (`@liberusoftware/module-ecommerce-donations-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/donations.md) · [Core plan](../core/donations.md) · [API plan](../api/donations.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Funds/campaigns** | Render `funds/campaigns` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **One-time/recurring gifts** | Render `one-time/recurring gifts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Suggested/custom amount** | Render `suggested/custom amount` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Donor preferences** | Render `donor preferences` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Receipts** | Render `receipts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Anonymity** | Render `anonymity` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **CRM/accounting references** | Render `crm/accounting references` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Funds/campaigns**
+- **One-time/recurring gifts**
+- **Suggested/custom amount**
+- **Donor preferences**
+- **Receipts**
+- **Anonymity**
+- **CRM/accounting references**
 
 ### Observed domain and transport source evidence
 

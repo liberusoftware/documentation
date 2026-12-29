@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Guided scripts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Qualification cards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Battlecards:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Onboarding content:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Required evidence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Coaching checklists:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Document/content recommendations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Usage analytics:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Guided scripts`, `Qualification cards`, `Battlecards`, `Onboarding content`, `Required evidence`, `Coaching checklists`, `Document/content recommendations`, `Usage analytics`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `guided-scripts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `qualification-cards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `battlecards`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `onboarding-content`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `required-evidence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `coaching-checklists`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `document-content-recommendations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `usage-analytics`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-playbooks-and-enablement-filament`](https://github.com/liberusoftware/module-crm-playbooks-and-enablement-filament) (`liberusoftware/crm-playbooks-and-enablement-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/playbooks-and-enablement.md) · [API plan](../api/playbooks-and-enablement.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Guided scripts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `guided scripts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Qualification cards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `qualification cards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Battlecards** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `battlecards`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Onboarding content** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `onboarding content`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Required evidence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `required evidence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Coaching checklists** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `coaching checklists`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Document/content recommendations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `document/content recommendations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Usage analytics** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `usage analytics`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Guided scripts**
+- **Qualification cards**
+- **Battlecards**
+- **Onboarding content**
+- **Required evidence**
+- **Coaching checklists**
+- **Document/content recommendations**
+- **Usage analytics**
 
 ### Observed domain and transport source evidence
 

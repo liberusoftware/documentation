@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Validation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Orientation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Crops/focal points:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Responsive variants:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Format conversion:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quality:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Optimization:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CDN URLs:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Validation`, `Orientation`, `Crops/focal points`, `Responsive variants`, `Format conversion`, `Quality`, `Optimization`, `CDN URLs`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `validation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `orientation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `crops-focal-points`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `responsive-variants`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `format-conversion`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quality`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `optimization`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cdn-urls`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-image-processing-filament`](https://github.com/liberusoftware/module-cms-image-processing-filament) (`liberusoftware/cms-image-processing-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/image-processing.md) · [API plan](../api/image-processing.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Validation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `validation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Orientation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `orientation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Crops/focal points** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `crops/focal points`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Responsive variants** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `responsive variants`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Format conversion** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `format conversion`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quality** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quality`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Optimization** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `optimization`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CDN URLs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cdn urls`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Validation**
+- **Orientation**
+- **Crops/focal points**
+- **Responsive variants**
+- **Format conversion**
+- **Quality**
+- **Optimization**
+- **CDN URLs**
 
 ### Observed domain and transport source evidence
 

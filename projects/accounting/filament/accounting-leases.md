@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Lease records:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Payment schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Right-of-use assets:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Liabilities:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Interest/depreciation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Modifications:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Disclosures (optional):** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Lease records`, `Payment schedules`, `Right-of-use assets`, `Liabilities`, `Interest/depreciation`, `Modifications`, `Disclosures (optional)`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `lease-records`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `payment-schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `right-of-use-assets`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `liabilities`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `interest-depreciation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `modifications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `disclosures-optional`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-leases-filament`](https://github.com/liberusoftware/module-accounting-leases-filament) (`liberusoftware/accounting-leases-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-leases.md) · [API plan](../api/accounting-leases.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Lease records** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `lease records`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Payment schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `payment schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Right-of-use assets** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `right-of-use assets`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Liabilities** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `liabilities`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Interest/depreciation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `interest/depreciation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Modifications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `modifications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Disclosures (optional)** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `disclosures (optional)`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Lease records**
+- **Payment schedules**
+- **Right-of-use assets**
+- **Liabilities**
+- **Interest/depreciation**
+- **Modifications**
+- **Disclosures (optional)**
 
 ### Observed domain and transport source evidence
 

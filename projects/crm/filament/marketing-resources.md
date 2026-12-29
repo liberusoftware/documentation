@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Brand kits:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reusable content blocks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Campaign files:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Templates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approvals:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Usage rights:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **CMS/media references:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Brand kits`, `Reusable content blocks`, `Campaign files`, `Templates`, `Approvals`, `Usage rights`, `CMS/media references`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `brand-kits`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reusable-content-blocks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `campaign-files`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `templates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approvals`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `usage-rights`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `cms-media-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-marketing-resources-filament`](https://github.com/liberusoftware/module-crm-marketing-resources-filament) (`liberusoftware/crm-marketing-resources-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/marketing-resources.md) · [API plan](../api/marketing-resources.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Brand kits** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `brand kits`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reusable content blocks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reusable content blocks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Campaign files** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `campaign files`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Templates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `templates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approvals** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approvals`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Usage rights** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `usage rights`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **CMS/media references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `cms/media references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Brand kits**
+- **Reusable content blocks**
+- **Campaign files**
+- **Templates**
+- **Approvals**
+- **Usage rights**
+- **CMS/media references**
 
 ### Observed domain and transport source evidence
 

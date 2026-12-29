@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Comparable attributes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Saved comparisons:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Difference highlighting:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Share links:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Channel rules:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Accessibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Comparable attributes`, `Saved comparisons`, `Difference highlighting`, `Share links`, `Channel rules`, `Accessibility`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `comparable-attributes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `saved-comparisons`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `difference-highlighting`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `share-links`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `channel-rules`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `accessibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/product-comparison.md) · [API plan](../api/product-comparison.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Comparable attributes** | Expose a focused Livewire 4 component and namespaced Blade default view for `comparable attributes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Saved comparisons** | Expose a focused Livewire 4 component and namespaced Blade default view for `saved comparisons` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Difference highlighting** | Expose a focused Livewire 4 component and namespaced Blade default view for `difference highlighting` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Share links** | Expose a focused Livewire 4 component and namespaced Blade default view for `share links` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Channel rules** | Expose a focused Livewire 4 component and namespaced Blade default view for `channel rules` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Accessibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `accessibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Comparable attributes**
+- **Saved comparisons**
+- **Difference highlighting**
+- **Share links**
+- **Channel rules**
+- **Accessibility**
 
 ### Observed domain and transport source evidence
 

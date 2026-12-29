@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Questions:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Plans:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Tasks:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Logs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Correspondence:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Negative searches:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Findings:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Questions`, `Plans`, `Tasks`, `Logs`, `Correspondence`, `Negative searches`, `Findings`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `questions`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `plans`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `tasks`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `logs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `correspondence`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `negative-searches`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `findings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-genealogy-research-filament`](https://github.com/liberusoftware/module-genealogy-research-filament) (`liberusoftware/genealogy-research-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/research.md) · [API plan](../api/research.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Questions** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `questions`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Plans** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `plans`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Tasks** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `tasks`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Logs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `logs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Correspondence** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `correspondence`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Negative searches** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `negative searches`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Findings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `findings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Questions**
+- **Plans**
+- **Tasks**
+- **Logs**
+- **Correspondence**
+- **Negative searches**
+- **Findings**
 
 ### Observed domain and transport source evidence
 

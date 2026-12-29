@@ -18,13 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Individual/team/company goals:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Activity/outcome targets:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Scorecards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Leaderboards:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Reviews:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Coaching plans:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Performance history:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Individual/team/company goals`, `Activity/outcome targets`, `Scorecards`, `Leaderboards`, `Reviews`, `Coaching plans`, `Performance history`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -35,13 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `individual-team-company-goals`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `activity-outcome-targets`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `scorecards`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `leaderboards`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `reviews`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `coaching-plans`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `performance-history`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -84,17 +72,16 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-crm-goals-and-performance-react-inertia`](https://github.com/liberusoftware/module-crm-goals-and-performance-react-inertia) (`@liberusoftware/module-crm-goals-and-performance-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/crm-goals-and-performance.md) · [Core plan](../core/crm-goals-and-performance.md) · [API plan](../api/crm-goals-and-performance.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Individual/team/company goals** | Render `individual/team/company goals` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Activity/outcome targets** | Render `activity/outcome targets` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Scorecards** | Render `scorecards` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Leaderboards** | Render `leaderboards` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Reviews** | Render `reviews` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Coaching plans** | Render `coaching plans` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Performance history** | Render `performance history` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Individual/team/company goals**
+- **Activity/outcome targets**
+- **Scorecards**
+- **Leaderboards**
+- **Reviews**
+- **Coaching plans**
+- **Performance history**
 
 ### Observed domain and transport source evidence
 

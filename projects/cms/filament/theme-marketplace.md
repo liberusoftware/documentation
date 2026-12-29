@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Theme manifests:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Compatibility:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Previews:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Licenses:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Child themes:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Installation:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Updates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Security review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Ratings:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Theme manifests`, `Compatibility`, `Previews`, `Licenses`, `Child themes`, `Installation`, `Updates`, `Security review`, `Ratings`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `theme-manifests`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `compatibility`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `previews`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `licenses`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `child-themes`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `installation`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `updates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `security-review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `ratings`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-cms-theme-marketplace-filament`](https://github.com/liberusoftware/module-cms-theme-marketplace-filament) (`liberusoftware/cms-theme-marketplace-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/theme-marketplace.md) · [API plan](../api/theme-marketplace.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Theme manifests** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `theme manifests`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Compatibility** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `compatibility`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Previews** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `previews`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Licenses** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `licenses`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Child themes** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `child themes`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Installation** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `installation`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Updates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `updates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Security review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `security review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Ratings** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `ratings`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Theme manifests**
+- **Compatibility**
+- **Previews**
+- **Licenses**
+- **Child themes**
+- **Installation**
+- **Updates**
+- **Security review**
+- **Ratings**
 
 ### Observed domain and transport source evidence
 

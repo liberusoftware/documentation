@@ -21,16 +21,15 @@ Implement the staff daily queue, health detail, guarded click-to-call, recovery 
 | Shared product API backend | [`project-liberu-official-laravel-api`](https://github.com/liberusoftware/project-liberu-official-laravel-api) (or `/api/v1` parity on `project-liberu-official-laravel-go` / `project-liberu-official-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/revenue-and-care-orchestration.md)) |
 | Capability React Native module skeleton | [`module-planned-liberu-revenue-and-care-orchestration-40451d50-react-native`](https://github.com/liberusoftware/module-planned-liberu-revenue-and-care-orchestration-40451d50-react-native) (`@liberusoftware/module-planned-liberu-revenue-and-care-orchestration-40451d50-react-native`) | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |
 
-### React Native + Expo feature and mobile screen matrix
+### Declared capability scope
 
-| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |
-| --- | --- | --- |
-| **Customer health constellation** | Progressive mobile list/detail/sheet flow for `customer health constellation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Revenue-aware service recovery** | Progressive mobile list/detail/sheet flow for `revenue-aware service recovery` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Contact-protection ledger** | Progressive mobile list/detail/sheet flow for `contact-protection ledger` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Cross-brand consent and quiet-hour evaluation** | Progressive mobile list/detail/sheet flow for `cross-brand consent and quiet-hour evaluation` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Approval-gated AI recommendations** | Progressive mobile list/detail/sheet flow for `approval-gated ai recommendations` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
-| **Mobile-ready daily queues** | Progressive mobile list/detail/sheet flow for `mobile-ready daily queues` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-liberu-official-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Customer health constellation**
+- **Revenue-aware service recovery**
+- **Contact-protection ledger**
+- **Cross-brand consent and quiet-hour evaluation**
+- **Approval-gated AI recommendations**
+- **Mobile-ready daily queues**
 
 ### Observed domain and transport source evidence
 

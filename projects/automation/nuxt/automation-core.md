@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Workflow definitions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Versions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Triggers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **State:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Runs:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Variables:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Schedules:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retries:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cancellation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Compensation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Workflow definitions`, `Versions`, `Triggers`, `State`, `Runs`, `Variables`, `Schedules`, `Retries`, `Cancellation`, `Compensation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `workflow-definitions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `versions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `triggers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `state`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `runs`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `variables`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `schedules`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retries`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cancellation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `compensation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-automation-laravel-api`](https://github.com/liberusoftware/project-automation-laravel-api) (or `/api/v1` parity on `project-automation-laravel-go` / `project-automation-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/automation-core.md)) |
 | Capability Nuxt module skeleton | [`module-automation-automation-core-nuxt`](https://github.com/liberusoftware/module-automation-automation-core-nuxt) (`@liberusoftware/module-automation-automation-core-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Workflow definitions** | Expose composable and Vue 3 component for `workflow definitions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Versions** | Expose composable and Vue 3 component for `versions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Triggers** | Expose composable and Vue 3 component for `triggers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **State** | Expose composable and Vue 3 component for `state` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Runs** | Expose composable and Vue 3 component for `runs` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Variables** | Expose composable and Vue 3 component for `variables` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Schedules** | Expose composable and Vue 3 component for `schedules` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Retries** | Expose composable and Vue 3 component for `retries` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Cancellation** | Expose composable and Vue 3 component for `cancellation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
-| **Compensation** | Expose composable and Vue 3 component for `compensation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/automation-core.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-automation-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Workflow definitions**
+- **Versions**
+- **Triggers**
+- **State**
+- **Runs**
+- **Variables**
+- **Schedules**
+- **Retries**
+- **Cancellation**
+- **Compensation**
 
 ### Observed domain and transport source evidence
 

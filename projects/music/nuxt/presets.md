@@ -31,14 +31,13 @@ Test version migration, unavailable devices and safe restoration after failed lo
 | Shared product API backend | [`project-music-daw-laravel-api`](https://github.com/liberusoftware/project-music-daw-laravel-api) (or `/api/v1` parity on `project-music-daw-laravel-go` / `project-music-daw-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/presets.md)) |
 | Capability Nuxt module skeleton | [`module-music-presets-nuxt`](https://github.com/liberusoftware/module-music-presets-nuxt) (`@liberusoftware/module-music-presets-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Versioned instrument/effect presets** | Expose composable and Vue 3 component for `versioned instrument/effect presets` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/presets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Device racks** | Expose composable and Vue 3 component for `device racks` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/presets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Macros** | Expose composable and Vue 3 component for `macros` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/presets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
-| **Reusable session templates** | Expose composable and Vue 3 component for `reusable session templates` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/presets.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-music-daw-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Versioned instrument/effect presets**
+- **Device racks**
+- **Macros**
+- **Reusable session templates**
 
 ### Observed domain and transport source evidence
 

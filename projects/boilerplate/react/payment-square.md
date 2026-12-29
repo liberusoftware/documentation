@@ -19,11 +19,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Square Payments API and Web Payments SDK tokenization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Delayed capture, CompletePayment, CancelPayment, and Refunds:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Square Cards on File and customer vaulting:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Square Terminal API and in-person POS hardware bridge:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **HMAC-SHA256 webhook verification, Disputes API, and Payouts:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Square Payments API and Web Payments SDK tokenization`, `Delayed capture, CompletePayment, CancelPayment, and Refunds`, `Square Cards on File and customer vaulting`, `Square Terminal API and in-person POS hardware bridge`, `HMAC-SHA256 webhook verification, Disputes API, and Payouts`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,11 +30,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `square-payments-api-and-web-payments-sdk-tokenization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `delayed-capture-completepayment-cancelpayment-and-refunds`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `square-cards-on-file-and-customer-vaulting`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `square-terminal-api-and-in-person-pos-hardware-bridge`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `hmac-sha256-webhook-verification-disputes-api-and-payouts`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -68,15 +60,14 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | `module-payment-square-react-inertia` (`@liberusoftware/module-payment-square-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/payment-square.md) · [Core plan](../core/payment-square.md) · [API plan](../api/payment-square.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Square Payments API and Web Payments SDK tokenization** | Render `square payments api and web payments sdk tokenization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Delayed capture, CompletePayment, CancelPayment, and Refunds** | Render `delayed capture, completepayment, cancelpayment, and refunds` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Square Cards on File and customer vaulting** | Render `square cards on file and customer vaulting` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Square Terminal API and in-person POS hardware bridge** | Render `square terminal api and in-person pos hardware bridge` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **HMAC-SHA256 webhook verification, Disputes API, and Payouts** | Render `hmac-sha256 webhook verification, disputes api, and payouts` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Square Payments API and Web Payments SDK tokenization**
+- **Delayed capture, CompletePayment, CancelPayment, and Refunds**
+- **Square Cards on File and customer vaulting**
+- **Square Terminal API and in-person POS hardware bridge**
+- **HMAC-SHA256 webhook verification, Disputes API, and Payouts**
 
 ### Observed domain and transport source evidence
 

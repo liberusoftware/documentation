@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Handles:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Bios:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Attributes:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Avatars:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Verification:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Visibility:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Blocking:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Profile lifecycle:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Handles`, `Bios`, `Attributes`, `Avatars`, `Verification`, `Visibility`, `Blocking`, `Profile lifecycle`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `handles`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `bios`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `attributes`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `avatars`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `verification`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `visibility`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `blocking`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `profile-lifecycle`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/profiles.md) · [API plan](../api/profiles.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Handles** | Expose a focused Livewire 4 component and namespaced Blade default view for `handles` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Bios** | Expose a focused Livewire 4 component and namespaced Blade default view for `bios` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Attributes** | Expose a focused Livewire 4 component and namespaced Blade default view for `attributes` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Avatars** | Expose a focused Livewire 4 component and namespaced Blade default view for `avatars` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Verification** | Expose a focused Livewire 4 component and namespaced Blade default view for `verification` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Visibility** | Expose a focused Livewire 4 component and namespaced Blade default view for `visibility` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Blocking** | Expose a focused Livewire 4 component and namespaced Blade default view for `blocking` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Profile lifecycle** | Expose a focused Livewire 4 component and namespaced Blade default view for `profile lifecycle` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Handles**
+- **Bios**
+- **Attributes**
+- **Avatars**
+- **Verification**
+- **Visibility**
+- **Blocking**
+- **Profile lifecycle**
 
 ### Observed domain and transport source evidence
 

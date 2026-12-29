@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Receipts and online payment links via payment-contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Gateway/bank references and provider provenance:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Deposits and undeposited funds clearing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Allocations and partial/overpayments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Refunds and chargeback adjustments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reconciliation with merchant settlements:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Receipts and online payment links via payment-contracts`, `Gateway/bank references and provider provenance`, `Deposits and undeposited funds clearing`, `Allocations and partial/overpayments`, `Refunds and chargeback adjustments`, `Reconciliation with merchant settlements`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `receipts-and-online-payment-links-via-payment-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `gateway-bank-references-and-provider-provenance`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `deposits-and-undeposited-funds-clearing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `allocations-and-partial-overpayments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `refunds-and-chargeback-adjustments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reconciliation-with-merchant-settlements`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/customer-payments.md) · [API plan](../api/customer-payments.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Receipts and online payment links via payment-contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `receipts and online payment links via payment-contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Gateway/bank references and provider provenance** | Expose a focused Livewire 4 component and namespaced Blade default view for `gateway/bank references and provider provenance` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Deposits and undeposited funds clearing** | Expose a focused Livewire 4 component and namespaced Blade default view for `deposits and undeposited funds clearing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Allocations and partial/overpayments** | Expose a focused Livewire 4 component and namespaced Blade default view for `allocations and partial/overpayments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Refunds and chargeback adjustments** | Expose a focused Livewire 4 component and namespaced Blade default view for `refunds and chargeback adjustments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reconciliation with merchant settlements** | Expose a focused Livewire 4 component and namespaced Blade default view for `reconciliation with merchant settlements` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Receipts and online payment links via payment-contracts**
+- **Gateway/bank references and provider provenance**
+- **Deposits and undeposited funds clearing**
+- **Allocations and partial/overpayments**
+- **Refunds and chargeback adjustments**
+- **Reconciliation with merchant settlements**
 
 ### Observed domain and transport source evidence
 

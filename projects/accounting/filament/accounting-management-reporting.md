@@ -18,14 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Report packs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Narratives:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Charts:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Review:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **PDF/spreadsheet delivery:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Archive:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Report packs`, `Narratives`, `Charts`, `Schedules`, `Review`, `Approval`, `PDF/spreadsheet delivery`, `Archive`.
 
 ## 3. Filament 5 implementation
 
@@ -36,14 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `report-packs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `narratives`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `charts`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `review`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `pdf-spreadsheet-delivery`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `archive`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-management-reporting-filament`](https://github.com/liberusoftware/module-accounting-management-reporting-filament) (`liberusoftware/accounting-management-reporting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-management-reporting.md) · [API plan](../api/accounting-management-reporting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Report packs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `report packs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Narratives** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `narratives`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Charts** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `charts`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Review** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `review`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **PDF/spreadsheet delivery** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `pdf/spreadsheet delivery`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Archive** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `archive`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Report packs**
+- **Narratives**
+- **Charts**
+- **Schedules**
+- **Review**
+- **Approval**
+- **PDF/spreadsheet delivery**
+- **Archive**
 
 ### Observed domain and transport source evidence
 

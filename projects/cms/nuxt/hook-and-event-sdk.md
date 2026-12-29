@@ -18,12 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Stable content/editor/render/admin/CLI events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Typed extension points:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Priorities:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Isolation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Diagnostics:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Deprecation:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Stable content/editor/render/admin/CLI events`, `Typed extension points`, `Priorities`, `Isolation`, `Diagnostics`, `Deprecation`.
 
 ## 3. Nuxt 4 implementation
 
@@ -34,12 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `stable-content-editor-render-admin-cli-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `typed-extension-points`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `priorities`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `isolation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `diagnostics`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `deprecation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -70,16 +60,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/hook-and-event-sdk.md)) |
 | Capability Nuxt module skeleton | [`module-cms-hook-and-event-sdk-nuxt`](https://github.com/liberusoftware/module-cms-hook-and-event-sdk-nuxt) (`@liberusoftware/module-cms-hook-and-event-sdk-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Stable content/editor/render/admin/CLI events** | Expose composable and Vue 3 component for `stable content/editor/render/admin/cli events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hook-and-event-sdk.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Typed extension points** | Expose composable and Vue 3 component for `typed extension points` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hook-and-event-sdk.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Priorities** | Expose composable and Vue 3 component for `priorities` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hook-and-event-sdk.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Isolation** | Expose composable and Vue 3 component for `isolation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hook-and-event-sdk.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Diagnostics** | Expose composable and Vue 3 component for `diagnostics` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hook-and-event-sdk.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Deprecation** | Expose composable and Vue 3 component for `deprecation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/hook-and-event-sdk.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Stable content/editor/render/admin/CLI events**
+- **Typed extension points**
+- **Priorities**
+- **Isolation**
+- **Diagnostics**
+- **Deprecation**
 
 ### Observed domain and transport source evidence
 

@@ -18,16 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Provider-neutral email:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **SMS/MMS:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **WhatsApp:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Web chat:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Social messaging:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Push contracts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Routing:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Templates:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Health:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Provider selection:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Provider-neutral email`, `SMS/MMS`, `WhatsApp`, `Web chat`, `Social messaging`, `Push contracts`, `Routing`, `Templates`, `Health`, `Provider selection`.
 
 ## 3. Livewire 4 implementation
 
@@ -38,16 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `provider-neutral-email`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `sms-mms`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `whatsapp`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `web-chat`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `social-messaging`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `push-contracts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `routing`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `templates`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `health`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `provider-selection`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -70,20 +52,19 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/channel-gateway.md) · [API plan](../api/channel-gateway.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Provider-neutral email** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider-neutral email` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **SMS/MMS** | Expose a focused Livewire 4 component and namespaced Blade default view for `sms/mms` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **WhatsApp** | Expose a focused Livewire 4 component and namespaced Blade default view for `whatsapp` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Web chat** | Expose a focused Livewire 4 component and namespaced Blade default view for `web chat` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Social messaging** | Expose a focused Livewire 4 component and namespaced Blade default view for `social messaging` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Push contracts** | Expose a focused Livewire 4 component and namespaced Blade default view for `push contracts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Routing** | Expose a focused Livewire 4 component and namespaced Blade default view for `routing` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Templates** | Expose a focused Livewire 4 component and namespaced Blade default view for `templates` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Health** | Expose a focused Livewire 4 component and namespaced Blade default view for `health` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Provider selection** | Expose a focused Livewire 4 component and namespaced Blade default view for `provider selection` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Provider-neutral email**
+- **SMS/MMS**
+- **WhatsApp**
+- **Web chat**
+- **Social messaging**
+- **Push contracts**
+- **Routing**
+- **Templates**
+- **Health**
+- **Provider selection**
 
 ### Observed domain and transport source evidence
 

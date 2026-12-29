@@ -18,11 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Branch/location dimensions or books:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Local sequences/tax:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocations:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Performance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Statutory requirements:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Branch/location dimensions or books`, `Local sequences/tax`, `Allocations`, `Performance`, `Statutory requirements`.
 
 ## 3. Filament 5 implementation
 
@@ -33,11 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `branch-location-dimensions-or-books`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `local-sequences-tax`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocations`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `performance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `statutory-requirements`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-branch-and-location-accounting-filament`](https://github.com/liberusoftware/module-accounting-branch-and-location-accounting-filament) (`liberusoftware/accounting-branch-and-location-accounting-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/branch-and-location-accounting.md) · [API plan](../api/branch-and-location-accounting.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Branch/location dimensions or books** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `branch/location dimensions or books`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Local sequences/tax** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `local sequences/tax`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocations** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocations`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Performance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `performance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Statutory requirements** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `statutory requirements`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Branch/location dimensions or books**
+- **Local sequences/tax**
+- **Allocations**
+- **Performance**
+- **Statutory requirements**
 
 ### Observed domain and transport source evidence
 

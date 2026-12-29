@@ -100,22 +100,20 @@ The Email Productivity module owns Mailbox sync, send/log, templates, snippets, 
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Mailbox sync** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `mailbox sync`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Send/log** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `send/log`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Templates** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `templates`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Snippets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `snippets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Scheduling** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `scheduling`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Open/click/reply tracking policy** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `open/click/reply tracking policy`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Shared/team inbox** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `shared/team inbox`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Signatures** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `signatures`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Sidebars** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `sidebars`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Gmail/Outlook adapters** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `gmail/outlook adapters`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Mailbox sync**
+- **Send/log**
+- **Templates**
+- **Snippets**
+- **Scheduling**
+- **Open/click/reply tracking policy**
+- **Shared/team inbox**
+- **Signatures**
+- **Sidebars**
+- **Gmail/Outlook adapters**
 
 ### Technology delivery matrix
 

@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Verified purchase:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Ratings:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Text/media reviews:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Questions/answers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Moderation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Merchant replies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Syndication:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Incentives disclosure:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reports:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Verified purchase`, `Ratings`, `Text/media reviews`, `Questions/answers`, `Moderation`, `Merchant replies`, `Syndication`, `Incentives disclosure`, `Reports`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `verified-purchase`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `ratings`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `text-media-reviews`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `questions-answers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `moderation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `merchant-replies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `syndication`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `incentives-disclosure`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/reviews-and-ratings.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-reviews-and-ratings-nuxt`](https://github.com/liberusoftware/module-ecommerce-reviews-and-ratings-nuxt) (`@liberusoftware/module-ecommerce-reviews-and-ratings-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Verified purchase** | Expose composable and Vue 3 component for `verified purchase` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Ratings** | Expose composable and Vue 3 component for `ratings` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Text/media reviews** | Expose composable and Vue 3 component for `text/media reviews` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Questions/answers** | Expose composable and Vue 3 component for `questions/answers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Moderation** | Expose composable and Vue 3 component for `moderation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Merchant replies** | Expose composable and Vue 3 component for `merchant replies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Syndication** | Expose composable and Vue 3 component for `syndication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Incentives disclosure** | Expose composable and Vue 3 component for `incentives disclosure` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Reports** | Expose composable and Vue 3 component for `reports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/reviews-and-ratings.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Verified purchase**
+- **Ratings**
+- **Text/media reviews**
+- **Questions/answers**
+- **Moderation**
+- **Merchant replies**
+- **Syndication**
+- **Incentives disclosure**
+- **Reports**
 
 ### Observed domain and transport source evidence
 

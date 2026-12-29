@@ -18,15 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Threaded comments:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Guest/member policy:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Moderation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Subscriptions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Mentions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Spam control:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Editing:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reports:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Retention:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Threaded comments`, `Guest/member policy`, `Moderation`, `Subscriptions`, `Mentions`, `Spam control`, `Editing`, `Reports`, `Retention`.
 
 ## 3. Nuxt 4 implementation
 
@@ -37,15 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `threaded-comments`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `guest-member-policy`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `moderation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `subscriptions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `mentions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `spam-control`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `editing`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reports`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `retention`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -76,19 +60,18 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-cms-laravel-api`](https://github.com/liberusoftware/project-cms-laravel-api) (or `/api/v1` parity on `project-cms-laravel-go` / `project-cms-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/cms-comments-and-discussion.md)) |
 | Capability Nuxt module skeleton | [`module-cms-comments-and-discussion-nuxt`](https://github.com/liberusoftware/module-cms-comments-and-discussion-nuxt) (`@liberusoftware/module-cms-comments-and-discussion-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Threaded comments** | Expose composable and Vue 3 component for `threaded comments` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Guest/member policy** | Expose composable and Vue 3 component for `guest/member policy` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Moderation** | Expose composable and Vue 3 component for `moderation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Subscriptions** | Expose composable and Vue 3 component for `subscriptions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Mentions** | Expose composable and Vue 3 component for `mentions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Spam control** | Expose composable and Vue 3 component for `spam control` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Editing** | Expose composable and Vue 3 component for `editing` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Reports** | Expose composable and Vue 3 component for `reports` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
-| **Retention** | Expose composable and Vue 3 component for `retention` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/cms-comments-and-discussion.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-cms-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Threaded comments**
+- **Guest/member policy**
+- **Moderation**
+- **Subscriptions**
+- **Mentions**
+- **Spam control**
+- **Editing**
+- **Reports**
+- **Retention**
 
 ### Observed domain and transport source evidence
 

@@ -19,12 +19,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **WebAuthn registration ceremonies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Discoverable credentials and passwordless sign-in:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Cryptographic step-up authentication:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Attestation and signature-counter clone detection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Passkey lifecycle, naming, and revocation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Account recovery and security audit evidence:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `WebAuthn registration ceremonies`, `Discoverable credentials and passwordless sign-in`, `Cryptographic step-up authentication`, `Attestation and signature-counter clone detection`, `Passkey lifecycle, naming, and revocation`, `Account recovery and security audit evidence`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,12 +30,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `webauthn-registration-ceremonies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `discoverable-credentials-and-passwordless-sign-in`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `cryptographic-step-up-authentication`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `attestation-and-signature-counter-clone-detection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `passkey-lifecycle-naming-and-revocation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `account-recovery-and-security-audit-evidence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -56,16 +46,15 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-boilerplate-laravel-api`](https://github.com/liberusoftware/project-boilerplate-laravel-api) (or `/api/v1` parity on `project-boilerplate-laravel-go` / `project-boilerplate-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/passkeys.md)) |
 | Capability Nuxt module skeleton | `module-passkeys-nuxt` (`@liberusoftware/module-passkeys-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **WebAuthn registration ceremonies** | Expose composable and Vue 3 component for `webauthn registration ceremonies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/passkeys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Discoverable credentials and passwordless sign-in** | Expose composable and Vue 3 component for `discoverable credentials and passwordless sign-in` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/passkeys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Cryptographic step-up authentication** | Expose composable and Vue 3 component for `cryptographic step-up authentication` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/passkeys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Attestation and signature-counter clone detection** | Expose composable and Vue 3 component for `attestation and signature-counter clone detection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/passkeys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Passkey lifecycle, naming, and revocation** | Expose composable and Vue 3 component for `passkey lifecycle, naming, and revocation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/passkeys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
-| **Account recovery and security audit evidence** | Expose composable and Vue 3 component for `account recovery and security audit evidence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/passkeys.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-boilerplate-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **WebAuthn registration ceremonies**
+- **Discoverable credentials and passwordless sign-in**
+- **Cryptographic step-up authentication**
+- **Attestation and signature-counter clone detection**
+- **Passkey lifecycle, naming, and revocation**
+- **Account recovery and security audit evidence**
 
 ### Observed domain and transport source evidence
 

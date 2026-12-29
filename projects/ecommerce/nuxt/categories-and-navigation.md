@@ -18,13 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Hierarchies:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Menus:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Landing references:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Layered navigation:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Permissions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Merchandising positions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Redirects:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Hierarchies`, `Menus`, `Landing references`, `Layered navigation`, `Permissions`, `Merchandising positions`, `Redirects`.
 
 ## 3. Nuxt 4 implementation
 
@@ -35,13 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `hierarchies`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `menus`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `landing-references`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `layered-navigation`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `permissions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `merchandising-positions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `redirects`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -72,17 +60,16 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-ecommerce-laravel-api`](https://github.com/liberusoftware/project-ecommerce-laravel-api) (or `/api/v1` parity on `project-ecommerce-laravel-go` / `project-ecommerce-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/categories-and-navigation.md)) |
 | Capability Nuxt module skeleton | [`module-ecommerce-categories-and-navigation-nuxt`](https://github.com/liberusoftware/module-ecommerce-categories-and-navigation-nuxt) (`@liberusoftware/module-ecommerce-categories-and-navigation-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Hierarchies** | Expose composable and Vue 3 component for `hierarchies` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/categories-and-navigation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Menus** | Expose composable and Vue 3 component for `menus` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/categories-and-navigation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Landing references** | Expose composable and Vue 3 component for `landing references` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/categories-and-navigation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Layered navigation** | Expose composable and Vue 3 component for `layered navigation` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/categories-and-navigation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Permissions** | Expose composable and Vue 3 component for `permissions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/categories-and-navigation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Merchandising positions** | Expose composable and Vue 3 component for `merchandising positions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/categories-and-navigation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
-| **Redirects** | Expose composable and Vue 3 component for `redirects` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/categories-and-navigation.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-ecommerce-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Hierarchies**
+- **Menus**
+- **Landing references**
+- **Layered navigation**
+- **Permissions**
+- **Merchandising positions**
+- **Redirects**
 
 ### Observed domain and transport source evidence
 

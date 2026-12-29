@@ -89,20 +89,18 @@ The Accounting Kpi And Goals module owns accounting kpi and goals domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Governed metrics** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `governed metrics`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Targets** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `targets`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Owners** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `owners`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Thresholds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `thresholds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Periods** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `periods`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Alerts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `alerts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Commentary** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `commentary`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **History** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `history`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Governed metrics**
+- **Targets**
+- **Owners**
+- **Thresholds**
+- **Periods**
+- **Alerts**
+- **Commentary**
+- **History**
 
 ### Technology delivery matrix
 

@@ -88,19 +88,17 @@ The Accounting Bank Accounts module owns accounting bank accounts domain behavio
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Bank/current/savings/credit/loan/cash accounts** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `bank/current/savings/credit/loan/cash accounts`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Ownership** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `ownership`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Currency** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `currency`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Opening data** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `opening data`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Feeds** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `feeds`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Lifecycle** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `lifecycle`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Restricted details** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `restricted details`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Bank/current/savings/credit/loan/cash accounts**
+- **Ownership**
+- **Currency**
+- **Opening data**
+- **Feeds**
+- **Lifecycle**
+- **Restricted details**
 
 ### Technology delivery matrix
 

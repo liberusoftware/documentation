@@ -18,16 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Target accounts:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tiers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Buying committees:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Intent:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Engagement rollups:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Account audiences:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Plays:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Coverage:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Pipeline influence:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Measurement:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Target accounts`, `Tiers`, `Buying committees`, `Intent`, `Engagement rollups`, `Account audiences`, `Plays`, `Coverage`, `Pipeline influence`, `Measurement`.
 
 ## 3. Nuxt 4 implementation
 
@@ -38,16 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `target-accounts`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tiers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `buying-committees`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `intent`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `engagement-rollups`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `account-audiences`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `plays`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `coverage`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `pipeline-influence`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `measurement`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -78,20 +60,19 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/account-based-marketing.md)) |
 | Capability Nuxt module skeleton | [`module-crm-account-based-marketing-nuxt`](https://github.com/liberusoftware/module-crm-account-based-marketing-nuxt) (`@liberusoftware/module-crm-account-based-marketing-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Target accounts** | Expose composable and Vue 3 component for `target accounts` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Tiers** | Expose composable and Vue 3 component for `tiers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Buying committees** | Expose composable and Vue 3 component for `buying committees` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Intent** | Expose composable and Vue 3 component for `intent` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Engagement rollups** | Expose composable and Vue 3 component for `engagement rollups` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Account audiences** | Expose composable and Vue 3 component for `account audiences` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Plays** | Expose composable and Vue 3 component for `plays` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Coverage** | Expose composable and Vue 3 component for `coverage` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Pipeline influence** | Expose composable and Vue 3 component for `pipeline influence` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Measurement** | Expose composable and Vue 3 component for `measurement` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/account-based-marketing.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Target accounts**
+- **Tiers**
+- **Buying committees**
+- **Intent**
+- **Engagement rollups**
+- **Account audiences**
+- **Plays**
+- **Coverage**
+- **Pipeline influence**
+- **Measurement**
 
 ### Observed domain and transport source evidence
 

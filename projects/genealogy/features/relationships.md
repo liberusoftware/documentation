@@ -94,19 +94,17 @@ The Relationships module owns Parent, partner, household, adoption, guardianship
 <!-- feature-technology-matrix:start -->
 ## Cross-technology implementation plan and feature matrix
 
-Every aspect of this capability is implemented once in the authoritative core domain module and exposed through optional one-to-one presentation and API adapters. Clients never duplicate business invariants or write directly to another module's persistence.
+The feature names below define product scope only. They are not evidence of implemented tables, commands, endpoints, UI components or state machines.
 
-### Feature and domain aspect breakdown
+### Declared feature scope
 
-| Feature / aspect | Domain aggregate & invariant focus | Application action, query & audit contract |
-| --- | --- | --- |
-| **Parent** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `parent`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Partner** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `partner`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Household** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `household`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Adoption** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `adoption`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Guardianship** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `guardianship`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Uncertain links** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `uncertain links`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
-| **Graph validation** | Enforce lifecycle state transitions, value-object invariants, and tenant/workspace ownership for `graph validation`. | Expose a typed command/query DTO, recheck policy at the application boundary, and emit post-commit domain/audit events. |
+- **Parent**
+- **Partner**
+- **Household**
+- **Adoption**
+- **Guardianship**
+- **Uncertain links**
+- **Graph validation**
 
 ### Technology delivery matrix
 

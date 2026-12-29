@@ -18,17 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Physical/virtual events:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Registration:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Capacity:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Tickets/attendance:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Sessions:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Speakers:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Reminders:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Check-in:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Recording links:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Follow-up:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Provider adapters:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Physical/virtual events`, `Registration`, `Capacity`, `Tickets/attendance`, `Sessions`, `Speakers`, `Reminders`, `Check-in`, `Recording links`, `Follow-up`, `Provider adapters`.
 
 ## 3. Nuxt 4 implementation
 
@@ -39,17 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `physical-virtual-events`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `registration`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `capacity`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `tickets-attendance`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `sessions`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `speakers`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `reminders`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `check-in`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `recording-links`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `follow-up`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `provider-adapters`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -80,21 +60,20 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-crm-laravel-api`](https://github.com/liberusoftware/project-crm-laravel-api) (or `/api/v1` parity on `project-crm-laravel-go` / `project-crm-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/crm-events-and-webinars.md)) |
 | Capability Nuxt module skeleton | [`module-crm-events-and-webinars-nuxt`](https://github.com/liberusoftware/module-crm-events-and-webinars-nuxt) (`@liberusoftware/module-crm-events-and-webinars-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Physical/virtual events** | Expose composable and Vue 3 component for `physical/virtual events` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Registration** | Expose composable and Vue 3 component for `registration` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Capacity** | Expose composable and Vue 3 component for `capacity` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Tickets/attendance** | Expose composable and Vue 3 component for `tickets/attendance` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Sessions** | Expose composable and Vue 3 component for `sessions` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Speakers** | Expose composable and Vue 3 component for `speakers` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Reminders** | Expose composable and Vue 3 component for `reminders` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Check-in** | Expose composable and Vue 3 component for `check-in` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Recording links** | Expose composable and Vue 3 component for `recording links` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Follow-up** | Expose composable and Vue 3 component for `follow-up` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
-| **Provider adapters** | Expose composable and Vue 3 component for `provider adapters` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/crm-events-and-webinars.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-crm-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Physical/virtual events**
+- **Registration**
+- **Capacity**
+- **Tickets/attendance**
+- **Sessions**
+- **Speakers**
+- **Reminders**
+- **Check-in**
+- **Recording links**
+- **Follow-up**
+- **Provider adapters**
 
 ### Observed domain and transport source evidence
 

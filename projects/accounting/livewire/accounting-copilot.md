@@ -18,12 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Permission-bounded search:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Explanations:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Summaries:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Report narratives:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Draft transactions:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Explicit action confirmation:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Permission-bounded search`, `Explanations`, `Summaries`, `Report narratives`, `Draft transactions`, `Explicit action confirmation`.
 
 ## 3. Livewire 4 implementation
 
@@ -34,12 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `permission-bounded-search`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `explanations`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `summaries`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `report-narratives`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `draft-transactions`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `explicit-action-confirmation`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/accounting-copilot.md) · [API plan](../api/accounting-copilot.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Permission-bounded search** | Expose a focused Livewire 4 component and namespaced Blade default view for `permission-bounded search` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Explanations** | Expose a focused Livewire 4 component and namespaced Blade default view for `explanations` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Summaries** | Expose a focused Livewire 4 component and namespaced Blade default view for `summaries` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Report narratives** | Expose a focused Livewire 4 component and namespaced Blade default view for `report narratives` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Draft transactions** | Expose a focused Livewire 4 component and namespaced Blade default view for `draft transactions` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Explicit action confirmation** | Expose a focused Livewire 4 component and namespaced Blade default view for `explicit action confirmation` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded search**
+- **Explanations**
+- **Summaries**
+- **Report narratives**
+- **Draft transactions**
+- **Explicit action confirmation**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ## 2. Module-specific surfaces
 
-- **Detection:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Packages:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Services:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Firewall:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Users:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Filesystems:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Repositories:** page/component/composable/API-action behavior for this module's authorized workflow.
-- **Support matrix:** page/component/composable/API-action behavior for this module's authorized workflow.
+- **Declared capability scope:** `Detection`, `Packages`, `Services`, `Firewall`, `Users`, `Filesystems`, `Repositories`, `Support matrix`.
 
 ## 3. Nuxt 4 implementation
 
@@ -36,14 +29,7 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 
 ### Capability mapping
 
-- `detection`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `packages`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `services`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `firewall`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `users`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `filesystems`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `repositories`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
-- `support-matrix`: map the API query/action to the appropriate Nuxt page, component, composable, or typed API action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Nuxt consumption
 
@@ -74,18 +60,17 @@ This optional Nuxt 4 presentation package presents exactly one matching API modu
 | Shared product API backend | [`project-control-panel-laravel-api`](https://github.com/liberusoftware/project-control-panel-laravel-api) (or `/api/v1` parity on `project-control-panel-laravel-go` / `project-control-panel-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/os-adapters.md)) |
 | Capability Nuxt module skeleton | [`module-control-panel-os-adapters-nuxt`](https://github.com/liberusoftware/module-control-panel-os-adapters-nuxt) (`@liberusoftware/module-control-panel-os-adapters-nuxt`) | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |
 
-### Nuxt 4 feature, SSR, and API integration matrix
+### Declared capability scope
 
-| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |
-| --- | --- | --- |
-| **Detection** | Expose composable and Vue 3 component for `detection` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Packages** | Expose composable and Vue 3 component for `packages` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Services** | Expose composable and Vue 3 component for `services` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Firewall** | Expose composable and Vue 3 component for `firewall` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Users** | Expose composable and Vue 3 component for `users` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Filesystems** | Expose composable and Vue 3 component for `filesystems` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Repositories** | Expose composable and Vue 3 component for `repositories` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
-| **Support matrix** | Expose composable and Vue 3 component for `support matrix` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/os-adapters.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-control-panel-laravel-api`. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Detection**
+- **Packages**
+- **Services**
+- **Firewall**
+- **Users**
+- **Filesystems**
+- **Repositories**
+- **Support matrix**
 
 ### Observed domain and transport source evidence
 

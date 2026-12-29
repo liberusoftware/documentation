@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Company requisition:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Approval chains:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Budgets:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Cost centers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **PO documents/numbers:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Release:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Matching references:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Status:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Company requisition`, `Approval chains`, `Budgets`, `Cost centers`, `PO documents/numbers`, `Release`, `Matching references`, `Status`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `company-requisition`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `approval-chains`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `budgets`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `cost-centers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `po-documents-numbers`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `release`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `matching-references`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `status`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/purchase-orders.md) · [API plan](../api/purchase-orders.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Company requisition** | Expose a focused Livewire 4 component and namespaced Blade default view for `company requisition` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Approval chains** | Expose a focused Livewire 4 component and namespaced Blade default view for `approval chains` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Budgets** | Expose a focused Livewire 4 component and namespaced Blade default view for `budgets` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Cost centers** | Expose a focused Livewire 4 component and namespaced Blade default view for `cost centers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **PO documents/numbers** | Expose a focused Livewire 4 component and namespaced Blade default view for `po documents/numbers` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Release** | Expose a focused Livewire 4 component and namespaced Blade default view for `release` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Matching references** | Expose a focused Livewire 4 component and namespaced Blade default view for `matching references` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Status** | Expose a focused Livewire 4 component and namespaced Blade default view for `status` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Company requisition**
+- **Approval chains**
+- **Budgets**
+- **Cost centers**
+- **PO documents/numbers**
+- **Release**
+- **Matching references**
+- **Status**
 
 ### Observed domain and transport source evidence
 

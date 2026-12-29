@@ -18,11 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Articles and editorial posts:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Authors and contributor attribution:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Series and category assignments:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Scheduled publication and feeds:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Reading metadata and SEO:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Articles and editorial posts`, `Authors and contributor attribution`, `Series and category assignments`, `Scheduled publication and feeds`, `Reading metadata and SEO`.
 
 ## 3. Livewire 4 implementation
 
@@ -33,11 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `articles-and-editorial-posts`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `authors-and-contributor-attribution`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `series-and-category-assignments`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `scheduled-publication-and-feeds`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `reading-metadata-and-seo`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -60,15 +52,14 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/cms-posts.md) · [API plan](../api/cms-posts.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Articles and editorial posts** | Expose a focused Livewire 4 component and namespaced Blade default view for `articles and editorial posts` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Authors and contributor attribution** | Expose a focused Livewire 4 component and namespaced Blade default view for `authors and contributor attribution` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Series and category assignments** | Expose a focused Livewire 4 component and namespaced Blade default view for `series and category assignments` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Scheduled publication and feeds** | Expose a focused Livewire 4 component and namespaced Blade default view for `scheduled publication and feeds` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Reading metadata and SEO** | Expose a focused Livewire 4 component and namespaced Blade default view for `reading metadata and seo` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Articles and editorial posts**
+- **Authors and contributor attribution**
+- **Series and category assignments**
+- **Scheduled publication and feeds**
+- **Reading metadata and SEO**
 
 ### Observed domain and transport source evidence
 

@@ -18,14 +18,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ## 2. Module-specific interactions
 
-- **Stores:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Channels:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Commercial context:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Order numbering:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Shared states:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Settings:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Capabilities:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
-- **Domain events:** interactive component state, validation feedback, loading, and failure recovery for this domain capability.
+- **Declared capability scope:** `Stores`, `Channels`, `Commercial context`, `Order numbering`, `Shared states`, `Settings`, `Capabilities`, `Domain events`.
 
 ## 3. Livewire 4 implementation
 
@@ -36,14 +29,7 @@ This optional Livewire 4 presentation package provides interactive server-driven
 
 ### Capability mapping
 
-- `stores`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `channels`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `commercial-context`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `order-numbering`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `shared-states`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `settings`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `capabilities`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
-- `domain-events`: expose a focused Livewire 4 component or full-page component backed by the corresponding domain query/action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -66,18 +52,17 @@ This optional Livewire 4 presentation package provides interactive server-driven
 | Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |
 | Authoritative domain owner | [Core plan](../core/commerce-core.md) · [API plan](../api/commerce-core.md) | Domain actions, queries, policies, and persistence |
 
-### Livewire 4 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |
-| --- | --- | --- |
-| **Stores** | Expose a focused Livewire 4 component and namespaced Blade default view for `stores` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Channels** | Expose a focused Livewire 4 component and namespaced Blade default view for `channels` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Commercial context** | Expose a focused Livewire 4 component and namespaced Blade default view for `commercial context` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Order numbering** | Expose a focused Livewire 4 component and namespaced Blade default view for `order numbering` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Shared states** | Expose a focused Livewire 4 component and namespaced Blade default view for `shared states` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Settings** | Expose a focused Livewire 4 component and namespaced Blade default view for `settings` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Capabilities** | Expose a focused Livewire 4 component and namespaced Blade default view for `capabilities` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
-| **Domain events** | Expose a focused Livewire 4 component and namespaced Blade default view for `domain events` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Stores**
+- **Channels**
+- **Commercial context**
+- **Order numbering**
+- **Shared states**
+- **Settings**
+- **Capabilities**
+- **Domain events**
 
 ### Observed domain and transport source evidence
 

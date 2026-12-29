@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Local catalog/price/stock subset:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Offline orders/payments policy:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Sequence IDs:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Synchronization:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Conflict resolution:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Risk limits:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Local catalog/price/stock subset`, `Offline orders/payments policy`, `Sequence IDs`, `Synchronization`, `Conflict resolution`, `Risk limits`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `local-catalog-price-stock-subset`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `offline-orders-payments-policy`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `sequence-ids`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `synchronization`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `conflict-resolution`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `risk-limits`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-ecommerce-offline-pos-react-inertia`](https://github.com/liberusoftware/module-ecommerce-offline-pos-react-inertia) (`@liberusoftware/module-ecommerce-offline-pos-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/offline-pos.md) · [Core plan](../core/offline-pos.md) · [API plan](../api/offline-pos.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Local catalog/price/stock subset** | Render `local catalog/price/stock subset` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Offline orders/payments policy** | Render `offline orders/payments policy` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Sequence IDs** | Render `sequence ids` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Synchronization** | Render `synchronization` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Conflict resolution** | Render `conflict resolution` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Risk limits** | Render `risk limits` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Local catalog/price/stock subset**
+- **Offline orders/payments policy**
+- **Sequence IDs**
+- **Synchronization**
+- **Conflict resolution**
+- **Risk limits**
 
 ### Observed domain and transport source evidence
 

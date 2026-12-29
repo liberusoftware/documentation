@@ -18,15 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Vehicles/rates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Trip capture/import:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Distance:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Business purpose:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Projects:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Policy:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Approval:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reimbursement:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Regional reporting:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Vehicles/rates`, `Trip capture/import`, `Distance`, `Business purpose`, `Projects`, `Policy`, `Approval`, `Reimbursement`, `Regional reporting`.
 
 ## 3. Filament 5 implementation
 
@@ -37,15 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `vehicles-rates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `trip-capture-import`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `distance`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `business-purpose`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `projects`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `policy`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `approval`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reimbursement`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `regional-reporting`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -68,19 +52,18 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-mileage-filament`](https://github.com/liberusoftware/module-accounting-mileage-filament) (`liberusoftware/accounting-mileage-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/mileage.md) · [API plan](../api/mileage.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Vehicles/rates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `vehicles/rates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Trip capture/import** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `trip capture/import`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Distance** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `distance`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Business purpose** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `business purpose`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Projects** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `projects`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Policy** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `policy`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Approval** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `approval`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reimbursement** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reimbursement`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Regional reporting** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `regional reporting`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Vehicles/rates**
+- **Trip capture/import**
+- **Distance**
+- **Business purpose**
+- **Projects**
+- **Policy**
+- **Approval**
+- **Reimbursement**
+- **Regional reporting**
 
 ### Observed domain and transport source evidence
 

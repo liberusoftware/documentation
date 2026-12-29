@@ -18,12 +18,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ## 2. Module-specific surfaces
 
-- **Permission-bounded search:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Explanations:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Summaries:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Report narratives:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Draft transactions:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
-- **Explicit action confirmation:** page, component, hook, form, and failure-state behavior for this module's authorized workflow.
+- **Declared capability scope:** `Permission-bounded search`, `Explanations`, `Summaries`, `Report narratives`, `Draft transactions`, `Explicit action confirmation`.
 
 ## 3. React 19.2 + Inertia 3 implementation
 
@@ -34,12 +29,7 @@ This optional React 19.2 + Inertia 3 presentation package adapts the matching do
 
 ### Capability mapping
 
-- `permission-bounded-search`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `explanations`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `summaries`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `report-narratives`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `draft-transactions`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
-- `explicit-action-confirmation`: map the matching API query/action to a focused React page, component, hook, or Inertia form.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. API contract and Inertia consumption
 
@@ -82,16 +72,15 @@ See the [Inertia standard](../../../standards/INERTIA.md), [Laravel Go standard]
 | Capability React Inertia module skeleton | [`module-accounting-copilot-react-inertia`](https://github.com/liberusoftware/module-accounting-copilot-react-inertia) (`@liberusoftware/module-accounting-copilot-react-inertia`) | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |
 | Shared React reuse | [Next.js plan](../nextjs/accounting-copilot.md) · [Core plan](../core/accounting-copilot.md) · [API plan](../api/accounting-copilot.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |
 
-### React 19.2 + Inertia 3 feature and component matrix
+### Declared capability scope
 
-| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |
-| --- | --- | --- |
-| **Permission-bounded search** | Render `permission-bounded search` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Explanations** | Render `explanations` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Summaries** | Render `summaries` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Report narratives** | Render `report narratives` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Draft transactions** | Render `draft transactions` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
-| **Explicit action confirmation** | Render `explicit action confirmation` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Permission-bounded search**
+- **Explanations**
+- **Summaries**
+- **Report narratives**
+- **Draft transactions**
+- **Explicit action confirmation**
 
 ### Observed domain and transport source evidence
 

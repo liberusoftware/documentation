@@ -18,13 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Prioritized seller feed:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Leads/deals inbox:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Overdue/risk indicators:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Next best action:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Daily agenda:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Quick updates:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Contextual customer history:** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Prioritized seller feed`, `Leads/deals inbox`, `Overdue/risk indicators`, `Next best action`, `Daily agenda`, `Quick updates`, `Contextual customer history`.
 
 ## 3. Filament 5 implementation
 
@@ -35,13 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `prioritized-seller-feed`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `leads-deals-inbox`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `overdue-risk-indicators`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `next-best-action`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `daily-agenda`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `quick-updates`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `contextual-customer-history`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -64,17 +52,16 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-crm-sales-workspace-filament`](https://github.com/liberusoftware/module-crm-sales-workspace-filament) (`liberusoftware/crm-sales-workspace-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/crm-sales-workspace.md) · [API plan](../api/crm-sales-workspace.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Prioritized seller feed** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `prioritized seller feed`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Leads/deals inbox** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `leads/deals inbox`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Overdue/risk indicators** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `overdue/risk indicators`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Next best action** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `next best action`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Daily agenda** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `daily agenda`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Quick updates** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `quick updates`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Contextual customer history** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `contextual customer history`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Prioritized seller feed**
+- **Leads/deals inbox**
+- **Overdue/risk indicators**
+- **Next best action**
+- **Daily agenda**
+- **Quick updates**
+- **Contextual customer history**
 
 ### Observed domain and transport source evidence
 

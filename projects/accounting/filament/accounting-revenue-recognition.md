@@ -18,12 +18,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ## 2. Module-specific surfaces
 
-- **Obligations/schedules:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Allocation references:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Deferred/accrued revenue:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Recognition runs:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Modifications:** resource/table/form/action or page behavior for this module's authorized workflow.
-- **Reconciliation (optional):** resource/table/form/action or page behavior for this module's authorized workflow.
+- **Declared capability scope:** `Obligations/schedules`, `Allocation references`, `Deferred/accrued revenue`, `Recognition runs`, `Modifications`, `Reconciliation (optional)`.
 
 ## 3. Filament 5 implementation
 
@@ -34,12 +29,7 @@ This optional Filament 5 presentation package presents exactly one independent d
 
 ### Capability mapping
 
-- `obligations-schedules`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `allocation-references`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `deferred-accrued-revenue`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `recognition-runs`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `modifications`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
-- `reconciliation-optional`: map the domain query/action to the appropriate Filament 5 resource, page, widget, or action.
+- Bind only to source-verified domain actions, queries, policies and API contracts; feature names alone do not establish a screen, route, schema or state transition.
 
 ## 4. Security and verification
 
@@ -62,16 +52,15 @@ This optional Filament 5 presentation package presents exactly one independent d
 | Capability Filament package | [`module-accounting-revenue-recognition-filament`](https://github.com/liberusoftware/module-accounting-revenue-recognition-filament) (`liberusoftware/accounting-revenue-recognition-filament`) | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |
 | Authoritative domain owner | [Core plan](../core/accounting-revenue-recognition.md) · [API plan](../api/accounting-revenue-recognition.md) | Domain actions, queries, policies, and persistence |
 
-### Filament 5 feature and surface matrix
+### Declared capability scope
 
-| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |
-| --- | --- | --- |
-| **Obligations/schedules** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `obligations/schedules`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Allocation references** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `allocation references`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Deferred/accrued revenue** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `deferred/accrued revenue`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Recognition runs** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `recognition runs`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Modifications** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `modifications`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
-| **Reconciliation (optional)** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `reconciliation (optional)`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |
+Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.
+- **Obligations/schedules**
+- **Allocation references**
+- **Deferred/accrued revenue**
+- **Recognition runs**
+- **Modifications**
+- **Reconciliation (optional)**
 
 ### Observed domain and transport source evidence
 
