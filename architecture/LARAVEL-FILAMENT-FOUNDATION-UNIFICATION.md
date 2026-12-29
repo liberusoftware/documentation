@@ -893,3 +893,10 @@ The CRM registration order is deliberate (API context before route-model binding
 
 
 CRM API controllers do contain some independent tenant checks (for example, Contacts adds `byTeam(currentTeamId)` and checks `belongsToTeam()`; WebhookController's `owned()` query scopes to the current team or to the current user's unassigned webhooks). These are mitigating controls for those inspected paths. The route set also exposes Deals, Leads, Tasks, Marketing, Workflows and Webhooks, and the full endpoint/policy matrix has not yet been reviewed. Therefore the finding is a high-priority context-integrity risk with plausible cross-tenant impact, not a runtime-confirmed exploit. The remediation must preserve and test endpoint-level authorization in addition to fixing middleware.
+
+
+### 16.7 Membership validation and worker cleanup
+
+`TenantContext::forUser()` also trusts the resolved `currentTeam` relationship without verifying that the authenticated user is still a member of that team. The replacement must validate membership (or use a host-provided trusted tenant resolver) before setting context; a stale or tampered `current_team_id` must not grant tenant access.
+
+Positive finding: both `SetTenantContext` and `SetPermissionsTeamContext` implement `terminate()` cleanup. The former clears `TenantContext`; the latter resets Spatie's permission team ID. The `TenantAware` queue middleware also restores/clears job context. Preserve these protections and add tests for exceptions, long-lived workers and consecutive requests/jobs so one tenant can never leak into another request.
