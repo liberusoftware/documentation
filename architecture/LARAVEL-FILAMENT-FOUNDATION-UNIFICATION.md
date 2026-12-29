@@ -708,3 +708,76 @@ For each of the 14 Module Manager hosts, record:
 - test proving disabled module UI is absent.
 
 This matrix becomes a release gate for Module Manager / Module Manager Filament package releases.
+
+
+## 20. Full Liberu lock graph comparison and local path-package reconciliation
+
+### 20.1 Machine-readable inventory
+
+A machine-readable inventory is committed at [`architecture/data/laravel-filament-composer-lock-inventory.csv`](data/laravel-filament-composer-lock-inventory.csv). It covers all 16 pinned Composer hosts and records:
+- host and pinned HEAD SHA;
+- `composer.json` and `composer.lock` blob SHAs;
+- lock content hash;
+- production/development scope;
+- every locked `liberusoftware/*` package plus Laravel, Filament and Livewire;
+- root direct requirement constraint, locked version, source URL/reference and dist URL/reference;
+- direct Liberu/framework requirements that were not found in the lock.
+
+The inventory contains 2,662 package rows across the 16 Composer hosts, representing 1,771 distinct Liberu package names. There are 168 Liberu packages shared by at least two hosts. No direct Liberu package requirement was missing from its host lockfile. This targeted inventory excludes unrelated third-party transitive packages; framework package rows are included.
+
+### 20.2 Full shared-package drift supersedes the preliminary sample in §14.2
+
+The full lock comparison finds eight shared Liberu packages with version or source/distribution differences:
+
+| Package | Locked variants | Hosts / significance |
+|---|---|---|
+| `liberusoftware/application` | `2.1.1` (constraint `^2.0`) vs `1.10.3` (constraint `^1.0`) | Control Panel, CRM and Real Estate remain on v1; the other ten Module Manager product hosts inspected use v2. This is a major-version compatibility boundary, not merely patch drift. |
+| `liberusoftware/identity-core-filament` | `1.8.3` vs `1.8.4` | Accounting ERP, Automation, Billing, Control Panel, CRM, Genealogy, Music DAW and Real Estate use 1.8.3; Boilerplate, Browser Game, Maintenance, SAP and Social Network use 1.8.4. The locked dist refs differ. |
+| `liberusoftware/integrations` | `1.15.3` vs `1.8.4` | Genealogy remains on `~1.8.2` / 1.8.4; the other hosts inspected use 1.15.3. This is substantial version/API drift. |
+| `liberusoftware/localization-core-livewire` | `1.6.2` vs local path `1.4.1` | Real Estate uses a local path fork, described in §20.4. |
+| `liberusoftware/organizations-teams` | `1.16.1` vs local path `1.16.0` | Browser Game uses a local path overlay; core files match the canonical package except Composer/manifest metadata and a host extension directory. |
+| `liberusoftware/theme-support` | `1.10.0` vs local path `1.8.4` | Browser Game uses a local path overlay; core files match the canonical package except Composer/manifest metadata and a host extension directory. |
+| `liberusoftware/module-billing-invoicing` | Billing `0.1.0` vs SAP `0.2.2` | Dist refs differ; confirm the Billing/SAP product ownership and compatibility contract. |
+| `liberusoftware/module-billing-orders` | Billing `0.1.0` vs SAP `0.2.2` | Dist refs differ; confirm the Billing/SAP product ownership and compatibility contract. |
+
+The earlier §14.2 table listed only the first two versions observed in a smaller sample; this full comparison supersedes it. Version drift must be reconciled against release notes and API compatibility before bulk updates.
+
+### 20.3 Local path packages
+
+The 16-host lock inventory contains 30 `path` package rows:
+- 27 are Browser Game product-owned modules in its `modules/` tree.
+- Two are shared foundation packages in Browser Game: Organizations/Teams and Theme Support.
+- One is a shared presentation adapter in Real Estate: Localization Core Livewire.
+
+The 27 Browser Game product modules are appropriately host/product-owned path packages unless a later audit establishes genuinely shared invariants. They should not be extracted into Boilerplate simply because they use the Liberu module manifest format.
+
+### 20.4 Browser Game shared package overlays
+
+Browser Game's local `modules/organizations-teams` and `modules/theme-support` trees were compared recursively with their separately published package repositories:
+- All package-owned files match the canonical package source at the inspected ref.
+- The local directories add a `host/` subtree and carry older Composer/module manifest metadata.
+- Browser Game's root Composer classmap explicitly includes `modules/*/host/src`.
+
+This is a potentially sound host-extension pattern: package-owned code remains canonical while host-specific integration lives in a separate extension directory. Standardize the extension contract and ensure the local manifest version/constraint does not imply a stale package release. Do not merge host-specific files into the shared package core.
+
+### 20.5 Real Estate Localization Core Livewire fork
+
+Real Estate's `modules/localization-core-livewire` path package is not just an older copy. Its recursive tree differs from the canonical `module-localization-core-livewire` package in six paths, including:
+- `composer.json` and `module.json`;
+- `src/Livewire/LanguageSwitcher.php`;
+- the Livewire Blade view;
+- its feature test.
+
+The local component accepts an optional locale list, validates it against supported locales, reloads the page after switching, and renders a Filament-specific dropdown. The canonical package uses a simpler Livewire component and redirect/view behavior. The local package also lacks some canonical package tests.
+
+**Decision required:** move generic locale-selection options into the canonical Livewire adapter and create a separate Filament presentation adapter, or explicitly name/version this as a Real Estate-owned adapter that depends on the canonical Localization Core contract. Do not leave an unlabelled fork under the same Composer package name.
+
+### 20.6 Required dependency governance actions
+
+1. Approve a supported version policy for the `application` v1/v2 boundary and migrate Control Panel, CRM and Real Estate only after compatibility review.
+2. Update Genealogy's Integrations package after confirming API compatibility and its narrower version constraint.
+3. Review the Identity Core Filament 1.8.3/1.8.4 change set and select a supported baseline.
+4. Decide whether Billing and SAP intentionally consume different Billing Invoicing/Orders releases; document the cross-product compatibility contract.
+5. Standardize Browser Game's host extension contract for Organizations/Teams and Theme Support.
+6. Reconcile or re-home Real Estate's Localization Core Livewire fork.
+7. Add the CSV inventory generation and drift comparison to CI so new source/ref/version drift is visible before release.
