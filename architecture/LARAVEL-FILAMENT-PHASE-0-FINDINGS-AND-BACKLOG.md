@@ -294,3 +294,6 @@ A legacy `TeamsPermission` middleware in Organizations/Teams is not registered i
 
 
 A positive authorization conformance check: all 13 hosts that install Roles/Permissions implement its `PrivilegedActor` contract on their host User model. Ecommerce does not install that package and is not counted. This validates the host super-admin Gate contract at the static source level, but does not replace real policy tests for the globally unscoped UserResource.
+
+
+A pinned pass across all 13 Roles/Permissions host User models found that each defines `currentTeam()` but none eager-loads it. CRM is the only inspected host that explicitly registers Tenancy's `SetTenantContext` and `SetPermissionsTeamContext` in `bootstrap/app.php`; those middleware call the relation-load-dependent resolver. The defect is therefore directly relevant to CRM's API and web context setup. Other hosts need a separate proof that non-Filament requests/jobs/commands establish tenant context; package installation alone does not wire the middleware.
