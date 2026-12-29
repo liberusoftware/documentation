@@ -8,7 +8,7 @@ This index preserves **22 module documents/spellings**. Counts are specification
 
 Laravel packages own persisted project metadata and application policy. Native engine components own audio-thread execution; their source/runtime boundary must be specified separately.
 
-See [product scope](../MUSIC.md), [architecture](../ARCHITECTURE.md), [surface support](../PRESENTATION.md) and [foundation adoption](../FOUNDATION.md). All 22 capabilities have a plan here; a plan does not imply equal feature support on every surface.
+See the [independent module technical specifications](../MODULE-SPECIFICATIONS.md) for module ownership, runtime boundaries, invariants, dependencies and verification gates. See [product scope](../MUSIC.md), [architecture](../ARCHITECTURE.md), [surface support](../PRESENTATION.md) and [foundation adoption](../FOUNDATION.md). All 22 capabilities have a plan here; a plan does not imply equal feature support on every surface.
 
 | Module document | Source/target reference | Related plans |
 | --- | --- | --- |
