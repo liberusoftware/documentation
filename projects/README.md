@@ -42,3 +42,6 @@ Use the [repository catalog](REPOSITORIES.md) to choose a project skeleton by pr
 - [Architecture decisions](../architecture/README.md)
 - [Observed source inventories](../architecture/SOURCE-INVENTORY.md)
 - [Next.js presentation plans](../modules/nextjs/README.md)
+
+
+See the [technology implementation status audit](../architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md) for the difference between provisioned repositories, host scaffolds and source-verified feature implementations.
