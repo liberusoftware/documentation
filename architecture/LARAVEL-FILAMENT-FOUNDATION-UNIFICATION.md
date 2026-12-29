@@ -424,3 +424,56 @@ The core/adapter split is therefore partly established in package identities but
 7. Verify event/listener registration for permission team context in every host and panel.
 8. Compare adapter source trees, actual resource/component registrations, and conformance tests across the 19 hosts.
 9. Do not mark any of these as fixed until source changes, CI and security tests are executed and linked.
+
+
+## 14. Fleet-wide tenancy package-discovery audit and shared package lock drift
+
+### 14.1 Tenancy provider discovery status across Composer hosts
+
+The same Composer manifest check was repeated at the pinned refs for all 16 Composer hosts. Fifteen product hosts require `liberusoftware/tenancy`; fourteen of those also require `liberusoftware/module-manager` and `liberusoftware/module-manager-filament`. The `tenancy` package declares `extra.laravel.providers`, so Module Manager hosts must exclude it from Laravel package discovery.
+
+| Host | Module Manager required | Tenancy required | `extra.laravel.dont-discover` contains tenancy |
+|---|---:|---:|---:|
+| Boilerplate | Yes | Yes | **No** |
+| Accounting ERP | Yes | Yes | **No** |
+| Automation | Yes | Yes | **No** |
+| Banking | No Composer manifest | No Composer manifest | Not applicable |
+| Billing | Yes | Yes | Yes |
+| Browser Game | Yes | Yes | **No** |
+| CMS | No | Yes | **No** (no Module Manager package at this ref) |
+| Control Panel | Yes | Yes | **No** |
+| CRM | Yes | Yes | **No** |
+| Ecommerce | Yes | Yes | Yes |
+| Genealogy | Yes | Yes | **No** |
+| Healthcare | No Composer manifest | No Composer manifest | Not applicable |
+| Liberu Platform | No | No | Not applicable |
+| Maintenance | Yes | Yes | **No** |
+| Music DAW | Yes | Yes | **No** |
+| Music Label | No Composer manifest | No Composer manifest | Not applicable |
+| Real Estate | Yes | Yes | **No** |
+| SAP | Yes | Yes | Yes |
+| Social Network | Yes | Yes | **No** |
+
+At least 11 Module Manager hosts have the Tenancy provider auto-discovery bypass: Boilerplate, Accounting ERP, Automation, Browser Game, Control Panel, CRM, Genealogy, Maintenance, Music DAW, Real Estate and Social Network. Billing, Ecommerce and SAP already exclude the Tenancy package. CMS has no Module Manager dependency at its pinned ref, so it is a separate migration/architecture case rather than counted in those 11.
+
+**Acceptance criterion:** every host using Module Manager must either (a) add the Tenancy package to `extra.laravel.dont-discover` and let Module Manager own provider lifecycle, or (b) document an approved alternative lifecycle. Add `module:validate --strict` to CI for every such host. A package being in `dont-discover` is a prerequisite for reliable module disablement; it is not by itself proof that tenant isolation is safe.
+
+### 14.2 Shared package lock drift
+
+The pinned lockfiles show a broadly consistent foundation package set, with these observed exceptions:
+
+| Package | Observed locked versions | Host(s) with older variant |
+|---|---|---|
+| `liberusoftware/identity-core-filament` | `1.8.3`, `1.8.4` | `1.8.3`: Accounting ERP, Automation, Billing, Control Panel, CRM, Genealogy, Music DAW, Real Estate. `1.8.4`: Boilerplate, Browser Game, Maintenance, SAP, Social Network. |
+| `liberusoftware/organizations-teams` | `1.16.0`, `1.16.1` | `1.16.0`: Browser Game. `1.16.1`: Boilerplate, Accounting ERP, Automation, Billing, Control Panel, CRM, Genealogy, Maintenance, Music DAW, Real Estate, SAP, Social Network. |
+
+The following selected shared packages are consistent across hosts where present: Module Manager `1.10.5`, Module Manager Filament `1.12.3`, Roles/Permissions `1.10.3`, Roles/Permissions Filament `1.8.4`, Tenancy `1.3.3`, Audit `1.12.1`, API Access `1.6.5`, Settings `1.6.1`, Scheduler/Queues `1.7.1`, Notifications `1.5.5` and Webhooks `1.6.1`. Not every host requires every package; absence from a lock is not a failed version check.
+
+The private Liberu Platform host is a separate compatibility outlier at its pinned November 2026 ref: its direct constraints are PHP `^8.5`, Laravel `^13.8`, Filament `^5.0` (no direct Livewire constraint), and its lock resolves Laravel `v13.23.0`, Filament `v5.7.4`, Livewire `v4.3.3`. It should not be silently grouped into the common 13.38/5.11/4.4 product-host baseline.
+
+### 14.3 Dependency governance follow-up
+
+1. Publish a compatibility matrix for each shared core and adapter pair, including minimum/maximum tested Laravel, Filament and Livewire versions.
+2. Pin or centrally constrain shared package versions through an approved dependency policy; do not mass-update lockfiles before adapter/core conformance is established.
+3. Add a fleet check that compares root Composer requirements, locked versions, source references, `dont-discover` providers and module manifest requirements.
+4. Keep product-specific packages out of the foundation package matrix unless they implement a genuinely shared contract.
