@@ -809,3 +809,12 @@ A package must not depend on an undeclared `App\\` namespace implementation. Mov
 6. Add a real host boot test; do not let `tests/Stubs/HostStubs.php` substitute for production services/traits required by shipped package code.
 
 This finding strengthens the recommendation in §17.4: package-wide directory scanning is not a substitute for explicit adapter dependencies and plugin registration.
+
+
+### 20.7 Path repository configuration confirms intentional host overrides
+
+The path-package rows are backed by explicit root Composer path repositories:
+- Browser Game declares `modules/browser-game-*` as a path repository, plus explicit path repositories for `modules/theme-support` and `modules/organizations-teams`. The latter two intentionally override the published shared packages with local host-overlay directories.
+- Real Estate declares `modules/localization-core-livewire` as a path repository with `symlink: false`, confirming it packages a local fork rather than consuming the published adapter directly.
+
+This is a valid way to keep product modules local, but shared-package overrides need an explicit ADR, compatibility tests and an exit/migration path. A local path repository with the same Composer package name must never silently become an unreviewed long-lived fork.
