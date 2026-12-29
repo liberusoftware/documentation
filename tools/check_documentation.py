@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FENCE = chr(96)
 INLINE_LINK = re.compile(r'!?\[[^\]\n]*\]\((<[^>]+>|[^\s)]+)(?:\s+"[^"]*")?\)')
 REFERENCE_USE = re.compile(r'!?\[([^\]\n]+)\]\[([^\]\n]*)\]')
-REFERENCE_DEF = re.compile(r'^\s{0,3}\[([^\]]+)\]:\s*(?:<([^>]+)>|(\S+))(?:\s+(?:"[^"]*"|'[^']*'|\([^)]*\)))?\s*$', re.M)
+REFERENCE_DEF = re.compile(r"^\s{0,3}\[([^\]]+)\]:\s*(?:<([^>]+)>|(\S+))(?:\s+(?:\"[^\"]*\"|'[^']*'|\([^)]*\)))?\s*$", re.M)
 HTML_ANCHOR = re.compile(r'<(?:a\b[^>]*\bid=["\']([^"\']+)["\']|[^>]+\bid=["\']([^"\']+)["\'])', re.I)
 HEADING = re.compile(r'^ {0,3}(#{1,6})\s+(.+?)\s*#*\s*$', re.M)
 
