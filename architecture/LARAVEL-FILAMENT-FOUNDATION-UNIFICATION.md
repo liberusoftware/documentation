@@ -868,3 +868,10 @@ If `TeamsPermission` is ever registered, it has unsafe fail-open branches:
 - it expects colon-style names such as `view:Contact`, while `PermissionCatalog` mints snake-case names such as `view_contact`.
 
 Its tests manually create colon-style permissions, so they do not prove compatibility with the canonical permission catalog. Retire this middleware or rewrite it to use the shared authorization contract and fail closed for protected routes. Do not treat it as an active production vulnerability in Boilerplate without evidence that a host registers it.
+
+
+### 22.6 PrivilegedActor host contract coverage
+
+A pinned code-search pass confirms all 13 hosts that install `liberusoftware/roles-permissions` have a host User model implementing `PrivilegedActor` (Boilerplate, Accounting ERP, Automation, Billing, Browser Game, Control Panel, CRM, Genealogy, Maintenance, Music DAW, Real Estate, SAP and Social Network). Ecommerce does not install Roles/Permissions and is not counted.
+
+This is a positive conformance result: the global super-admin Gate-before contract is implemented consistently across current Roles/Permissions consumers. It does not remove the need to test the actual UserResource policy and global query boundary, nor does it repair the missing permission catalog config in twelve of those hosts.
