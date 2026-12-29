@@ -337,3 +337,90 @@ These overlays must be compared to installed package namespaces and registration
 - Composer dependency graph: initial lock metadata captured for all 16 Composer hosts; detailed package-by-package version/source-ref comparison is still required across the full graph.
 - No Composer install, dependency resolution, tests, migrations or runtime boot was executed in this pass.
 - Next: finish the all-package lock comparison; enumerate and inspect all 51 Boilerplate modules and corresponding package repositories; then trace canonical source ownership and adapter boundaries.
+
+
+## 13. Boilerplate module and lifecycle audit — pinned evidence (2026-12-29)
+
+### 13.1 The 51 tracked module directories are exact package checkouts
+
+At Boilerplate HEAD `2be5ceb2c48dfe2e65bafaf2dc10707f980eaf66`, all 51 entries under `modules/` were enumerated. For every directory, the matching package and exact source reference were taken from the pinned `composer.lock`; the local directory entries were compared with the package repository's root entries at that source reference. Every comparison had the same entry names and blob/tree SHAs (51/51). This is an exact tree-content match at the inspected refs, not merely matching version strings.
+
+**Interpretation:** treat these as tracked source checkouts of independently versioned Composer packages, installed into the agreed `modules/{name}` location by the Liberu Composer Installer. They are not evidence of 51 separate forks. Future divergence should be detected by repeatable tree comparison. The Module Manager package itself and its Filament adapter are separate packages installed through Composer; neither appears as a tracked directory in the 51-entry root listing at this ref.
+
+### 13.2 Module inventory and switchability classification
+
+All 51 tracked `module.json` manifests were inspected. None explicitly declares `module_type: "feature"`; the Module Manager's `Manifest::isFeature()` defaults an omitted type to `infrastructure`. Therefore all 51 are treated as infrastructure by the current Module Manager, regardless of the separate `category` value (foundation, capability, adapter or presentation).
+
+The manifest defaults are mixed: most are `default_enabled: true`, while optional adapters such as Analytics Google/Meta and Localization MyMemory are false. The Module Manager's Filament page lists and switches only feature modules; it intentionally refuses changes to infrastructure. This means the 51 Boilerplate modules are not admin-switchable through that page. If some adapter or optional integration is intended to be a runtime feature, it needs an explicit `module_type: "feature"` and a safe lifecycle contract, not just `category: "adapter"` or `default_enabled: false`.
+
+### 13.3 Module Manager behavior and documentation mismatches
+
+Pinned source inspection of `liberusoftware/module-manager` at `124a79ac695c8ab46f8bf772454bfffc06c992f7` found:
+- Discovery reads manifests from configured module paths and Composer-installed `liberu-module` paths, checks duplicate package names/capabilities, and prefers the checked-out module when the same package is installed separately.
+- Dependency resolution uses manifest package/capability requirements, checks versions, orders providers, and rejects missing dependencies/cycles.
+- `module_activations` stores administrator choices in the database; `ModuleManagement` validates the next boot before accepting a change and refuses to disable required modules or dependencies.
+- Default behavior is fail-fast. Optional failure isolation is opt-in; it catches provider `register()` exceptions, but cannot isolate exceptions raised during Laravel's later provider `boot()` phase.
+- The Filament adapter checks the `manageModules` Gate both for page access and before actions. The host must define the Gate; Boilerplate defines it as `User::isAdmin()`.
+
+**Confirmed inconsistencies requiring correction:**
+1. `module-manager/module.json` declares `default_enabled: true`, while its README says “Enabled by default: no”.
+2. `module-manager-filament/module.json` also declares `default_enabled: true`, while its README says “Enabled by default: no”.
+3. `config/modules.php` says installed packages are disabled by default, but `ModuleRegistry::resolve()` selects any manifest with `default_enabled: true`. The manifest is the effective source in the inspected code.
+4. The Module Manager README says the package includes 3 test files; the pinned repository has 5 unit test files. This is documentation drift, not a test execution result.
+
+### 13.4 Critical host integration gap: database activation is not used for Filament plugin resolution
+
+Boilerplate's `ModuleManagerServiceProvider` reads `ModuleActivations::all()` and applies database choices to the runtime module selection. However, host class `app/Filament/ModulePlugins.php` resolves the registry using only `config('modules.enabled')` and `config('modules.disabled')`; it does not apply the database activation choices.
+
+Consequently, the module provider lifecycle and Filament plugin lifecycle can disagree after an administrator enables/disables a feature module. A disabled module's Filament plugin may still be registered, or an enabled module's plugin may remain absent, depending on its manifest defaults and static config. This needs a shared resolved selection service that applies the same activation state for provider boot and every Filament panel, with regression tests for both default-enabled and default-disabled feature modules.
+
+### 13.5 Critical lifecycle gap: Laravel package discovery bypasses Module Manager for Tenancy
+
+Boilerplate root `composer.json` has `extra.laravel.dont-discover: []`. The separately published `liberusoftware/tenancy` package declares `extra.laravel.providers: [Liberu\\Foundation\\Tenancy\\TenancyServiceProvider]`. The Module Manager's own README and `module:validate --strict` explicitly require hosts to add such providers to `extra.laravel.dont-discover`; otherwise Laravel package discovery registers the provider outside the module lifecycle.
+
+The Filament UI refuses to switch an auto-discovered provider because it knows the package would still register. But an environment/config disabled list does not suppress Laravel's Composer package discovery. At this pinned Boilerplate ref, the strict validation condition is statically unmet for Tenancy. Do not claim that Tenancy can be disabled safely until the provider is excluded from Laravel discovery and `module:validate --strict` passes.
+
+### 13.6 Tenancy and Organizations/Teams are not yet framework-neutral foundation cores
+
+The package named `liberusoftware/tenancy` has direct Composer requirements on Filament, Jetstream and Spatie Permission. Its core classes directly use:
+- `Filament\\Facades\\Filament` and Filament's `TenantSet` event;
+- `Laravel\\Jetstream\\Jetstream` for the team model;
+- Spatie permission team-context functions/middleware.
+
+The `TenancyServiceProvider` itself only registers scoped `TenantState`, but `TenantContext`, `BelongsToTeam`, `IsTenantModel` and `SwitchTeam` embed those framework assumptions. Split the framework-neutral tenant identity/context and tenant scoping contract from Filament tenant resolution, Jetstream team-model integration and Spatie permission-team integration, or explicitly classify the current package as a Laravel/Filament/Jetstream adapter rather than a neutral foundation core.
+
+Similarly, `liberusoftware/organizations-teams` directly requires Jetstream and calls `Jetstream::useTeamModel()`, `useMembershipModel()` and `useTeamInvitationModel()` in its core service provider. The separately published `organizations-teams-filament` adapter does not remove that Jetstream coupling. A Jetstream adapter boundary or a host-owned model/provider contract is required before claiming framework-neutral organization/team core ownership.
+
+### 13.7 Tenant isolation default is fail-open and needs an explicit security decision
+
+At the pinned Tenancy package ref, `IsTenantModel` adds a global scope only when `TenantContext::currentId()` is truthy. With no context, queries are unscoped. `belongsToTeam(null)` returns true, and `byTeam(null)` applies no filter. The package's `RuntimeContractsTest` explicitly asserts that no-context queries can return records from multiple teams and that a null team is treated as allowed.
+
+This may support central/system operations, but it is a high-risk default for tenant-owned data. The architecture decision must be explicit: tenant-owned models should fail closed when no tenant is established; cross-tenant/system access should require a separate, auditable privileged context or explicit unscoped query API. Add tests for HTTP requests, queued jobs, console commands, Filament central panels, missing/expired tenant context, and cross-tenant authorization. Do not infer data leakage in every consumer without checking its route/middleware/model usage; do treat the current no-context semantics as a critical design risk.
+
+The Tenancy tests directly invoke `SwitchTeam`, while the package's `TenancyServiceProvider` does not itself register that listener. Boilerplate's Admin panel uses Filament's `SyncShieldTenant` middleware, but other hosts/panels must prove their own Spatie team-context wiring.
+
+### 13.8 Adapter/core comparison — first pass
+
+The following adapters have separate package identities and declare dependencies on their underlying core packages where expected:
+- Organizations/Teams Filament -> Organizations/Teams + Roles/Permissions.
+- Roles/Permissions Filament -> Roles/Permissions.
+- Sessions/Devices Filament -> Sessions/Devices.
+- Settings Filament -> Settings + Theme Support.
+- Localization Livewire -> Localization Core.
+- Theme Support Livewire -> Theme Support.
+
+Identity Core Filament is an exception: its manifest and Composer requirements depend on Roles/Permissions but do not declare Identity Core, despite its name and capability label. Its service provider is empty at the pinned ref. Roles/Permissions Filament and Settings Filament also have empty service-provider bodies at this ref; this is not by itself proof that the packages have no behavior, but their actual resources/tests must be checked before they are counted as substantive UI adapters. Organizations/Teams Filament binds a UI-specific `TeamJobNotifier`; Sessions/Devices Filament loads views; Localization and Theme Livewire adapters register Livewire components.
+
+The core/adapter split is therefore partly established in package identities but not consistently reflected in dependency boundaries or actual implementation. Require adapter conformance tests that prove the core remains usable without Filament/Livewire, that adapters depend only on public core contracts, and that panel/plugin registration is controlled by the same module selection state.
+
+### 13.9 Required follow-up work before Phase 0 sign-off
+
+1. Correct Module Manager README/config/manifest default semantics and add a single authoritative rule for default-enabled behavior.
+2. Add `module_type` explicitly to all module manifests; classify optional integrations and product capabilities as feature only where safe to toggle.
+3. Fix `ModulePlugins` to use the same database activation-resolved inventory as service-provider registration; add cross-panel regression tests.
+4. Add Tenancy's provider to `extra.laravel.dont-discover` in Boilerplate and all affected hosts, then require `module:validate --strict` in CI.
+5. Separate tenancy core from Filament, Jetstream and Spatie adapters; separate Organizations/Teams domain contracts from Jetstream integration.
+6. Decide and implement fail-closed tenant scoping with explicit privileged cross-tenant access.
+7. Verify event/listener registration for permission team context in every host and panel.
+8. Compare adapter source trees, actual resource/component registrations, and conformance tests across the 19 hosts.
+9. Do not mark any of these as fixed until source changes, CI and security tests are executed and linked.
