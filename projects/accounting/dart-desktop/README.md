@@ -1,22 +1,22 @@
 # ACCOUNTING — Dart Desktop adapter
 
-**Status:** Native-host planning index. This page does not assert that a product-specific Dart host or capability package has been implemented.
+**Status:** Provisioned host repository exists; implementation status is recorded in [technology implementation inventory](../../../architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md). A repository or host scaffold is not proof of a completed product feature adapter.
 
 ## Host boundary
 
-The Dart Desktop application is a separate native client for Linux, macOS and Windows. It consumes the product's versioned Laravel API and does not duplicate server-side domain rules, authorization, tenant resolution, financial invariants or audit ownership. Keep its application identity, native plugins, storage and release process distinct from the general Flutter mobile host.
+The Dart Desktop host targets Linux, macOS and Windows. It consumes the product's versioned Laravel API and does not own server-side domain rules, authorization, tenant resolution, financial/clinical invariants or audit persistence. Keep its native application lifecycle, storage, permissions, platform integrations and release process separate from the general Flutter host.
 
-## Implementation references
+## Product repository
 
-- [Product scope](../ACCOUNTING.md)
+- [project-accounting-erp-dart-desktop](https://github.com/liberusoftware/project-accounting-erp-dart-desktop)
 - [Dart standard](../../../standards/DART.md)
 - [Dart presentation runbook](../../../guides/presentation/DART.md)
 - [Mobile and desktop architecture](../../../architecture/MOBILE.md)
 - [API architecture](../../../architecture/API.md)
-- [Dart desktop wayfinder](../../wayfinders/dart-desktop.md)
+- [Dart Desktop wayfinder](../../wayfinders/dart-desktop.md)
 
-## Required delivery evidence
+## Required implementation evidence
 
-Record the actual repository and commit, supported Dart/Flutter versions, native platform targets, API contract version, typed DTO validation, secure credential storage, tenant-scoped cache behavior, offline/idempotent mutation recovery, permissions and deep links, accessibility, physical-device/OS test results, signing and release artifacts. Desktop acceptance also covers keyboard/focus navigation, resizing, file/print/export and multi-window concurrency. Mobile acceptance also covers safe areas, process death, background/resume and platform permissions.
+Record the pinned source commit, application entry points, real capability screens, typed API DTOs, repository/service implementations, authentication and tenant-scoped cache behavior, error/retry/idempotency semantics, accessibility, platform tests, signed build artifacts and release/rollback procedures. Desktop acceptance includes keyboard/focus navigation, resizing, file/print/export and multi-window behavior. Mobile acceptance includes safe areas, process death, background/resume and platform permissions.
 
-A directory index is not evidence of a published host or implemented feature. Keep unavailable capabilities explicitly marked as planned until source and test evidence exist.
+Until that evidence is linked, describe the repository as a host scaffold or provisioned shell—not as a completed feature implementation.
