@@ -8,7 +8,7 @@ This host is an optional full-stack backend alternative for the liberu product. 
 
 ## Implementation references
 
-- [Product scope](../LIBERU.md)
+- [Product scope](../../LIBERU.md)
 - [Laravel Rust standard](../../../standards/LARAVEL-RUST.md)
 - [Shared Laravel Rust wayfinder](../../wayfinders/laravel-rust.md)
 - [API architecture](../../../architecture/API.md)
