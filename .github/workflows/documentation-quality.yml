@@ -3,7 +3,6 @@ name: Documentation quality
 on:
   push:
     branches: [fix/documentation-audit-remediation]
-  workflow_dispatch:
 
 concurrency:
   group: documentation-quality-${{ github.ref }}
