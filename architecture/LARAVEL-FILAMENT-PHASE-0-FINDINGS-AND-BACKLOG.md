@@ -327,3 +327,6 @@ The legacy `TeamsPermission` middleware is not registered in Boilerplate, but CR
 
 
 CRM's App panel calls a scanner that discovers `src/Filament/App/Resources` in every module directory without filtering against ModuleInventory. It reaches Meta/SSO/Twilio resources that import a missing `App\\Filament\\Concerns\\EnforcesResourcePermissions` trait; CRM has a differently namespaced trait. This is a concrete class-loading risk requiring a real App-panel boot test, not yet a reproduced fatal.
+
+
+The Identity adapter boundary also needs a naming/ownership decision: `identity-core-filament` does not depend on `identity-core`; it depends on Filament/Livewire and Roles/Permissions and exposes a configured-host User/Role administration surface. Either rename/reclassify it as a User/Role administration adapter or make it consume a genuine identity-core contract. Do not add a meaningless dependency solely to match the package name.
