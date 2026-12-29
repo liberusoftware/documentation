@@ -6,6 +6,8 @@
 **Filament host audit:** [#35](https://github.com/liberusoftware/documentation/issues/35)  
 **Filament package baseline:** [#34](https://github.com/liberusoftware/documentation/issues/34)  
 **Status:** Scope and execution controls established; audit evidence still in progress. No source consolidation has been performed.
+**Phase 0 findings/backlog:** [Laravel PHP / Filament Phase 0 report](LARAVEL-FILAMENT-PHASE-0-FINDINGS-AND-BACKLOG.md)  
+**Machine-readable inventories:** [Composer lock graph](data/laravel-filament-composer-lock-inventory.csv) · [51-module structural inventory](data/boilerplate-module-structure-inventory.csv)
 
 ## 1. Scope
 
