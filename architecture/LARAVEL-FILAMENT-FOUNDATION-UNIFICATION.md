@@ -254,3 +254,86 @@ These observations are candidates for the package/host comparison, not yet proof
 7. Run no migrations or runtime-changing commands during this evidence pass. Build/test checks should be executed in isolated CI or disposable environments and recorded separately.
 8. Update #34/#35 and this register with immutable evidence and create only source-owner follow-up issues once divergence is confirmed.
 
+
+
+## 12. Completed pinned inventory and Composer baseline — 2026-12-29
+
+### 12.1 All 19 repository HEAD refs
+
+Every repository below was resolved to its `main` HEAD commit and pinned. The SHAs are the audit anchors; later branch movement must not silently alter the evidence set.
+
+| Family | Repository | Pinned HEAD |
+|---|---|---|
+| Boilerplate | `project-boilerplate-laravel-php-filament` | `2be5ceb2c48dfe2e65bafaf2dc10707f980eaf66` |
+| Accounting ERP | `project-accounting-erp-laravel-php-filament` | `ca50cd92ebe244a5cffa5d02fd6290345e8bb816` |
+| Automation | `project-automation-laravel-php-filament` | `f31eac5219dc4317e07bdbfbd120c2456b74f16d` |
+| Banking | `project-banking-laravel-php-filament` | `0960b7eaacb40571a87a7f503f274da5eb5bf383` |
+| Billing | `project-billing-laravel-php-filament` | `f11120a66219896d3e9dd39f87e25edcb52c7942` |
+| Browser Game | `project-browser-game-laravel-php-filament` | `39c6c1cfa1f68867726ae8c2bb79d2d6255d7be3` |
+| CMS | `project-cms-laravel-php-filament` | `232fe2590b7c7834d18440a1ee46da1768f63396` |
+| Control Panel | `project-control-panel-laravel-php-filament` | `7472e80a49bb55fc2b8dcfec55cbff97ad2fbdc7` |
+| CRM | `project-crm-laravel-php-filament` | `70231eb36e6f7f6d87bd6b2774cb6db07bc19baf` |
+| Ecommerce | `project-ecommerce-laravel-php-filament` | `1552710a4766eddbf0fa00c44bc191673adf6327` |
+| Genealogy | `project-genealogy-laravel-php-filament` | `070447c99f667df4360a0248a7a7d06563f4ed07` |
+| Healthcare | `project-healthcare-laravel-php-filament` | `5975ae87ee753af1732a66fc3a2f2bc4f48daa7c` |
+| Liberu Platform | `project-liberu-official-laravel-filament` | `3ee5937546a990d43540682b5c9082a9f462d04e` |
+| Maintenance | `project-maintenance-laravel-php-filament` | `7ec686b63a2a940b92e5eb1ff9066c8ab1a96a92` |
+| Music DAW | `project-music-daw-laravel-php-filament` | `c3db65b51843992f9a78a89f4f59d33e41a375db` |
+| Music Label | `project-music-label-laravel-php-filament` | `81ade9ff516ad53bef183f359fc8d7d422a363b6` |
+| Real Estate | `project-real-estate-laravel-php-filament` | `efe3f8cea0dadd32e136df1eaad836cb0a7ba2db` |
+| SAP | `project-enterprise-sap-laravel-php-filament` | `02f2d9095667b2adf9fb25ba62fecef10efdfe0d` |
+| Social Network | `project-social-network-laravel-php-filament` | `60c346ed66e6d3976b5415e8524aa7ff02881458` |
+
+The first five previously recorded SHAs were retained. The remaining fourteen were fetched directly from GitHub commit endpoints. Most product-family HEADs resolve to the shared documentation-only family-list commit on 2026-12-27; Banking has a later README commit (2026-12-28), and the private Liberu Platform ref is older (2026-11-14). This is a commit-history observation, not proof of code synchronization.
+
+### 12.2 Composer manifest and lockfile coverage
+
+At the pinned HEAD refs, `composer.json` and `composer.lock` were fetched and parsed for 16 hosts. Banking, Healthcare and Music Label return 404 for both files at their pinned refs, consistent with their README-only root classification. These three are **not Composer applications at the audit ref** and must be treated as provisioning decisions, not failed dependency resolutions.
+
+| Host | PHP / Laravel / Filament / Livewire constraints | Liberu direct requirements | VCS/path repositories | Lock packages (+ dev) | Composer/lock blob SHAs |
+|---|---|---:|---:|---:|---|
+| Boilerplate | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 63 | 28 | 255 (+60) | `ae803ff8bd41a21a125044e5848c4fcd9dbc09e7` / `344f9958a1afbe3f8af2d874ee516956a9cbe4e2` |
+| Accounting ERP | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 484 | 1 | 693 (+60) | `b4e101185d9c7531fb22f0be28acd66a9213b9ba` / `e44558cb0588ba7006e6d08753d6842bc9ee7725` |
+| Automation | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 109 | 14 | 301 (+60) | `51bf4405ceb844f7148739d8b51ccbcc2bc7c1d2` / `db310b5eb81e197947bfce4c098e78f4593f4df3` |
+| Billing | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 149 | 26 | 366 (+67) | `3c65b05fd4071f95d08784e8cc73eb56f4ccd5b1` / `d0f9b96e8662043620b620fd342c7f786b4f4660` |
+| Browser Game | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 109 | 15 | 301 (+60) | `79b90f1cfcd72495b2730d4ddae69a17bf872518` / `2b5ad824948b0633768bcfca8dcc053c2ffaca6a` |
+| CMS | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 285 | 0 | 456 (+70) | `2e7dbee2291a435cbe456a35081e7cdc5e784679` / `030f42664f6bd74d100e1b86b03d0d7ede002313` |
+| Control Panel | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 185 | 0 | 377 (+60) | `81e66a70cfb11d4cfa4875a0769d9f0806c2e74e` / `c5f3cddb1792c5e677c6f6aec3e0e7a483a8b8af` |
+| CRM | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 518 | 12 | 700 (+59) | `cb06b4e7ca78fe2a634d7a379efa431f9c2948c9` / `1e0fef09791f6257115e1eedda8133d118cb7eed` |
+| Ecommerce | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 29 | 23 | 206 (+43) | `dfc5e04ba846dc657710d849591b7a5b6759c46b` / `fe28131ccf0930afe409cf902c3edc7aebbb204c` |
+| Genealogy | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 123 | 0 | 319 (+60) | `89af4cda7811ddc2f847e7f90ab18788390d69b1` / `59307632b8cb45743d94880e5fac3260d5afcf23` |
+| Liberu Platform | `^8.5 / ^13.8 / ^5.0 / no direct Livewire requirement` | 0 | 0 | 109 (+58) | `bdfef8982c2666956c19e3f13ed869afcec187b1` / `2d518fb838ca2a5542b07e9eb3b74392e245febe` |
+| Maintenance | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 111 | 0 | 303 (+60) | `ee8e1268004487458ee1ac1bb1a9a60c3875c347` / `0d126f51fcfa8ae467bfe56f5fac326f417b39b6` |
+| Music DAW | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 56 | 0 | 248 (+60) | `757d65065e1296eec582fbcad5e53be7a6711e7f` / `521b7342c44bdb1f4eb1936276de1ca7da451f8b` |
+| Real Estate | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 205 | 18 | 423 (+59) | `65065fa1828183019ac7aa7fefc15b05985453d6` / `d76809f671a593a45d2ba11b434dcbc67ced0dc0` |
+| SAP | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 60 | 14 | 262 (+60) | `65f7c3599134426a46080cfbdacf72fb52940a7e` / `7d4afbfe4b97d6353dc75752e02cd2236f322fe6` |
+| Social Network | `^8.5 / ^13.38 / ^5.11 / ^4.4.8` | 110 | 0 | 302 (+60) | `351fa40b33c6f127d44e0146cc225d20cf4322fe` / `519829e03263a7860ae4c0c5578db30f2c1dad4a` |
+
+The values above are direct `require` constraints, repository declaration counts, and lock package counts. They are not a Composer install result. Lock package counts include transitive dependencies; “Liberu direct requirements” counts only root `require` keys beginning `liberusoftware/`. The Liberu Platform baseline is materially older than the common product-host baseline and needs an explicit compatibility/adoption decision.
+
+### 12.3 First cross-host lockfile findings
+
+Across the 15 product hosts using the common PHP/Laravel/Filament/Livewire constraints (excluding Liberu Platform), the sampled lockfiles resolve the framework packages to Laravel Framework `v13.48.0`, Filament `v5.12.6` and Livewire `v4.4.13`. This confirms a common resolved framework set in the inspected locks, not complete application compatibility.
+
+Shared foundation package versions are not perfectly uniform:
+- `identity-core-filament` appears at `1.8.3` or `1.8.4` in the inspected product locks.
+- `organizations-teams` appears at `1.16.0` or `1.16.1`.
+- Other sampled central package versions (Module Manager `1.10.5`, Module Manager Filament `1.12.3`, Roles/Permissions `1.10.3`, Tenancy `1.3.3`, Audit `1.12.1`) are consistent where included.
+- The Billing and Accounting hosts have especially large product-specific dependency graphs (366 and 693 production lock packages respectively); CRM has 700. This scale makes a dependency graph and module-to-package crosswalk essential before attempting consolidation.
+
+Autoload evidence shows host-specific source overlays:
+- Accounting ERP maps an SDK and six theme namespaces into local source directories.
+- Billing maps `App\\Modules\\` to `modules/billing-extensions/src/` and uses a classmap of 44 entries.
+- CMS maps four `Liberu\\Cms\\*` namespaces into local module source directories.
+- CRM maps five theme namespaces and two CRM module namespaces locally and has a classmap of two entries.
+- Browser Game has a classmap of 34 entries.
+- Other inspected hosts mostly use the standard App/Database PSR-4 mappings and no root classmap.
+These overlays must be compared to installed package namespaces and registration behavior; their presence alone does not establish duplication.
+
+### 12.4 Phase 0 inventory status and blockers
+
+- Repository HEAD inventory: **19/19 pinned**.
+- Composer manifest + lock inventory: **16/19 pinned hosts inspected**; three README-only hosts have neither file at their pinned ref.
+- Composer dependency graph: initial lock metadata captured for all 16 Composer hosts; detailed package-by-package version/source-ref comparison is still required across the full graph.
+- No Composer install, dependency resolution, tests, migrations or runtime boot was executed in this pass.
+- Next: finish the all-package lock comparison; enumerate and inspect all 51 Boilerplate modules and corresponding package repositories; then trace canonical source ownership and adapter boundaries.
