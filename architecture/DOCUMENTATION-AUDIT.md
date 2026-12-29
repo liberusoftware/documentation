@@ -38,7 +38,7 @@ GitHub Actions ran the enhanced checker against the complete PR checkout after a
 | Metric | Result |
 | --- | ---: |
 | Markdown files scanned | 26,181 |
-| Local file links checked | 382,794 |
+| Local file links checked | 382,796 |
 | Heading anchors checked | 34,017 |
 | Missing local targets | 0 |
 | Broken heading anchors | 0 |
@@ -49,7 +49,7 @@ The initial full run exposed two missing Boilerplate host indexes and one false-
 
 The core-module boilerplate tool matched **1,338** exact generic DDD/Laravel/security sections across 14 source-mapped project scopes. Eight representative files across different products were inspected; all matched the exact three-heading/nine-bullet fingerprint. The tool then applied the replacement to all 1,338 matches. A further 1,497 core files did not match the strict fingerprint and were left unchanged.
 
-The source-evidence generator enriched **18,694** module documents across the technologies and source-mapped projects, including per-module Laravel Rust, Laravel Go, Dart Desktop and Dart Mobile adapter plans. Each generated adapter plan distinguishes observed Laravel/PHP domain evidence from the unimplemented host adapter. A post-generation checker pass also succeeded: 26,181 Markdown files, 382,794 local links and 34,017 heading anchors, with zero reported failures.
+The source-evidence generator enriched **18,694** module documents across the technologies and source-mapped projects, including per-module Laravel Rust, Laravel Go, Dart Desktop and Dart Mobile adapter plans. Each generated adapter plan distinguishes observed Laravel/PHP domain evidence from the unimplemented host adapter. A post-generation checker pass also succeeded: 26,181 Markdown files, 382,796 local links and 34,017 heading anchors, with zero reported failures.
 
 The [technology implementation inventory](TECHNOLOGY-IMPLEMENTATION-STATUS.md) records the repository-level limitations: 17 of 18 product Rust hosts and 17 of 18 Go hosts are README-only; Dart has 16 host scaffolds and three README-only repositories in each of Desktop and Mobile. Banking, Healthcare and Music Label remain outside the source-design mapping and their inspected Laravel API/Filament repositories are README-only. These are implementation gaps, not documentation defects that can be solved by inventing source evidence.
 
