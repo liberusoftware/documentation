@@ -91,7 +91,7 @@ Each application scope identifies its domain modules and links to the correspond
 
 ## Extended host-layer indexes
 
-These directories establish consistent planning and navigation entry points. Their presence is not proof of a published repository or implemented capability.
+These directories establish consistent planning and navigation entry points. Their presence is not proof of a published repository or implemented capability. Consult the [source-verified technology implementation inventory](architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md) before claiming an adapter or module is implemented.
 
 | Product | Laravel Rust | Laravel Go | Dart Desktop | Dart Mobile |
 | --- | --- | --- | --- | --- |
